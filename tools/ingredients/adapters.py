@@ -215,7 +215,11 @@ def claudeskills(ctx: Ctx) -> Iterator[Item]:
                 for row in rows:
                     seen.add(row["slug"])
                     page_url = f"{CS}{item_prefix}{row['slug']}/"
-                    detail = json.loads(ctx.fetcher.text(page_url, keep=_cs_component_page))
+                    try:
+                        detail = json.loads(ctx.fetcher.text(page_url, keep=_cs_component_page))
+                    except NotFound:  # listed, but its own page is gone - one item less, not the end of the run
+                        ctx.skip("page gone (404)")
+                        continue
                     origin = github_url_origin(detail.get("source") or "")
                     desc = row["desc"]
                     if desc.endswith("...") and detail.get("description"):
