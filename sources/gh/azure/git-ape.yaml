@@ -1,0 +1,13 @@
+id: gh:azure/git-ape
+name: azure/git-ape
+url: https://github.com/Azure/git-ape
+type: collection
+description: Repository of plugin git-ape listed in gh:github/awesome-copilot. Intelligent agent system
+  for deploying any Azure workload through GitHub Copilot. Provides guided, safe, and validated deployments
+  using ARM templates, with built-in security analysis, cost estimation, and CI/CD pipeline integration.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:github/awesome-copilot'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

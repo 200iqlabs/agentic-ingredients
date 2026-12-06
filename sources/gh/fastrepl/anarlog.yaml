@@ -1,0 +1,12 @@
+id: gh:fastrepl/anarlog
+name: fastrepl/anarlog
+url: https://github.com/fastrepl/anarlog
+type: collection
+description: Repository of plugin anarlog listed in gh:github/awesome-copilot. Query Anarlog meetings
+  locally, or connect through OAuth to read opted-in Cloud snapshots.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:github/awesome-copilot'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

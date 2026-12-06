@@ -1,0 +1,14 @@
+id: gh:tinyfish-io/tinyfish-web-agent-integrations
+name: tinyfish-io/tinyfish-web-agent-integrations
+url: https://github.com/tinyfish-io/tinyfish-web-agent-integrations
+type: collection
+description: Repository of plugin tinyfish listed in gh:anthropics/knowledge-work-plugins. The complete
+  web toolkit for your agent. Search the web and get answers in milliseconds. Fetch any URL and get clean
+  markdown content back. Send a browser agent to navigate sites, fill forms, and extract structured data.
+  Spin up a headless browser for full programmatic control when you need it.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/knowledge-work-plugins'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

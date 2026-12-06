@@ -1,0 +1,12 @@
+id: gh:googlecloudplatform/cloud-sql-mysql-plugin
+name: googlecloudplatform/cloud-sql-mysql-plugin
+url: https://github.com/GoogleCloudPlatform/cloud-sql-mysql-plugin
+type: collection
+description: Repository of plugin cloud-sql-mysql, cloud-sql-mysql listed in gh:google/skills. Connect
+  and interact with a Cloud SQL for MySQL database and data.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:google/skills'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

@@ -4,19 +4,31 @@ url: https://github.com/affaan-m/ECC
 type: collection
 description: 'Everything Claude Code (ECC): agent harness configuration with skills, agents, commands,
   hooks and rules for several harnesses.'
-kinds: [skill, agent, command, hook, template]
+kinds: [agent, command, hook, mcp-server, plugin, skill, system, template]
 platforms: [claude-code, codex, cursor, opencode]
 access: free
 size: ~1089 SKILL.md, ~311 agent files, ~454 command files, ~7 plugin manifests, ~1 Cursor .mdc rules
   (2026-12-06)
-popularity: {stars: 317283, as_of: 2026-12-06}
+popularity: {stars: 317286, as_of: 2026-12-06}
 license: MIT
-status: queued
+status: harvested
 status_note: ''
 priority: high
 discovered:
   on: 2026-12-06
-  via: known; search:github '--topic=claude-code --stars=>2000'; web:claudemarketplaces.com
+  via: known; search:github '--topic=claude-code --stars=>2000'; web:claudemarketplaces.com; gh:hesreallyhim/awesome-claude-code
 harvest_hint: skills/, agents/, commands/, hooks/, rules/ at root; docs/<lang>/ hold translated copies
   of skills (exclude docs/)
+harvest_rules:
+  copies: [pi/**=pi]
+  note: pi/core holds the Pi build of the skills
+scans:
+- on: 2026-12-06
+  method: git-clone
+  coverage: full
+  found: 527
+  ref: 4adeee6
+  by: registry.py harvest
+  note: 72 agent, 119 command, 1 hook, 1 mcp-server, 1 plugin, 330 skill, 1 system, 2 template, 1 non-GitHub
+    entries not followed, 1406 translated files skipped, 332 per-tool copies merged into their originals
 notes: renamed from affaan-m/everything-claude-code; last push 2026-12-01

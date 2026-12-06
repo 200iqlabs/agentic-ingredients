@@ -1,0 +1,14 @@
+id: gh:avyayalaya/pm-skills-arsenal
+name: avyayalaya/pm-skills-arsenal
+url: https://github.com/Avyayalaya/pm-skills-arsenal
+type: collection
+description: Repository of plugin pm-skills listed in gh:github/awesome-copilot. MCP server and 12 skills
+  for product analysis, specification writing, strategy, narrative, and stakeholder alignment. Run competitive
+  analyses, write zero-question specs, design metrics, and produce executive-ready documents directly
+  from Copilot.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:github/awesome-copilot'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

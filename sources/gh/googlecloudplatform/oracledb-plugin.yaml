@@ -1,0 +1,12 @@
+id: gh:googlecloudplatform/oracledb-plugin
+name: googlecloudplatform/oracledb-plugin
+url: https://github.com/GoogleCloudPlatform/oracledb-plugin
+type: collection
+description: Repository of plugin oracledb, oracledb listed in gh:google/skills. Connect, query, and interact
+  with Oracle Databases and their data within Gemini CLI.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:google/skills'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

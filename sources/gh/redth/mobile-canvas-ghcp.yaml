@@ -1,0 +1,13 @@
+id: gh:redth/mobile-canvas-ghcp
+name: redth/mobile-canvas-ghcp
+url: https://github.com/Redth/mobile-canvas-ghcp
+type: collection
+description: Repository of plugin mobile-canvas listed in gh:github/awesome-copilot. View, create, boot,
+  and interact with local iOS simulators and Android emulators from a GitHub Copilot canvas. The plugin
+  also exposes the same device controls to agents through MCP.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:github/awesome-copilot'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

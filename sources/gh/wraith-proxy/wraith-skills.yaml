@@ -1,0 +1,13 @@
+id: gh:wraith-proxy/wraith-skills
+name: wraith-proxy/wraith-skills
+url: https://github.com/wraith-proxy/wraith-skills
+type: collection
+description: 'Repository of plugin wraith listed in gh:github/awesome-copilot. Skills and agents for data
+  and infrastructure engineering on GCP: dbt on BigQuery, ODCS data contracts, Cloud Run and Terraform.
+  Reviews data and infrastructure plans before anyone builds them and writes schema-valid data contracts.'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:github/awesome-copilot'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

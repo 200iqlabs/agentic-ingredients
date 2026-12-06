@@ -3,17 +3,25 @@ name: obsidianmd/obsidian-skills
 url: https://github.com/obsidianmd/obsidian-skills
 type: vendor
 description: Official Obsidian skills teaching agents Obsidian Markdown, Bases, JSON Canvas and the CLI.
-kinds: [skill, plugin]
+kinds: [plugin, skill]
 platforms: [agent-skills, claude-code, codex, gemini-cli, opencode]
 access: free
 size: ~7 SKILL.md, ~4 plugin manifests, 1 gemini-extension.json (2026-12-06)
-popularity: {stars: 56545, as_of: 2026-12-06}
+popularity: {stars: 56555, as_of: 2026-12-06}
 license: MIT
-status: queued
+status: harvested
 status_note: ''
 priority: high
 discovered:
   on: 2026-12-06
   via: search:github '--topic claude-skills --sort stars --limit 50'
 harvest_hint: plugins/obsidian/skills/*/SKILL.md
+scans:
+- on: 2026-12-06
+  method: git-clone
+  coverage: full
+  found: 8
+  ref: 9c9560a
+  by: registry.py harvest
+  note: 1 plugin, 7 skill, 1 non-GitHub entries not followed
 notes: last push 2026-11-26

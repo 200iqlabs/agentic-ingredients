@@ -1,0 +1,13 @@
+id: gh:johnpapa/ai-ready
+name: johnpapa/ai-ready
+url: https://github.com/johnpapa/ai-ready
+type: collection
+description: Repository of plugin ai-ready listed in gh:github/awesome-copilot. Analyze any repository
+  and generate AI-ready configuration — AGENTS.md, copilot-instructions.md, CI workflows, issue templates,
+  and more. Mines your PR review patterns and creates files customized to your stack.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:github/awesome-copilot'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

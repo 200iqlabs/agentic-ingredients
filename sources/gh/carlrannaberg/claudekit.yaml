@@ -12,6 +12,8 @@ license: MIT
 status: discovered
 status_note: ''
 priority: normal
-discovered: {on: 2026-12-06, via: 'search:github ''claude code hooks --sort stars --limit 50'''}
+discovered:
+  on: 2026-12-06
+  via: search:github 'claude code hooks --sort stars --limit 50'; gh:hesreallyhim/awesome-claude-code
 harvest_hint: src/agents, src/commands, src/hooks
 notes: last push 2026-03-31

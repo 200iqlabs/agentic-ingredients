@@ -1,0 +1,14 @@
+id: gh:eminbudak/launch-film
+name: eminbudak/launch-film
+url: https://github.com/EminBudak/launch-film
+type: collection
+description: 'Repository of plugin launch-film listed in gh:github/awesome-copilot. Makes a 20 to 40 second
+  launch film for a product from its website or App Store page: an MP4 at 1920x1080 with music, using
+  the product''s real logo, colors, fonts and screens. Everything renders locally with Chrome and ffmpeg,
+  with no account or API key.'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:github/awesome-copilot'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

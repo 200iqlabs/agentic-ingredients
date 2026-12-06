@@ -15,6 +15,6 @@ status_note: ''
 priority: normal
 discovered:
   on: 2026-12-06
-  via: search:github '--topic claude-code-skills --sort stars --limit 50'
+  via: search:github '--topic claude-code-skills --sort stars --limit 50'; gh:hesreallyhim/awesome-claude-code
 harvest_hint: .claude/{skills,agents,commands,hooks}
 notes: mostly documentation; last push 2026-12-06

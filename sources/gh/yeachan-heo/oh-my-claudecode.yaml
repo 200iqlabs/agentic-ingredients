@@ -12,6 +12,8 @@ license: MIT
 status: discovered
 status_note: ''
 priority: normal
-discovered: {on: 2026-12-06, via: 'search:github ''--topic opencode --sort stars --limit 50'''}
+discovered:
+  on: 2026-12-06
+  via: search:github '--topic opencode --sort stars --limit 50'; gh:hesreallyhim/awesome-claude-code
 harvest_hint: skills/, agents/
 notes: system - other track; last push 2026-12-06

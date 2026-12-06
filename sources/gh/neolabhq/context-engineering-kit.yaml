@@ -13,6 +13,9 @@ license: GPL-3.0
 status: queued
 status_note: ''
 priority: normal
-discovered: {on: 2026-12-06, via: 'search:github ''skills marketplace --sort stars --limit 50'''}
+discovered:
+  on: 2026-12-06
+  via: search:github 'skills marketplace --sort stars --limit 50'; gh:hesreallyhim/awesome-claude-code;
+    gh:voltagent/awesome-agent-skills
 harvest_hint: plugins/<plugin>/, antigravity/skills (copies)
 notes: last push 2026-08-26

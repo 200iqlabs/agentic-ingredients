@@ -8,11 +8,22 @@ kinds: [agent, plugin]
 platforms: [claude-code]
 access: free
 size: ~166 agents, ~10 plugin manifests (2026-12-06)
-popularity: {stars: 26965, as_of: 2026-12-06}
+popularity: {stars: 26966, as_of: 2026-12-06}
 license: MIT
-status: queued
+status: harvested
 status_note: ''
 priority: high
-discovered: {on: 2026-12-06, via: known}
+discovered: {on: 2026-12-06, via: 'known; gh:hesreallyhim/awesome-claude-code'}
 harvest_hint: categories/NN-<category>/*.md (not under agents/); category plugin.json files
+harvest_rules:
+  agents: [categories/*/*.md]
+  note: subagents are categories/NN-<category>/*.md
+scans:
+- on: 2026-12-06
+  method: git-clone
+  coverage: full
+  found: 176
+  ref: ed74d11
+  by: registry.py harvest
+  note: 166 agent, 10 plugin
 notes: last push 2026-11-02

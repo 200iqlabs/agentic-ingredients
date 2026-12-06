@@ -1,0 +1,14 @@
+id: gh:hacks4snacks/tmforge
+name: hacks4snacks/tmforge
+url: https://github.com/Hacks4Snacks/tmforge
+type: collection
+description: Repository of plugin tmforge listed in gh:github/awesome-copilot. The Strider agent that
+  comes with the tmforge plugin adds evidence-backed STRIDE threat modeling to GitHub Copilot, with structured
+  risk assessment, deterministic validation, and Markdown reports. Optional tmforge integration supports
+  creating, updating, and verifying Microsoft Threat Modeling Tool (.tm7) models.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:github/awesome-copilot'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

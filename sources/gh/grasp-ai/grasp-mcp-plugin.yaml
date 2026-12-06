@@ -1,0 +1,13 @@
+id: gh:grasp-ai/grasp-mcp-plugin
+name: grasp-ai/grasp-mcp-plugin
+url: https://github.com/grasp-ai/grasp-mcp-plugin
+type: collection
+description: Repository of plugin grasp listed in gh:anthropics/knowledge-work-plugins. Deal-work workflows
+  powered by Grasp company lookup, table creation, import, buyer, transaction, table enrichment, contact,
+  and market research tools.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/knowledge-work-plugins'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

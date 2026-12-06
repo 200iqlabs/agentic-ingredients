@@ -1,0 +1,13 @@
+id: gh:microsoft/skills-for-copilot-studio
+name: microsoft/skills-for-copilot-studio
+url: https://github.com/microsoft/skills-for-copilot-studio
+type: collection
+description: Repository of plugin skills-for-copilot-studio listed in gh:github/awesome-copilot. Microsoft
+  Copilot Studio YAML authoring toolkit. Create, edit, validate, and test Copilot Studio agents using
+  YAML files.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:github/awesome-copilot'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

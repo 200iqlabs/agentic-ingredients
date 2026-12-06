@@ -4,17 +4,25 @@ url: https://github.com/phuryn/pm-skills
 type: collection
 description: 'PM skills marketplace: 100+ product management skills, commands and plugins from discovery
   to delivery.'
-kinds: [skill, command, plugin]
+kinds: [command, plugin, skill]
 platforms: [claude-code]
 access: free
 size: ~72 SKILL.md, ~42 command files, ~18 plugin manifests (2026-12-06)
 popularity: {stars: 28557, as_of: 2026-12-06}
 license: MIT
-status: queued
+status: harvested
 status_note: ''
 priority: high
 discovered:
   on: 2026-12-06
-  via: search:github '--topic agent-skills --sort stars --limit 50'
+  via: search:github '--topic agent-skills --sort stars --limit 50'; gh:voltagent/awesome-agent-skills
 harvest_hint: pm-<area>/{skills,commands}/; one plugin per area
+scans:
+- on: 2026-12-06
+  method: git-clone
+  coverage: full
+  found: 123
+  ref: 9af7bfd
+  by: registry.py harvest
+  note: 42 command, 9 plugin, 72 skill
 notes: last push 2026-11-08

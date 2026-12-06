@@ -1,0 +1,13 @@
+id: gh:jdubois/boot-ui
+name: jdubois/boot-ui
+url: https://github.com/jdubois/boot-ui
+type: collection
+description: Repository of plugin bootui listed in gh:github/awesome-copilot. Diagnose running Spring
+  Boot and Quarkus applications with BootUI. Includes a setup and troubleshooting skill plus a local MCP
+  connection for runtime diagnostics and evidence-based recommendations.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:github/awesome-copilot'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

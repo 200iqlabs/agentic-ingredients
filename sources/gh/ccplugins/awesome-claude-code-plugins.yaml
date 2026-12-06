@@ -15,6 +15,6 @@ status_note: ''
 priority: normal
 discovered:
   on: 2026-12-06
-  via: search:github '--topic claude-code-subagents --sort stars --limit 50'
+  via: search:github '--topic claude-code-subagents --sort stars --limit 50'; gh:hesreallyhim/awesome-claude-code
 harvest_hint: plugins/<plugin>/ vendored copies
 notes: copies of upstream plugins; last push 2026-08-12

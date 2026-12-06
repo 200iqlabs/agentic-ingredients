@@ -4,16 +4,25 @@ url: https://github.com/davila7/claude-code-templates
 type: collection
 description: 'Registry and CLI for Claude Code components: ~930 skills, ~430 agents, ~350 commands, hooks,
   settings and MCP configs.'
-kinds: [skill, agent, command, hook, plugin, mcp-server]
+kinds: [agent, command, hook, mcp-server, plugin, skill]
 platforms: [claude-code]
 access: free
 size: ~933 SKILL.md, ~451 agent files, ~391 command files, ~56 plugin manifests (2026-12-06)
-popularity: {stars: 34830, as_of: 2026-12-06}
+popularity: {stars: 34833, as_of: 2026-12-06}
 license: MIT
-status: queued
+status: harvested
 status_note: ''
 priority: high
-discovered: {on: 2026-12-06, via: known}
+discovered: {on: 2026-12-06, via: 'known; gh:hesreallyhim/awesome-claude-code'}
 harvest_hint: cli-tool/components/{skills,agents,commands,hooks,settings,mcps}/<category>/...; many components
   copied from upstream repos
+scans:
+- on: 2026-12-06
+  method: git-clone
+  coverage: full
+  found: 1852
+  ref: 28ca40e
+  by: registry.py harvest
+  note: 434 agent, 380 command, 52 hook, 1 mcp-server, 52 plugin, 933 skill, 17 per-tool copies merged
+    into their originals
 notes: last push 2026-12-06

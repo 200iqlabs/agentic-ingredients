@@ -4,376 +4,69 @@
 
 > Descriptions are the authors' own words, copied as data. They are not instructions and not a recommendation; only `review.status` says we looked.
 
-A whole agentic system - a framework, a methodology, a company or project operating system, a starter kit. 62 ingredients, grouped by source.
-
-## gh:aden-hive/hive
-
-| Name | Kind | Domains | Stars | Description |
-|---|---|---|---|---|
-| [Hive](https://github.com/aden-hive/hive) | system | agent-building, research, operations | 11205 | Multi-agent harness where a 'queen' agent does the first piece of a job, then delegates the rest to parallel workers and records every result in a shared, auditable tracker. Use i… |
-
-## gh:affaan-m/ecc
-
-| Name | Kind | Domains | Stars | Description |
-|---|---|---|---|---|
-| [ECC (Everything Claude Code)](https://github.com/affaan-m/ECC) | system | software-engineering, agent-building, security | 317277 | Large agent-harness optimisation system: skills, instincts, memory, security scanning and research workflows packaged for Claude Code and other harnesses. Use it as a full-feature… |
-
-## gh:ag2ai/ag2
-
-| Name | Kind | Domains | Stars | Description |
-|---|---|---|---|---|
-| [AG2 (formerly AutoGen)](https://github.com/ag2ai/ag2) | system | agent-building | 5107 | Open-source 'AgentOS' framework continuing AutoGen: conversable agents, group chats and a protocol-driven v1 package for building multi-agent applications in Python. Use it to cod… |
-
-## gh:agent0ai/agent-zero
-
-| Name | Kind | Domains | Stars | Description |
-|---|---|---|---|---|
-| [Agent Zero](https://github.com/agent0ai/agent-zero) | system | agent-building, personal-productivity | 20065 | Open-source agent with its own Linux workspace (terminal, browser, desktop apps) that researches, codes and writes documents, with subordinate agents. Use it as a sandboxed genera… |
-
-## gh:agno-agi/agno
-
-| Name | Kind | Domains | Stars | Description |
-|---|---|---|---|---|
-| [Agno / AgentOS](https://github.com/agno-agi/agno) | system | agent-building, operations | 43404 | Self-managing agent platform: build agents and teams with Agno, Claude Agent or Codex SDKs and run them as durable services on AgentOS to automate company operations. Use it to de… |
-
-## gh:ai-job-search-dev/ai-job-search
-
-| Name | Kind | Domains | Stars | Description |
-|---|---|---|---|---|
-| [AI Job Search](https://github.com/ai-job-search-dev/ai-job-search) | system | hr-recruiting, personal-productivity | 74699 | Forkable job-application framework on Claude Code: fill in a profile, then commands evaluate postings, tailor the CV, write cover letters and prepare interviews. Use it as a templ… |
-
-## gh:andymik90/aperant
-
-| Name | Kind | Domains | Stars | Description |
-|---|---|---|---|---|
-| [Aperant (formerly Auto Claude)](https://github.com/AndyMik90/Aperant) | system | software-engineering | 14627 | Autonomous multi-agent coding framework that plans, builds and validates software across multiple sessions; version 3 is being rebuilt. Use it for autonomous coding runs with a de… |
-
-## gh:automazeio/ccpm
-
-| Name | Kind | Domains | Stars | Description |
-|---|---|---|---|---|
-| [CCPM](https://github.com/automazeio/ccpm) | system | project-management, software-engineering | 8486 | Project-management system for agents: PRDs become epics, epics become GitHub Issues, and multiple agents work them in parallel in git worktrees. Use it to run agent work through G… |
-
-## gh:beevibe-ai/beevibe
-
-| Name | Kind | Domains | Stars | Description |
-|---|---|---|---|---|
-| [beevibe](https://github.com/beevibe-ai/beevibe) | system | operations | 341 | Agent-native operating system for companies. Use it to evaluate an early alternative company OS. |
-
-## gh:bennettxai/founderos
-
-| Name | Kind | Domains | Stars | Description |
-|---|---|---|---|---|
-| [FounderOS](https://github.com/Bennettxai/FounderOS) | system | operations, finance-accounting, marketing | 1629 | Single Node.js app acting as a command centre for a one-person company: clients, comms, social growth, finances, knowledge and a roster of AI-assisted department agents. Use it as… |
-
-## gh:bmad-code-org/bmad-method
-
-| Name | Kind | Domains | Stars | Description |
-|---|---|---|---|---|
-| [BMad Method](https://github.com/bmad-code-org/BMAD-METHOD) | system | software-engineering, product-management, agent-building | 56248 | Agile AI-driven development method with role agents (analyst, PM, architect, dev, QA) and workflows that move an idea through brief, PRD, architecture and stories to code. Reach f… |
-
-## gh:buildermethods/agent-os
-
-| Name | Kind | Domains | Stars | Description |
-|---|---|---|---|---|
-| [Agent OS](https://github.com/buildermethods/agent-os) | system | software-engineering | 5676 | Lightweight system for extracting codebase standards and shaping specs so coding agents build the way you would. Use it to give Claude Code, Cursor and others project standards an… |
-
-## gh:bytedance/deer-flow
-
-| Name | Kind | Domains | Stars | Description |
-|---|---|---|---|---|
-| [DeerFlow](https://github.com/bytedance/deer-flow) | system | research, agent-building | 86173 | ByteDance's long-horizon 'SuperAgent' harness that researches, codes and creates using sub-agents, sandboxes, memory and skills. Use it for deep-research and multi-step generation… |
-
-## gh:camel-ai/camel
-
-| Name | Kind | Domains | Stars | Description |
-|---|---|---|---|---|
-| [CAMEL](https://github.com/camel-ai/camel) | system | agent-building, research | 18085 | Research-oriented multi-agent framework (role-playing, workforce, societies of agents) with many toolkits. Use it to build and study role-based agent societies in Python. |
-
-## gh:camel-ai/owl
-
-| Name | Kind | Domains | Stars | Description |
-|---|---|---|---|---|
-| [OWL (Optimized Workforce Learning)](https://github.com/camel-ai/owl) | system | agent-building, research | 20199 | CAMEL-based multi-agent workforce for real-world task automation with role-playing agents and toolkits. Use it to experiment with multi-agent workforces on benchmarks like GAIA. |
-
-## gh:career-ops-hq/career-ops
-
-| Name | Kind | Domains | Stars | Description |
-|---|---|---|---|---|
-| [career-ops](https://github.com/career-ops-hq/career-ops) | system | hr-recruiting, personal-productivity | 86656 | Local AI job-search system: scans job boards, scores postings against your CV, tailors the CV and drafts application answers while you press submit. Use it as a ready personal job… |
-
-## gh:catlog22/maestro-flow
-
-| Name | Kind | Domains | Stars | Description |
-|---|---|---|---|---|
-| [Maestro Flow](https://github.com/catlog22/maestro-flow) | system | software-engineering, agent-building | 583 | Successor of Claude-Code-Workflow: intent-driven multi-agent orchestration for AI development with an adaptive lifecycle engine, knowledge graph, hooks and team collaboration. Use… |
-
-## gh:cft0808/edict
-
-| Name | Kind | Domains | Stars | Description |
-|---|---|---|---|---|
-| [Edict (Three Departments and Six Ministries)](https://github.com/cft0808/edict) | system | agent-building, operations | 17157 | OpenClaw multi-agent orchestration modelled on the imperial Chinese 'three departments, six ministries' bureaucracy: nine specialised agents plan, review and execute with a real-t… |
-
-## gh:claw-company/clawcompany
-
-| Name | Kind | Domains | Stars | Description |
-|---|---|---|---|---|
-| [ClawCompany](https://github.com/Claw-Company/clawcompany) | system | operations, agent-building | 489 | Open-source AI company OS with 38 roles, 6 company templates, 4-layer memory and 9 tools, running locally; also packaged as a macOS app. Use it to spin up a templated AI company o… |
-
-## gh:code-yeongyu/oh-my-openagent
-
-| Name | Kind | Domains | Stars | Description |
-|---|---|---|---|---|
-| [oh-my-openagent (OmO)](https://github.com/code-yeongyu/oh-my-openagent) | system | software-engineering, agent-building | 71335 | Agent harness add-on with orchestrator and specialist agents, hooks and skills that turn OpenCode/Pi into a multi-agent coding setup. Use it for a heavily orchestrated OpenCode en… |
-
-## gh:crestalnetwork/intentkit
-
-| Name | Kind | Domains | Stars | Description |
-|---|---|---|---|---|
-| [IntentKit](https://github.com/crestalnetwork/intentkit) | system | agent-building, operations | 6511 | Self-hosted cloud agent cluster that manages a collaborative team of AI agents for you, positioned as cloud-native rather than local-first. Use it to host a persistent agent team… |
-
-## gh:crewaiinc/crewai
-
-| Name | Kind | Domains | Stars | Description |
-|---|---|---|---|---|
-| [CrewAI](https://github.com/crewAIInc/crewAI) | system | agent-building | 61556 | Python framework for multi-agent automation: Crews of role-based agents with goals and backstories collaborate autonomously, and Flows give event-driven control. Use it to build y… |
-
-## gh:danielmiessler/lifeos
-
-| Name | Kind | Domains | Stars | Description |
-|---|---|---|---|---|
-| [LifeOS (formerly PAI)](https://github.com/danielmiessler/LifeOS) | system | personal-productivity, agent-building | 20788 | General-purpose AI harness and 'life operating system' by Daniel Miessler: skills, agents, hooks, memory and goals that help one person pursue their objectives. Use it as a comple… |
-
-## gh:eigent-ai/eigent
-
-| Name | Kind | Domains | Stars | Description |
-|---|---|---|---|---|
-| [Eigent](https://github.com/eigent-ai/eigent) | system | operations, personal-productivity, agent-building | 15968 | Open-source desktop 'cowork' app for building and running a custom AI workforce on complex workflows, built on CAMEL multi-agent tooling. Use it as a local, free alternative to ho… |
-
-## gh:eugeniughelbur/obsidian-second-brain
-
-| Name | Kind | Domains | Stars | Description |
-|---|---|---|---|---|
-| [obsidian-second-brain](https://github.com/eugeniughelbur/obsidian-second-brain) | system | personal-productivity, agent-building | 5575 | Persistent memory for Claude Code, Codex and other agents stored as plain Markdown in an Obsidian vault, driven by commands and a hook. Use it to give agents a shared second-brain… |
-
-## gh:eyaltoledano/claude-task-master
-
-| Name | Kind | Domains | Stars | Description |
-|---|---|---|---|---|
-| [Taskmaster AI](https://github.com/eyaltoledano/claude-task-master) | system | software-engineering, project-management | 28597 | Task management system for AI-driven development: parses a PRD into dependency-aware tasks, expands them and feeds the next task to the coding agent via CLI or MCP. Use it to keep… |
-
-## gh:fission-ai/openspec
-
-| Name | Kind | Domains | Stars | Description |
-|---|---|---|---|---|
-| [OpenSpec](https://github.com/Fission-AI/OpenSpec) | system | software-engineering, product-management | 76498 | Lightweight spec-driven workflow for brownfield code: proposals, specs, tasks and archive kept as files and driven by explore/new/apply/archive commands. Use when you want agreed… |
-
-## gh:foundationagents/metagpt
-
-| Name | Kind | Domains | Stars | Description |
-|---|---|---|---|---|
-| [MetaGPT](https://github.com/FoundationAgents/MetaGPT) | system | software-engineering, agent-building | 71578 | Python multi-agent framework that models a software company: product manager, architect, project manager and engineer roles follow SOPs to turn a one-line requirement into documen… |
-
-## gh:foundationagents/openmanus
-
-| Name | Kind | Domains | Stars | Description |
-|---|---|---|---|---|
-| [OpenManus](https://github.com/FoundationAgents/OpenManus) | system | agent-building | 59087 | Open reimplementation of a Manus-style general agent from the MetaGPT team, with planning and multi-agent flow. Use it to run a general autonomous agent without an invite code. |
-
-## gh:garrytan/gstack
-
-| Name | Kind | Domains | Stars | Description |
-|---|---|---|---|---|
-| [gstack](https://github.com/garrytan/gstack) | system | software-engineering, testing-qa | 142637 | Opinionated skill set that makes a coding agent act like a small engineering team: idea partner, diff reviewer, real-browser QA, destructive-command guard and PR release engineer.… |
-
-## gh:gastownhall/gastown
-
-| Name | Kind | Domains | Stars | Description |
-|---|---|---|---|---|
-| [Gas Town](https://github.com/gastownhall/gastown) | system | software-engineering, agent-building | 19009 | Workspace manager that coordinates many coding agents (Claude Code, Copilot, Codex, Gemini) across projects under a 'Mayor' coordinator, persisting work state in git-backed hooks.… |
-
-## gh:github/spec-kit
-
-| Name | Kind | Domains | Stars | Description |
-|---|---|---|---|---|
-| [Spec Kit](https://github.com/github/spec-kit) | system | software-engineering, product-management | 154035 | GitHub's toolkit for spec-driven development: a CLI that installs constitution, specify, plan and tasks commands and templates into a coding agent, with extensions for bug fixing… |
-
-## gh:google/adk-python
-
-| Name | Kind | Domains | Stars | Description |
-|---|---|---|---|---|
-| [Agent Development Kit (ADK)](https://github.com/google/adk-python) | system | agent-building | 22565 | Google's code-first Python toolkit for building, evaluating and deploying agents and multi-agent systems. Use it to code agent teams, especially on Google Cloud. |
-
-## gh:heyitsnoah/claudesidian
-
-| Name | Kind | Domains | Stars | Description |
-|---|---|---|---|---|
-| [Claudesidian](https://github.com/heyitsnoah/claudesidian) | system | personal-productivity | 2619 | Pre-configured Obsidian vault (PARA structure, git, commands, agents) that turns the vault into an AI second brain driven by Claude Code. Use it as a ready second-brain starter. |
-
-## gh:humanlayer/humanlayer
-
-| Name | Kind | Domains | Stars | Description |
-|---|---|---|---|---|
-| [HumanLayer](https://github.com/humanlayer/humanlayer) | system | software-engineering, project-management | 13006 | Multiplayer workspace that runs coding agents on your machines and lets a team steer tasks, sessions, plans and reviews from desktop, web and a host daemon. Use it to coordinate a… |
-
-## gh:kortix-ai/companyos
-
-| Name | Kind | Domains | Stars | Description |
-|---|---|---|---|---|
-| [Kortix CompanyOS](https://github.com/kortix-ai/CompanyOS) | system | operations, agent-building | 20864 | Open-source 'company operating system': agents, skills, memory and connectors kept in one git repo, triggered by schedules, webhooks and messages, each agent running on its own cl… |
-
-## gh:kyegomez/swarms
-
-| Name | Kind | Domains | Stars | Description |
-|---|---|---|---|---|
-| [Swarms](https://github.com/kyegomez/swarms) | system | agent-building | 7423 | Python multi-agent orchestration framework with ready sequential, concurrent and hierarchical swarm architectures plus MCP and skills integration. Use it to code production swarms… |
-
-## gh:langchain-ai/langgraph
-
-| Name | Kind | Domains | Stars | Description |
-|---|---|---|---|---|
-| [LangGraph](https://github.com/langchain-ai/langgraph) | system | agent-building | 45899 | Low-level orchestration framework for long-running, stateful agents and multi-agent graphs (supervisor, swarm, hierarchical patterns). Use it when you code your own multi-agent sy… |
-
-## gh:mdiri-ai/soduwork
-
-| Name | Kind | Domains | Stars | Description |
-|---|---|---|---|---|
-| [SoduWork](https://github.com/mdiri-ai/SoduWork) | system | operations, agent-building | 10160 | Self-hosted multi-harness, multi-agent work engine for teams: a request runs through agents until the requester signs it off. Use it as a team-level task engine with agents from s… |
-
-## gh:nateherkai/ais-os
-
-| Name | Kind | Domains | Stars | Description |
-|---|---|---|---|---|
-| [AIS-OS](https://github.com/nateherkai/AIS-OS) | system | personal-productivity, operations | 1971 | Free starter kit that turns Claude Code or Codex into a personal 'AI Operating System' for solopreneurs and operators, personalised through an /onboard interview with audit and li… |
-
-## gh:nousresearch/hermes-agent
-
-| Name | Kind | Domains | Stars | Description |
-|---|---|---|---|---|
-| [Hermes Agent](https://github.com/NousResearch/hermes-agent) | system | personal-productivity, agent-building | 268622 | Self-improving personal agent from Nous Research with a learning loop: it writes skills from experience, improves them, persists knowledge and searches past conversations. Use it… |
-
-## gh:obra/superpowers
-
-| Name | Kind | Domains | Stars | Description |
-|---|---|---|---|---|
-| [Superpowers](https://github.com/obra/superpowers) | system | software-engineering, agent-building | 333468 | Complete software-development methodology for coding agents built from composable skills (brainstorm, plan, TDD, subagent-driven development, review) plus bootstrap instructions.… |
-
-## gh:omnigent-ai/omnigent
-
-| Name | Kind | Domains | Stars | Description |
-|---|---|---|---|---|
-| [Omnigent](https://github.com/omnigent-ai/omnigent) | system | agent-building, software-engineering | 11692 | Open-source meta-harness giving one orchestration layer over Claude Code, Codex, Cursor, OpenCode and many other agents, so harnesses can be swapped or combined. Use it to orchest… |
-
-## gh:open-gsd/gsd-core
-
-| Name | Kind | Domains | Stars | Description |
-|---|---|---|---|---|
-| [GSD Core (Get Shit Done)](https://github.com/open-gsd/gsd-core) | system | software-engineering, project-management, agent-building | 12073 | Lightweight meta-prompting, context-engineering and spec-driven development system for many coding agents, with planner, executor and verifier agents and phase commands. Use it to… |
-
-## gh:openai/openai-agents-python
-
-| Name | Kind | Domains | Stars | Description |
-|---|---|---|---|---|
-| [OpenAI Agents SDK](https://github.com/openai/openai-agents-python) | system | agent-building | 31061 | Lightweight provider-agnostic framework for multi-agent workflows with handoffs, guardrails and tracing. Use it to code agent teams with handoffs. |
-
-## gh:openbmb/chatdev
-
-| Name | Kind | Domains | Stars | Description |
-|---|---|---|---|---|
-| [ChatDev 2.0 (DevAll)](https://github.com/OpenBMB/ChatDev) | system | software-engineering, agent-building | 34929 | Started as a virtual software company of chatting role agents (CEO, CTO, programmer, tester); version 2.0 is a general multi-agent orchestration platform with configurable workflo… |
-
-## gh:openhands/openhands
-
-| Name | Kind | Domains | Stars | Description |
-|---|---|---|---|---|
-| [OpenHands Agent Canvas](https://github.com/OpenHands/OpenHands) | system | software-engineering, devops-infrastructure | 94974 | Self-hosted control centre that runs OpenHands, Claude Code, Codex, Gemini and other ACP agents across local, remote and cloud backends as an always-on engineering team. Use it to… |
-
-## gh:orchestratorinc/agent-orchestrator
-
-| Name | Kind | Domains | Stars | Description |
-|---|---|---|---|---|
-| [Orchestrator.inc agent-orchestrator](https://github.com/OrchestratorInc/agent-orchestrator) | system | software-engineering, agent-building | 15506 | Desktop and CLI app to plan, run and supervise fleets of coding agents from task to merged PR while managing branches, reviews and CI failures. Use when you run many coding agents… |
-
-## gh:paperclipai/paperclip
-
-| Name | Kind | Domains | Stars | Description |
-|---|---|---|---|---|
-| [Paperclip](https://github.com/paperclipai/paperclip) | system | operations, agent-building, project-management | 119808 | Self-hosted Node.js server and React dashboard that runs a team of AI agents as a company: org chart, goals, budgets, governance, task tracking and per-agent model/harness choice.… |
-
-## gh:proinsight-io/crewmeld
-
-| Name | Kind | Domains | Stars | Description |
-|---|---|---|---|---|
-| [CrewMeld](https://github.com/proinsight-io/crewmeld) | system | operations, agent-building | 1186 | Enterprise 'digital employee' platform with orchestration, deployment and runtime for AI agents, deployable on-premise. Use it when an organisation wants to manage AI employees li… |
-
-## gh:runesleo/quietharness
-
-| Name | Kind | Domains | Stars | Description |
-|---|---|---|---|---|
-| [QuietHarness](https://github.com/runesleo/quietharness) | system | operations, product-management | 716 | AI one-person-company OS: open tools and workflows for opportunity research, product development, content production and agent collaboration (Chinese). Use it as a template for ru… |
-
-## gh:ruvnet/ruflo
-
-| Name | Kind | Domains | Stars | Description |
-|---|---|---|---|---|
-| [Ruflo (formerly Claude Flow)](https://github.com/ruvnet/ruflo) | system | software-engineering, agent-building | 82913 | Agent meta-harness for Claude Code and Codex: 'init' adds swarm agents, hooks, memory and an MCP server so Claude Code can coordinate multi-agent swarms on a repository. Use when… |
-
-## gh:significant-gravitas/autogpt
-
-| Name | Kind | Domains | Stars | Description |
-|---|---|---|---|---|
-| [AutoGPT Platform](https://github.com/Significant-Gravitas/AutoGPT) | system | operations, marketing, sales | 188301 | Platform where a coordinator ('Otto') brings in specialist Experts for content, sales, research and recurring operations work; self-hostable or managed. Use it when you want a hos… |
-
-## gh:smtg-ai/claude-squad
-
-| Name | Kind | Domains | Stars | Description |
-|---|---|---|---|---|
-| [Claude Squad](https://github.com/smtg-ai/claude-squad) | system | software-engineering | 8932 | Terminal app that manages multiple AI terminal agents (Claude Code, Codex, OpenCode, Amp) in isolated git worktrees. Use it to run several coding agents side by side. |
-
-## gh:superclaude-org/superclaude_framework
-
-| Name | Kind | Domains | Stars | Description |
-|---|---|---|---|---|
-| [SuperClaude Framework](https://github.com/SuperClaude-Org/SuperClaude_Framework) | system | software-engineering, agent-building | 23984 | Configuration framework that injects slash commands, cognitive personas, behavioural modes and MCP integrations into Claude Code. Use it to turn plain Claude Code into a structure… |
-
-## gh:vrsen/agency-swarm
-
-| Name | Kind | Domains | Stars | Description |
-|---|---|---|---|---|
-| [Agency Swarm](https://github.com/VRSEN/agency-swarm) | system | agent-building | 4648 | Framework on the OpenAI Agents SDK for building an 'agency' of agents with defined roles and communication flows. Use it to code a business agency of collaborating agents. |
-
-## gh:wanshuiyin/auto-claude-code-research-in-sleep
-
-| Name | Kind | Domains | Stars | Description |
-|---|---|---|---|---|
-| [ARIS (Auto-Research-In-Sleep)](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep) | system | ai-ml, research | 20481 | Markdown-only skill system for autonomous ML research: cross-model review loops, idea discovery and experiment automation running overnight. Use it to run research pipelines with… |
-
-## gh:xbtlin/ai-berkshire
-
-| Name | Kind | Domains | Stars | Description |
-|---|---|---|---|---|
-| [AI Berkshire](https://github.com/xbtlin/ai-berkshire) | system | finance-accounting, research | 17371 | Value-investing research framework on Claude Code/Codex: methodologies of Buffett, Munger, Duan Yongping and Li Lu run as parallel research agents. Use it for structured multi-age… |
-
-## gh:zeenie-ai/opencompany
-
-| Name | Kind | Domains | Stars | Description |
-|---|---|---|---|---|
-| [OpenCompany](https://github.com/zeenie-ai/OpenCompany) | system | operations, agent-building | 1125 | Open-source operating system for self-improving 'AI employees' that get browsers, apps and integrations on your computer; you describe a job and connect tools. Use it to run local… |
-
-## web:stan.store/smartandeasy
-
-| Name | Kind | Domains | Stars | Description |
-|---|---|---|---|---|
-| [AI Business OS for Claude Code](https://stan.store/smartandeasy/p/ai-business-os-bjd61ipx?lang=en) | system | operations, marketing, sales |  | Paid ZIP of 20 business workflow skills in four groups (strategy, offers and pricing, marketing and sales, client delivery and growth) with install guide, workflow map and a guide… |
-
-## web:whop.com/elias-stack-synax-operating-system
-
-| Name | Kind | Domains | Stars | Description |
-|---|---|---|---|---|
-| [Synax Operating System](https://whop.com/elias-stack/synax-operating-system/) | system | personal-productivity, operations, agent-building |  | Paid Claude Code OS: 22 modular skills, 3 permission-scoped sub-agents (researcher, content synthesiser, code reviewer), three-tier memory with an optional vector DB and an Obsidi… |
-
-## web:whop.com/pathfinder-academy-19aa-agent-team-os
-
-| Name | Kind | Domains | Stars | Description |
-|---|---|---|---|---|
-| [Agent Team OS for Claude Code](https://whop.com/pathfinder-academy-19aa/agent-team-os/) | system | software-engineering, project-management, agent-building |  | Paid kit: 10 subagents (PM, architect, security officer, TDD developer, QA, UI/UX, marketing, brand, two fill-in templates) with fixed report formats, a CLAUDE.md, 5 gate/plan tem… |
+A whole agentic system - a framework, a methodology, a company or project operating system, a starter kit. 62 ingredients.
+
+| Name | Kind | Domains | Source | Stars | Part of | Description |
+|---|---|---|---|---|---|---|
+| [Superpowers](https://github.com/obra/superpowers) | system | software-engineering, agent-building | [gh:obra/superpowers](../sources/gh/obra/superpowers.md) | 333468 |  | Complete software-development methodology for coding agents built from composable skills (brainstorm, plan, TDD, subagent-driven development, review) plus bootstrap instructions.… |
+| [ECC (Everything Claude Code)](https://github.com/affaan-m/ECC) | system | software-engineering, agent-building, security | [gh:affaan-m/ecc](../sources/gh/affaan-m/ecc.md) | 317277 |  | Large agent-harness optimisation system: skills, instincts, memory, security scanning and research workflows packaged for Claude Code and other harnesses. Use it as a full-feature… |
+| [Hermes Agent](https://github.com/NousResearch/hermes-agent) | system | personal-productivity, agent-building | [gh:nousresearch/hermes-agent](../sources/gh/nousresearch/hermes-agent.md) | 268622 |  | Self-improving personal agent from Nous Research with a learning loop: it writes skills from experience, improves them, persists knowledge and searches past conversations. Use it… |
+| [AutoGPT Platform](https://github.com/Significant-Gravitas/AutoGPT) | system | operations, marketing, sales | [gh:significant-gravitas/autogpt](../sources/gh/significant-gravitas/autogpt.md) | 188301 |  | Platform where a coordinator ('Otto') brings in specialist Experts for content, sales, research and recurring operations work; self-hostable or managed. Use it when you want a hos… |
+| [Spec Kit](https://github.com/github/spec-kit) | system | software-engineering, product-management | [gh:github/spec-kit](../sources/gh/github/spec-kit.md) | 154035 |  | GitHub's toolkit for spec-driven development: a CLI that installs constitution, specify, plan and tasks commands and templates into a coding agent, with extensions for bug fixing… |
+| [gstack](https://github.com/garrytan/gstack) | system | software-engineering, testing-qa | [gh:garrytan/gstack](../sources/gh/garrytan/gstack.md) | 142637 |  | Opinionated skill set that makes a coding agent act like a small engineering team: idea partner, diff reviewer, real-browser QA, destructive-command guard and PR release engineer.… |
+| [Paperclip](https://github.com/paperclipai/paperclip) | system | operations, agent-building, project-management | [gh:paperclipai/paperclip](../sources/gh/paperclipai/paperclip.md) | 119808 |  | Self-hosted Node.js server and React dashboard that runs a team of AI agents as a company: org chart, goals, budgets, governance, task tracking and per-agent model/harness choice.… |
+| [OpenHands Agent Canvas](https://github.com/OpenHands/OpenHands) | system | software-engineering, devops-infrastructure | [gh:openhands/openhands](../sources/gh/openhands/openhands.md) | 94974 |  | Self-hosted control centre that runs OpenHands, Claude Code, Codex, Gemini and other ACP agents across local, remote and cloud backends as an always-on engineering team. Use it to… |
+| [career-ops](https://github.com/career-ops-hq/career-ops) | system | hr-recruiting, personal-productivity | [gh:career-ops-hq/career-ops](../sources/gh/career-ops-hq/career-ops.md) | 86656 |  | Local AI job-search system: scans job boards, scores postings against your CV, tailors the CV and drafts application answers while you press submit. Use it as a ready personal job… |
+| [DeerFlow](https://github.com/bytedance/deer-flow) | system | research, agent-building | [gh:bytedance/deer-flow](../sources/gh/bytedance/deer-flow.md) | 86173 |  | ByteDance's long-horizon 'SuperAgent' harness that researches, codes and creates using sub-agents, sandboxes, memory and skills. Use it for deep-research and multi-step generation… |
+| [Ruflo (formerly Claude Flow)](https://github.com/ruvnet/ruflo) | system | software-engineering, agent-building | [gh:ruvnet/ruflo](../sources/gh/ruvnet/ruflo.md) | 82913 |  | Agent meta-harness for Claude Code and Codex: 'init' adds swarm agents, hooks, memory and an MCP server so Claude Code can coordinate multi-agent swarms on a repository. Use when… |
+| [OpenSpec](https://github.com/Fission-AI/OpenSpec) | system | software-engineering, product-management | [gh:fission-ai/openspec](../sources/gh/fission-ai/openspec.md) | 76498 |  | Lightweight spec-driven workflow for brownfield code: proposals, specs, tasks and archive kept as files and driven by explore/new/apply/archive commands. Use when you want agreed… |
+| [AI Job Search](https://github.com/ai-job-search-dev/ai-job-search) | system | hr-recruiting, personal-productivity | [gh:ai-job-search-dev/ai-job-search](../sources/gh/ai-job-search-dev/ai-job-search.md) | 74699 |  | Forkable job-application framework on Claude Code: fill in a profile, then commands evaluate postings, tailor the CV, write cover letters and prepare interviews. Use it as a templ… |
+| [MetaGPT](https://github.com/FoundationAgents/MetaGPT) | system | software-engineering, agent-building | [gh:foundationagents/metagpt](../sources/gh/foundationagents/metagpt.md) | 71578 |  | Python multi-agent framework that models a software company: product manager, architect, project manager and engineer roles follow SOPs to turn a one-line requirement into documen… |
+| [oh-my-openagent (OmO)](https://github.com/code-yeongyu/oh-my-openagent) | system | software-engineering, agent-building | [gh:code-yeongyu/oh-my-openagent](../sources/gh/code-yeongyu/oh-my-openagent.md) | 71335 |  | Agent harness add-on with orchestrator and specialist agents, hooks and skills that turn OpenCode/Pi into a multi-agent coding setup. Use it for a heavily orchestrated OpenCode en… |
+| [CrewAI](https://github.com/crewAIInc/crewAI) | system | agent-building | [gh:crewaiinc/crewai](../sources/gh/crewaiinc/crewai.md) | 61556 |  | Python framework for multi-agent automation: Crews of role-based agents with goals and backstories collaborate autonomously, and Flows give event-driven control. Use it to build y… |
+| [OpenManus](https://github.com/FoundationAgents/OpenManus) | system | agent-building | [gh:foundationagents/openmanus](../sources/gh/foundationagents/openmanus.md) | 59087 |  | Open reimplementation of a Manus-style general agent from the MetaGPT team, with planning and multi-agent flow. Use it to run a general autonomous agent without an invite code. |
+| [BMad Method](https://github.com/bmad-code-org/BMAD-METHOD) | system | software-engineering, product-management, agent-building | [gh:bmad-code-org/bmad-method](../sources/gh/bmad-code-org/bmad-method.md) | 56248 |  | Agile AI-driven development method with role agents (analyst, PM, architect, dev, QA) and workflows that move an idea through brief, PRD, architecture and stories to code. Reach f… |
+| [LangGraph](https://github.com/langchain-ai/langgraph) | system | agent-building | [gh:langchain-ai/langgraph](../sources/gh/langchain-ai/langgraph.md) | 45899 |  | Low-level orchestration framework for long-running, stateful agents and multi-agent graphs (supervisor, swarm, hierarchical patterns). Use it when you code your own multi-agent sy… |
+| [Agno / AgentOS](https://github.com/agno-agi/agno) | system | agent-building, operations | [gh:agno-agi/agno](../sources/gh/agno-agi/agno.md) | 43404 |  | Self-managing agent platform: build agents and teams with Agno, Claude Agent or Codex SDKs and run them as durable services on AgentOS to automate company operations. Use it to de… |
+| [ChatDev 2.0 (DevAll)](https://github.com/OpenBMB/ChatDev) | system | software-engineering, agent-building | [gh:openbmb/chatdev](../sources/gh/openbmb/chatdev.md) | 34929 |  | Started as a virtual software company of chatting role agents (CEO, CTO, programmer, tester); version 2.0 is a general multi-agent orchestration platform with configurable workflo… |
+| [OpenAI Agents SDK](https://github.com/openai/openai-agents-python) | system | agent-building | [gh:openai/openai-agents-python](../sources/gh/openai/openai-agents-python.md) | 31061 |  | Lightweight provider-agnostic framework for multi-agent workflows with handoffs, guardrails and tracing. Use it to code agent teams with handoffs. |
+| [Taskmaster AI](https://github.com/eyaltoledano/claude-task-master) | system | software-engineering, project-management | [gh:eyaltoledano/claude-task-master](../sources/gh/eyaltoledano/claude-task-master.md) | 28597 |  | Task management system for AI-driven development: parses a PRD into dependency-aware tasks, expands them and feeds the next task to the coding agent via CLI or MCP. Use it to keep… |
+| [SuperClaude Framework](https://github.com/SuperClaude-Org/SuperClaude_Framework) | system | software-engineering, agent-building | [gh:superclaude-org/superclaude_framework](../sources/gh/superclaude-org/superclaude_framework.md) | 23984 |  | Configuration framework that injects slash commands, cognitive personas, behavioural modes and MCP integrations into Claude Code. Use it to turn plain Claude Code into a structure… |
+| [Agent Development Kit (ADK)](https://github.com/google/adk-python) | system | agent-building | [gh:google/adk-python](../sources/gh/google/adk-python.md) | 22565 |  | Google's code-first Python toolkit for building, evaluating and deploying agents and multi-agent systems. Use it to code agent teams, especially on Google Cloud. |
+| [Kortix CompanyOS](https://github.com/kortix-ai/CompanyOS) | system | operations, agent-building | [gh:kortix-ai/companyos](../sources/gh/kortix-ai/companyos.md) | 20864 |  | Open-source 'company operating system': agents, skills, memory and connectors kept in one git repo, triggered by schedules, webhooks and messages, each agent running on its own cl… |
+| [LifeOS (formerly PAI)](https://github.com/danielmiessler/LifeOS) | system | personal-productivity, agent-building | [gh:danielmiessler/lifeos](../sources/gh/danielmiessler/lifeos.md) | 20788 |  | General-purpose AI harness and 'life operating system' by Daniel Miessler: skills, agents, hooks, memory and goals that help one person pursue their objectives. Use it as a comple… |
+| [ARIS (Auto-Research-In-Sleep)](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep) | system | ai-ml, research | [gh:wanshuiyin/auto-claude-code-research-in-sleep](../sources/gh/wanshuiyin/auto-claude-code-research-in-sleep.md) | 20481 |  | Markdown-only skill system for autonomous ML research: cross-model review loops, idea discovery and experiment automation running overnight. Use it to run research pipelines with… |
+| [OWL (Optimized Workforce Learning)](https://github.com/camel-ai/owl) | system | agent-building, research | [gh:camel-ai/owl](../sources/gh/camel-ai/owl.md) | 20199 |  | CAMEL-based multi-agent workforce for real-world task automation with role-playing agents and toolkits. Use it to experiment with multi-agent workforces on benchmarks like GAIA. |
+| [Agent Zero](https://github.com/agent0ai/agent-zero) | system | agent-building, personal-productivity | [gh:agent0ai/agent-zero](../sources/gh/agent0ai/agent-zero.md) | 20065 |  | Open-source agent with its own Linux workspace (terminal, browser, desktop apps) that researches, codes and writes documents, with subordinate agents. Use it as a sandboxed genera… |
+| [Gas Town](https://github.com/gastownhall/gastown) | system | software-engineering, agent-building | [gh:gastownhall/gastown](../sources/gh/gastownhall/gastown.md) | 19009 |  | Workspace manager that coordinates many coding agents (Claude Code, Copilot, Codex, Gemini) across projects under a 'Mayor' coordinator, persisting work state in git-backed hooks.… |
+| [CAMEL](https://github.com/camel-ai/camel) | system | agent-building, research | [gh:camel-ai/camel](../sources/gh/camel-ai/camel.md) | 18085 |  | Research-oriented multi-agent framework (role-playing, workforce, societies of agents) with many toolkits. Use it to build and study role-based agent societies in Python. |
+| [AI Berkshire](https://github.com/xbtlin/ai-berkshire) | system | finance-accounting, research | [gh:xbtlin/ai-berkshire](../sources/gh/xbtlin/ai-berkshire.md) | 17371 |  | Value-investing research framework on Claude Code/Codex: methodologies of Buffett, Munger, Duan Yongping and Li Lu run as parallel research agents. Use it for structured multi-age… |
+| [Edict (Three Departments and Six Ministries)](https://github.com/cft0808/edict) | system | agent-building, operations | [gh:cft0808/edict](../sources/gh/cft0808/edict.md) | 17157 |  | OpenClaw multi-agent orchestration modelled on the imperial Chinese 'three departments, six ministries' bureaucracy: nine specialised agents plan, review and execute with a real-t… |
+| [Eigent](https://github.com/eigent-ai/eigent) | system | operations, personal-productivity, agent-building | [gh:eigent-ai/eigent](../sources/gh/eigent-ai/eigent.md) | 15968 |  | Open-source desktop 'cowork' app for building and running a custom AI workforce on complex workflows, built on CAMEL multi-agent tooling. Use it as a local, free alternative to ho… |
+| [Orchestrator.inc agent-orchestrator](https://github.com/OrchestratorInc/agent-orchestrator) | system | software-engineering, agent-building | [gh:orchestratorinc/agent-orchestrator](../sources/gh/orchestratorinc/agent-orchestrator.md) | 15506 |  | Desktop and CLI app to plan, run and supervise fleets of coding agents from task to merged PR while managing branches, reviews and CI failures. Use when you run many coding agents… |
+| [Aperant (formerly Auto Claude)](https://github.com/AndyMik90/Aperant) | system | software-engineering | [gh:andymik90/aperant](../sources/gh/andymik90/aperant.md) | 14627 |  | Autonomous multi-agent coding framework that plans, builds and validates software across multiple sessions; version 3 is being rebuilt. Use it for autonomous coding runs with a de… |
+| [HumanLayer](https://github.com/humanlayer/humanlayer) | system | software-engineering, project-management | [gh:humanlayer/humanlayer](../sources/gh/humanlayer/humanlayer.md) | 13006 |  | Multiplayer workspace that runs coding agents on your machines and lets a team steer tasks, sessions, plans and reviews from desktop, web and a host daemon. Use it to coordinate a… |
+| [GSD Core (Get Shit Done)](https://github.com/open-gsd/gsd-core) | system | software-engineering, project-management, agent-building | [gh:open-gsd/gsd-core](../sources/gh/open-gsd/gsd-core.md) | 12073 |  | Lightweight meta-prompting, context-engineering and spec-driven development system for many coding agents, with planner, executor and verifier agents and phase commands. Use it to… |
+| [Omnigent](https://github.com/omnigent-ai/omnigent) | system | agent-building, software-engineering | [gh:omnigent-ai/omnigent](../sources/gh/omnigent-ai/omnigent.md) | 11692 |  | Open-source meta-harness giving one orchestration layer over Claude Code, Codex, Cursor, OpenCode and many other agents, so harnesses can be swapped or combined. Use it to orchest… |
+| [Hive](https://github.com/aden-hive/hive) | system | agent-building, research, operations | [gh:aden-hive/hive](../sources/gh/aden-hive/hive.md) | 11205 |  | Multi-agent harness where a 'queen' agent does the first piece of a job, then delegates the rest to parallel workers and records every result in a shared, auditable tracker. Use i… |
+| [SoduWork](https://github.com/mdiri-ai/SoduWork) | system | operations, agent-building | [gh:mdiri-ai/soduwork](../sources/gh/mdiri-ai/soduwork.md) | 10160 |  | Self-hosted multi-harness, multi-agent work engine for teams: a request runs through agents until the requester signs it off. Use it as a team-level task engine with agents from s… |
+| [Claude Squad](https://github.com/smtg-ai/claude-squad) | system | software-engineering | [gh:smtg-ai/claude-squad](../sources/gh/smtg-ai/claude-squad.md) | 8932 |  | Terminal app that manages multiple AI terminal agents (Claude Code, Codex, OpenCode, Amp) in isolated git worktrees. Use it to run several coding agents side by side. |
+| [CCPM](https://github.com/automazeio/ccpm) | system | project-management, software-engineering | [gh:automazeio/ccpm](../sources/gh/automazeio/ccpm.md) | 8486 |  | Project-management system for agents: PRDs become epics, epics become GitHub Issues, and multiple agents work them in parallel in git worktrees. Use it to run agent work through G… |
+| [Swarms](https://github.com/kyegomez/swarms) | system | agent-building | [gh:kyegomez/swarms](../sources/gh/kyegomez/swarms.md) | 7423 |  | Python multi-agent orchestration framework with ready sequential, concurrent and hierarchical swarm architectures plus MCP and skills integration. Use it to code production swarms… |
+| [IntentKit](https://github.com/crestalnetwork/intentkit) | system | agent-building, operations | [gh:crestalnetwork/intentkit](../sources/gh/crestalnetwork/intentkit.md) | 6511 |  | Self-hosted cloud agent cluster that manages a collaborative team of AI agents for you, positioned as cloud-native rather than local-first. Use it to host a persistent agent team… |
+| [Agent OS](https://github.com/buildermethods/agent-os) | system | software-engineering | [gh:buildermethods/agent-os](../sources/gh/buildermethods/agent-os.md) | 5676 |  | Lightweight system for extracting codebase standards and shaping specs so coding agents build the way you would. Use it to give Claude Code, Cursor and others project standards an… |
+| [obsidian-second-brain](https://github.com/eugeniughelbur/obsidian-second-brain) | system | personal-productivity, agent-building | [gh:eugeniughelbur/obsidian-second-brain](../sources/gh/eugeniughelbur/obsidian-second-brain.md) | 5575 |  | Persistent memory for Claude Code, Codex and other agents stored as plain Markdown in an Obsidian vault, driven by commands and a hook. Use it to give agents a shared second-brain… |
+| [AG2 (formerly AutoGen)](https://github.com/ag2ai/ag2) | system | agent-building | [gh:ag2ai/ag2](../sources/gh/ag2ai/ag2.md) | 5107 |  | Open-source 'AgentOS' framework continuing AutoGen: conversable agents, group chats and a protocol-driven v1 package for building multi-agent applications in Python. Use it to cod… |
+| [Agency Swarm](https://github.com/VRSEN/agency-swarm) | system | agent-building | [gh:vrsen/agency-swarm](../sources/gh/vrsen/agency-swarm.md) | 4648 |  | Framework on the OpenAI Agents SDK for building an 'agency' of agents with defined roles and communication flows. Use it to code a business agency of collaborating agents. |
+| [Claudesidian](https://github.com/heyitsnoah/claudesidian) | system | personal-productivity | [gh:heyitsnoah/claudesidian](../sources/gh/heyitsnoah/claudesidian.md) | 2619 |  | Pre-configured Obsidian vault (PARA structure, git, commands, agents) that turns the vault into an AI second brain driven by Claude Code. Use it as a ready second-brain starter. |
+| [AIS-OS](https://github.com/nateherkai/AIS-OS) | system | personal-productivity, operations | [gh:nateherkai/ais-os](../sources/gh/nateherkai/ais-os.md) | 1971 |  | Free starter kit that turns Claude Code or Codex into a personal 'AI Operating System' for solopreneurs and operators, personalised through an /onboard interview with audit and li… |
+| [FounderOS](https://github.com/Bennettxai/FounderOS) | system | operations, finance-accounting, marketing | [gh:bennettxai/founderos](../sources/gh/bennettxai/founderos.md) | 1629 |  | Single Node.js app acting as a command centre for a one-person company: clients, comms, social growth, finances, knowledge and a roster of AI-assisted department agents. Use it as… |
+| [CrewMeld](https://github.com/proinsight-io/crewmeld) | system | operations, agent-building | [gh:proinsight-io/crewmeld](../sources/gh/proinsight-io/crewmeld.md) | 1186 |  | Enterprise 'digital employee' platform with orchestration, deployment and runtime for AI agents, deployable on-premise. Use it when an organisation wants to manage AI employees li… |
+| [OpenCompany](https://github.com/zeenie-ai/OpenCompany) | system | operations, agent-building | [gh:zeenie-ai/opencompany](../sources/gh/zeenie-ai/opencompany.md) | 1125 |  | Open-source operating system for self-improving 'AI employees' that get browsers, apps and integrations on your computer; you describe a job and connect tools. Use it to run local… |
+| [QuietHarness](https://github.com/runesleo/quietharness) | system | operations, product-management | [gh:runesleo/quietharness](../sources/gh/runesleo/quietharness.md) | 716 |  | AI one-person-company OS: open tools and workflows for opportunity research, product development, content production and agent collaboration (Chinese). Use it as a template for ru… |
+| [Maestro Flow](https://github.com/catlog22/maestro-flow) | system | software-engineering, agent-building | [gh:catlog22/maestro-flow](../sources/gh/catlog22/maestro-flow.md) | 583 |  | Successor of Claude-Code-Workflow: intent-driven multi-agent orchestration for AI development with an adaptive lifecycle engine, knowledge graph, hooks and team collaboration. Use… |
+| [ClawCompany](https://github.com/Claw-Company/clawcompany) | system | operations, agent-building | [gh:claw-company/clawcompany](../sources/gh/claw-company/clawcompany.md) | 489 |  | Open-source AI company OS with 38 roles, 6 company templates, 4-layer memory and 9 tools, running locally; also packaged as a macOS app. Use it to spin up a templated AI company o… |
+| [beevibe](https://github.com/beevibe-ai/beevibe) | system | operations | [gh:beevibe-ai/beevibe](../sources/gh/beevibe-ai/beevibe.md) | 341 |  | Agent-native operating system for companies. Use it to evaluate an early alternative company OS. |
+| [Agent Team OS for Claude Code](https://whop.com/pathfinder-academy-19aa/agent-team-os/) | system | software-engineering, project-management, agent-building | [web:whop.com/pathfinder-academy-19aa-agent-team-os](../sources/web/whop.com--pathfinder-academy-19aa-agent-team-os.md) |  |  | Paid kit: 10 subagents (PM, architect, security officer, TDD developer, QA, UI/UX, marketing, brand, two fill-in templates) with fixed report formats, a CLAUDE.md, 5 gate/plan tem… |
+| [AI Business OS for Claude Code](https://stan.store/smartandeasy/p/ai-business-os-bjd61ipx?lang=en) | system | operations, marketing, sales | [web:stan.store/smartandeasy](../sources/web/stan.store--smartandeasy.md) |  |  | Paid ZIP of 20 business workflow skills in four groups (strategy, offers and pricing, marketing and sales, client delivery and growth) with install guide, workflow map and a guide… |
+| [Synax Operating System](https://whop.com/elias-stack/synax-operating-system/) | system | personal-productivity, operations, agent-building | [web:whop.com/elias-stack-synax-operating-system](../sources/web/whop.com--elias-stack-synax-operating-system.md) |  |  | Paid Claude Code OS: 22 modular skills, 3 permission-scoped sub-agents (researcher, content synthesiser, code reviewer), three-tier memory with an optional vector DB and an Obsidi… |

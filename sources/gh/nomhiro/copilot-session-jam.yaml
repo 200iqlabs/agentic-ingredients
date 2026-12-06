@@ -1,0 +1,13 @@
+id: gh:nomhiro/copilot-session-jam
+name: nomhiro/copilot-session-jam
+url: https://github.com/nomhiro/copilot-session-jam
+type: collection
+description: Repository of plugin copilot-session-dj listed in gh:github/awesome-copilot. A playful, local
+  Strudel soundtrack for the current GitHub Copilot session and its subagents. Includes an English/Japanese
+  DJ Canvas, three synth-only presets, and silent-until-clicked playback with explicit stop controls.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:github/awesome-copilot'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

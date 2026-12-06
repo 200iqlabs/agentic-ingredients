@@ -15,6 +15,6 @@ priority: normal
 discovered:
   on: 2026-12-06
   via: search:github '--topic subagents --sort stars --limit 50'; search:github 'subagents claude code
-    --stars=>500'
+    --stars=>500'; gh:hesreallyhim/awesome-claude-code
 harvest_hint: .claude/{skills,agents,commands}
 notes: last push 2026-11-23

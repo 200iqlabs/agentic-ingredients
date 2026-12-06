@@ -1,0 +1,13 @@
+id: gh:arilivigni/gh-skills-builder
+name: arilivigni/gh-skills-builder
+url: https://github.com/arilivigni/gh-skills-builder
+type: collection
+description: Repository of plugin gh-skills-builder listed in gh:github/awesome-copilot. Design, build,
+  review, and publish GitHub Skills-style exercises with one coordinating agent and five Agent Skills
+  for learner journeys, workflow-backed validation, and release readiness.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:github/awesome-copilot'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

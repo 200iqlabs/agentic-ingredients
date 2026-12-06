@@ -1,0 +1,11 @@
+id: gh:remotion-dev/cursor-plugin
+name: remotion-dev/cursor-plugin
+url: https://github.com/remotion-dev/cursor-plugin
+type: collection
+description: Repository of plugin remotion listed in gh:github/awesome-copilot. Make videos agentically.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:github/awesome-copilot'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

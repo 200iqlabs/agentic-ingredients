@@ -3,14 +3,22 @@ name: BMad Method
 url: https://github.com/bmad-code-org/BMAD-METHOD
 type: project
 description: Breakthrough Method for Agile Ai Driven Development
-kinds: [system, agent, skill]
+kinds: [agent, skill, system]
 platforms: [claude-code, codex, cursor, gemini-cli, copilot, opencode, windsurf]
 access: free
 popularity: {stars: 56248, as_of: 2026-12-06}
 license: unknown
-status: queued
+status: harvested
 status_note: ''
 priority: high
 discovered: {on: 2026-12-06, via: known}
 harvest_hint: git clone (shallow); whole-repository ingredient written by ingredient import
+scans:
+- on: 2026-12-06
+  method: git-clone
+  coverage: full
+  found: 60
+  ref: c978bf8
+  by: registry.py harvest
+  note: 6 agent, 54 skill
 notes: GitHub reports NOASSERTION (custom license text); last push 2026-12-06

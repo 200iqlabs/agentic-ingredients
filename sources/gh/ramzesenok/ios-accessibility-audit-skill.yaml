@@ -1,0 +1,11 @@
+id: gh:ramzesenok/ios-accessibility-audit-skill
+name: ramzesenok/ios-accessibility-audit-skill
+url: https://github.com/ramzesenok/iOS-Accessibility-Audit-Skill
+type: collection
+description: Repository linked from the list gh:voltagent/awesome-agent-skills.
+kinds: [skill]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:voltagent/awesome-agent-skills'}
+harvest_hint: git clone; found as a link in a list - layout unknown

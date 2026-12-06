@@ -1,0 +1,13 @@
+id: gh:amekala/adspirer-mcp-plugin
+name: amekala/adspirer-mcp-plugin
+url: https://github.com/amekala/adspirer-mcp-plugin
+type: collection
+description: Repository of plugin adspirer-ads-agent listed in gh:anthropics/knowledge-work-plugins. Cross-platform
+  ad management for Google Ads, Meta Ads, TikTok Ads, and LinkedIn Ads. 91 tools for keyword research,
+  campaign creation, performance analysis, and budget optimization.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/knowledge-work-plugins'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

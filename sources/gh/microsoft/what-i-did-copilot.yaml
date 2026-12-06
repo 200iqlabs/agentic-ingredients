@@ -1,0 +1,13 @@
+id: gh:microsoft/what-i-did-copilot
+name: microsoft/what-i-did-copilot
+url: https://github.com/microsoft/What-I-Did-Copilot
+type: collection
+description: Repository of plugin whatidid listed in gh:github/awesome-copilot. Turn your Copilot sessions
+  into proof of impact — research-grounded HTML reports with effort estimation, skills analysis, and ROI
+  metrics from local session logs.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:github/awesome-copilot'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

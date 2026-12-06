@@ -12,6 +12,8 @@ license: unknown
 status: skipped
 status_note: appears to be an early copy of gh:affaan-m/ecc; inactive since 2026-01
 priority: low
-discovered: {on: 2026-12-06, via: 'search:github ''claude code hooks --sort stars --limit 50'''}
+discovered:
+  on: 2026-12-06
+  via: search:github 'claude code hooks --sort stars --limit 50'; gh:hesreallyhim/awesome-claude-code
 harvest_hint: skills/, agents/, commands/
 notes: appears to be an early copy of gh:affaan-m/ecc; inactive since 2026-01; last push 2026-01-23

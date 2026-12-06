@@ -1,0 +1,13 @@
+id: gh:lseg-api-samples/lseg-claude-plugin
+name: lseg-api-samples/lseg-claude-plugin
+url: https://github.com/LSEG-API-Samples/lseg-claude-plugin
+type: collection
+description: Repository of plugin lseg listed in gh:anthropics/knowledge-work-plugins. Price bonds, analyze
+  yield curves, evaluate FX carry trades, value options, and build macro dashboards using LSEG financial
+  data and analytics.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/knowledge-work-plugins'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

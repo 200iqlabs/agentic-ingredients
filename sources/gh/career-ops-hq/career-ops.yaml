@@ -16,6 +16,6 @@ status_note: ''
 priority: normal
 discovered:
   on: 2026-12-06
-  via: search:github '--topic=claude-code --stars=>2000'; web:geminicli.com/extensions
+  via: search:github '--topic=claude-code --stars=>2000'; web:geminicli.com/extensions; gh:voltagent/awesome-agent-skills
 harvest_hint: git clone (shallow); whole-repository ingredient written by ingredient import
 notes: last push 2026-12-06

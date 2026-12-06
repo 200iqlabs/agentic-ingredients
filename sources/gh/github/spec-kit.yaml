@@ -3,14 +3,22 @@ name: Spec Kit
 url: https://github.com/github/spec-kit
 type: project
 description: 💫 Toolkit to help you get started with SDD or any other process!
-kinds: [system, command, template]
+kinds: [command, skill, system, template]
 platforms: [claude-code, codex, cursor, gemini-cli, copilot, opencode, windsurf]
 access: free
-popularity: {stars: 154035, as_of: 2026-12-06}
+popularity: {stars: 154040, as_of: 2026-12-06}
 license: MIT
-status: queued
+status: harvested
 status_note: ''
 priority: high
 discovered: {on: 2026-12-06, via: known}
 harvest_hint: git clone (shallow); whole-repository ingredient written by ingredient import
+scans:
+- on: 2026-12-06
+  method: git-clone
+  coverage: full
+  found: 38
+  ref: be0c8d6
+  by: registry.py harvest
+  note: 36 command, 2 skill
 notes: last push 2026-12-04

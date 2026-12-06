@@ -1,0 +1,15 @@
+id: gh:ruvnet/agentdb
+name: ruvnet/agentdb
+url: https://github.com/ruvnet/agentdb
+type: collection
+description: 'Repository of plugin agentdb listed in gh:ruvnet/ruflo. AgentDB (external: maintained in
+  ruvnet/agentdb, pinned to commit 27678c3, plugin 3.6.0): agentdb''s own standalone MCP server pinned
+  to agentdb@3.6.0 (vector memory with get/list/update/delete for records, patterns and skills, hybrid
+  keyword + vector episode search and an opt-in local cross-encoder, an opt-in aidefence injection guard
+  on mem…'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:ruvnet/ruflo'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

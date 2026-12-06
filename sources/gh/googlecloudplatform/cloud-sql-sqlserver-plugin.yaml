@@ -1,0 +1,12 @@
+id: gh:googlecloudplatform/cloud-sql-sqlserver-plugin
+name: googlecloudplatform/cloud-sql-sqlserver-plugin
+url: https://github.com/GoogleCloudPlatform/cloud-sql-sqlserver-plugin
+type: collection
+description: Repository of plugin cloud-sql-sqlserver, cloud-sql-sqlserver listed in gh:google/skills.
+  Connect to Cloud SQL for SQL Server.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:google/skills'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

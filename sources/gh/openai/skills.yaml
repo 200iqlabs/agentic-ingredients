@@ -9,9 +9,17 @@ access: free
 size: ~44 SKILL.md (2026-12-06)
 popularity: {stars: 29341, as_of: 2026-12-06}
 license: unknown
-status: queued
+status: harvested
 status_note: ''
 priority: high
 discovered: {on: 2026-12-06, via: known}
 harvest_hint: skills/.curated/*/SKILL.md, skills/.system/*/SKILL.md, skills/.experimental - hidden dot-folders
+scans:
+- on: 2026-12-06
+  method: git-clone
+  coverage: full
+  found: 44
+  ref: 49f948f
+  by: registry.py harvest
+  note: 44 skill
 notes: last push 2026-10-28

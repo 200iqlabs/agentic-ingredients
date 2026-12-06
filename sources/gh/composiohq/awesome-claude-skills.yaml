@@ -4,16 +4,24 @@ url: https://github.com/ComposioHQ/awesome-claude-skills
 type: collection
 description: 'Curated list and collection of Claude skills: ~860 SKILL.md files, mostly app-automation
   skills for Composio-connected services, plus copies of community skills.'
-kinds: [skill, plugin]
+kinds: [command, plugin, skill]
 platforms: [agent-skills, claude-code, claude-apps]
 access: free
 size: ~864 SKILL.md, ~1 command files, ~1 plugin manifests (2026-12-06)
-popularity: {stars: 81086, as_of: 2026-12-06}
+popularity: {stars: 81088, as_of: 2026-12-06}
 license: unknown
-status: queued
+status: harvested
 status_note: ''
 priority: high
 discovered: {on: 2026-12-06, via: known}
 harvest_hint: <skill>/SKILL.md at repo root and composio-skills/; many copies of upstream skills - dedupe
   by content_hash
+scans:
+- on: 2026-12-06
+  method: git-clone
+  coverage: full
+  found: 866
+  ref: be2a406
+  by: registry.py harvest
+  note: 1 command, 1 plugin, 864 skill
 notes: last push 2026-09-18

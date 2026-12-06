@@ -12,7 +12,9 @@ license: CC0-1.0
 status: discovered
 status_note: ''
 priority: normal
-discovered: {on: 2026-12-06, via: 'search:github ''awesome claude code --sort stars --limit 50'''}
+discovered:
+  on: 2026-12-06
+  via: search:github 'awesome claude code --sort stars --limit 50'; gh:hesreallyhim/awesome-claude-code
 harvest_hint: README.md
 leads_to: ['gh:0xfurai/claude-code-subagents', 'gh:addyosmani/agent-skills', 'gh:affaan-m/ecc', 'gh:agricidaniel/claude-seo',
   'gh:alirezarezvani/claude-code-tresor', 'gh:alirezarezvani/claude-skills', 'gh:anthropics/claude-code',

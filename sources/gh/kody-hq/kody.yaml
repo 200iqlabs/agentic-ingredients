@@ -1,0 +1,12 @@
+id: gh:kody-hq/kody
+name: kody-hq/kody
+url: https://github.com/kody-hq/kody
+type: collection
+description: Repository of plugin kody listed in gh:github/awesome-copilot. Your agents' cloud for individuals
+  and teams. Search, execute, packages, jobs, credentials, and durable memory through MCP.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:github/awesome-copilot'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

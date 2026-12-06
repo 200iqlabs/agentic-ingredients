@@ -5,7 +5,7 @@ type: collection
 description: Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity
   CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation
   and evals.
-kinds: [agent, command, hook, plugin, skill]
+kinds: [agent, command, hook, plugin, skill, template]
 platforms: [claude-code]
 access: free
 size: 580 ingredients (2026-12-06)
@@ -27,4 +27,12 @@ scans:
   ref: e66c24f
   by: registry.py harvest
   note: 199 agent, 103 command, 2 hook, 91 plugin, 185 skill, 2 leads to other repositories
+- on: 2026-12-06
+  method: git-clone
+  coverage: full
+  found: 584
+  ref: e66c24f
+  by: registry.py harvest
+  note: 199 agent, 103 command, 2 hook, 92 plugin, 185 skill, 3 template, 2 leads to other repositories,
+    52 non-GitHub entries not followed, 3 per-tool copies merged into their originals
 notes: last push 2026-12-02

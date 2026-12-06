@@ -1,0 +1,13 @@
+id: gh:microsoft/rayfin
+name: microsoft/rayfin
+url: https://github.com/microsoft/rayfin
+type: collection
+description: Repository of plugin rayfin listed in gh:github/awesome-copilot. Getting-started router skill
+  for Rayfin - scaffold a new app with the Rayfin CLI, then use the version-locked skill installed in
+  the project.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:github/awesome-copilot'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

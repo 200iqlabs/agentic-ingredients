@@ -1,0 +1,11 @@
+id: gh:googlecloudplatform/looker-plugin
+name: googlecloudplatform/looker-plugin
+url: https://github.com/GoogleCloudPlatform/looker-plugin
+type: collection
+description: Repository of plugin looker, looker listed in gh:google/skills. Connect to Looker.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:google/skills'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

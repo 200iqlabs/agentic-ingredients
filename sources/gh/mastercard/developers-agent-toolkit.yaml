@@ -1,0 +1,13 @@
+id: gh:mastercard/developers-agent-toolkit
+name: mastercard/developers-agent-toolkit
+url: https://github.com/Mastercard/developers-agent-toolkit
+type: collection
+description: Repository of plugin mastercard-developers listed in gh:github/awesome-copilot. Mastercard
+  Developers plugin to help build integrations with Mastercard APIs, including best practices and the
+  Mastercard Developers MCP server.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:github/awesome-copilot'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

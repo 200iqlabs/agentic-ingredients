@@ -1,0 +1,14 @@
+id: gh:ruvnet/agentic-flow
+name: ruvnet/agentic-flow
+url: https://github.com/ruvnet/agentic-flow
+type: collection
+description: 'Repository of plugin agentic-flow listed in gh:ruvnet/ruflo. agentic-flow (external: maintained
+  in ruvnet/agentic-flow, pinned to commit d19737b, plugin 3.4.0): the agentic-flow MCP server pinned
+  to agentic-flow@3.4.0 (ReasoningBank learning, ecosystem tools prompt_injection_scan, swarm_partition_tasks,
+  sublinear_solve, sublinear_pagerank and ecosystem_status, multi-provider routing, autopilot le…'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:ruvnet/ruflo'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

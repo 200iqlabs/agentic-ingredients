@@ -3,15 +3,31 @@ name: google/skills
 url: https://github.com/google/skills
 type: vendor
 description: 'Google''s official agent skills for Google products: Cloud (~200), Ads and others.'
-kinds: [skill, plugin]
+kinds: [mcp-server, plugin, skill]
 platforms: [agent-skills, gemini-cli, claude-code]
 access: free
 size: ~233 SKILL.md, ~9 plugin manifests, 3 gemini-extension.json (2026-12-06)
 popularity: {stars: 25640, as_of: 2026-12-06}
 license: Apache-2.0
-status: queued
-status_note: ''
+status: partial
+status_note: git submodules are not harvested (cloned without them)
 priority: high
-discovered: {on: 2026-12-06, via: 'search:github ''--topic skills --sort stars --limit 50'''}
+discovered:
+  on: 2026-12-06
+  via: search:github '--topic skills --sort stars --limit 50'; gh:voltagent/awesome-agent-skills
 harvest_hint: skills/<product>/<skill>/SKILL.md; gemini-extension.json
+leads_to: ['gh:googlecloudplatform/alloydb-omni-plugin', 'gh:googlecloudplatform/alloydb-plugin', 'gh:googlecloudplatform/bigquery-data-analytics-plugin',
+  'gh:googlecloudplatform/cloud-bigtable-ecosystem', 'gh:googlecloudplatform/cloud-sql-mysql-plugin',
+  'gh:googlecloudplatform/cloud-sql-postgresql-plugin', 'gh:googlecloudplatform/cloud-sql-sqlserver-plugin',
+  'gh:googlecloudplatform/data-agent-kit-plugin', 'gh:googlecloudplatform/dataproc-plugin', 'gh:googlecloudplatform/firestore-native-plugin',
+  'gh:googlecloudplatform/google-cloud-storage-plugin', 'gh:googlecloudplatform/knowledge-catalog-plugin',
+  'gh:googlecloudplatform/looker-plugin', 'gh:googlecloudplatform/oracledb-plugin', 'gh:googlecloudplatform/spanner-plugin']
+scans:
+- on: 2026-12-06
+  method: git-clone
+  coverage: sample
+  found: 239
+  ref: a213dd0
+  by: registry.py harvest
+  note: 3 mcp-server, 3 plugin, 233 skill, 15 leads to other repositories, 2 non-GitHub entries not followed
 notes: last push 2026-12-06

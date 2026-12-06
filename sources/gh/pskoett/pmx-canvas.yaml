@@ -1,0 +1,14 @@
+id: gh:pskoett/pmx-canvas
+name: pskoett/pmx-canvas
+url: https://github.com/pskoett/pmx-canvas
+type: collection
+description: Repository of plugin pmx-canvas listed in gh:github/awesome-copilot. PMX Canvas is a collaborative
+  canvas where you and your AI agent collect evidence, analyze findings, and develop ideas together. Pin
+  material as context for your agent, then ask it to add findings, comparisons, or diagrams to the board
+  for you to review, present, and build on.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:github/awesome-copilot'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

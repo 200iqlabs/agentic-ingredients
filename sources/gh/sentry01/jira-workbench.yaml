@@ -1,0 +1,14 @@
+id: gh:sentry01/jira-workbench
+name: sentry01/jira-workbench
+url: https://github.com/Sentry01/jira-workbench
+type: collection
+description: Repository of plugin jira-workbench listed in gh:github/awesome-copilot. A Copilot app canvas
+  that shows any Jira project's full hierarchy (epics, issues and subtasks) and traces each item to its
+  Copilot sessions and GitHub pull requests. The canvas only reads Jira; it can start a scoped Copilot
+  session from any issue.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:github/awesome-copilot'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

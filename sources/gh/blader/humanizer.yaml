@@ -14,6 +14,6 @@ status_note: ''
 priority: normal
 discovered:
   on: 2026-12-06
-  via: search:github '--topic agent-skills --sort stars --limit 50'; web:claudemarketplaces.com
+  via: search:github '--topic agent-skills --sort stars --limit 50'; web:claudemarketplaces.com; gh:voltagent/awesome-agent-skills
 harvest_hint: SKILL.md at root
 notes: single-skill repository; last push 2026-11-19

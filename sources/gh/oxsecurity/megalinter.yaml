@@ -1,0 +1,13 @@
+id: gh:oxsecurity/megalinter
+name: oxsecurity/megalinter
+url: https://github.com/oxsecurity/megalinter
+type: collection
+description: 'Repository of plugin megalinter listed in gh:github/awesome-copilot. Set up, run and fix
+  MegaLinter on any repository: 100+ linters for 69+ languages, 23+ formats and 21+ tooling formats, from
+  CI or locally.'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:github/awesome-copilot'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

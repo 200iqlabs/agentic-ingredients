@@ -1,0 +1,12 @@
+id: gh:googlecloudplatform/firestore-native-plugin
+name: googlecloudplatform/firestore-native-plugin
+url: https://github.com/GoogleCloudPlatform/firestore-native-plugin
+type: collection
+description: Repository of plugin firestore-native, firestore-native listed in gh:google/skills. Connect
+  and interact with Cloud Firestore.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:google/skills'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

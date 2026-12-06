@@ -1,0 +1,12 @@
+id: gh:starfield17/rhost
+name: starfield17/rhost
+url: https://github.com/starfield17/rhost
+type: collection
+description: Repository of plugin rhost listed in gh:github/awesome-copilot. Use an installed rhost CLI
+  to run ordinary commands on SSH-reachable Linux hosts with local-like stdin, output, and exit behavior.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:github/awesome-copilot'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

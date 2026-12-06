@@ -1,0 +1,13 @@
+id: gh:epam/timebase-agent-plugins
+name: epam/timebase-agent-plugins
+url: https://github.com/epam/TimeBase-Agent-Plugins
+type: collection
+description: Repository of plugin timebase listed in gh:github/awesome-copilot. Connect your AI agent
+  to TimeBase, a high-performance database for financial market and other time-series data, via MCP tools
+  and skills for QQL query and TimeBase client code generation.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:github/awesome-copilot'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

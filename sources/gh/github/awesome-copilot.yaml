@@ -4,16 +4,55 @@ url: https://github.com/github/awesome-copilot
 type: collection
 description: 'Community collection for GitHub Copilot: ~230 custom agents, ~200 instruction files, prompts,
   ~490 skills and plugins.'
-kinds: [agent, skill, template, plugin, hook]
+kinds: [agent, hook, plugin, skill, template]
 platforms: [copilot, agent-skills]
 access: free
 size: ~488 SKILL.md, ~230 agent files, ~114 plugin manifests, ~197 Copilot instruction files (2026-12-06)
 popularity: {stars: 41867, as_of: 2026-12-06}
 license: MIT
-status: queued
+status: harvested
 status_note: ''
 priority: high
 discovered: {on: 2026-12-06, via: known}
 harvest_hint: agents/*.agent.md, instructions/*.instructions.md, prompts/*.prompt.md, skills/*/SKILL.md,
   plugins/; Copilot suffix-based file kinds
+leads_to: ['gh:aaronpowell/github-copilot-dependabot-canvas', 'gh:alfredoperez/speckit-companion', 'gh:apify/apify-github-copilot-plugin',
+  'gh:arafattehsin/cache-stats-extension', 'gh:arilivigni/gh-skills-builder', 'gh:arjith/copilot-kubuntu-desktop-kit',
+  'gh:artemnovichkov/foundation-models-plugin', 'gh:atlassian-labs/twg-plugins', 'gh:avyayalaya/agent-council',
+  'gh:avyayalaya/pm-skills-arsenal', 'gh:aws/agent-toolkit-for-aws', 'gh:azure/azure-resiliency-agent',
+  'gh:azure/connectors', 'gh:azure/git-ape', 'gh:baronkhan/stacked-prs', 'gh:bitdriftlabs/bd-skills',
+  'gh:catalystbyzoho/copilot-plugin', 'gh:chromedevtools/chrome-devtools-mcp', 'gh:cockroachdb/copilot-plugin',
+  'gh:community-access/accessibility-agents', 'gh:crowdstrike/agentworks-skills', 'gh:crowdstrike/foundry-skills',
+  'gh:crowdstrike/fusion-skills', 'gh:datadog-labs/copilot-plugin', 'gh:davidkaya/github-copilot-usage-insights',
+  'gh:dbalas/preview-lab', 'gh:denis-a-evdokimov/ai-team-orchestration', 'gh:docspring/skills', 'gh:dooly6276/claude-bulkhead',
+  'gh:dotnet/modernize-dotnet', 'gh:dotnet/skills', 'gh:e2e-inc/e2e', 'gh:elastic/agent-skills', 'gh:eminbudak/easybrandkit',
+  'gh:eminbudak/launch-film', 'gh:epam/timebase-agent-plugins', 'gh:explor3universe/searchplus', 'gh:fainir/frugal',
+  'gh:fastrepl/anarlog', 'gh:figma/mcp-server-guide', 'gh:googlechrome/modern-web-guidance', 'gh:gsemet/copilot-goal-skill',
+  'gh:hacks4snacks/tmforge', 'gh:hlibsuslov/telegram-bot-ui', 'gh:incident-io/skills', 'gh:jdneo/copilot-chat-map',
+  'gh:jdubois/boot-ui', 'gh:johnpapa/ai-ready', 'gh:jongio/skills', 'gh:juliamuiruri4/brainmaxxing', 'gh:kody-hq/kody',
+  'gh:l3mpire/lemlist-plugin', 'gh:littlebearapps/outlook-assistant', 'gh:mastercard/developers-agent-toolkit',
+  'gh:microsoft/azure-dev-tools', 'gh:microsoft/azure-skills', 'gh:microsoft/build-cli', 'gh:microsoft/dataverse-skills',
+  'gh:microsoft/foundry-dev-tools', 'gh:microsoft/frontier-tuning-ghcp-plugin', 'gh:microsoft/github-copilot-modernization',
+  'gh:microsoft/mobile-use', 'gh:microsoft/modernize-java', 'gh:microsoft/postgres-skills', 'gh:microsoft/rayfin',
+  'gh:microsoft/skills-for-copilot-studio', 'gh:microsoft/typescript-skills', 'gh:microsoft/upgrade-agent-plugins',
+  'gh:microsoft/what-i-did-copilot', 'gh:microsoft/win-dev-skills', 'gh:microsoft/winappcli', 'gh:microsoft/wiqd',
+  'gh:microsoftdocs/mcp', 'gh:microsoftgraph/dev-skills', 'gh:mobbin/skills', 'gh:motherduckdb/agent-skills',
+  'gh:netlify/context-and-tools', 'gh:newrelic-partners/github-copilot-plugin', 'gh:nitmi/blea', 'gh:nitrosend/copilot',
+  'gh:nomhiro/copilot-session-jam', 'gh:oliver-zehentleitner/keep-the-why', 'gh:opentech-dev/tesseract-claude-plugin',
+  'gh:oxsecurity/megalinter', 'gh:postmanlabs/postman-plugin', 'gh:pskoett/pmx-canvas', 'gh:radius-project/ai-extensions',
+  'gh:redth/mobile-canvas-ghcp', 'gh:remotion-dev/cursor-plugin', 'gh:rhiever/evident-charts', 'gh:runceel/markdstage',
+  'gh:sagargupta16/orrery', 'gh:sap/open-ux-tools', 'gh:sap/ui-theme-designer-plugins-for-coding-agents',
+  'gh:sbroenne/mcp-server-excel-plugins', 'gh:sentry01/agentcouncil', 'gh:sentry01/jira-workbench', 'gh:ship24/ship24-ai-plugin',
+  'gh:sonarsource/sonarqube-agent-plugins', 'gh:spacefast/plugins', 'gh:starfield17/rhost', 'gh:stripe/ai',
+  'gh:sumologic/sumologic-ai-plugins', 'gh:tooljet/tooljet-mcp', 'gh:ui5/plugins-coding-agents', 'gh:vercel/vercel-plugin',
+  'gh:wjgoarxiv/agentvfx', 'gh:wraith-proxy/wraith-skills']
+scans:
+- on: 2026-12-06
+  method: git-clone
+  coverage: full
+  found: 1027
+  ref: 43a1165
+  by: registry.py harvest
+  note: 227 agent, 114 plugin, 488 skill, 198 template, 108 leads to other repositories, 281 translated
+    files skipped
 notes: last push 2026-12-05

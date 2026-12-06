@@ -1,0 +1,14 @@
+id: gh:alfredoperez/speckit-companion
+name: alfredoperez/speckit-companion
+url: https://github.com/alfredoperez/speckit-companion
+type: collection
+description: 'Repository of plugin speckit-companion listed in gh:github/awesome-copilot. A live board
+  of every spec in your repo, next to the chat: each spec''s specify → plan → tasks → implement pipeline,
+  its documents, task progress and run history, and a button that runs the next step. Works with stock
+  Spec Kit and with SpecKit Companion.'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:github/awesome-copilot'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

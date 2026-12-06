@@ -1,0 +1,13 @@
+id: gh:b12io/b12-claude-plugin
+name: b12io/b12-claude-plugin
+url: https://github.com/b12io/b12-claude-plugin
+type: collection
+description: 'Repository of plugin b12-claude-plugin listed in gh:anthropics/knowledge-work-plugins. B12
+  plugin with two skills: Website Generator (create a B12 website from a brief description) and B12 Website
+  Editor (edit a live B12 website using Claude''s browser access in Claude Cowork).'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/knowledge-work-plugins'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

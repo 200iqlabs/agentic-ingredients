@@ -1,0 +1,15 @@
+id: gh:fainir/frugal
+name: fainir/frugal
+url: https://github.com/fainir/frugal
+type: collection
+description: Repository of plugin frugal listed in gh:github/awesome-copilot. Before your agent signs
+  up for a paid API, LLM model, cloud service, SaaS plan, domain or anything else that costs money, it
+  checks free tiers, right-sized plans and billing periods, startup, student, open-source and nonprofit
+  programs, verified promo codes and cheaper alternatives, sized to the amount at stake. It never pays
+  by its…
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:github/awesome-copilot'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

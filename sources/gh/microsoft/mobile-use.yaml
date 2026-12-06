@@ -1,0 +1,12 @@
+id: gh:microsoft/mobile-use
+name: microsoft/mobile-use
+url: https://github.com/microsoft/mobile-use
+type: collection
+description: Repository of plugin mobile-use listed in gh:github/awesome-copilot. Observe and interact
+  with explicitly selected real Android devices over authorized USB or paired wireless ADB.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:github/awesome-copilot'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

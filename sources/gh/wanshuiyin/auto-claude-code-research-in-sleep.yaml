@@ -15,6 +15,6 @@ priority: normal
 discovered:
   on: 2026-12-06
   via: search:github '--topic claude-code-skills --sort stars --limit 50'; search:github 'claude code
-    framework --stars=>1000'
+    framework --stars=>1000'; gh:hesreallyhim/awesome-claude-code; gh:voltagent/awesome-agent-skills
 harvest_hint: skills/<skill>/SKILL.md plus skills/skills-codex*/ variant copies
 notes: last push 2026-12-02

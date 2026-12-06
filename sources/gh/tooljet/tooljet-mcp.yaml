@@ -1,0 +1,13 @@
+id: gh:tooljet/tooljet-mcp
+name: tooljet/tooljet-mcp
+url: https://github.com/ToolJet/tooljet-mcp
+type: collection
+description: Repository of plugin tooljet listed in gh:github/awesome-copilot. Build and edit ToolJet
+  internal tools, dashboards and business applications using an existing ToolJet MCP connection and the
+  maintained app-builder skill.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:github/awesome-copilot'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

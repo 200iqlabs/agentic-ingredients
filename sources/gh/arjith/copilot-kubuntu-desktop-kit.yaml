@@ -1,0 +1,13 @@
+id: gh:arjith/copilot-kubuntu-desktop-kit
+name: arjith/copilot-kubuntu-desktop-kit
+url: https://github.com/arjith/copilot-kubuntu-desktop-kit
+type: collection
+description: Repository of plugin copilot-kubuntu-desktop-kit listed in gh:github/awesome-copilot. Unofficial
+  Copilot CLI integration for Kubuntu/KDE Wayland, with six focused skills, four agents, and opt-in portal-based
+  desktop control using the existing computer-use-linux backend.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:github/awesome-copilot'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

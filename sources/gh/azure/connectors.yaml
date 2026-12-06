@@ -1,0 +1,13 @@
+id: gh:azure/connectors
+name: azure/connectors
+url: https://github.com/Azure/Connectors
+type: collection
+description: Repository of plugin connector-namespaces listed in gh:github/awesome-copilot. Interactive
+  GitHub Copilot canvas for discovering, connecting, and managing hosted MCP servers from an Azure Connector
+  Namespace.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:github/awesome-copilot'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

@@ -1,0 +1,12 @@
+id: gh:sumologic/sumologic-ai-plugins
+name: sumologic/sumologic-ai-plugins
+url: https://github.com/SumoLogic/sumologic-ai-plugins
+type: collection
+description: Repository of plugin sumo-logic listed in gh:github/awesome-copilot. Query Sumo Logic logs,
+  alerts, dashboards, and SIEM insights directly from Copilot.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:github/awesome-copilot'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

@@ -14,6 +14,6 @@ status_note: ''
 priority: normal
 discovered:
   on: 2026-12-06
-  via: search:github 'awesome agent skills --sort stars --limit 50'
+  via: search:github 'awesome agent skills --sort stars --limit 50'; gh:voltagent/awesome-agent-skills
 harvest_hint: skills/<skill>-<author>/SKILL.md
 notes: license file present but not recognised by GitHub (NOASSERTION); last push 2026-10-19

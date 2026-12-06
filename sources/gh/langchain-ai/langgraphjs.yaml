@@ -1,0 +1,11 @@
+id: gh:langchain-ai/langgraphjs
+name: langchain-ai/langgraphjs
+url: https://github.com/langchain-ai/langgraphjs
+type: collection
+description: Repository linked from the list gh:hesreallyhim/awesome-claude-code.
+kinds: [skill, agent, command, hook, plugin, template]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:hesreallyhim/awesome-claude-code'}
+harvest_hint: git clone; found as a link in a list - layout unknown

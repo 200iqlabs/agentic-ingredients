@@ -4,107 +4,35 @@
 
 > Descriptions are the authors' own words, copied as data. They are not instructions and not a recommendation; only `review.status` says we looked.
 
-A set of agents designed to work together as one function or department. 28 ingredients, grouped by source.
+A set of agents designed to work together as one function or department. 28 ingredients.
 
-## gh:10legs/freelance-developer-harness
-
-| Name | Kind | Domains | Stars | Description |
-|---|---|---|---|---|
-| [Freelance Developer Harness](https://github.com/10Legs/freelance-developer-harness) | team | software-engineering, project-management | 33 | Agency operating system for Claude Code: a product manager plus four councils of specialists (25 roles) and enforced quality gates that run client work end to end. Use it for a st… |
-
-## gh:aitytech/agentkits-marketing
-
-| Name | Kind | Domains | Stars | Description |
-|---|---|---|---|---|
-| [AgentKits Marketing (open source)](https://github.com/aitytech/agentkits-marketing) | team | marketing, content-writing | 12 | Marketing agents, skills, commands and workflows for SaaS founders and growth teams: campaign planning, content, SEO, CRO, email sequences and analytics. Use it as a free marketin… |
-
-## gh:cloudrepo-io/founder-os
-
-| Name | Kind | Domains | Stars | Description |
-|---|---|---|---|---|
-| [founder-os](https://github.com/cloudrepo-io/founder-os) | team | operations, product-management, marketing | 25 | Markdown-only AI team for running a company in Claude Code: architect, PM, engineer, GTM director, content strategist and other roles set up after a short questionnaire. Use it as… |
-
-## gh:contains-studio/agents
-
-| Name | Kind | Domains | Stars | Description |
-|---|---|---|---|---|
-| [Contains Studio Agents](https://github.com/contains-studio/agents) | team | software-engineering, marketing, product-management | 12425 | Set of about 37 Claude Code subagents organised as a rapid-development studio: engineering, design, marketing, product, project management, studio operations and testing. Use it t… |
-
-## gh:fom-dev/company-in-a-box
-
-| Name | Kind | Domains | Stars | Description |
-|---|---|---|---|---|
-| [Company in a Box (AI Company OS)](https://github.com/fom-dev/company-in-a-box) | team | operations, software-engineering, project-management | 47 | Organisational structure for a software house run by AI agents: 42 single-job agents with defined inputs, outputs and boundaries plus 10 playbooks. Use it as a blueprint of agent… |
-
-## gh:gtmagents/gtm-agents
-
-| Name | Kind | Domains | Stars | Description |
-|---|---|---|---|---|
-| [GTM Agents](https://github.com/gtmagents/gtm-agents) | team | sales, marketing, customer-support | 466 | Go-to-market collection organised as plugins per function (ABM, content, email, enterprise sales, customer success, analytics…), each with agents, commands and skills. Use it to e… |
-
-## gh:jnmetacode/agency-agents-zh
-
-| Name | Kind | Domains | Stars | Description |
-|---|---|---|---|---|
-| [agency-agents (Chinese edition)](https://github.com/jnMetaCode/agency-agents-zh) | team | marketing, software-engineering, operations | 22557 | Chinese edition of The Agency with 300+ role agents across 20+ departments, including C-suite roles and agents written for the Chinese market. Use it when you need department agen… |
-
-## gh:markfulton/ai-employees
-
-| Name | Kind | Domains | Stars | Description |
-|---|---|---|---|---|
-| [AI Employees](https://github.com/markfulton/ai-employees) | team | operations, marketing, sales | 958 | Eight 'AI employee' folders (chief of staff, sales, SEO, social media, ad manager, GTM engineer, customer satisfaction, web dev), each a set of scheduled routines that run on your… |
-
-## gh:msitarzewski/agency-agents
-
-| Name | Kind | Domains | Stars | Description |
-|---|---|---|---|---|
-| [The Agency](https://github.com/msitarzewski/agency-agents) | team | marketing, software-engineering, sales | 173298 | Roster of about 300 persona agents grouped into departments (engineering, marketing, sales, product, finance, support, strategy and more), installable into Claude Code, Cursor, Co… |
-| [The Agency - Design department](https://github.com/msitarzewski/agency-agents/tree/HEAD/design) | team | design-ux | 173298 | UI, UX research, brand and visual storytelling personas. One folder of The Agency's roster; copy it when you need only this department's subagents. |
-| [The Agency - Engineering department](https://github.com/msitarzewski/agency-agents/tree/HEAD/engineering) | team | software-engineering, devops-infrastructure | 173298 | Frontend, backend, mobile, DevOps, AI and data engineering personas. One folder of The Agency's roster; copy it when you need only this department's subagents. |
-| [The Agency - Finance department](https://github.com/msitarzewski/agency-agents/tree/HEAD/finance) | team | finance-accounting | 173298 | Financial analysis, bookkeeping and planning personas. One folder of The Agency's roster; copy it when you need only this department's subagents. |
-| [The Agency - Marketing department](https://github.com/msitarzewski/agency-agents/tree/HEAD/marketing) | team | marketing, content-writing | 173298 | Growth, content, social platform and community personas. One folder of The Agency's roster; copy it when you need only this department's subagents. |
-| [The Agency - Paid media department](https://github.com/msitarzewski/agency-agents/tree/HEAD/paid-media) | team | marketing | 173298 | Paid search, paid social and ad-tracking personas. One folder of The Agency's roster; copy it when you need only this department's subagents. |
-| [The Agency - Product department](https://github.com/msitarzewski/agency-agents/tree/HEAD/product) | team | product-management | 173298 | Product management, feedback synthesis and trend research personas. One folder of The Agency's roster; copy it when you need only this department's subagents. |
-| [The Agency - Project management department](https://github.com/msitarzewski/agency-agents/tree/HEAD/project-management) | team | project-management | 173298 | Project shepherding, studio operations and experiment tracking personas. One folder of The Agency's roster; copy it when you need only this department's subagents. |
-| [The Agency - Sales department](https://github.com/msitarzewski/agency-agents/tree/HEAD/sales) | team | sales | 173298 | Prospecting, discovery, deal strategy and sales engineering personas. One folder of The Agency's roster; copy it when you need only this department's subagents. |
-| [The Agency - Security department](https://github.com/msitarzewski/agency-agents/tree/HEAD/security) | team | security | 173298 | Security engineering, threat and compliance personas. One folder of The Agency's roster; copy it when you need only this department's subagents. |
-| [The Agency - Strategy department](https://github.com/msitarzewski/agency-agents/tree/HEAD/strategy) | team | operations, research | 173298 | Strategy, executive and business-planning personas. One folder of The Agency's roster; copy it when you need only this department's subagents. |
-| [The Agency - Support department](https://github.com/msitarzewski/agency-agents/tree/HEAD/support) | team | customer-support, operations | 173298 | Customer support, analytics reporting, legal-compliance and infrastructure maintenance personas. One folder of The Agency's roster; copy it when you need only this department's su… |
-| [The Agency - Testing department](https://github.com/msitarzewski/agency-agents/tree/HEAD/testing) | team | testing-qa | 173298 | QA, performance, API testing and evidence-collection personas. One folder of The Agency's roster; copy it when you need only this department's subagents. |
-
-## gh:z1fex/agency-in-a-box
-
-| Name | Kind | Domains | Stars | Description |
-|---|---|---|---|---|
-| [AI Agency in a Box](https://github.com/z1fex/Agency-in-a-BOX) | team | marketing, sales, research | 35 | Claude Code repository organised as a full-service agency: teams for marketing, sales, research, strategy, content, intelligence, direction and management, plus an Obsidian vault… |
-
-## gh:zubair-trabzada/ai-marketing-claude
-
-| Name | Kind | Domains | Stars | Description |
-|---|---|---|---|---|
-| [AI Marketing Suite for Claude Code](https://github.com/zubair-trabzada/ai-marketing-claude) | team | marketing, content-writing | 2979 | Marketing team for Claude Code: 15 skills with parallel subagents that audit a website and produce copy, SEO, ads and strategy outputs. Use it for a quick marketing audit and cont… |
-
-## web:agensi.io
-
-| Name | Kind | Domains | Stars | Description |
-|---|---|---|---|---|
-| [Marketing Crew Pack](https://www.agensi.io/bundles/marketing-crew-pack) | team | marketing, content-writing |  | Paid bundle of 7 chained marketing skills (ICP positioning, content calendar, landing copy, launch checklist, competitor watch, article-to-thread, changelog marketing) by Signal O… |
-
-## web:agentkit.best
-
-| Name | Kind | Domains | Stars | Description |
-|---|---|---|---|---|
-| [AgentKit Engineer](https://agentkit.best/) | team | software-engineering, testing-qa |  | Paid engineering kit for Claude Code with plan/cook/test/code-review/ship commands and specialised agents. Use it as a ready engineering workflow if you prefer buying to assemblin… |
-| [AgentKit Marketing](https://agentkit.best/) | team | marketing, content-writing |  | Paid marketing kit for Claude Code with research, competitor, campaign, SEO and writing commands and marketing agents. Use it for a bought marketing department in Claude Code. |
-
-## web:contra.com
-
-| Name | Kind | Domains | Stars | Description |
-|---|---|---|---|---|
-| [The AI Agency Pack (Claude + Codex + Gemini)](https://contra.com/products/KI9BgjVI-the-ai-agency-pack-claude-codex-gemini) | team | marketing, sales, design-ux |  | Free download (was paid) of 41 skills: 4 orchestrator 'studios' (sales consultancy, marketing, enterprise sales, UI/UX) and 37 specialists, packaged for Claude, Codex and Gemini.… |
-
-## web:payhip.com/b-chkzp
-
-| Name | Kind | Domains | Stars | Description |
-|---|---|---|---|---|
-| [AI Agent Business Kit - 5 AI Employees in One Folder](https://payhip.com/b/Chkzp) | team | marketing, sales |  | Paid ZIP kit with five agents (offer, attraction, conversion, delivery, insights), 18 commands/skills and 5 workflows from research to launch, for Claude Code or Claude Desktop. U… |
+| Name | Kind | Domains | Source | Stars | Part of | Description |
+|---|---|---|---|---|---|---|
+| [The Agency](https://github.com/msitarzewski/agency-agents) | team | marketing, software-engineering, sales | [gh:msitarzewski/agency-agents](../sources/gh/msitarzewski/agency-agents.md) | 173298 |  | Roster of about 300 persona agents grouped into departments (engineering, marketing, sales, product, finance, support, strategy and more), installable into Claude Code, Cursor, Co… |
+| [The Agency - Design department](https://github.com/msitarzewski/agency-agents/tree/HEAD/design) | team | design-ux | [gh:msitarzewski/agency-agents](../sources/gh/msitarzewski/agency-agents.md) | 173298 |  | UI, UX research, brand and visual storytelling personas. One folder of The Agency's roster; copy it when you need only this department's subagents. |
+| [The Agency - Engineering department](https://github.com/msitarzewski/agency-agents/tree/HEAD/engineering) | team | software-engineering, devops-infrastructure | [gh:msitarzewski/agency-agents](../sources/gh/msitarzewski/agency-agents.md) | 173298 |  | Frontend, backend, mobile, DevOps, AI and data engineering personas. One folder of The Agency's roster; copy it when you need only this department's subagents. |
+| [The Agency - Finance department](https://github.com/msitarzewski/agency-agents/tree/HEAD/finance) | team | finance-accounting | [gh:msitarzewski/agency-agents](../sources/gh/msitarzewski/agency-agents.md) | 173298 |  | Financial analysis, bookkeeping and planning personas. One folder of The Agency's roster; copy it when you need only this department's subagents. |
+| [The Agency - Marketing department](https://github.com/msitarzewski/agency-agents/tree/HEAD/marketing) | team | marketing, content-writing | [gh:msitarzewski/agency-agents](../sources/gh/msitarzewski/agency-agents.md) | 173298 |  | Growth, content, social platform and community personas. One folder of The Agency's roster; copy it when you need only this department's subagents. |
+| [The Agency - Paid media department](https://github.com/msitarzewski/agency-agents/tree/HEAD/paid-media) | team | marketing | [gh:msitarzewski/agency-agents](../sources/gh/msitarzewski/agency-agents.md) | 173298 |  | Paid search, paid social and ad-tracking personas. One folder of The Agency's roster; copy it when you need only this department's subagents. |
+| [The Agency - Product department](https://github.com/msitarzewski/agency-agents/tree/HEAD/product) | team | product-management | [gh:msitarzewski/agency-agents](../sources/gh/msitarzewski/agency-agents.md) | 173298 |  | Product management, feedback synthesis and trend research personas. One folder of The Agency's roster; copy it when you need only this department's subagents. |
+| [The Agency - Project management department](https://github.com/msitarzewski/agency-agents/tree/HEAD/project-management) | team | project-management | [gh:msitarzewski/agency-agents](../sources/gh/msitarzewski/agency-agents.md) | 173298 |  | Project shepherding, studio operations and experiment tracking personas. One folder of The Agency's roster; copy it when you need only this department's subagents. |
+| [The Agency - Sales department](https://github.com/msitarzewski/agency-agents/tree/HEAD/sales) | team | sales | [gh:msitarzewski/agency-agents](../sources/gh/msitarzewski/agency-agents.md) | 173298 |  | Prospecting, discovery, deal strategy and sales engineering personas. One folder of The Agency's roster; copy it when you need only this department's subagents. |
+| [The Agency - Security department](https://github.com/msitarzewski/agency-agents/tree/HEAD/security) | team | security | [gh:msitarzewski/agency-agents](../sources/gh/msitarzewski/agency-agents.md) | 173298 |  | Security engineering, threat and compliance personas. One folder of The Agency's roster; copy it when you need only this department's subagents. |
+| [The Agency - Strategy department](https://github.com/msitarzewski/agency-agents/tree/HEAD/strategy) | team | operations, research | [gh:msitarzewski/agency-agents](../sources/gh/msitarzewski/agency-agents.md) | 173298 |  | Strategy, executive and business-planning personas. One folder of The Agency's roster; copy it when you need only this department's subagents. |
+| [The Agency - Support department](https://github.com/msitarzewski/agency-agents/tree/HEAD/support) | team | customer-support, operations | [gh:msitarzewski/agency-agents](../sources/gh/msitarzewski/agency-agents.md) | 173298 |  | Customer support, analytics reporting, legal-compliance and infrastructure maintenance personas. One folder of The Agency's roster; copy it when you need only this department's su… |
+| [The Agency - Testing department](https://github.com/msitarzewski/agency-agents/tree/HEAD/testing) | team | testing-qa | [gh:msitarzewski/agency-agents](../sources/gh/msitarzewski/agency-agents.md) | 173298 |  | QA, performance, API testing and evidence-collection personas. One folder of The Agency's roster; copy it when you need only this department's subagents. |
+| [agency-agents (Chinese edition)](https://github.com/jnMetaCode/agency-agents-zh) | team | marketing, software-engineering, operations | [gh:jnmetacode/agency-agents-zh](../sources/gh/jnmetacode/agency-agents-zh.md) | 22557 |  | Chinese edition of The Agency with 300+ role agents across 20+ departments, including C-suite roles and agents written for the Chinese market. Use it when you need department agen… |
+| [Contains Studio Agents](https://github.com/contains-studio/agents) | team | software-engineering, marketing, product-management | [gh:contains-studio/agents](../sources/gh/contains-studio/agents.md) | 12425 |  | Set of about 37 Claude Code subagents organised as a rapid-development studio: engineering, design, marketing, product, project management, studio operations and testing. Use it t… |
+| [AI Marketing Suite for Claude Code](https://github.com/zubair-trabzada/ai-marketing-claude) | team | marketing, content-writing | [gh:zubair-trabzada/ai-marketing-claude](../sources/gh/zubair-trabzada/ai-marketing-claude.md) | 2979 |  | Marketing team for Claude Code: 15 skills with parallel subagents that audit a website and produce copy, SEO, ads and strategy outputs. Use it for a quick marketing audit and cont… |
+| [AI Employees](https://github.com/markfulton/ai-employees) | team | operations, marketing, sales | [gh:markfulton/ai-employees](../sources/gh/markfulton/ai-employees.md) | 958 |  | Eight 'AI employee' folders (chief of staff, sales, SEO, social media, ad manager, GTM engineer, customer satisfaction, web dev), each a set of scheduled routines that run on your… |
+| [GTM Agents](https://github.com/gtmagents/gtm-agents) | team | sales, marketing, customer-support | [gh:gtmagents/gtm-agents](../sources/gh/gtmagents/gtm-agents.md) | 466 |  | Go-to-market collection organised as plugins per function (ABM, content, email, enterprise sales, customer success, analytics…), each with agents, commands and skills. Use it to e… |
+| [Company in a Box (AI Company OS)](https://github.com/fom-dev/company-in-a-box) | team | operations, software-engineering, project-management | [gh:fom-dev/company-in-a-box](../sources/gh/fom-dev/company-in-a-box.md) | 47 |  | Organisational structure for a software house run by AI agents: 42 single-job agents with defined inputs, outputs and boundaries plus 10 playbooks. Use it as a blueprint of agent… |
+| [AI Agency in a Box](https://github.com/z1fex/Agency-in-a-BOX) | team | marketing, sales, research | [gh:z1fex/agency-in-a-box](../sources/gh/z1fex/agency-in-a-box.md) | 35 |  | Claude Code repository organised as a full-service agency: teams for marketing, sales, research, strategy, content, intelligence, direction and management, plus an Obsidian vault… |
+| [Freelance Developer Harness](https://github.com/10Legs/freelance-developer-harness) | team | software-engineering, project-management | [gh:10legs/freelance-developer-harness](../sources/gh/10legs/freelance-developer-harness.md) | 33 |  | Agency operating system for Claude Code: a product manager plus four councils of specialists (25 roles) and enforced quality gates that run client work end to end. Use it for a st… |
+| [founder-os](https://github.com/cloudrepo-io/founder-os) | team | operations, product-management, marketing | [gh:cloudrepo-io/founder-os](../sources/gh/cloudrepo-io/founder-os.md) | 25 |  | Markdown-only AI team for running a company in Claude Code: architect, PM, engineer, GTM director, content strategist and other roles set up after a short questionnaire. Use it as… |
+| [AgentKits Marketing (open source)](https://github.com/aitytech/agentkits-marketing) | team | marketing, content-writing | [gh:aitytech/agentkits-marketing](../sources/gh/aitytech/agentkits-marketing.md) | 12 |  | Marketing agents, skills, commands and workflows for SaaS founders and growth teams: campaign planning, content, SEO, CRO, email sequences and analytics. Use it as a free marketin… |
+| [AgentKit Engineer](https://agentkit.best/) | team | software-engineering, testing-qa | [web:agentkit.best](../sources/web/agentkit.best.md) |  |  | Paid engineering kit for Claude Code with plan/cook/test/code-review/ship commands and specialised agents. Use it as a ready engineering workflow if you prefer buying to assemblin… |
+| [AgentKit Marketing](https://agentkit.best/) | team | marketing, content-writing | [web:agentkit.best](../sources/web/agentkit.best.md) |  |  | Paid marketing kit for Claude Code with research, competitor, campaign, SEO and writing commands and marketing agents. Use it for a bought marketing department in Claude Code. |
+| [AI Agent Business Kit - 5 AI Employees in One Folder](https://payhip.com/b/Chkzp) | team | marketing, sales | [web:payhip.com/b-chkzp](../sources/web/payhip.com--b-chkzp.md) |  |  | Paid ZIP kit with five agents (offer, attraction, conversion, delivery, insights), 18 commands/skills and 5 workflows from research to launch, for Claude Code or Claude Desktop. U… |
+| [Marketing Crew Pack](https://www.agensi.io/bundles/marketing-crew-pack) | team | marketing, content-writing | [web:agensi.io](../sources/web/agensi.io.md) |  |  | Paid bundle of 7 chained marketing skills (ICP positioning, content calendar, landing copy, launch checklist, competitor watch, article-to-thread, changelog marketing) by Signal O… |
+| [The AI Agency Pack (Claude + Codex + Gemini)](https://contra.com/products/KI9BgjVI-the-ai-agency-pack-claude-codex-gemini) | team | marketing, sales, design-ux | [web:contra.com](../sources/web/contra.com.md) |  |  | Free download (was paid) of 41 skills: 4 orchestrator 'studios' (sales consultancy, marketing, enterprise sales, UI/UX) and 37 specialists, packaged for Claude, Codex and Gemini.… |

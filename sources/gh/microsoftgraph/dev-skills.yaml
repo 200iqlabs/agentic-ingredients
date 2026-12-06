@@ -1,0 +1,14 @@
+id: gh:microsoftgraph/dev-skills
+name: microsoftgraph/dev-skills
+url: https://github.com/microsoftgraph/dev-skills
+type: collection
+description: Repository of plugin msgraph-developer-skills listed in gh:github/awesome-copilot. Builds
+  and modernizes Microsoft Graph applications with minimal, purpose-built API clients. The plugin identifies
+  the required Microsoft Graph endpoints and their least-privileged permissions, generates a focused client
+  with [Kiota](https://aka.ms/kiota) or an AI-assisted workflow, and applies recommended authentic…
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:github/awesome-copilot'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

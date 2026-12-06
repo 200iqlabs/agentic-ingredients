@@ -15,6 +15,7 @@ status_note: ''
 priority: normal
 discovered:
   on: 2026-12-06
-  via: search:github '--topic agent-skills --sort stars --limit 50'; known; web:claudemarketplaces.com
+  via: search:github '--topic agent-skills --sort stars --limit 50'; known; web:claudemarketplaces.com;
+    gh:hesreallyhim/awesome-claude-code
 harvest_hint: <skill>/SKILL.md per top-level folder (autoplan/, careful/, ...), root SKILL.md
 notes: whole system - other track; last push 2026-12-06

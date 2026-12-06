@@ -1,0 +1,14 @@
+id: gh:apify/apify-github-copilot-plugin
+name: apify/apify-github-copilot-plugin
+url: https://github.com/apify/apify-github-copilot-plugin
+type: collection
+description: Repository of plugin apify listed in gh:github/awesome-copilot. Helps devs extract data from
+  any website with thousands of trusted scrapers, crawlers, and automations from Apify Store. Integrate
+  ready-made Actors to access all popular social media, video, e-commerce, search engines, maps, and travel
+  sites. Build, debug, publish, and monetize new Actors on Apify.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:github/awesome-copilot'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

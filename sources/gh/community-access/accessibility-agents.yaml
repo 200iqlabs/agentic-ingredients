@@ -1,0 +1,14 @@
+id: gh:community-access/accessibility-agents
+name: community-access/accessibility-agents
+url: https://github.com/Community-Access/accessibility-agents
+type: collection
+description: 'Repository of plugin accessibility-agents listed in gh:github/awesome-copilot. WCAG 2.2
+  AA enforcement as Agent Skills: six router skills that dispatch accessibility specialists for web, document,
+  markdown, desktop and GitHub work, hooks that block edits to user-facing files until the accessibility
+  lead has reviewed, and an MCP server with axe, Office, PDF and ePub scanners.'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:github/awesome-copilot'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

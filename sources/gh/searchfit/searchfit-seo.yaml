@@ -1,0 +1,13 @@
+id: gh:searchfit/searchfit-seo
+name: searchfit/searchfit-seo
+url: https://github.com/searchfit/searchfit-seo
+type: collection
+description: Repository of plugin searchfit-seo listed in gh:anthropics/knowledge-work-plugins. Free AI-powered
+  SEO toolkit — audit websites, plan content strategy, optimize pages, generate schema markup, cluster
+  keywords, and track AI visibility. Works with any website or codebase.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/knowledge-work-plugins'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

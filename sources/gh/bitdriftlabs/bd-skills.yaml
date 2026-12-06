@@ -1,0 +1,14 @@
+id: gh:bitdriftlabs/bd-skills
+name: bitdriftlabs/bd-skills
+url: https://github.com/bitdriftlabs/bd-skills
+type: collection
+description: Repository of plugin bd-skills listed in gh:github/awesome-copilot. Helps GitHub Copilot
+  investigate mobile app telemetry, diagnose crashes, manage [bitdrift](bitdrift.ai) workflows and dashboards,
+  integrate the Capture SDK into iOS, Android, and React Native apps, and configure User Journey monitoring.
+  Includes four skills covering CLI operations, SDK instrumentation, documentation lookup, and u…
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:github/awesome-copilot'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

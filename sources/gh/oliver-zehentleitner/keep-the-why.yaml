@@ -1,0 +1,15 @@
+id: gh:oliver-zehentleitner/keep-the-why
+name: oliver-zehentleitner/keep-the-why
+url: https://github.com/oliver-zehentleitner/keep-the-why
+type: collection
+description: Repository of plugin keep-the-why listed in gh:github/awesome-copilot. Preserves or recovers
+  the reasoning behind a codebase — architectural decisions, rejected alternatives, workarounds, incident
+  learnings, operational constraints, and historical context the code itself cannot explain.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered:
+  on: 2026-12-06
+  via: gh:github/awesome-copilot; gh:voltagent/awesome-agent-skills
+harvest_hint: git clone; listed as a plugin in a marketplace.json

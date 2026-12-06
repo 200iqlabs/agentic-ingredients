@@ -1,0 +1,14 @@
+id: gh:microsoft/winappcli
+name: microsoft/winappcli
+url: https://github.com/microsoft/WinAppCli
+type: collection
+description: Repository of plugin winappcli, winui listed in gh:github/awesome-copilot. Windows app development,
+  packaging, and distribution. Helps with creating Windows installers (MSIX), code signing, certificates,
+  Windows SDK and Windows App SDK setup, package identity for Windows APIs (push notifications, background
+  tasks, share target), appxmanifest authoring, and Microsoft Store distribution. Supports E…
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:github/awesome-copilot'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

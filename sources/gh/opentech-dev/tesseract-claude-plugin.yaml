@@ -1,0 +1,14 @@
+id: gh:opentech-dev/tesseract-claude-plugin
+name: opentech-dev/tesseract-claude-plugin
+url: https://github.com/opentech-dev/tesseract-claude-plugin
+type: collection
+description: Repository of plugin tesseract listed in gh:github/awesome-copilot. Connects Copilot to Tesseract's
+  hosted MCP server to make pictures, photo and video effects, short clips and multi-scene videos from
+  the conversation. Each job is charged to the user's own Tesseract plan (free media each month, then
+  paid).
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:github/awesome-copilot'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

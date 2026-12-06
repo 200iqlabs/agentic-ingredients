@@ -1,0 +1,14 @@
+id: gh:eminbudak/easybrandkit
+name: eminbudak/easybrandkit
+url: https://github.com/EminBudak/easybrandkit
+type: collection
+description: Repository of plugin easybrandkit listed in gh:github/awesome-copilot. Gets a product's real
+  brand from its website before the agent designs anything for it. It opens the site in the Chrome, Chromium,
+  Edge or Brave you already have and saves the logo files (PNG and SVG), colors by role, fonts, first
+  screen and app store images as BRAND.md and brand.json.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:github/awesome-copilot'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

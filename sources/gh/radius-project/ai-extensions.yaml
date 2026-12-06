@@ -1,0 +1,12 @@
+id: gh:radius-project/ai-extensions
+name: radius-project/ai-extensions
+url: https://github.com/radius-project/ai-extensions
+type: collection
+description: Repository of plugin radius listed in gh:github/awesome-copilot. Model, visualize, and deploy
+  applications with Radius from the GitHub Copilot app and CLI.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:github/awesome-copilot'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

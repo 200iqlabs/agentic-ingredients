@@ -1,0 +1,13 @@
+id: gh:spacefast/plugins
+name: spacefast/plugins
+url: https://github.com/spacefast/plugins
+type: collection
+description: Repository of plugin spacefast listed in gh:github/awesome-copilot. Build and publish websites,
+  dashboards, reports, and small web tools with Spacefast. Includes skills for editing Spaces, sharing
+  previews, connecting domains, and restoring deployments.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:github/awesome-copilot'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

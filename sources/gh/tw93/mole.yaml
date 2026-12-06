@@ -12,5 +12,8 @@ license: GPL-3.0
 status: discovered
 status_note: ''
 priority: normal
-discovered: {on: 2026-12-06, via: 'web:geminicli.com/extensions'}
+discovered:
+  on: 2026-12-06
+  via: web:geminicli.com/extensions; gh:voltagent/awesome-agent-skills
+harvest_hint: git clone; found as a link in a list - layout unknown
 notes: last push 2026-12-06T07:07:55Z; also listed by web:claudemarketplaces.com

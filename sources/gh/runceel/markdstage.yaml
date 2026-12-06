@@ -1,0 +1,12 @@
+id: gh:runceel/markdstage
+name: runceel/markdstage
+url: https://github.com/runceel/MarkdStage
+type: collection
+description: Repository of plugin markdstage listed in gh:github/awesome-copilot. Create, edit, present,
+  and export Markdown slides in a GitHub Copilot Canvas.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:github/awesome-copilot'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

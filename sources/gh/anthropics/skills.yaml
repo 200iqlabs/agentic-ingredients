@@ -7,12 +7,12 @@ kinds: [plugin, skill]
 platforms: [agent-skills, claude-code]
 access: free
 size: 25 ingredients (2026-12-06)
-popularity: {stars: 204886, as_of: 2026-12-06}
+popularity: {stars: 204891, as_of: 2026-12-06}
 license: unknown
 status: harvested
 status_note: ''
 priority: high
-discovered: {on: 2026-12-06, via: 'known; web:skills.sh'}
+discovered: {on: 2026-12-06, via: 'known; web:skills.sh; gh:hesreallyhim/awesome-claude-code'}
 harvest_hint: git clone; skills live under skills/*/SKILL.md
 scans:
 - on: 2026-12-06
@@ -22,6 +22,13 @@ scans:
   ref: c82f95b
   by: registry.py harvest
   note: 1 plugin, 20 skill
+- on: 2026-12-06
+  method: git-clone
+  coverage: full
+  found: 25
+  ref: c82f95b
+  by: registry.py harvest
+  note: 5 plugin, 20 skill
 - on: 2026-12-06
   method: git-clone
   coverage: full

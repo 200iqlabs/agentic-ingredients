@@ -4,15 +4,50 @@ url: https://github.com/anthropics/knowledge-work-plugins
 type: vendor
 description: Anthropic's plugins for knowledge work (sales, finance, legal, marketing, support, small
   business) and partner-built plugins for Claude Cowork and Claude Code.
-kinds: [skill, agent, command, plugin]
+kinds: [agent, command, mcp-server, plugin, skill]
 platforms: [claude-code, claude-apps]
 access: free
 size: ~252 SKILL.md, ~5 agent files, ~15 command files, ~22 plugin manifests (2026-12-06)
 popularity: {stars: 37653, as_of: 2026-12-06}
 license: Apache-2.0
-status: queued
+status: harvested
 status_note: ''
 priority: high
 discovered: {on: 2026-12-06, via: known}
 harvest_hint: <role>/skills/*/SKILL.md and partner-built/<plugin>/; two marketplace.json files
+leads_to: ['gh:accoil/product-tracking-skills', 'gh:activecampaign/activecampaign-plugin', 'gh:adobe/skills',
+  'gh:airtable/skills', 'gh:airwallex/airwallex-marketplace', 'gh:amekala/adspirer-mcp-plugin', 'gh:amzn/selling-partner-agentic-toolkit',
+  'gh:anthropics/claude-for-financial-advisors', 'gh:anthropics/claude-plugins-official', 'gh:atlanhq/agent-toolkit',
+  'gh:auth0/agent-skills', 'gh:b12io/b12-claude-plugin', 'gh:base44/skills', 'gh:bigdata-com/bigdata-plugins-marketplace',
+  'gh:blackrock/advisor-center-agent-skills', 'gh:box/skills', 'gh:brightdata/skills', 'gh:browser-use/plugins',
+  'gh:buildkite/skills', 'gh:canva-sdks/canva-skills', 'gh:carboneio/carbone-skill', 'gh:carta/plugins',
+  'gh:chronograph-pe/chronograph-gp-claude-plugin', 'gh:chronograph-pe/chronograph-lp-claude-plugin',
+  'gh:clickhouse/clickhouse-claude-code-plugin', 'gh:cloudinary-devs/cloudinary-plugin', 'gh:cockroachdb/claude-plugin',
+  'gh:coursera/skills', 'gh:daloopa/plugin', 'gh:datadog-labs/claude-code-plugin', 'gh:datarobot-oss/datarobot-agent-skills',
+  'gh:dropbox/dropbox-ai-plugins', 'gh:exa-labs/exa-mcp-server', 'gh:explorium-ai/vibeprospecting-plugin',
+  'gh:fastly/fastly-agent-toolkit', 'gh:figma/mcp-server-guide', 'gh:forcedotcom/informatica-claude-plugins',
+  'gh:gc-ai-inc/gc-ai-claude-plugin', 'gh:gitkraken/claude-plugin', 'gh:gitroomhq/postiz-agent', 'gh:googlechrome/modern-web-guidance',
+  'gh:govtribe/claude-plugin', 'gh:grafana/ai-marketplace', 'gh:grasp-ai/grasp-mcp-plugin', 'gh:growthbook/skills',
+  'gh:honeycombio/agent-skill', 'gh:hostinger/claude-plugin', 'gh:hubspot/hubspot-mcp-plugins', 'gh:incident-io/skills',
+  'gh:intercom/claude-plugin-external', 'gh:intuit/quickbooks-claude-plugin', 'gh:kensho-technologies/spglobal-agent-skills',
+  'gh:langfuse/skills', 'gh:leadfeeder/leadfeeder-mcp-plugin', 'gh:lseg-api-samples/lseg-claude-plugin',
+  'gh:lusha-oss/lusha-mcp-plugin', 'gh:mavenbio/maven-bio-plugin', 'gh:mintlify/mintlify-claude-plugin',
+  'gh:miroapp/miro-ai', 'gh:mondaycom/mcp', 'gh:mondaycom/monday-claude-cowork-plugin', 'gh:nimbleway/agent-skills',
+  'gh:noibu/ai-plugin', 'gh:oracle/netsuite-suitecloud-sdk', 'gh:pendo-io/claude-pendo-plugin', 'gh:pixeltable/pixeltable-skill',
+  'gh:planetscale/claude-plugin', 'gh:prisma/claude-plugin', 'gh:qdrant/skills', 'gh:qodo-ai/qodo-skills',
+  'gh:render-oss/render-plugin-claude-code', 'gh:sanity-io/agent-toolkit', 'gh:searchfit/searchfit-seo',
+  'gh:servicenow/sdk', 'gh:signoz/agent-skills', 'gh:stackhawk/agent-skills', 'gh:synthflowai/anthropicplugin',
+  'gh:tavily-ai/skills', 'gh:techwolf-ai/ai-first-toolkit', 'gh:theqtcompanyrnd/agent-skills', 'gh:tinyfish-io/tinyfish-web-agent-integrations',
+  'gh:twilio/ai', 'gh:unity-technologies/unity-agent-plugin', 'gh:unstructured-io/unstructured-foundation-marketplace',
+  'gh:val-town/plugins', 'gh:vanguard-oss/vanguard-advisor-tools', 'gh:vantainc/vanta-mcp-plugin', 'gh:wingspanhq/mcp-claude-plugin',
+  'gh:wix/skills', 'gh:wonderwhy-er/desktopcommandermcp', 'gh:zapier/zapier-mcp', 'gh:zocks-communications/zocks-agent-plugins',
+  'gh:zoominfo/zoominfo-mcp-plugin']
+scans:
+- on: 2026-12-06
+  method: git-clone
+  coverage: full
+  found: 315
+  ref: 93a4bd1
+  by: registry.py harvest
+  note: 5 agent, 15 command, 21 mcp-server, 22 plugin, 252 skill, 93 leads to other repositories
 notes: last push 2026-12-05

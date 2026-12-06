@@ -4,16 +4,24 @@ url: https://github.com/EveryInc/compound-engineering-plugin
 type: collection
 description: 'Every''s Compound Engineering plugin: ~40 agents and skills for planning, review and learning
   loops.'
-kinds: [plugin, skill, agent, command]
+kinds: [agent, command, plugin, skill]
 platforms: [claude-code, codex, cursor]
 access: free
 size: ~47 SKILL.md, ~42 agent files, ~9 command files, ~16 plugin manifests (2026-12-06)
 popularity: {stars: 26348, as_of: 2026-12-06}
 license: MIT
-status: queued
+status: harvested
 status_note: ''
 priority: high
 discovered: {on: 2026-12-06, via: 'gh:hesreallyhim/awesome-claude-code'}
 harvest_hint: plugins/compound-engineering/{agents,skills,commands}; tests/fixtures hold sample skills
   (exclude)
+scans:
+- on: 2026-12-06
+  method: git-clone
+  coverage: full
+  found: 42
+  ref: fc5b828
+  by: registry.py harvest
+  note: 1 command, 1 plugin, 40 skill, 1 non-GitHub entries not followed
 notes: last push 2026-12-06

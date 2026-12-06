@@ -13,6 +13,8 @@ license: MIT
 status: discovered
 status_note: ''
 priority: normal
-discovered: {on: 2026-12-06, via: 'search:github ''ai-agents skills --sort stars --limit 50'''}
+discovered:
+  on: 2026-12-06
+  via: search:github 'ai-agents skills --sort stars --limit 50'; gh:hesreallyhim/awesome-claude-code
 harvest_hint: .claude/agents, .claude/skills
 notes: whole-system repo (team) - other track; last push 2026-11-09

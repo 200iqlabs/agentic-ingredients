@@ -1,0 +1,14 @@
+id: gh:microsoft/postgres-skills
+name: microsoft/postgres-skills
+url: https://github.com/microsoft/postgres-skills
+type: collection
+description: Repository of plugin postgres-skills listed in gh:github/awesome-copilot. Expert PostgreSQL
+  guidance and live database tools for Postgres anywhere, including local, self-hosted, containers, on-premises,
+  AWS, Google Cloud, Azure Database for PostgreSQL, and Azure HorizonDB. Covers indexing, vector search
+  and RAG, JSONB, partitioning, security, replication, and knowledge graphs with connection-awar…
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:github/awesome-copilot'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

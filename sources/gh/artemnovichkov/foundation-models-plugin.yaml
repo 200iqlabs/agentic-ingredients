@@ -1,0 +1,14 @@
+id: gh:artemnovichkov/foundation-models-plugin
+name: artemnovichkov/foundation-models-plugin
+url: https://github.com/artemnovichkov/foundation-models-plugin
+type: collection
+description: Repository of plugin foundation-models listed in gh:github/awesome-copilot. Helps coding
+  agents write and review Apple Foundation Models code for iOS, macOS, visionOS, and watchOS using the
+  SDK installed on the developer's Mac. It verifies real API signatures and availability, then type-checks
+  the result instead of relying on model memory.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:github/awesome-copilot'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

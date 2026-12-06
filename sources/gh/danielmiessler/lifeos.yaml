@@ -4,14 +4,22 @@ url: https://github.com/danielmiessler/LifeOS
 type: project
 description: ⛰️ LifeOS — The AI-powered Life Operating System that helps you hill climb to wherever you're
   going.
-kinds: [system, skill, agent, hook]
+kinds: [agent, hook, skill, system]
 platforms: [claude-code]
 access: free
-popularity: {stars: 20788, as_of: 2026-12-06}
+popularity: {stars: 20789, as_of: 2026-12-06}
 license: MIT
-status: queued
+status: harvested
 status_note: ''
 priority: high
 discovered: {on: 2026-12-06, via: 'known (start: Personal_AI_Infrastructure, redirected)'}
 harvest_hint: git clone (shallow); whole-repository ingredient written by ingredient import
+scans:
+- on: 2026-12-06
+  method: git-clone
+  coverage: full
+  found: 102
+  ref: 94bd8f2
+  by: registry.py harvest
+  note: 3 hook, 99 skill
 notes: last push 2026-11-18; repo renamed from danielmiessler/Personal_AI_Infrastructure

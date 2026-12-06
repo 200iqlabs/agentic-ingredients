@@ -15,6 +15,6 @@ status_note: ''
 priority: normal
 discovered:
   on: 2026-12-06
-  via: gh:anthropics/claude-plugins-official; web:claude.com/plugins
+  via: gh:anthropics/claude-plugins-official; web:claude.com/plugins; gh:anthropics/knowledge-work-plugins
 harvest_hint: git clone; listed as a plugin in a marketplace.json
 notes: last push 2026-12-06T00:16:35Z

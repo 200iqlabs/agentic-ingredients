@@ -12,7 +12,9 @@ license: unknown
 status: discovered
 status_note: ''
 priority: low
-discovered: {on: 2026-12-06, via: 'gh:composiohq/awesome-claude-skills'}
+discovered:
+  on: 2026-12-06
+  via: gh:composiohq/awesome-claude-skills; gh:hesreallyhim/awesome-claude-code
 harvest_hint: skills/
 notes: mostly documentation; license file present but not recognised by GitHub (NOASSERTION); last push
   2026-09-25

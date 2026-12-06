@@ -1,0 +1,15 @@
+id: gh:dooly6276/claude-bulkhead
+name: dooly6276/claude-bulkhead
+url: https://github.com/dooly6276/claude-bulkhead
+type: collection
+description: Repository of plugin bulkhead listed in gh:github/awesome-copilot. Guards for a machine where
+  many Copilot CLI, Claude Code, Codex and other agent sessions run at once. Before a shell command runs,
+  it blocks name-based kills of another session's processes, port collisions, git commands that would
+  move or delete another session's tree, whole-disk scans and long foreground sleeps, and holds heavy
+  c…
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:github/awesome-copilot'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

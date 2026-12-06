@@ -12,6 +12,6 @@ license: Apache-2.0
 status: queued
 status_note: ''
 priority: normal
-discovered: {on: 2026-12-06, via: 'gh:libukai/awesome-agent-skills'}
+discovered: {on: 2026-12-06, via: 'gh:libukai/awesome-agent-skills; gh:github/awesome-copilot'}
 harvest_hint: skills/<product>/* and plugins/ (copies)
 notes: last push 2026-12-03

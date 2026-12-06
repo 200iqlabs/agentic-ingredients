@@ -15,6 +15,6 @@ status_note: ''
 priority: normal
 discovered:
   on: 2026-12-06
-  via: search:github '--topic claude-code --sort stars --limit 50'; web:geminicli.com/extensions
+  via: search:github '--topic claude-code --sort stars --limit 50'; web:geminicli.com/extensions; gh:hesreallyhim/awesome-claude-code
 harvest_hint: plugins/caveman, skills/
 notes: tool with skills; last push 2026-12-05

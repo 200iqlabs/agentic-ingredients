@@ -12,6 +12,6 @@ license: MIT
 status: queued
 status_note: ''
 priority: normal
-discovered: {on: 2026-12-06, via: known}
+discovered: {on: 2026-12-06, via: 'known; gh:hesreallyhim/awesome-claude-code'}
 harvest_hint: git clone (shallow); whole-repository ingredient written by ingredient import
 notes: last push 2026-12-03

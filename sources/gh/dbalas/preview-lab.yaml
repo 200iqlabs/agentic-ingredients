@@ -1,0 +1,13 @@
+id: gh:dbalas/preview-lab
+name: dbalas/preview-lab
+url: https://github.com/dbalas/preview-lab
+type: collection
+description: Repository of plugin preview-lab listed in gh:github/awesome-copilot. The agent screenshots
+  the screens it changed and opens them in a local review page. You approve each screen or mark areas
+  to change, and the feedback goes back to the session as short markdown.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:github/awesome-copilot'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

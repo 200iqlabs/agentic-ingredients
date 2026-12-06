@@ -1,0 +1,14 @@
+id: gh:littlebearapps/outlook-assistant
+name: littlebearapps/outlook-assistant
+url: https://github.com/littlebearapps/outlook-assistant
+type: collection
+description: Repository of plugin outlook-assistant listed in gh:github/awesome-copilot. Microsoft Outlook
+  email, calendar and contacts for Copilot. 22 MCP tools via Microsoft Graph, with a safety skill, a hook
+  that asks before anything reaches other people, dry-run previews, read-only mode, per-session send limits
+  and recipient allowlists. Works with Outlook.com and Microsoft 365.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:github/awesome-copilot'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

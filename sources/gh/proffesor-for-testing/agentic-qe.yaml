@@ -1,0 +1,14 @@
+id: gh:proffesor-for-testing/agentic-qe
+name: proffesor-for-testing/agentic-qe
+url: https://github.com/proffesor-for-testing/agentic-qe
+type: collection
+description: 'Repository of plugin agentic-qe-fleet listed in gh:ruvnet/ruflo. Agentic QE (external: maintained
+  in proffesor-for-testing/agentic-qe, pinned to v3.15.17): a quality-engineering fleet with 11 QE agents,
+  9 skills, 9 commands, the agentic-qe MCP server pinned to the plugin version, and the aqe-mod guard
+  that refuses destructive operations on AQE learning data'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:ruvnet/ruflo'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

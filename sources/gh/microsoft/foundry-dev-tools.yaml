@@ -1,0 +1,12 @@
+id: gh:microsoft/foundry-dev-tools
+name: microsoft/foundry-dev-tools
+url: https://github.com/microsoft/foundry-dev-tools
+type: collection
+description: Repository of plugin microsoft-foundry listed in gh:github/awesome-copilot. Skills and interactive
+  Copilot canvas for designing, configuring, testing and deploying agents to Microsoft Foundry.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:github/awesome-copilot'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

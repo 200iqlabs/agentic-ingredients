@@ -8,11 +8,23 @@ kinds: [agent]
 platforms: [claude-code, cursor, copilot, codex, gemini-cli, opencode]
 access: free
 size: ~271 agents (2026-12-06)
-popularity: {stars: 173298, as_of: 2026-12-06}
+popularity: {stars: 173305, as_of: 2026-12-06}
 license: MIT
-status: queued
+status: harvested
 status_note: ''
 priority: high
 discovered: {on: 2026-12-06, via: known}
 harvest_hint: <division>/*.md at top level (no agents/ folder); scripts/ convert to other harnesses
+harvest_rules:
+  agents: ['*/*.md']
+  exclude: [scripts/**, examples/**, integrations/**, .github/**]
+  note: agents are <division>/*.md at top level
+scans:
+- on: 2026-12-06
+  method: git-clone
+  coverage: full
+  found: 271
+  ref: dca2ec4
+  by: registry.py harvest
+  note: 271 agent
 notes: last push 2026-12-03

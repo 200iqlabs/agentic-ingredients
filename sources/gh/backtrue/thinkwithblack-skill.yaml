@@ -1,0 +1,11 @@
+id: gh:backtrue/thinkwithblack-skill
+name: backtrue/thinkwithblack-skill
+url: https://github.com/backtrue/thinkwithblack-skill
+type: collection
+description: Repository linked from the list gh:voltagent/awesome-agent-skills.
+kinds: [skill]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:voltagent/awesome-agent-skills'}
+harvest_hint: git clone; found as a link in a list - layout unknown

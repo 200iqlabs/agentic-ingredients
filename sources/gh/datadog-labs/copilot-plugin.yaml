@@ -1,0 +1,13 @@
+id: gh:datadog-labs/copilot-plugin
+name: datadog-labs/copilot-plugin
+url: https://github.com/datadog-labs/copilot-plugin
+type: collection
+description: Repository of plugin datadog listed in gh:github/awesome-copilot. Use Datadog directly in
+  Copilot / VS Code through a preconfigured Datadog MCP server. Query logs, metrics, traces, dashboards,
+  and more through natural conversation.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:github/awesome-copilot'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

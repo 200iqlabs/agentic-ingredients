@@ -12,6 +12,8 @@ license: MIT
 status: skipped
 status_note: translation of gh:affaan-m/ecc
 priority: low
-discovered: {on: 2026-12-06, via: 'search:github ''claude code hooks --sort stars --limit 50'''}
+discovered:
+  on: 2026-12-06
+  via: search:github 'claude code hooks --sort stars --limit 50'; gh:hesreallyhim/awesome-claude-code
 harvest_hint: docs/zh-CN
 notes: translation of gh:affaan-m/ecc; last push 2026-03-05

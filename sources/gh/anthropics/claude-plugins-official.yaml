@@ -7,12 +7,14 @@ kinds: [agent, command, hook, mcp-server, plugin, skill]
 platforms: [claude-code]
 access: free
 size: 220 ingredients (2026-12-06)
-popularity: {stars: 49253, as_of: 2026-12-06}
+popularity: {stars: 49254, as_of: 2026-12-06}
 license: Apache-2.0
 status: harvested
 status_note: ''
 priority: high
-discovered: {on: 2026-12-06, via: known}
+discovered:
+  on: 2026-12-06
+  via: known; gh:anthropics/knowledge-work-plugins; gh:hesreallyhim/awesome-claude-code
 harvest_hint: git clone; .claude-plugin/marketplace.json lists local and external plugins
 leads_to: ['gh:42crunch-ai/claude-plugins', 'gh:activecampaign/activecampaign-plugin', 'gh:adobe/skills',
   'gh:aikidosec/aikido-claude-plugin', 'gh:airtable/skills', 'gh:airwallex/airwallex-marketplace', 'gh:aiven/aiven-ai-plugins',
@@ -77,6 +79,14 @@ leads_to: ['gh:42crunch-ai/claude-plugins', 'gh:activecampaign/activecampaign-pl
   'gh:youdotcom-oss/agent-skills', 'gh:zapier/zapier-mcp', 'gh:zilliztech/zilliz-plugin', 'gh:zocks-communications/zocks-agent-plugins',
   'gh:zoom/zoom-plugin', 'gh:zoominfo/zoominfo-mcp-plugin', 'gh:zscaler/zscaler-mcp-server', 'gh:zytedata/claude-skills']
 scans:
+- on: 2026-12-06
+  method: git-clone
+  coverage: full
+  found: 220
+  ref: '6690391'
+  by: registry.py harvest
+  note: 45 agent, 33 command, 8 hook, 15 mcp-server, 57 plugin, 62 skill, 225 leads to other repositories,
+    1 non-GitHub entries not followed
 - on: 2026-12-06
   method: git-clone
   coverage: full

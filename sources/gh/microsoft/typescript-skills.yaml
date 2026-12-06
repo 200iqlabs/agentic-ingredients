@@ -1,0 +1,13 @@
+id: gh:microsoft/typescript-skills
+name: microsoft/typescript-skills
+url: https://github.com/microsoft/typescript-skills
+type: collection
+description: Repository of plugin typescript listed in gh:github/awesome-copilot. Skills from the TypeScript
+  team for coding agents working with TypeScript, JavaScript, and Node.js, including project setup, strictness,
+  build references, declaration publishing, and TypeScript upgrades.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:github/awesome-copilot'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

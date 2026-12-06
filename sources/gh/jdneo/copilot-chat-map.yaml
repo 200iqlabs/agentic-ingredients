@@ -1,0 +1,14 @@
+id: gh:jdneo/copilot-chat-map
+name: jdneo/copilot-chat-map
+url: https://github.com/jdneo/copilot-chat-map
+type: collection
+description: Repository of plugin chat-fork-map listed in gh:github/awesome-copilot. Maps branching Copilot
+  conversations so parallel follow-up questions and exploration paths from complex tasks or learning can
+  be navigated without losing context. Its visual layout makes breadth-first exploration easier than managing
+  multiple active threads in a traditional conversation list.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:github/awesome-copilot'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

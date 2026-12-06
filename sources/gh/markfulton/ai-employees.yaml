@@ -4,14 +4,22 @@ url: https://github.com/markfulton/ai-employees
 type: project
 description: Open source AI Employees. 8 scheduled business roles, 60 routines, on Claude Code and 10
   other harnesses. They drive your browser the way you do and improve every run. You own the files.
-kinds: [team, skill]
+kinds: [skill, team]
 platforms: [claude-code, codex, agent-skills]
 access: free
 popularity: {stars: 958, as_of: 2026-12-06}
 license: MIT
-status: queued
+status: harvested
 status_note: ''
 priority: high
 discovered: {on: 2026-12-06, via: 'search:github ''ai employees --stars=>300'''}
 harvest_hint: git clone (shallow); whole-repository ingredient written by ingredient import
+scans:
+- on: 2026-12-06
+  method: git-clone
+  coverage: full
+  found: 63
+  ref: a565e40
+  by: registry.py harvest
+  note: 62 skill, 1 team, 1 non-GitHub entries not followed
 notes: last push 2026-11-23

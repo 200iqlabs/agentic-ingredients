@@ -4,15 +4,23 @@ url: https://github.com/trailofbits/skills
 type: vendor
 description: 'Trail of Bits plugin marketplace of security skills: auditing, fuzzing, static analysis,
   testing handbook.'
-kinds: [skill, agent, command, plugin, hook]
+kinds: [agent, command, hook, mcp-server, plugin, skill]
 platforms: [claude-code]
 access: free
 size: ~99 SKILL.md, ~33 agent files, ~8 command files, ~50 plugin manifests (2026-12-06)
 popularity: {stars: 8665, as_of: 2026-12-06}
 license: CC-BY-SA-4.0
-status: queued
+status: harvested
 status_note: ''
 priority: high
-discovered: {on: 2026-12-06, via: known}
+discovered: {on: 2026-12-06, via: 'known; gh:hesreallyhim/awesome-claude-code'}
 harvest_hint: plugins/<plugin>/{skills,agents,commands,hooks}
+scans:
+- on: 2026-12-06
+  method: git-clone
+  coverage: full
+  found: 186
+  ref: 149d7b2
+  by: registry.py harvest
+  note: 30 agent, 8 command, 3 hook, 1 mcp-server, 47 plugin, 97 skill
 notes: last push 2026-12-02

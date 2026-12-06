@@ -13,7 +13,9 @@ license: unknown
 status: discovered
 status_note: ''
 priority: normal
-discovered: {on: 2026-12-06, via: 'known; web:claudemarketplaces.com'}
+discovered:
+  on: 2026-12-06
+  via: known; web:claudemarketplaces.com; gh:hesreallyhim/awesome-claude-code
 harvest_hint: plugins/*/.claude-plugin/plugin.json, .claude/commands; huge hooks count is product code,
   not hook ingredients
 notes: product repo, only plugins/ is ingredient material; last push 2026-12-06

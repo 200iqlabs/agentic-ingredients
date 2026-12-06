@@ -3,15 +3,23 @@ name: Claude for Financial Services
 url: https://github.com/anthropics/financial-services
 type: vendor
 description: Claude for Financial Services
-kinds: [plugin, agent, skill]
+kinds: [agent, command, hook, mcp-server, plugin, skill]
 platforms: [claude-apps, claude-code]
 access: free
 size: 19 plugins (2026-12-06)
 popularity: {stars: 41697, as_of: 2026-12-06}
 license: Apache-2.0
-status: queued
+status: harvested
 status_note: ''
 priority: high
 discovered: {on: 2026-12-06, via: 'known (start list: ''Anthropic financial services plugins'')'}
 harvest_hint: git clone; plugins under plugins/agent-plugins, plugins/vertical-plugins, plugins/partner-built
+scans:
+- on: 2026-12-06
+  method: git-clone
+  coverage: full
+  found: 198
+  ref: 18162e3
+  by: registry.py harvest
+  note: 10 agent, 50 command, 4 hook, 3 mcp-server, 19 plugin, 112 skill
 notes: last push 2026-11-30

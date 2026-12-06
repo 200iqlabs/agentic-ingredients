@@ -12,6 +12,6 @@ popularity: {stars: 3849, as_of: 2026-12-06}
 license: MIT
 status: skipped
 status_note: no push since 2025-09; superseded by maintained SDD systems (spec-kit, OpenSpec, cc-sdd)
-discovered: {on: 2026-12-06, via: known}
+discovered: {on: 2026-12-06, via: 'known; gh:hesreallyhim/awesome-claude-code'}
 harvest_hint: git clone (shallow); whole-repository ingredient written by ingredient import
 notes: last push 2025-09-07

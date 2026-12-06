@@ -7,11 +7,19 @@ kinds: [template]
 platforms: [cursor]
 access: free
 size: ~257 Cursor .mdc rule files (2026-12-06)
-popularity: {stars: 41214, as_of: 2026-12-06}
+popularity: {stars: 41215, as_of: 2026-12-06}
 license: CC0-1.0
-status: queued
+status: harvested
 status_note: ''
 priority: high
 discovered: {on: 2026-12-06, via: known}
 harvest_hint: rules/<name>/.cursorrules and rules-new/*.mdc - rule files, not SKILL.md
+scans:
+- on: 2026-12-06
+  method: git-clone
+  coverage: full
+  found: 257
+  ref: b044f95
+  by: registry.py harvest
+  note: 257 template
 notes: last push 2026-05-30

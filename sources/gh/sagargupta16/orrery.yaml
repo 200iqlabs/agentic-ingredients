@@ -1,0 +1,13 @@
+id: gh:sagargupta16/orrery
+name: sagargupta16/orrery
+url: https://github.com/Sagargupta16/orrery
+type: collection
+description: Repository of plugin orrery listed in gh:github/awesome-copilot. Architecture and system
+  design diagrams with official AWS, Azure, Google Cloud, Kubernetes and GitHub icons, auto-laid out by
+  ELK and rendered from a YAML spec to SVG, PNG, editable draw.io, React TSX and a standalone HTML viewer.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:github/awesome-copilot'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

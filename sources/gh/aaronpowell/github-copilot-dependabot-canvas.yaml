@@ -1,0 +1,12 @@
+id: gh:aaronpowell/github-copilot-dependabot-canvas
+name: aaronpowell/github-copilot-dependabot-canvas
+url: https://github.com/aaronpowell/github-copilot-dependabot-canvas
+type: collection
+description: Repository of plugin dependabot-triage listed in gh:github/awesome-copilot. Triage Dependabot
+  alerts and recommend safe, evidence-based dependency updates.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:github/awesome-copilot'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

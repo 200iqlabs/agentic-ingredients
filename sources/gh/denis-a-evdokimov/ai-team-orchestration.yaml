@@ -1,0 +1,13 @@
+id: gh:denis-a-evdokimov/ai-team-orchestration
+name: denis-a-evdokimov/ai-team-orchestration
+url: https://github.com/denis-a-evdokimov/ai-team-orchestration
+type: collection
+description: Repository of plugin ai-team-orchestration listed in gh:github/awesome-copilot. Run a lightweight,
+  role-separated AI development team with flexible tools, developer-selected models, proportionate planning,
+  and optional QA.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:github/awesome-copilot'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

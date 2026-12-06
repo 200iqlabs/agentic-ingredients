@@ -15,6 +15,6 @@ priority: normal
 discovered:
   on: 2026-12-06
   via: search:github '--topic claude-skills --sort stars --limit 50'; search:github 'claude code framework
-    --stars=>1000'
+    --stars=>1000'; gh:voltagent/awesome-agent-skills
 harvest_hint: plugins/pm-*/skills/*/SKILL.md
 notes: license file present but not recognised by GitHub (NOASSERTION); last push 2026-11-13

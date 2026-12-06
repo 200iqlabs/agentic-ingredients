@@ -1,0 +1,13 @@
+id: gh:baronkhan/stacked-prs
+name: baronkhan/stacked-prs
+url: https://github.com/BaronKhan/stacked-prs
+type: collection
+description: Repository of plugin stacked-prs listed in gh:github/awesome-copilot. Split an existing large
+  branch into smaller stacked PRs on GitHub, Azure DevOps or GitLab, and manage the branches as PRs are
+  merged.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:github/awesome-copilot'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

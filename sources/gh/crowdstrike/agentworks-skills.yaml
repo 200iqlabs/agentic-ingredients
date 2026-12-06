@@ -1,0 +1,14 @@
+id: gh:crowdstrike/agentworks-skills
+name: crowdstrike/agentworks-skills
+url: https://github.com/CrowdStrike/agentworks-skills
+type: collection
+description: Repository of plugin crowdstrike-charlotte-ai-agentworks listed in gh:github/awesome-copilot.
+  CrowdStrike Charlotte AI AgentWorks skills for creating, managing, and invoking AI agents via external
+  Falcon API Gateway endpoints. Includes agent lifecycle management, invocation, knowledge base operations,
+  and discovery of models/tools/templates.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:github/awesome-copilot'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

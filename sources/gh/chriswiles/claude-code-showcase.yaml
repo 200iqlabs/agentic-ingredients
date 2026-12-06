@@ -12,6 +12,8 @@ license: unknown
 status: discovered
 status_note: ''
 priority: low
-discovered: {on: 2026-12-06, via: 'search:github ''claude code hooks --sort stars --limit 50'''}
+discovered:
+  on: 2026-12-06
+  via: search:github 'claude code hooks --sort stars --limit 50'; gh:hesreallyhim/awesome-claude-code
 harvest_hint: .claude/
 notes: last push 2026-01-06

@@ -1,0 +1,14 @@
+id: gh:microsoft/azure-dev-tools
+name: microsoft/azure-dev-tools
+url: https://github.com/microsoft/azure-dev-tools
+type: collection
+description: Repository of plugin azure-app-platform, azure-cost-health-check, azure-functions listed
+  in gh:github/awesome-copilot. Create or assemble an Azure App Platform app centered on ACA Sandboxes
+  in a Copilot canvas, then trace and operate it through an evidence-backed App Map. Includes trusted
+  app templates and companion skills.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:github/awesome-copilot'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

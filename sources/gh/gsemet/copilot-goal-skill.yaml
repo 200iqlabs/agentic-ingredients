@@ -1,0 +1,14 @@
+id: gh:gsemet/copilot-goal-skill
+name: gsemet/copilot-goal-skill
+url: https://github.com/gsemet/copilot-goal-skill
+type: collection
+description: Repository of plugin copilot-goal-skill listed in gh:github/awesome-copilot. Goal-driven
+  task orchestration with independent verification. Interviews the user to define a clear goal, then loops
+  between a Builder subagent (does the work) and an Inspector subagent (judges the result with fresh context).
+  The Inspector never trusts the Builder. Output is auditable in git commits from each subagent ac…
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:github/awesome-copilot'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

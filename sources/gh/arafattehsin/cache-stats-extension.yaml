@@ -1,0 +1,13 @@
+id: gh:arafattehsin/cache-stats-extension
+name: arafattehsin/cache-stats-extension
+url: https://github.com/arafattehsin/cache-stats-extension
+type: collection
+description: Repository of plugin cache-stats listed in gh:github/awesome-copilot. Shows live prompt-cache
+  reuse, expiry, token composition, and AI Credit cost for the current GitHub Copilot session without
+  making model calls.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:github/awesome-copilot'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

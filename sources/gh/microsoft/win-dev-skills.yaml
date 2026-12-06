@@ -14,6 +14,6 @@ status_note: ''
 priority: normal
 discovered:
   on: 2026-12-06
-  via: search:github 'copilot skills plugins --sort stars --limit 50'
+  via: search:github 'copilot skills plugins --sort stars --limit 50'; gh:github/awesome-copilot
 harvest_hint: plugins/<name>/skills
 notes: last push 2026-12-01

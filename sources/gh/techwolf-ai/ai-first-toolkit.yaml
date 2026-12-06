@@ -1,0 +1,13 @@
+id: gh:techwolf-ai/ai-first-toolkit
+name: techwolf-ai/ai-first-toolkit
+url: https://github.com/techwolf-ai/ai-first-toolkit
+type: collection
+description: Repository of plugin ai-firstify listed in gh:anthropics/knowledge-work-plugins. AI-first
+  project auditor and re-engineer based on the 9 design principles and 7 design patterns from the TechWolf
+  AI-First Bootcamp
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/knowledge-work-plugins'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

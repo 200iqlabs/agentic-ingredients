@@ -1,0 +1,14 @@
+id: gh:sbroenne/mcp-server-excel-plugins
+name: sbroenne/mcp-server-excel-plugins
+url: https://github.com/sbroenne/mcp-server-excel-plugins
+type: collection
+description: 'Repository of plugin excel-cli, excel-mcp listed in gh:github/awesome-copilot. Let your
+  coding agent work with real Microsoft Excel workbooks from the terminal: formulas, Power Query, PivotTables,
+  charts, and VBA. Same features as Excel MCP, usually with fewer AI tokens. Requires Windows, desktop
+  Excel 2016 or later, and Node.js 18 or later.'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:github/awesome-copilot'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

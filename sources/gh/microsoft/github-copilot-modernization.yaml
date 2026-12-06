@@ -1,0 +1,14 @@
+id: gh:microsoft/github-copilot-modernization
+name: microsoft/github-copilot-modernization
+url: https://github.com/microsoft/github-copilot-modernization
+type: collection
+description: Repository of plugin github-copilot-modernization listed in gh:github/awesome-copilot. Autonomous
+  application modernization using multi-agent orchestration for GitHub Copilot CLI. Supports Java upgrades
+  (8→21, Spring Boot 2.x→3.x), .NET modernization, Azure migration, CVE/vulnerability fixing, and application
+  rearchitecture (monolith-to-microservices). Features a 3-level agent hierarchy (orchestr…
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:github/awesome-copilot'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

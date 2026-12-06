@@ -9,9 +9,19 @@ access: free
 size: ~176 agents (2026-12-06)
 popularity: {stars: 6595, as_of: 2026-12-06}
 license: MIT
-status: queued
+status: harvested
 status_note: ''
 priority: high
-discovered: {on: 2026-12-06, via: 'search:github ''--topic subagents --sort stars --limit 50'''}
+discovered:
+  on: 2026-12-06
+  via: search:github '--topic subagents --sort stars --limit 50'; gh:voltagent/awesome-agent-skills
 harvest_hint: categories/NN-<category>/*.toml - Codex agent definitions in TOML, not Markdown
+scans:
+- on: 2026-12-06
+  method: git-clone
+  coverage: full
+  found: 176
+  ref: 9abe327
+  by: registry.py harvest
+  note: 176 agent
 notes: last push 2026-11-02

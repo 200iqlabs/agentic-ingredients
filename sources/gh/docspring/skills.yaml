@@ -1,0 +1,14 @@
+id: gh:docspring/skills
+name: docspring/skills
+url: https://github.com/DocSpring/skills
+type: collection
+description: Repository of plugin docspring listed in gh:github/awesome-copilot. Fill PDF and Word templates,
+  generate PDFs from HTML templates and collect e-signatures with DocSpring. Eight skills (PDF, HTML and
+  Word templates, page designs, API integration, signature requests, embedded forms) plus DocSpring's
+  remote MCP server.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:github/awesome-copilot'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

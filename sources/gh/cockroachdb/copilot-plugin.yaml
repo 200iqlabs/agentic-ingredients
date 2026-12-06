@@ -1,0 +1,13 @@
+id: gh:cockroachdb/copilot-plugin
+name: cockroachdb/copilot-plugin
+url: https://github.com/cockroachdb/copilot-plugin
+type: collection
+description: 'Repository of plugin cockroachdb listed in gh:github/awesome-copilot. Connect GitHub Copilot
+  to your CockroachDB clusters: run and explore SQL through MCP, with DBA/Developer/Operator agents, CockroachDB
+  best-practice skills, and safety hooks that block destructive statements.'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:github/awesome-copilot'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

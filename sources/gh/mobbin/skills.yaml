@@ -1,0 +1,15 @@
+id: gh:mobbin/skills
+name: mobbin/skills
+url: https://github.com/mobbin/skills
+type: collection
+description: Repository of plugin mobbin listed in gh:github/awesome-copilot. Search screenshots of real
+  iOS and web apps, user flows and website sections through the Mobbin MCP server, with skills for using
+  them as references when building or redesigning UI.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered:
+  on: 2026-12-06
+  via: gh:github/awesome-copilot; gh:voltagent/awesome-agent-skills
+harvest_hint: git clone; listed as a plugin in a marketplace.json

@@ -3,16 +3,24 @@ name: microsoft/skills
 url: https://github.com/microsoft/skills
 type: vendor
 description: Microsoft's agent skills and plugins for Azure SDKs and Microsoft services (~215 skills).
-kinds: [skill, agent, plugin, hook, template]
+kinds: [agent, command, hook, mcp-server, plugin, skill, template]
 platforms: [agent-skills, copilot, claude-code]
 access: free
 size: ~215 SKILL.md, ~9 agent files, ~13 command files, ~40 plugin manifests, ~1 Cursor .mdc rules, 1
   gemini-extension.json (2026-12-06)
 popularity: {stars: 3314, as_of: 2026-12-06}
 license: MIT
-status: queued
+status: harvested
 status_note: ''
 priority: high
 discovered: {on: 2026-12-06, via: known}
 harvest_hint: .github/plugins/<plugin>/skills, .github/skills - under .github/
+scans:
+- on: 2026-12-06
+  method: git-clone
+  coverage: full
+  found: 273
+  ref: 47eb388
+  by: registry.py harvest
+  note: 9 agent, 16 command, 8 hook, 7 mcp-server, 16 plugin, 215 skill, 2 template
 notes: last push 2026-12-04

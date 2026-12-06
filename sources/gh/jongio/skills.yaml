@@ -1,0 +1,14 @@
+id: gh:jongio/skills
+name: jongio/skills
+url: https://github.com/jongio/skills
+type: collection
+description: 'Repository of plugin statuslines listed in gh:github/awesome-copilot. A checkout-aware session
+  dashboard for Copilot CLI: group pull requests and linked issues by branch/worktree, show local changes
+  and upstream/base divergence, monitor CI and reviews, and summarize subagent progress in one composable
+  footer.'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:github/awesome-copilot'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

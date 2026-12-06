@@ -1,0 +1,12 @@
+id: gh:googlecloudplatform/cloud-bigtable-ecosystem
+name: googlecloudplatform/cloud-bigtable-ecosystem
+url: https://github.com/GoogleCloudPlatform/cloud-bigtable-ecosystem
+type: collection
+description: Repository of plugin bigtable, bigtable listed in gh:google/skills. Connect, query, and interact
+  with Cloud Bigtable.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:google/skills'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

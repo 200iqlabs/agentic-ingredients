@@ -1,0 +1,13 @@
+id: gh:microsoft/frontier-tuning-ghcp-plugin
+name: microsoft/frontier-tuning-ghcp-plugin
+url: https://github.com/microsoft/frontier-tuning-ghcp-plugin
+type: collection
+description: Repository of plugin frontier-tuning listed in gh:github/awesome-copilot. Create and improve
+  AI agents tailored to your business. Frontier Tuning helps you turn domain expertise into evaluation
+  criteria, measure quality, optimize agent performance, and deploy with confidence.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:github/awesome-copilot'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

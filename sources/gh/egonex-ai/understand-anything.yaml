@@ -12,5 +12,8 @@ license: MIT
 status: discovered
 status_note: ''
 priority: normal
-discovered: {on: 2026-12-06, via: 'web:claudemarketplaces.com'}
+discovered:
+  on: 2026-12-06
+  via: web:claudemarketplaces.com; gh:voltagent/awesome-agent-skills
+harvest_hint: git clone; found as a link in a list - layout unknown
 notes: last push 2026-11-25T06:30:57Z

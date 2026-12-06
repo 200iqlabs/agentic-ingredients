@@ -1,0 +1,14 @@
+id: gh:mavenbio/maven-bio-plugin
+name: mavenbio/maven-bio-plugin
+url: https://github.com/MavenBio/maven-bio-plugin
+type: collection
+description: Repository of plugin maven-bio listed in gh:anthropics/knowledge-work-plugins. Evidence-backed
+  BioPharma research workflows over Maven Bio's drug, trial, company, and deal knowledge graph. Skills
+  for competitive pipelines, indication landscapes, asset profiles, deal and financing activity, and evidence
+  synthesis grounded in FDA, SEC, clinical, and press sources. Requires a Maven Bio account.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/knowledge-work-plugins'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

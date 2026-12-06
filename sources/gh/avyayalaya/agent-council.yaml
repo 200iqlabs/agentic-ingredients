@@ -1,0 +1,14 @@
+id: gh:avyayalaya/agent-council
+name: avyayalaya/agent-council
+url: https://github.com/Avyayalaya/agent-council
+type: collection
+description: Repository of plugin agent-council listed in gh:github/awesome-copilot. A runtime-portable
+  5-agent quality gate that adjudicates text artifacts before they ship. Five role-conditioned LLM deliberators
+  run a 2-round async protocol with cross-read rebuttal and return one verdict — SHIP, REVISE, or HOLD
+  — plus a structured revision brief and a full audit transcript.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:github/awesome-copilot'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

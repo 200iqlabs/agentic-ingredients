@@ -5,14 +5,26 @@ type: project
 description: 🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous
   workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence,
   federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated
-kinds: [system, agent, command, skill, plugin]
+kinds: [agent, command, hook, mcp-server, plugin, skill, system]
 platforms: [claude-code, codex]
 access: free
-popularity: {stars: 82913, as_of: 2026-12-06}
+popularity: {stars: 82915, as_of: 2026-12-06}
 license: MIT
-status: queued
+status: harvested
 status_note: ''
 priority: high
-discovered: {on: 2026-12-06, via: 'known; web:claudemarketplaces.com'}
+discovered:
+  on: 2026-12-06
+  via: known; web:claudemarketplaces.com; gh:hesreallyhim/awesome-claude-code
 harvest_hint: git clone (shallow); whole-repository ingredient written by ingredient import
+leads_to: ['gh:proffesor-for-testing/agentic-qe', 'gh:ruvnet/agentdb', 'gh:ruvnet/agentic-flow']
+scans:
+- on: 2026-12-06
+  method: git-clone
+  coverage: full
+  found: 840
+  ref: c2949a3
+  by: registry.py harvest
+  note: 183 agent, 210 command, 50 hook, 5 mcp-server, 51 plugin, 340 skill, 1 system, 3 leads to other
+    repositories, 486 per-tool copies merged into their originals
 notes: last push 2026-12-06; repo renamed from ruvnet/claude-flow

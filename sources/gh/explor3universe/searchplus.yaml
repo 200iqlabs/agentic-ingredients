@@ -1,0 +1,13 @@
+id: gh:explor3universe/searchplus
+name: explor3universe/searchplus
+url: https://github.com/Explor3Universe/SearchPlus
+type: collection
+description: 'Repository of plugin searchplus listed in gh:github/awesome-copilot. Deep-research and verification
+  skill: every claim that can change (prices, rules, schedules, service status, versions) is checked with
+  a refutation search and against its primary source before it reaches the answer.'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:github/awesome-copilot'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

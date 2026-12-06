@@ -1,0 +1,16 @@
+id: gh:hlibsuslov/telegram-bot-ui
+name: hlibsuslov/telegram-bot-ui
+url: https://github.com/hlibsuslov/telegram-bot-ui
+type: collection
+description: 'Repository of plugin telegram-bot-ui listed in gh:github/awesome-copilot. UI/UX skill that
+  makes Telegram bots look and feel like real products: messages, keyboards, buttons, navigation, streaming
+  AI replies with Stop, HTML widgets, premium emoji, channel publishing and agent-operated bots. Updated
+  with every new Bot API release.'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered:
+  on: 2026-12-06
+  via: gh:github/awesome-copilot; gh:voltagent/awesome-agent-skills
+harvest_hint: git clone; listed as a plugin in a marketplace.json

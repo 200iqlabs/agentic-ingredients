@@ -4,16 +4,36 @@ url: https://github.com/alirezarezvani/claude-skills
 type: collection
 description: 400+ Claude Code skills, agents, commands and plugins across engineering, marketing, product,
   compliance and C-level advisory.
-kinds: [skill, agent, command, plugin]
+kinds: [agent, command, hook, mcp-server, plugin, skill]
 platforms: [agent-skills, claude-code, codex, gemini-cli, cursor]
 access: free
 size: ~502 SKILL.md, ~139 agent files, ~198 command files, ~124 plugin manifests (2026-12-06)
 popularity: {stars: 30958, as_of: 2026-12-06}
 license: MIT
-status: queued
+status: harvested
 status_note: ''
 priority: high
 discovered: {on: 2026-12-06, via: 'known; search:github ''subagents claude code --stars=>500'''}
 harvest_hint: <domain>-skill/skills/*/SKILL.md, <domain>/agents/; .gemini/skills/ holds converted copies
   (exclude)
+harvest_rules:
+  exclude: [.gemini/**]
+  note: .gemini/skills holds converted copies under other names
+scans:
+- on: 2026-12-06
+  method: git-clone
+  coverage: full
+  found: 888
+  ref: 40b19f3
+  by: registry.py harvest
+  note: 132 agent, 187 command, 19 hook, 2 mcp-server, 124 plugin, 424 skill, 111 non-GitHub entries not
+    followed, 3 per-tool copies merged into their originals
+- on: 2026-12-06
+  method: git-clone
+  coverage: full
+  found: 888
+  ref: 40b19f3
+  by: registry.py harvest
+  note: 132 agent, 187 command, 19 hook, 2 mcp-server, 124 plugin, 424 skill, 111 non-GitHub entries not
+    followed, 3 per-tool copies merged into their originals
 notes: last push 2026-12-05

@@ -1,0 +1,15 @@
+id: gh:newrelic-partners/github-copilot-plugin
+name: newrelic-partners/github-copilot-plugin
+url: https://github.com/newrelic-partners/Github-Copilot-plugin
+type: collection
+description: Repository of plugin new-relic listed in gh:github/awesome-copilot. The New Relic plugin
+  connects GitHub Copilot to your New Relic data in VS Code, Copilot CLI, and the Copilot app. Ask in
+  plain language about errors, latency, logs, traces, alerts, deployments, and dashboards, or run NRQL
+  directly. Includes the hosted New Relic MCP server with OAuth sign-in (no API key), four skills (/nrsetup,
+  /n…
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:github/awesome-copilot'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

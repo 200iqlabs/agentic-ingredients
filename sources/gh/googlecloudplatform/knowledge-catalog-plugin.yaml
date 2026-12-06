@@ -1,0 +1,12 @@
+id: gh:googlecloudplatform/knowledge-catalog-plugin
+name: googlecloudplatform/knowledge-catalog-plugin
+url: https://github.com/GoogleCloudPlatform/knowledge-catalog-plugin
+type: collection
+description: Repository of plugin knowledge-catalog, knowledge-catalog listed in gh:google/skills. Skills
+  for Knowledge Catalog.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:google/skills'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

@@ -1,0 +1,13 @@
+id: gh:nitmi/blea
+name: nitmi/blea
+url: https://github.com/Nitmi/blea
+type: collection
+description: Repository of plugin blea listed in gh:github/awesome-copilot. Safe, agent-first Bluetooth
+  Low Energy diagnostics with portable evidence capture/diff/replay and guarded writes through a Skill,
+  CLI, and local MCP server.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:github/awesome-copilot'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json
