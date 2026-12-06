@@ -109,6 +109,10 @@ platforms:
   langgraph: The LangGraph framework.
   autogen: Microsoft AutoGen.
   n8n: The n8n automation platform.
+  openclaw: OpenClaw, the open-source personal agent that runs skills and plugins (.openclaw folders, openclaw.plugin.json).
+  hermes-agent: Nous Research's Hermes Agent, a self-hosted agent with its own skills (.hermes folders).
+  pi: The Pi coding agent harness and its extensions (.pi folders).
+  antigravity: Google Antigravity, the agent-first IDE (.agent and .antigravity folders, .antigravity-plugin manifests).
   generic: Plain prompts or Markdown usable anywhere.
 
 source_types:

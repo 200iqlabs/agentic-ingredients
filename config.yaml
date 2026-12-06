@@ -53,3 +53,8 @@ limits:
 search_log:
   # `search-log seen` reports earlier queries whose word overlap is at least this (0..1).
   seen_threshold: 0.5
+
+views:
+  # Kind and domain pages in catalog/ list at most this many ingredients (most starred first);
+  # every ingredient is on its source's page.
+  page_max: 300

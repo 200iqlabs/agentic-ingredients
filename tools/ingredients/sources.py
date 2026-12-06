@@ -4,11 +4,11 @@ from __future__ import annotations
 from pathlib import Path
 
 from .core import (DATE_RE, RegistryError, Repo, check_source_id, dump_yaml, load_yaml,
-                   source_file, source_id_from_url, today, write_text)
+                   normalise_source_id, source_file, source_id_from_url, today, write_text)
 
 FIELD_ORDER = ["id", "name", "url", "type", "description", "kinds", "platforms", "access", "size",
                "popularity", "license", "status", "status_note", "priority", "discovered",
-               "harvest_hint", "leads_to", "scans", "notes"]
+               "harvest_hint", "harvest_rules", "aliases", "leads_to", "scans", "notes"]
 REQUIRED = ["id", "name", "url", "type", "description", "kinds", "access", "status", "status_note",
             "discovered"]
 NOTE_REQUIRED = {"skipped", "out-of-scope", "dead", "partial"}
@@ -51,7 +51,26 @@ def save(repo: Repo, rec: dict) -> Path:
     rec = {k: v for k, v in rec.items() if not k.startswith("_")}
     path = source_file(repo, rec["id"])
     write_text(path, dump_yaml(canonical(rec)))
+    cache = _ALIASES.get(repo.root)
+    if cache is not None:
+        for alias in rec.get("aliases") or []:
+            cache[alias] = rec["id"]
     return path
+
+
+_ALIASES: dict = {}
+
+
+def resolve(repo: Repo, sid: str) -> str:
+    """The current id of a source: itself, or the record that lists it in `aliases` (a renamed repository)."""
+    sid = normalise_source_id(sid)
+    if exists(repo, sid):
+        return sid
+    cache = _ALIASES.get(repo.root)
+    if cache is None:
+        cache = {a: i for i, r in load_all(repo).items() for a in (r.get("aliases") or [])}
+        _ALIASES[repo.root] = cache
+    return cache.get(sid, sid)
 
 
 def check(repo: Repo, rec: dict) -> list[str]:
@@ -108,11 +127,15 @@ def check(repo: Repo, rec: dict) -> list[str]:
             continue
         if scan.get("method") not in repo.vocab("scan_methods"):
             errs.append(f"scans[{n}].method {scan.get('method')!r} not allowed")
-    for lead in rec.get("leads_to") or []:
-        try:
-            check_source_id(lead)
-        except RegistryError as exc:
-            errs.append(f"leads_to: {exc}")
+    for key in ("leads_to", "aliases"):
+        for other in rec.get(key) or []:
+            try:
+                check_source_id(other)
+            except RegistryError as exc:
+                errs.append(f"{key}: {exc}")
+    if "harvest_rules" in rec:
+        from .layouts import check_rules
+        errs += check_rules(rec["harvest_rules"], repo.vocab("platforms"))
     return errs
 
 
@@ -131,8 +154,23 @@ def build(repo: Repo, url: str, type_: str, *, slug: str | None = None, **fields
 
 
 def add(repo: Repo, rec: dict, merge: bool = False) -> tuple[str, dict, list[str]]:
-    """Add one record. Returns (outcome, record, errors); outcome is added|merged|exists|rejected."""
-    sid = rec["id"]
+    """Add one record. Returns (outcome, record, errors); outcome is added|merged|exists|rejected.
+
+    The id is normalised first, and an id that is an alias of another record (a renamed
+    repository) lands on that record.
+    """
+    rec = dict(rec)
+    try:
+        check_source_id(normalise_source_id(rec.get("id", "")))
+    except RegistryError as exc:
+        return "rejected", rec, [str(exc)]
+    sid = resolve(repo, rec["id"])
+    if sid != rec["id"]:
+        rec["id"] = sid
+        if not rec.get("id", "").startswith("web:"):
+            rec.pop("url", None)
+    if rec.get("leads_to"):
+        rec["leads_to"] = [normalise_source_id(v) for v in rec["leads_to"]]
     if exists(repo, sid):
         current = get(repo, sid)
         if not merge:
@@ -190,21 +228,25 @@ def import_file(repo: Repo, path: Path) -> list[tuple[str, str, list[str]]]:
         raise RegistryError(f"{path}: expected a YAML list of source records")
     results = []
     for n, item in enumerate(data):
-        if not isinstance(item, dict) or not item.get("url"):
-            results.append((f"#{n}", "rejected", ["no url"]))
-            continue
-        item = dict(item)
-        if not item.get("id"):
-            try:
-                item["id"] = source_id_from_url(item["url"], item.pop("slug", None))
-            except RegistryError as exc:
-                results.append((f"#{n}", "rejected", [str(exc)]))
+        label = item.get("id") or item.get("url") if isinstance(item, dict) else None
+        label = label or f"#{n}"
+        try:
+            if not isinstance(item, dict) or not item.get("url"):
+                results.append((label, "rejected", ["no url"]))
                 continue
-        item.setdefault("status", "discovered")
-        item.setdefault("status_note", "")
-        item.setdefault("discovered", {"on": today(), "via": "known"})
-        outcome, rec, errs = add(repo, item, merge=True)
-        results.append((item["id"], outcome, errs))
+            item = dict(item)
+            if item.get("id"):
+                item["id"] = normalise_source_id(item["id"])
+            else:
+                item["id"] = source_id_from_url(item["url"], item.pop("slug", None))
+            item.setdefault("status", "discovered")
+            item.setdefault("status_note", "")
+            item.setdefault("discovered", {"on": today(), "via": "known"})
+            outcome, rec, errs = add(repo, item, merge=True)
+            results.append((rec.get("id", label), outcome, errs))
+        except (RegistryError, ValueError, TypeError, AttributeError) as exc:
+            # one bad record never stops the import: it is reported with its reason
+            results.append((label, "rejected", [str(exc)]))
     return results
 
 

@@ -12,14 +12,18 @@ from . import store
 from .core import RegistryError, Repo
 from .embed import Cache, Ollama, embed_cached, text_hash
 
+SCHEMA_VERSION = "2"
 SCHEMA = """
 CREATE TABLE IF NOT EXISTS meta (key TEXT PRIMARY KEY, value TEXT);
 CREATE TABLE IF NOT EXISTS items (
   id TEXT PRIMARY KEY, name TEXT, kind TEXT, source TEXT, url TEXT,
-  domains TEXT, platforms TEXT, pricing TEXT, duplicate_of TEXT,
-  stars INTEGER, snippet TEXT, text_hash TEXT, vec BLOB
+  domains TEXT, platforms TEXT, pricing TEXT, price TEXT, duplicate_of TEXT,
+  part_of TEXT, part_of_name TEXT, part_of_kind TEXT,
+  stars INTEGER, access TEXT, snippet TEXT, text_hash TEXT, vec BLOB
 );
 """
+COLUMNS = ["name", "kind", "source", "url", "domains", "platforms", "pricing", "price", "duplicate_of",
+           "part_of", "part_of_name", "part_of_kind", "stars", "access", "snippet"]
 
 
 def document_text(repo: Repo, rec: dict) -> str:
@@ -40,15 +44,35 @@ def _bar(items: list[str] | None) -> str:
     return "|" + "|".join(items or []) + "|" if items else ""
 
 
-def _digest(hashes: list[str]) -> str:
-    return hashlib.sha256("\n".join(sorted(hashes)).encode()).hexdigest()
+def files_digest(repo: Repo) -> str:
+    """A fingerprint of ingredients/ from file names, sizes and times - no file is read."""
+    h = hashlib.sha256()
+    for path in store.files(repo):
+        st = path.stat()
+        h.update(f"{path.relative_to(repo.root).as_posix()}|{st.st_size}|{st.st_mtime_ns}\n".encode())
+    return h.hexdigest()
 
 
 def open_index(path: Path) -> sqlite3.Connection:
     path.parent.mkdir(parents=True, exist_ok=True)
     db = sqlite3.connect(str(path))
+    db.execute("CREATE TABLE IF NOT EXISTS meta (key TEXT PRIMARY KEY, value TEXT)")
+    row = db.execute("SELECT value FROM meta WHERE key = 'schema'").fetchone()
+    if not row or row[0] != SCHEMA_VERSION:
+        # older layout: rows are rebuilt (vectors come back from the embedding cache)
+        db.execute("DROP TABLE IF EXISTS items")
+        db.execute("DELETE FROM meta")
+        db.execute("INSERT INTO meta VALUES ('schema', ?)", (SCHEMA_VERSION,))
     db.executescript(SCHEMA)
     return db
+
+
+def _vectors(blobs: list[bytes]) -> np.ndarray:
+    """All vectors in one matrix, without a Python loop over rows."""
+    if not blobs:
+        return np.zeros((0, 0), np.float32)
+    flat = np.frombuffer(b"".join(blobs), dtype=np.float32)
+    return flat.reshape(len(blobs), -1)
 
 
 def build(repo: Repo, embedder=None, log=print) -> dict:
@@ -80,20 +104,26 @@ def build(repo: Repo, embedder=None, log=print) -> dict:
             cache.close()
         vecs = dict(zip(todo, arr))
     snip = repo.limit("snippet_chars")
+    names = {r["id"]: (r.get("name"), r.get("kind")) for r in recs}
+    from . import sources as src_mod
+    access = {sid: s.get("access", "") for sid, s in src_mod.load_all(repo).items()}
+    new_rows, updates = [], []
     for r in recs:
         iid = r["id"]
         desc = (r.get("summary") or r.get("description") or "")
+        whole = names.get(r.get("part_of") or "", (None, None))
         fields = (r.get("name"), r.get("kind"), r.get("source"), r.get("url"), _bar(r.get("domains")),
-                  _bar(r.get("platforms")), r.get("pricing") or "", r.get("duplicate_of") or "",
-                  int((r.get("popularity") or {}).get("stars") or 0), desc[:snip])
+                  _bar(r.get("platforms")), r.get("pricing") or "", r.get("price") or "", r.get("duplicate_of") or "",
+                  r.get("part_of") or "", whole[0] or "", whole[1] or "",
+                  int((r.get("popularity") or {}).get("stars") or 0), access.get(r.get("source"), ""), desc[:snip])
         if iid in vecs:
-            db.execute("INSERT OR REPLACE INTO items VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)",
-                       (iid, *fields, hashes[iid], vecs[iid].astype(np.float32).tobytes()))
+            new_rows.append((iid, *fields, hashes[iid], vecs[iid].astype(np.float32).tobytes()))
         else:
-            db.execute("UPDATE items SET name=?, kind=?, source=?, url=?, domains=?, platforms=?, pricing=?, "
-                       "duplicate_of=?, stars=?, snippet=? WHERE id=?", (*fields, iid))
+            updates.append((*fields, iid))
+    db.executemany(f"INSERT OR REPLACE INTO items VALUES ({','.join('?' * (len(COLUMNS) + 3))})", new_rows)
+    db.executemany("UPDATE items SET " + ", ".join(f"{c}=?" for c in COLUMNS) + " WHERE id=?", updates)
     db.execute("INSERT OR REPLACE INTO meta VALUES ('model', ?)", (embedder.model,))
-    db.execute("INSERT OR REPLACE INTO meta VALUES ('digest', ?)", (_digest(list(hashes.values())),))
+    db.execute("INSERT OR REPLACE INTO meta VALUES ('files', ?)", (files_digest(repo),))
     db.commit()
     db.close()
     return {"records": len(texts), "embedded": len(todo), "removed": len(stale),
@@ -116,10 +146,8 @@ def find(repo: Repo, query: str, *, kind=None, domain=None, platform=None, prici
             raise RegistryError(f"the index was built with {row[0]}, this station uses {embedder.model}; "
                                 "vectors of two models are never compared. Rebuild: tools/py tools/registry.py index")
         warnings = []
-        recs = [r for r in store.load_all(repo) if store.live(r)]
-        digest = _digest([text_hash(document_text(repo, r)) for r in recs])
-        stored = db.execute("SELECT value FROM meta WHERE key = 'digest'").fetchone()
-        if not stored or stored[0] != digest:
+        stored = db.execute("SELECT value FROM meta WHERE key = 'files'").fetchone()
+        if not stored or stored[0] != files_digest(repo):
             warnings.append("the index is older than ingredients/ - refresh it: tools/py tools/registry.py index")
         where, args = [], []
         for col, val in (("kind", kind), ("pricing", pricing)):
@@ -132,7 +160,7 @@ def find(repo: Repo, query: str, *, kind=None, domain=None, platform=None, prici
                 args.append(f"%|{val}|%")
         if not copies:
             where.append("(duplicate_of IS NULL OR duplicate_of = '')")
-        sql = "SELECT id, name, kind, source, url, domains, platforms, pricing, duplicate_of, stars, snippet, vec FROM items"
+        sql = "SELECT id, " + ", ".join(COLUMNS) + ", vec FROM items"
         if where:
             sql += " WHERE " + " AND ".join(where)
         rows = db.execute(sql, args).fetchall()
@@ -141,15 +169,17 @@ def find(repo: Repo, query: str, *, kind=None, domain=None, platform=None, prici
     if not rows:
         return [], warnings
     qv = embedder.embed([query_text(repo, query)])[0]
-    mat = np.vstack([np.frombuffer(r[-1], dtype=np.float32) for r in rows])
-    scores = mat @ qv
-    n = top or repo.limit("default_top")
-    order = np.argsort(-scores)[:n]
+    scores = _vectors([r[-1] for r in rows]) @ qv
+    n = min(top or repo.limit("default_top"), len(rows))
+    order = np.argpartition(-scores, n - 1)[:n] if n < len(rows) else np.arange(len(rows))
+    order = order[np.argsort(-scores[order])]
     out = []
     for i in order:
-        r = rows[int(i)]
-        out.append({"score": round(float(scores[i]), 4), "id": r[0], "name": r[1], "kind": r[2],
-                    "source": r[3], "url": r[4], "domains": [d for d in (r[5] or "").split("|") if d],
-                    "platforms": [p for p in (r[6] or "").split("|") if p], "pricing": r[7] or None,
-                    "duplicate_of": r[8] or None, "stars": r[9], "snippet": r[10]})
+        r = dict(zip(["id", *COLUMNS], rows[int(i)][:-1]))
+        r["score"] = round(float(scores[i]), 4)
+        r["domains"] = [d for d in (r["domains"] or "").split("|") if d]
+        r["platforms"] = [p for p in (r["platforms"] or "").split("|") if p]
+        for key in ("pricing", "price", "duplicate_of", "part_of", "part_of_name", "part_of_kind", "access"):
+            r[key] = r[key] or None
+        out.append(r)
     return out, warnings

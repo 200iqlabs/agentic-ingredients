@@ -207,6 +207,24 @@ def source_id_from_url(url: str, slug: str | None = None) -> str:
     return f"web:{host}"
 
 
+def normalise_source_id(sid: str) -> str:
+    """Canonical spelling of a source id: lower-case; a web path of several segments becomes one slug
+    (`web:developers.openai.com/codex/plugins` -> `web:developers.openai.com/codex-plugins`)."""
+    if not isinstance(sid, str):
+        return sid
+    sid = sid.strip()
+    if sid.startswith("gh:"):
+        return sid.lower()
+    if sid.startswith("web:"):
+        rest = sid[4:].strip().lower()
+        domain, _, path = rest.partition("/")
+        if domain.startswith("www."):
+            domain = domain[4:]
+        slug = slugify(path)
+        return f"web:{domain}/{slug}" if slug else f"web:{domain}"
+    return sid
+
+
 def check_source_id(sid: str) -> None:
     if not (GH_ID_RE.match(sid) or WEB_ID_RE.match(sid)):
         raise RegistryError(f"not a source id: {sid!r} (expected gh:<owner>/<repo> or web:<domain>[/<slug>])")

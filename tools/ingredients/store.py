@@ -125,8 +125,8 @@ def check(repo: Repo, rec: dict) -> list[str]:
             check_source_id(s)
         except RegistryError as exc:
             errs.append(f"seen_in: {exc}")
-    if rec.get("added_by") not in (None, "harvest", "import"):
-        errs.append("added_by must be harvest or import")
+    if rec.get("added_by") not in (None, "harvest", "import", "lead"):
+        errs.append("added_by must be harvest, import or lead")
     return errs
 
 

@@ -4,7 +4,10 @@ from __future__ import annotations
 import re
 from pathlib import Path
 
-from .core import DATE_RE, RegistryError, Repo, append_jsonl, check_source_id, read_jsonl, today
+import json
+
+from .core import (DATE_RE, RegistryError, Repo, append_jsonl, check_source_id, normalise_source_id,
+                   read_jsonl, today)
 
 FIELDS = ["on", "engine", "query", "purpose", "reviewed", "new_sources", "known_sources", "by", "note"]
 STOPWORDS = {"a", "an", "and", "the", "for", "of", "to", "in", "on", "with", "or", "by", "site",
@@ -40,8 +43,8 @@ def normalise(entry: dict) -> dict:
     out = {"on": entry.get("on") or today(), "engine": entry.get("engine", ""),
            "query": entry.get("query", ""), "purpose": entry.get("purpose", ""),
            "reviewed": int(entry.get("reviewed") or 0),
-           "new_sources": list(entry.get("new_sources") or []),
-           "known_sources": list(entry.get("known_sources") or []),
+           "new_sources": [normalise_source_id(v) for v in entry.get("new_sources") or []],
+           "known_sources": [normalise_source_id(v) for v in entry.get("known_sources") or []],
            "by": entry.get("by", ""), "note": entry.get("note", "")}
     extra = {k: v for k, v in entry.items() if k not in out}
     out.update(extra)
@@ -52,24 +55,46 @@ def log_file(repo: Repo, on: str) -> Path:
     return repo.path("searches") / f"{on[:7]}.jsonl"
 
 
-def add(repo: Repo, entry: dict) -> dict:
+def _key(entry: dict) -> str:
+    """Two log lines are the same when every field is (dates, words and lists alike)."""
+    return json.dumps({k: v for k, v in entry.items() if not k.startswith("_")}, sort_keys=True, ensure_ascii=False)
+
+
+def add(repo: Repo, entry: dict, existing: set | None = None) -> dict | None:
+    """Append one entry; returns None when the same line is already in the log."""
+    if not isinstance(entry, dict):
+        raise RegistryError("search-log entry rejected: not an object")
     entry = normalise(entry)
     errs = check(entry)
     if errs:
         raise RegistryError("search-log entry rejected: " + "; ".join(errs))
+    if existing is None:
+        existing = {_key(r) for r in read_jsonl(log_file(repo, entry["on"]))}
+    key = _key(entry)
+    if key in existing:
+        return None
+    existing.add(key)
     append_jsonl(log_file(repo, entry["on"]), entry)
     return entry
 
 
-def import_file(repo: Repo, path: Path) -> tuple[int, list[str]]:
-    added, problems = 0, []
-    for n, row in enumerate(read_jsonl(path), 1):
-        try:
-            add(repo, row)
-            added += 1
-        except RegistryError as exc:
-            problems.append(f"line {n}: {exc}")
-    return added, problems
+def import_file(repo: Repo, path: Path) -> tuple[int, list[str], int]:
+    """Returns (added, problems, already present). A bad line is reported and skipped."""
+    added, problems, present = 0, [], 0
+    existing = {_key({k: v for k, v in r.items() if k != "_file"}) for r in load_all(repo)}
+    with open(path, encoding="utf-8") as fh:
+        for n, line in enumerate(fh, 1):
+            if not line.strip():
+                continue
+            try:
+                row = json.loads(line)
+                if add(repo, row, existing) is None:
+                    present += 1
+                else:
+                    added += 1
+            except (RegistryError, json.JSONDecodeError, ValueError, TypeError) as exc:
+                problems.append(f"line {n}: {exc}")
+    return added, problems, present
 
 
 def load_all(repo: Repo) -> list[dict]:

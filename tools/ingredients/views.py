@@ -27,73 +27,115 @@ def link(text: str, url: str) -> str:
     return f"[{md(text)}]({url})" if url else md(text)
 
 
+def _stars(rec: dict) -> int:
+    return int((rec.get("popularity") or {}).get("stars") or 0)
+
+
+def _source_page(sid: str) -> str:
+    """catalog/sources/gh/<owner>/<repo>.md, catalog/sources/web/<domain>[--<slug>].md"""
+    scheme, rest = sid.split(":", 1)
+    if scheme == "gh":
+        return f"sources/gh/{rest}.md"
+    domain, _, slug = rest.partition("/")
+    return f"sources/web/{domain}--{slug}.md" if slug else f"sources/web/{domain}.md"
+
+
 def ledger(repo: Repo) -> str:
+    """Summary and queue on top; then every source by status."""
     recs = sources.load_all(repo)
-    counts = {}
+    counts: dict[str, int] = {}
+    by_kind: dict[str, int] = {}
     for r in store.load_all(repo):
         if store.live(r):
             counts[r["source"]] = counts.get(r["source"], 0) + 1
+            if not r.get("duplicate_of"):
+                by_kind[r["kind"]] = by_kind.get(r["kind"], 0) + 1
     order = list(repo.taxonomy["source_statuses"])
+    total = {s: sum(1 for r in recs.values() if r.get("status") == s) for s in order}
+    prio = {"high": 0, "normal": 1, "low": 2}
     lines = [HEADER, "# Ledger - where we already looked\n",
              "Every place we know of, by status. A source is never deleted: a rejected one keeps its note, "
              "so nobody evaluates it again. Records: `sources/`; before searching run "
-             "`tools/py tools/registry.py search-log seen \"<words>\"`.\n"]
-    total = {s: sum(1 for r in recs.values() if r.get("status") == s) for s in order}
-    lines.append("| Status | Sources |\n|---|---|")
-    for s in order:
-        lines.append(f"| {s} | {total[s]} |")
-    lines.append(f"| **all** | {len(recs)} |\n")
-    prio = {"high": 0, "normal": 1, "low": 2}
-    queue = sorted((r for r in recs.values() if r.get("status") in ("queued", "discovered")),
-                   key=lambda r: (0 if r.get("status") == "queued" else 1, prio.get(r.get("priority", "normal"), 1), r["id"]))
-    lines.append("## Queue\n")
+             "`tools/py tools/registry.py search-log seen \"<words>\"` and `source list`.\n",
+             "## Summary\n",
+             "| Sources by status | | Ingredients by kind (copies excluded) | |\n|---|---|---|---|"]
+    kinds = [k for k in repo.vocab("kinds") if k in by_kind]
+    left = [(s, total[s]) for s in order] + [("**all sources**", len(recs))]
+    right = [(k, by_kind[k]) for k in kinds] + [("**all ingredients**", sum(by_kind.values()))]
+    for i in range(max(len(left), len(right))):
+        l1, l2 = left[i] if i < len(left) else ("", "")
+        r1, r2 = right[i] if i < len(right) else ("", "")
+        lines.append(f"| {l1} | {l2} | {r1} | {r2} |")
+    lines.append("")
+    queue = sorted((r for r in recs.values() if r.get("status") == "queued"),
+                   key=lambda r: (prio.get(r.get("priority", "normal"), 1), r["id"]))
+    lines.append(f"## Queue - {len(queue)} sources to harvest\n")
     if queue:
-        lines.append("| Source | Status | Priority | Type | Found via |\n|---|---|---|---|---|")
+        lines.append("| Source | Priority | Type | Expected size | Found via |\n|---|---|---|---|---|")
         for r in queue:
-            lines.append(f"| {link(r['id'], r.get('url', ''))} | {r.get('status')} | {r.get('priority', 'normal')} | "
-                         f"{r.get('type', '')} | {md((r.get('discovered') or {}).get('via', ''), 60)} |")
+            lines.append(f"| {link(r['id'], r.get('url', ''))} | {r.get('priority', 'normal')} | {r.get('type', '')} | "
+                         f"{md(r.get('size'), 60)} | {md((r.get('discovered') or {}).get('via', ''), 50)} |")
     else:
-        lines.append("Nothing queued or waiting.")
+        lines.append("Nothing queued.")
     lines.append("")
     for s in order:
         group = sorted((r for r in recs.values() if r.get("status") == s), key=lambda r: r["id"])
-        if not group or s == "discovered":
+        if not group or s == "queued":
             continue
-        lines.append(f"## {s}\n")
+        lines.append(f"## {s} ({len(group)})\n")
         lines.append("| Source | Name | Type | Last scan | Found | Ingredients | Note |\n|---|---|---|---|---|---|---|")
         for r in group:
             scan = sources.last_scan(r) or {}
-            note = r.get("status_note") or scan.get("note", "")
+            note = r.get("status_note") or scan.get("note", "") or (r.get("discovered") or {}).get("via", "")
+            n = counts.get(r["id"], 0)
+            ing = f"[{n}](catalog/{_source_page(r['id'])})" if n else "0"
             lines.append(f"| {link(r['id'], r.get('url', ''))} | {md(r.get('name'), 50)} | {r.get('type', '')} | "
-                         f"{scan.get('on', '')} | {scan.get('found', '')} | {counts.get(r['id'], 0)} | {md(note, 120)} |")
+                         f"{scan.get('on', '')} | {scan.get('found', '')} | {ing} | {md(note, 120)} |")
         lines.append("")
     return "\n".join(lines).rstrip() + "\n"
 
 
-def _row(r: dict, snip: int) -> str:
-    stars = (r.get("popularity") or {}).get("stars")
+def _row(r: dict, snip: int, names: dict, prefix: str) -> str:
+    stars = _stars(r)
+    whole = names.get(r.get("part_of") or "")
+    src = f"[{md(r['source'])}]({prefix}{_source_page(r['source'])})"
     return (f"| {link(r['name'], r.get('url', ''))} | {r['kind']} | {', '.join(r.get('domains') or [])} | "
-            f"{stars if stars is not None else ''} | {md(r.get('summary') or r.get('description'), snip)} |")
+            f"{src} | {stars or ''} | {md(whole, 40) if whole else ''} | "
+            f"{md(r.get('summary') or r.get('description'), snip)} |")
+
+
+HEAD = "| Name | Kind | Domains | Source | Stars | Part of | Description |\n|---|---|---|---|---|---|---|"
 
 
 def catalog(repo: Repo) -> dict[str, str]:
+    """Kind and domain pages list at most `views.page_max` items, most starred first; every item is
+    on the page of its source (catalog/sources/...)."""
     snip = repo.limit("snippet_chars")
+    page_max = int((repo.config.get("views") or {}).get("page_max", 300))
     recs = [r for r in store.load_all(repo) if store.live(r)]
+    names = {r["id"]: r["name"] for r in recs}
     originals = [r for r in recs if not r.get("duplicate_of")]
     copies = len(recs) - len(originals)
     files: dict[str, str] = {}
-    head = "| Name | Kind | Domains | Stars | Description |\n|---|---|---|---|---|"
+
+    def rank(r):
+        return (-_stars(r), r["name"].lower(), r["id"])
 
     by_kind: dict[str, list[dict]] = {}
     by_domain: dict[str, list[dict]] = {}
+    by_source: dict[str, list[dict]] = {}
     for r in originals:
         by_kind.setdefault(r["kind"], []).append(r)
         for d in r.get("domains") or ["unclassified"]:
             by_domain.setdefault(d, []).append(r)
+    for r in recs:
+        by_source.setdefault(r["source"], []).append(r)
 
     idx = [HEADER, "# Catalog\n", UNTRUSTED,
-           f"{len(originals)} ingredients ({copies} copies hidden; they carry `duplicate_of`). "
-           "Search by meaning: `tools/py tools/registry.py find \"<need>\"`.\n", "## By kind\n",
+           f"{len(originals)} ingredients ({copies} copies hidden; they carry `duplicate_of`) from "
+           f"{len(by_source)} sources. Search by meaning: `tools/py tools/registry.py find \"<need>\"`. "
+           f"Kind and domain pages show at most {page_max} ingredients, most starred first; "
+           "every ingredient is listed on its source's page.\n", "## By kind\n",
            "| Kind | Ingredients |\n|---|---|"]
     for kind in repo.vocab("kinds"):
         if kind in by_kind:
@@ -102,34 +144,54 @@ def catalog(repo: Repo) -> dict[str, str]:
     for dom in repo.vocab("domains") + ["unclassified"]:
         if dom in by_domain:
             idx.append(f"| [{dom}](domains/{dom}.md) | {len(by_domain[dom])} |")
+    idx += ["", "## By source\n", f"[{len(by_source)} sources with ingredients](sources/README.md)"]
     files["README.md"] = "\n".join(idx) + "\n"
 
-    for kind, items in by_kind.items():
-        lines = [HEADER, f"# {kind}\n", UNTRUSTED,
-                 f"{md(repo.taxonomy['kinds'].get(kind, ''))} {len(items)} ingredients, grouped by source.\n"]
-        by_src: dict[str, list[dict]] = {}
-        for r in items:
-            by_src.setdefault(r["source"], []).append(r)
-        for sid in sorted(by_src):
-            lines += [f"## {sid}\n", head]
-            lines += [_row(r, snip) for r in sorted(by_src[sid], key=lambda r: (r["name"].lower(), r["id"]))]
-            lines.append("")
-        files[f"kinds/{kind}.md"] = "\n".join(lines).rstrip() + "\n"
+    def capped(title: str, intro: str, items: list[dict]) -> str:
+        items = sorted(items, key=rank)
+        shown = items[:page_max]
+        lines = [HEADER, f"# {title}\n", UNTRUSTED,
+                 f"{intro} {len(items)} ingredients" + (f"; the {len(shown)} most starred are listed, "
+                                                        "the rest on the source pages." if len(items) > len(shown)
+                                                        else ".") + "\n", HEAD]
+        lines += [_row(r, snip, names, "../") for r in shown]
+        return "\n".join(lines) + "\n"
 
+    for kind, items in by_kind.items():
+        files[f"kinds/{kind}.md"] = capped(kind, md(repo.taxonomy["kinds"].get(kind, "")), items)
     for dom, items in by_domain.items():
         spec = repo.taxonomy["domains"].get(dom) or {}
-        definition = spec.get("definition", "Not classified yet - run `registry.py classify`.")
-        lines = [HEADER, f"# {dom}\n", UNTRUSTED, f"{md(definition)} {len(items)} ingredients, grouped by kind.\n"]
-        by_k: dict[str, list[dict]] = {}
-        for r in items:
-            by_k.setdefault(r["kind"], []).append(r)
+        files[f"domains/{dom}.md"] = capped(dom, md(spec.get("definition", "Not classified yet - run `registry.py classify`.")), items)
+
+    src_recs = sources.load_all(repo)
+    src_idx = [HEADER, "# Sources with ingredients\n", "| Source | Name | Ingredients | Stars |\n|---|---|---|---|"]
+    for sid in sorted(by_source, key=lambda s: (-len(by_source[s]), s)):
+        srec = src_recs.get(sid, {})
+        page = _source_page(sid)
+        depth = page.count("/")
+        prefix = "../" * depth
+        stars = int((srec.get("popularity") or {}).get("stars") or 0)
+        src_idx.append(f"| [{md(sid)}]({page[len('sources/'):]}) | {md(srec.get('name'), 50)} | "
+                       f"{len(by_source[sid])} | {stars or ''} |")
+        lines = [HEADER, f"# {md(sid)}\n", UNTRUSTED,
+                 f"{md(srec.get('description'), 300)} [{md(srec.get('url', ''))}]({srec.get('url', '')}) - "
+                 f"status {srec.get('status', '?')}, {len(by_source[sid])} ingredients.\n"]
+        group: dict[str, list[dict]] = {}
+        for r in by_source[sid]:
+            group.setdefault(r["kind"], []).append(r)
         for kind in repo.vocab("kinds"):
-            if kind not in by_k:
+            if kind not in group:
                 continue
-            lines += [f"## {kind}\n", head]
-            lines += [_row(r, snip) for r in sorted(by_k[kind], key=lambda r: (-int((r.get("popularity") or {}).get("stars") or 0), r["name"].lower(), r["id"]))]
+            lines += [f"## {kind} ({len(group[kind])})\n", "| Name | Domains | Part of | Copy of | Description |\n|---|---|---|---|---|"]
+            for r in sorted(group[kind], key=lambda r: (r["name"].lower(), r["id"])):
+                whole = names.get(r.get("part_of") or "")
+                gone = " (removed upstream)" if r.get("removed") else ""
+                lines.append(f"| {link(r['name'], r.get('url', ''))}{gone} | {', '.join(r.get('domains') or [])} | "
+                             f"{md(whole, 40) if whole else ''} | {md(r.get('duplicate_of') or '', 60)} | "
+                             f"{md(r.get('summary') or r.get('description'), snip)} |")
             lines.append("")
-        files[f"domains/{dom}.md"] = "\n".join(lines).rstrip() + "\n"
+        files[page] = "\n".join(lines).rstrip() + "\n"
+    files["sources/README.md"] = "\n".join(src_idx) + "\n"
     return files
 
 

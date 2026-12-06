@@ -134,13 +134,13 @@ class SearchTest(HarvestCase):
 
     def test_classify_index_find(self):
         res = classify.classify(self.repo, log=lambda *_: None)
-        self.assertEqual(res["classified"], 7)
+        self.assertEqual(res["classified"], 8)  # 7 in the kit + 1 plugin stub in gh:other/plugin
         pdf = self_get(self.repo, f"{SID}#skills/pdf")
         self.assertEqual(pdf["domains_by"], "auto")
         self.assertIn("documents-office", pdf["domains"])
 
         built = search.build(self.repo, log=lambda *_: None)
-        self.assertEqual(built["embedded"], 7)
+        self.assertEqual(built["embedded"], 8)
         again = search.build(self.repo, log=lambda *_: None)
         self.assertEqual(again["embedded"], 0)
 
