@@ -1,0 +1,13 @@
+id: gh:ukg/ukg-ai-marketplace
+name: ukg/ukg-ai-marketplace
+url: https://github.com/ukg/ukg-ai-marketplace
+type: collection
+description: Repository listed by web:claude.com/plugins with 1 item(s) (plugin), e.g. UKG Bryte.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+priority: low
+discovered: {on: 2026-12-06, via: 'web:claude.com/plugins'}
+harvest_hint: git clone; seeds from web:claude.com/plugins point here (ingredients/web/ file of web:claude.com/plugins,
+  field origin)

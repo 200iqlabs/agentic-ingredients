@@ -8,13 +8,14 @@ kinds: [plugin, skill, mcp-server, command]
 platforms: [gemini-cli]
 access: free
 size: 6,253 extensions (page text, 2026-12-06)
-status: queued
-status_note: ''
+status: partial
+status_note: 'trial run: stopped after 200 items (--limit)'
 priority: high
 discovered: {on: 2026-12-06, via: 'search:web ''Gemini CLI extensions gallery directory'''}
 harvest_hint: 'Server-rendered HTML: every card carries data-full-name and a github.com/<owner>/<repo>
   link (4,608 repo links on one page) - parse /extensions/ directly; no JSON endpoint found. Origins are
   GitHub repos.'
+harvest_rules: {adapter: gemini-gallery}
 leads_to: ['gh:bloom-directory/bloom', 'gh:jamkris/everything-gemini-code', 'gh:zscaler/zscaler-mcp-server',
   'gh:obra/superpowers', 'gh:dietrichgebert/ponytail', 'gh:juliusbrussee/caveman', 'gh:heygen-com/hyperframes',
   'gh:koala73/worldmonitor', 'gh:career-ops-hq/career-ops', 'gh:mvanhorn/last30days-skill', 'gh:tw93/mole',
@@ -30,5 +31,15 @@ scans:
   found: 30
   by: aggregators-track agent
   note: 'checked live today: landing page, llms.txt/robots/sitemap and entry points'
+- on: 2026-12-06
+  method: scrape
+  coverage: sample
+  found: 173
+  listed: 202
+  new: 173
+  matched: 27
+  by: registry.py harvest (gemini-gallery)
+  note: '202 listed, 200 taken, 173 seeds (origin not harvested), 27 matched to harvested ingredients,
+    not read: trial run: stopped after 200 items (--limit)'
 notes: leads_to are the first 30 distinct repos in page order (gallery default order). Many entries are
   cross-platform Claude/Codex skill repos too.

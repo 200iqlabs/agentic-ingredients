@@ -1,0 +1,13 @@
+id: gh:pandadoc/mcp-server-guide
+name: pandadoc/mcp-server-guide
+url: https://github.com/pandadoc/mcp-server-guide
+type: collection
+description: Repository listed by web:claude.com/plugins with 1 item(s) (plugin), e.g. PandaDoc.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+priority: low
+discovered: {on: 2026-12-06, via: 'web:claude.com/plugins'}
+harvest_hint: git clone; seeds from web:claude.com/plugins point here (ingredients/web/ file of web:claude.com/plugins,
+  field origin)

@@ -11,22 +11,83 @@ size: 620 plugins on claude.com (2026-12-06); marketplace.json of claude-plugins
   (55 local, rest from external GitHub repos)
 popularity: {stars: 49253, as_of: 2026-12-06}
 license: Apache-2.0
-status: queued
+status: harvested
 status_note: ''
 priority: high
 discovered: {on: 2026-12-06, via: known}
 harvest_hint: 'Machine-readable: gh:anthropics/claude-plugins-official -> .claude-plugin/marketplace.json
   (gh api repos/anthropics/claude-plugins-official/contents/.claude-plugin/marketplace.json); each plugin
   has source (local path or git URL). The web page has no install counts or ranking.'
-leads_to: ['gh:awslabs/agent-plugins', 'gh:aws/agent-toolkit-for-aws', 'gh:pendo-io/claude-pendo-plugin',
-  'gh:astronomer/agents', 'gh:carta/plugins', 'gh:grafana/ai-marketplace', 'gh:oracle/netsuite-suitecloud-sdk',
-  'gh:oracle-samples/oracle-aidp-samples', 'gh:ui5/plugins-coding-agents', 'gh:forcedotcom/sf-skills',
-  'gh:cap-js/mcp-server', 'gh:shopify/liquid-skills', 'gh:pydantic/skills', 'gh:mongodb/agent-skills',
-  'gh:qodo-ai/qodo-skills', 'gh:revenuecat/ai-toolkit', 'gh:stackhawk/agent-skills', 'gh:vantainc/vanta-mcp-plugin',
-  'gh:42crunch-ai/claude-plugins', 'gh:adobe/skills', 'gh:endorlabs/ai-plugins', 'gh:aikidosec/aikido-claude-plugin',
-  'gh:airtable/skills', 'gh:airwallex/airwallex-marketplace', 'gh:aiven/aiven-ai-plugins', 'gh:googlecloudplatform/alloydb-plugin',
-  'gh:googlecloudplatform/alloydb-omni-plugin', 'gh:altimateai/altimate-claude-plugin', 'gh:amd/skills',
-  'gh:amplitude/mcp-marketplace']
+harvest_rules: {adapter: claude-plugins}
+leads_to: ['gh:1password/1password-claude-plugin', 'gh:42crunch-ai/claude-plugins', 'gh:aaquib90/proxymail-qa-plugin',
+  'gh:adobe/skills', 'gh:adspirer/adspirer-analytics-claude-plugin', 'gh:adspirer/adspirer-claude-plugin',
+  'gh:adspirer/adspirer-retail-ads-claude-plugin', 'gh:adspirer/adspirer-search-ads-claude-plugin', 'gh:adspirer/adspirer-social-ads-claude-plugin',
+  'gh:agentmail-to/agentmail-plugins', 'gh:aikidosec/aikido-claude-plugin', 'gh:airtable/skills', 'gh:airwallex/airwallex-marketplace',
+  'gh:aiven/aiven-ai-plugins', 'gh:allium-labs/allium-claude-plugin', 'gh:altimateai/altimate-claude-plugin',
+  'gh:amadeusitgroup/amadeus-travel-toolkit', 'gh:amd/skills', 'gh:amplitude/mcp-marketplace', 'gh:ando-corporation/ando-claude-plugin',
+  'gh:anthropics/claude-for-legal', 'gh:anthropics/life-sciences', 'gh:apify/apify-claude-code-plugin',
+  'gh:appfollow/appfollow-ai-toolkit', 'gh:apptweak/ai-plugins', 'gh:arcjet/arcjet-plugin', 'gh:astronomer/agents',
+  'gh:aws/agent-toolkit-for-aws', 'gh:awslabs/agent-plugins', 'gh:basilnas/adwhispr-claude-plugin', 'gh:beehiiv/agents',
+  'gh:betterstackhq/claude-plugin', 'gh:bigexchange/bigid-plugin-official', 'gh:binyamineden/letmewatch',
+  'gh:bitmovin/skills', 'gh:blaxel-ai/agent-skills', 'gh:bonusly/bonusly-claude-plugin', 'gh:botify-hq/ai-plugins',
+  'gh:cap-js/mcp-server', 'gh:carta/plugins', 'gh:celigo/ai', 'gh:cerebriumai/cerebrium-skills', 'gh:chattermill/agent-plugins',
+  'gh:chatway-app/chatway-mcp-server', 'gh:chdb-io/chdb-agent-plugin', 'gh:checkly/checkly-plugin', 'gh:codacy/codacy-skills',
+  'gh:codacy/verity', 'gh:confident-ai/confident-client', 'gh:contentasoftware/contenta-converter-plugin',
+  'gh:contentasoftware/contentasoft-ai-video-enhancer-plugin', 'gh:contentasoftware/contentasoft-cad-converter-plugin',
+  'gh:contentasoftware/videorecompress-studio-plugin', 'gh:couchbase-ecosystem/agent-skills', 'gh:customerio/claude-plugin',
+  'gh:datahub-project/datahub-cloud-ai-plugins', 'gh:dataiku/dataiku-headless', 'gh:dequelabs/axe-accessibility',
+  'gh:descope/skills', 'gh:devexpress/agent-skills', 'gh:docsworth/docsworth', 'gh:doubleverify/ai-marketplace',
+  'gh:elastic/claude-plugin', 'gh:endgame-labs/endgame-plugin', 'gh:endorlabs/ai-plugins', 'gh:eon-io/claude-code-eon-plugin',
+  'gh:equibles/equibles-claude-plugin', 'gh:euler-software-inc/euler-skills', 'gh:featurebasehq/featurebase-claude-plugin',
+  'gh:fibtecltd/fibtec-docugen-plugin', 'gh:fibtecltd/fibtec-etlgen-plugin', 'gh:fibtecltd/pyvar', 'gh:finaloop/finaloop-plugin',
+  'gh:finchat-project-atlas/fiscal-ai-claude-plugin', 'gh:fingerprintjs/fingerprint-mcp-server', 'gh:firetiger-oss/claude-plugin',
+  'gh:flutter/agent-plugins', 'gh:followrabbit-ai/awesome-rabbit', 'gh:forcedotcom/sf-skills', 'gh:formio/ai',
+  'gh:freee/freee-mcp', 'gh:fullenrich/fullenrich-skills', 'gh:fullstorydev/subtext', 'gh:functionizeinc/functionize-mcp-plugin',
+  'gh:gemini-cli-extensions/data-agent-kit-starter-pack', 'gh:gendigitalinc/sage', 'gh:get-convex/convex-backend-skill',
+  'gh:getcrossbeam/crossbeam-claude-skills', 'gh:gitbookio/gitbook-skills', 'gh:gleanwork/claude-plugins',
+  'gh:googlecloudplatform/alloydb-omni-plugin', 'gh:googlecloudplatform/alloydb-plugin', 'gh:goshippo/shippo-claude-plugin',
+  'gh:grafana/ai-marketplace', 'gh:grain-team/grain-meeting-memory-plugin', 'gh:greptileai/claude-plugin',
+  'gh:grnhse/greenhouse-skills', 'gh:groundcover-com/claude-plugin-groundcover', 'gh:hadifrt20/vouch',
+  'gh:handsontable/handsontable-skills', 'gh:huggingface/pwc-cli', 'gh:idc-research/idc-quanta', 'gh:igorsaevets/page2ai-mcp',
+  'gh:ilaiadaya/supraise-plugins', 'gh:infor-cloud/infor-industry-ai-for-claude', 'gh:integromat/make-skills',
+  'gh:intuit/intuit-plugins-official', 'gh:ionos-cloud/ionoscloud-mcp', 'gh:itinovo-crm/claude-plugin',
+  'gh:jotform/mcp-server', 'gh:junipersquare-public/plugins', 'gh:keenableai/keenable-claude-plugin',
+  'gh:khalidsaidi/eksplane', 'gh:khalidsaidi/relayorb', 'gh:khalidsaidi/skills', 'gh:knocklabs/skills',
+  'gh:koalafix/koalafix-connect', 'gh:kobiton/automate', 'gh:kolenaio/kolena-plugins', 'gh:kombai-io/agent-plugins',
+  'gh:kowalah-dev/kowalah-plugin', 'gh:krea-ai/skills', 'gh:launchdarkly/ai-tooling', 'gh:launchnotes/mcp-server-guide',
+  'gh:linkly-hq/linkly-claude-plugin', 'gh:lucidsoftware/lucid-mcp-server', 'gh:luminpdf/wyatt-plugin',
+  'gh:lusha-oss/lusha-mcp-talent-sourcing-plugin', 'gh:meeting-ai/memo-claude-plugin', 'gh:megascenes-app/claude-plugins',
+  'gh:meshy-dev/meshy-3d-agent', 'gh:meta-quest/agentic-tools', 'gh:middesk/plugins', 'gh:mikaelfangel/claude-elixir-ls-lsp',
+  'gh:mixpanel/ai-plugins', 'gh:mongodb/agent-skills', 'gh:monta-app/claude-plugin-monta', 'gh:morningstar/morningstar-plugins',
+  'gh:motleyai/motley-skills-directory', 'gh:mypropper/skills', 'gh:ngrok/skills', 'gh:nimbus-land/claude-plugin',
+  'gh:numbersgamebv/numbersgame-claude-plugin', 'gh:oaknational/oak-ai-plugins', 'gh:onesignal/onesignal-agent-plugin',
+  'gh:opsera-agents/opsera-devsecops', 'gh:optimal-ai/optibot-skill', 'gh:opus-pro/ai-producer-plugin',
+  'gh:oracle-samples/oracle-aidp-samples', 'gh:oracle/netsuite-suitecloud-sdk', 'gh:ory/claude-plugins',
+  'gh:pactflow/pactflow-agent-skills', 'gh:pair-systems-inc/goodmem-claude-code-plugin', 'gh:paloaltonetworks/appsecmcp',
+  'gh:pandadoc/mcp-server-guide', 'gh:parallel-web/parallel-agent-skills', 'gh:pendo-io/claude-pendo-plugin',
+  'gh:phished-bv/phished-claude-plugin', 'gh:poptin-ltd/poptin-mcp', 'gh:postman-devrel/orbit-claudecode-plugin',
+  'gh:postman-devrel/postman-claude-code-plugin', 'gh:privco/privco-claude-plugin', 'gh:propertyme/ai-skills',
+  'gh:pulumi/agent-skills', 'gh:pydantic/skills', 'gh:qase-tms/qase-quality-supervisor', 'gh:qlaneai/agent-plugin',
+  'gh:qodo-ai/qodo-skills', 'gh:railcoretech/railcore-claude-plugin', 'gh:recolabs/reco-mcp-plugins',
+  'gh:remoteoss/remote-for-ai', 'gh:revenuecat/ai-toolkit', 'gh:riasistemas/claude-channel-instagram',
+  'gh:ringcentral/ringex-claude-plugin', 'gh:riskified/beacon-agent', 'gh:riversidefm/riverside-mcp-public',
+  'gh:rocketreach/rocketreach-mcp-plugin', 'gh:rootly-ai-labs/claude-rootly-plugin', 'gh:rootlyhq/agent-skills',
+  'gh:runpod/runpod-plugins-official', 'gh:salesforce/salesforce-skills', 'gh:salesforceairesearch/agentforce-adlc',
+  'gh:satriahq/taskaid-plugins', 'gh:scrimba/explainer-mcp-plugin', 'gh:search-atlas-group/amm-toolkit',
+  'gh:sentdm/sent-plugin', 'gh:sepivip/waybill-claude-plugin', 'gh:server4agent/server4agent-mcp', 'gh:shopify/liquid-skills',
+  'gh:signalwire/signalwire-claude', 'gh:slideworks-io/slideworks-plugin', 'gh:slint-ui/ai-plugins', 'gh:smartbear/smartbear-mcp',
+  'gh:socialinsiderio/socialinsider-claude-plugin', 'gh:speakai/speakai-mcp', 'gh:stackhawk/agent-skills',
+  'gh:starburstlabs/wealthbox-plugin', 'gh:steadybit/ai-plugin-claude', 'gh:subbly/subbly-ai-toolkit',
+  'gh:superdocsio/citellm-claude-plugin', 'gh:superdocsio/creparser-deals-claude-plugin', 'gh:superdocsio/creparser-leases-claude-plugin',
+  'gh:superdocsio/getsearchablepdf-claude-plugin', 'gh:superme-ai/superme-plugins', 'gh:supermetrics-public/claude-marketing-plugin',
+  'gh:tableau/tableau-plugin', 'gh:taboola/realize-claude-plugin', 'gh:terpomo-io/pmitz-plugin', 'gh:thoughtspot/spottercode-mcp-plugin',
+  'gh:topoteretes/cognee-integrations', 'gh:treblle/treblle-mcp-plugin', 'gh:tres-finance-public/tres-claude-plugin',
+  'gh:tryflint/claude-code-plugin', 'gh:tsedmandc/voila-api-skill', 'gh:twelvelabs-io/twelve-labs-claude-code-plugin',
+  'gh:ui5/plugins-coding-agents', 'gh:ukg/ukg-ai-marketplace', 'gh:umairalisadaqat/weinc-claude-plugin',
+  'gh:unbounce/agent-plugins', 'gh:unleash/unleash-claude-skills', 'gh:upbound/skills', 'gh:vaadin/agent-skills',
+  'gh:vaisala-xweather/xweather-agent-skills', 'gh:vantainc/vanta-mcp-plugin', 'gh:veriacta/veriacta-mcp',
+  'gh:versori/cli', 'gh:vid-io/vidiq-mcp', 'gh:wix-incubator/whenever-claude-plugin', 'gh:workday/everywhere',
+  'gh:zapier/mcp']
 scans:
 - on: 2026-12-06
   method: api
@@ -34,5 +95,25 @@ scans:
   found: 30
   by: aggregators-track agent
   note: 'checked live today: landing page, llms.txt/robots/sitemap and entry points'
+- on: 2026-12-06
+  method: scrape
+  coverage: sample
+  found: 14
+  listed: 20
+  new: 14
+  matched: 6
+  by: registry.py harvest (claude-plugins)
+  note: '20 listed, 20 taken, 14 seeds (origin not harvested), 6 matched to harvested ingredients, not
+    read: trial run: stopped after 20 items (--limit)'
+- on: 2026-12-06
+  method: scrape
+  coverage: full
+  found: 283
+  listed: 623
+  new: 270
+  matched: 337
+  by: registry.py harvest (claude-plugins)
+  note: 623 listed, 623 taken, 283 seeds (origin not harvested), 337 matched to harvested ingredients,
+    200 origin repositories added as discovered sources
 notes: leads_to are the external repos referenced most often in marketplace.json (no popularity ranking
   exists). Separate claude.com/skills and /marketplace/connectors-plugins pages not examined.

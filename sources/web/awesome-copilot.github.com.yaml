@@ -10,7 +10,7 @@ access: free
 size: 226 agents, 196 instructions, 469 skills, 243 plugins, 66 extensions (homepage, 2026-12-06)
 popularity: {stars: 41867, as_of: 2026-12-06}
 license: MIT
-status: queued
+status: mined
 status_note: ''
 priority: high
 discovered:
@@ -18,6 +18,7 @@ discovered:
   via: search:web 'awesome copilot agents prompts instructions website browse custom agents'
 harvest_hint: Site is generated from gh:github/awesome-copilot - git clone that repo (agents/*.agent.md,
   instructions/, skills/, plugins/); llms.txt on the site.
+harvest_rules: {adapter: awesome-copilot}
 scans:
 - on: 2026-12-06
   method: manual
@@ -25,4 +26,23 @@ scans:
   found: 0
   by: aggregators-track agent
   note: 'checked live today: landing page, llms.txt/robots/sitemap and entry points'
+- on: 2026-12-06
+  method: scrape
+  coverage: sample
+  found: 0
+  listed: 200
+  new: 0
+  matched: 200
+  by: registry.py harvest (awesome-copilot)
+  note: '200 listed, 200 taken, 0 seeds (origin not harvested), 200 matched to harvested ingredients,
+    not read: trial run: stopped after 200 items (--limit)'
+- on: 2026-12-06
+  method: scrape
+  coverage: full
+  found: 0
+  listed: 891
+  new: 0
+  matched: 891
+  by: registry.py harvest (awesome-copilot)
+  note: 891 listed, 891 taken, 0 seeds (origin not harvested), 891 matched to harvested ingredients
 notes: Harvest the repo, not the site.

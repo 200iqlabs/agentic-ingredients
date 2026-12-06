@@ -9,14 +9,16 @@ kinds: [skill, plugin, mcp-server, agent, hook, command]
 platforms: [claude-code, codex, cursor, agent-skills]
 access: free
 size: 17,639+ skills, 13,237+ plugins, 3,269+ plugin marketplaces, 4,788+ MCP servers (llms.txt, 2026-12-06)
-status: queued
-status_note: ''
+status: partial
+status_note: only the top lists of /llms-full.txt; the full catalog is one page per item (sitemaps) and
+  was not read
 priority: high
 discovered: {on: 2026-12-06, via: 'search:web ''claude code skills directory marketplace'''}
 harvest_hint: https://claudemarketplaces.com/llms.txt and /llms-full.txt (268 KB) carry counts, category
   lists, top skills/MCP/marketplaces with links; detail pages /plugins/<owner>-<repo>, /skills/<owner>/<repo>/<skill>.
   robots.txt disallows /api/; catalog is built from a public R2 snapshot (URL not published). Origins
   are GitHub repos.
+harvest_rules: {adapter: claudemarketplaces}
 leads_to: ['gh:morluto/rea', 'gh:obra/superpowers', 'gh:affaan-m/ecc', 'gh:mattpocock/skills', 'gh:n8n-io/n8n',
   'gh:anthropics/skills', 'gh:f/prompts.chat', 'gh:anthropics/claude-code', 'gh:nextlevelbuilder/ui-ux-pro-max-skill',
   'gh:graphify-labs/graphify', 'gh:vercel/next.js', 'gh:garrytan/gstack', 'gh:juliusbrussee/caveman',
@@ -32,3 +34,25 @@ scans:
   found: 30
   by: aggregators-track agent
   note: 'checked live today: landing page, llms.txt/robots/sitemap and entry points'
+- on: 2026-12-06
+  method: scrape
+  coverage: sample
+  found: 51
+  listed: 60
+  new: 51
+  matched: 8
+  by: registry.py harvest (claudemarketplaces)
+  note: '60 listed, 59 taken, 51 seeds (origin not harvested), 8 matched to harvested ingredients, not
+    read: only the top lists of /llms-full.txt; the full catalog is one page per item (sitemaps) and was
+    not read'
+- on: 2026-12-06
+  method: scrape
+  coverage: partial
+  found: 51
+  listed: 60
+  new: 0
+  matched: 8
+  by: registry.py harvest (claudemarketplaces)
+  note: '60 listed, 59 taken, 51 seeds (origin not harvested), 8 matched to harvested ingredients, not
+    read: only the top lists of /llms-full.txt; the full catalog is one page per item (sitemaps) and was
+    not read'

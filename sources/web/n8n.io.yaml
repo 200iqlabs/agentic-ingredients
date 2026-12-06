@@ -8,11 +8,27 @@ kinds: [workflow]
 platforms: [n8n]
 access: free
 size: 9,658 AI templates (2026-12-06)
-status: queued
-status_note: ''
+status: partial
+status_note: 'trial run: stopped after 10 items (--limit)'
 priority: low
 discovered:
   on: 2026-12-06
   via: search:web 'multi-agent workflow templates marketplace n8n crewai relevance ai'
 harvest_hint: n8n has a public templates API (api.n8n.io/templates/search) - filter for multi-agent
+harvest_rules:
+  adapter: n8n-templates
+  categories: [AI]
+  note: 'api.n8n.io disallows all in robots.txt: sitemap + template pages, AI category only'
+scans:
+- on: 2026-12-06
+  method: scrape
+  coverage: sample
+  found: 10
+  listed: 10
+  new: 10
+  matched: 0
+  by: registry.py harvest (n8n-templates)
+  note: '10 listed, 10 taken, 10 items hosted by the site, 0 seeds (origin not harvested), 0 matched to
+    harvested ingredients, 56 skipped: not in an AI category, not read: trial run: stopped after 10 items
+    (--limit)'
 notes: ''

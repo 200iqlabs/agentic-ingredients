@@ -1,0 +1,14 @@
+id: gh:anthropics/life-sciences
+name: anthropics/life-sciences
+url: https://github.com/anthropics/life-sciences
+type: collection
+description: Repository listed by web:claude.com/plugins with 14 item(s) (plugin), e.g. AdisInsight, BioRender,
+  bioRxiv.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+priority: high
+discovered: {on: 2026-12-06, via: 'web:claude.com/plugins'}
+harvest_hint: git clone; seeds from web:claude.com/plugins point here (ingredients/web/ file of web:claude.com/plugins,
+  field origin)

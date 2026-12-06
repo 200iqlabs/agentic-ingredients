@@ -9,8 +9,8 @@ platforms: [claude-code, codex, agent-skills]
 access: free
 size: '51,921 items from 10,776 repos: 42,828 skills, 6,365 plugins, 2,179 subagents, 467 commands, 25
   hooks, 21 memory tools, 18 automations, 18 CLAUDE.md examples (API /meta, 2026-12-06)'
-status: queued
-status_note: ''
+status: partial
+status_note: 'trial run: stopped after 15 items (--limit)'
 priority: high
 discovered:
   on: 2026-12-06
@@ -19,6 +19,9 @@ harvest_hint: 'Public read-only JSON API, CORS *, no key: GET https://claudeskil
   categories), /api/v1/search?q=&type=skill|subagent|plugin|command|hook|automation|memory-tool|claude-md-example&category=&limit<=100&offset=&sort=stars|newest,
   /api/v1/items/<slug>. Each item has source.repo and source.url (GitHub tree path). Also sitemap.xml
   and llms.txt.'
+harvest_rules:
+  adapter: claudeskills
+  note: listing pages; /api is closed to generic clients by robots.txt
 leads_to: ['gh:openclaw/openclaw', 'gh:mattpocock/skills', 'gh:obra/superpowers', 'gh:affaan-m/ecc', 'gh:nousresearch/hermes-agent',
   'gh:react/react', 'gh:multica-ai/andrej-karpathy-skills', 'gh:n8n-io/n8n', 'gh:dietrichgebert/ponytail',
   'gh:anthropics/skills', 'gh:microsoft/vscode', 'gh:f/prompts.chat', 'gh:langgenius/dify', 'gh:nextlevelbuilder/ui-ux-pro-max-skill',
@@ -33,5 +36,49 @@ scans:
   found: 30
   by: aggregators-track agent
   note: 'checked live today: landing page, llms.txt/robots/sitemap and entry points'
+- on: 2026-12-06
+  method: scrape
+  coverage: sample
+  found: 192
+  listed: 200
+  new: 192
+  matched: 8
+  by: registry.py harvest (claudeskills)
+  note: '200 listed, 200 taken, 192 seeds (origin not harvested), 8 matched to harvested ingredients,
+    not read: trial run: stopped after 200 items (--limit)'
+- on: 2026-12-06
+  method: scrape
+  coverage: sample
+  found: 22
+  listed: 60
+  new: 20
+  matched: 38
+  by: registry.py harvest (claudeskills)
+  note: '60 listed, 60 taken, 22 seeds (origin not harvested), 38 matched to harvested ingredients, not
+    read: trial run: stopped after 60 items (--limit)'
+- on: 2026-12-06
+  method: scrape
+  coverage: sample
+  found: 0
+  listed: 0
+  new: 0
+  matched: 0
+  by: registry.py harvest (claudeskills)
+  note: '0 listed, 0 taken, 0 seeds (origin not harvested), 0 matched to harvested ingredients, not read:
+    https://claudeskills.info/subagents/ listed nothing (layout changed?); https://claudeskills.info/claude-code-commands/directory/
+    listed nothing (layout changed?); https://claudeskills.info/hooks/ listed nothing (layout changed?);
+    https://claudeskills.info/automations/ listed nothing (layout changed?); https://claudeskills.info/memory-tools/
+    listed nothing (layout changed?); https://claudeskills.info/claude-md-examples/ listed nothing (layout
+    changed?)'
+- on: 2026-12-06
+  method: scrape
+  coverage: sample
+  found: 15
+  listed: 15
+  new: 15
+  matched: 0
+  by: registry.py harvest (claudeskills)
+  note: '15 listed, 15 taken, 15 seeds (origin not harvested), 0 matched to harvested ingredients, not
+    read: trial run: stopped after 15 items (--limit)'
 notes: '''stars'' in API results are repository stars of the source repo, not per-item. Best machine-readable
   entry point found today for subagents, commands and hooks.'

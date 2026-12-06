@@ -1,0 +1,14 @@
+id: gh:zapier/mcp
+name: zapier/mcp
+url: https://github.com/zapier/mcp
+type: collection
+description: Repository listed by web:claude.com/plugins with 2 item(s) (plugin), e.g. Zapier for Home
+  Services, Zapier for Sales.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+priority: high
+discovered: {on: 2026-12-06, via: 'web:claude.com/plugins'}
+harvest_hint: git clone; seeds from web:claude.com/plugins point here (ingredients/web/ file of web:claude.com/plugins,
+  field origin)

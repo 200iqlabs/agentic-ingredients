@@ -1,0 +1,14 @@
+id: gh:intuit/intuit-plugins-official
+name: intuit/intuit-plugins-official
+url: https://github.com/intuit/intuit-plugins-official
+type: collection
+description: Repository listed by web:claude.com/plugins with 2 item(s) (plugin), e.g. Intuit Developer,
+  QuickBooks Labs.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+priority: high
+discovered: {on: 2026-12-06, via: 'web:claude.com/plugins'}
+harvest_hint: git clone; seeds from web:claude.com/plugins point here (ingredients/web/ file of web:claude.com/plugins,
+  field origin)

@@ -11,7 +11,7 @@ size: '2,121 components: 1,001 skills, 424 agents, 288 commands, 183 MCP configs
   52 mods, 18 loops (catalog.json generatedAt 2026-12-06T03:18Z)'
 popularity: {stars: 34830, as_of: 2026-12-06}
 license: MIT
-status: queued
+status: harvested
 status_note: ''
 priority: high
 discovered: {on: 2026-12-06, via: known}
@@ -19,6 +19,11 @@ harvest_hint: 'Full JSON catalog: GET https://www.aitmpl.com/api/v1/catalog.json
   category, path, description, downloads, install.command, urls) or /api/v1/catalog/<type>.json; one component:
   /component-content/<type>/<category>/<name>.json. Source of truth is gh:davila7/claude-code-templates
   (git clone). Stars = that repo.'
+harvest_rules: {adapter: aitmpl}
+leads_to: ['gh:broomva/skills', 'gh:dozimple-labs/sap-skills', 'gh:el-frontend/software-engineering-skills',
+  'gh:gaffaai/gaffa-for-ai', 'gh:humanai-news/humanai-skills', 'gh:mrahmadt/job-application-assistant',
+  'gh:navedux/illos-skills', 'gh:neondatabase/postgres-skills', 'gh:sequenzy/skills', 'gh:socialcrawl/skills',
+  'gh:t3dotgg/tstack']
 scans:
 - on: 2026-12-06
   method: api
@@ -27,5 +32,26 @@ scans:
   by: aggregators-track agent
   note: catalog.json fetched and counted; items originate in gh:davila7/claude-code-templates, so no external
     leads
+- on: 2026-12-06
+  method: api
+  coverage: sample
+  found: 0
+  listed: 201
+  new: 0
+  matched: 200
+  by: registry.py harvest (aitmpl)
+  note: '201 listed, 200 taken, 0 seeds (origin not harvested), 200 matched to harvested ingredients,
+    1 skipped: no description, not read: trial run: stopped after 200 items (--limit)'
+- on: 2026-12-06
+  method: api
+  coverage: full
+  found: 257
+  listed: 1938
+  new: 257
+  matched: 1679
+  by: registry.py harvest (aitmpl)
+  note: '1938 listed, 1936 taken, 257 seeds (origin not harvested), 1679 matched to harvested ingredients,
+    11 origin repositories added as discovered sources, 183 skipped: MCP config (out of scope), 2 skipped:
+    no description'
 notes: Site is a front-end for one repository; harvesting gh:davila7/claude-code-templates is equivalent.
   Also has /plugins page listing plugin marketplaces.

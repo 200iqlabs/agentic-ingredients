@@ -9,14 +9,15 @@ platforms: [agent-skills, claude-code, codex, cursor, gemini-cli, copilot, openc
 access: free
 size: homepage payload says totalSkills 9907 on leaderboard; 'All Time' tab 1,670,572 (2026-12-06); third
   parties quote ~1.37M skills
-status: queued
-status_note: ''
+status: partial
+status_note: 'trial run: stopped after 30 items (--limit)'
 priority: high
 discovered: {on: 2026-12-06, via: known}
 harvest_hint: Sitemap index https://www.skills.sh/sitemap.xml (sitemap-skills-1..N.xml, sitemap-owners.xml)
   lists every skill page. JSON search exists at https://skills.sh/api/search?q=<q> (returns id, source
   owner/repo, skillId, installs) but robots.txt disallows /api/ and /search - prefer sitemap + page HTML
   (Next.js RSC payload carries source+installs). Origins are GitHub repos (source = owner/repo).
+harvest_rules: {adapter: skills-sh, note: 'robots.txt closes /api/ and /search: sitemap + skill pages'}
 leads_to: ['gh:mattpocock/skills', 'gh:microsoft/azure-skills', 'gh:heygen-com/hyperframes', 'gh:larksuite/cli',
   'gh:prime-skills/runcomfy-agent-skills', 'gh:remotion-dev/skills', 'gh:coreyhaines31/marketingskills',
   'gh:leonxlnx/taste-skill', 'gh:101-skills/superpowers', 'gh:juliusbrussee/caveman', 'gh:magentosh/superpowers',
@@ -32,6 +33,16 @@ scans:
   found: 30
   by: aggregators-track agent
   note: 'checked live today: landing page, llms.txt/robots/sitemap and entry points'
+- on: 2026-12-06
+  method: scrape
+  coverage: sample
+  found: 29
+  listed: 30
+  new: 29
+  matched: 1
+  by: registry.py harvest (skills-sh)
+  note: '30 listed, 30 taken, 29 seeds (origin not harvested), 1 matched to harvested ingredients, not
+    read: trial run: stopped after 30 items (--limit)'
 notes: Homepage leaderboard contains many near-identical 'superpowers' repos under unrelated owners (101-skills,
   magentosh, qu-skills, skills-shell, bankai-skills, its-a-skill-issue, beltsh) with ~2-5M installs each
   - possible install inflation/clones; verify before trusting install counts.
