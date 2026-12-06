@@ -162,7 +162,16 @@ class Repo:
     @property
     def model(self) -> str:
         emb = self.config["embedding"]
-        return os.environ.get(emb.get("env_override", "INGREDIENTS_EMBED_MODEL")) or emb["model"]
+        env = os.environ.get(emb.get("env_override", "INGREDIENTS_EMBED_MODEL"))
+        if env:
+            return env
+        # A station keeps its own tag in config.local.yaml (outside git), so nobody has to export a variable.
+        local = self.root / "config.local.yaml"
+        if local.exists():
+            station = ((load_yaml(local) or {}).get("embedding") or {}).get("model")
+            if station:
+                return str(station)
+        return emb["model"]
 
     # vocabularies
     def vocab(self, name: str) -> list[str]:

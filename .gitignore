@@ -3,3 +3,4 @@ index/
 .venv/
 .staging/
 __pycache__/
+config.local.yaml

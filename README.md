@@ -33,7 +33,7 @@ ollama serve                                   # serwer, jeśli nie działa w tl
 ollama pull embeddinggemma-2:270m-q8_0-text    # model z config.yaml, ok. 290 MB
 ```
 
-Stacja, która ma inny wariant tego modelu, może go wskazać zmienną `INGREDIENTS_EMBED_MODEL` (np. `embeddinggemma-2:270m-bf16-text` na Macu). Indeks zbudowany jednym znacznikiem nie jest porównywany z zapytaniem liczonym innym — `find` wtedy odmawia i mówi, żeby przebudować indeks.
+Stacja, która ma inny wariant tego modelu, może go wskazać na stałe w pliku stacji `config.local.yaml` w korzeniu repo (poza gitem; `embedding:` → `model: embeddinggemma-2:270m-bf16-text` na Macu) albo jednorazowo zmienną `INGREDIENTS_EMBED_MODEL`, która ma pierwszeństwo. Indeks zbudowany jednym znacznikiem nie jest porównywany z zapytaniem liczonym innym — `find` wtedy odmawia i mówi, żeby przebudować indeks.
 
 ## Jak szukać
 

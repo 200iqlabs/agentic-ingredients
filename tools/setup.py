@@ -31,10 +31,12 @@ def run(cmd: list[str]) -> int:
     return subprocess.run(cmd).returncode
 
 
-def read_config_value(section: str, key: str) -> str | None:
-    """Read `key:` under `section:` from config.yaml without PyYAML (it may not exist yet)."""
+def read_config_value(section: str, key: str, name: str = "config.yaml") -> str | None:
+    """Read `key:` under `section:` from a config file without PyYAML (it may not exist yet)."""
     current = None
-    for line in (ROOT / "config.yaml").read_text(encoding="utf-8").splitlines():
+    if not (ROOT / name).exists():
+        return None
+    for line in (ROOT / name).read_text(encoding="utf-8").splitlines():
         if not line.strip() or line.lstrip().startswith("#"):
             continue
         if not line.startswith(" "):
@@ -76,7 +78,9 @@ def main() -> int:
 
     print("2. Ollama and the embedding model")
     url = read_config_value("embedding", "ollama_url") or "http://127.0.0.1:11434"
-    model = os.environ.get("INGREDIENTS_EMBED_MODEL") or read_config_value("embedding", "model")
+    model = (os.environ.get("INGREDIENTS_EMBED_MODEL")
+             or read_config_value("embedding", "model", "config.local.yaml")
+             or read_config_value("embedding", "model"))
     try:
         with urllib.request.urlopen(url.rstrip("/") + "/api/tags", timeout=5) as resp:
             tags = [m.get("name") for m in json.loads(resp.read()).get("models", [])]
@@ -88,7 +92,7 @@ def main() -> int:
         print(f"  Ollama answers, model {model} is present")
     else:
         print(f"  Ollama answers, but model {model} is not on this station. Pull it: ollama pull {model}")
-        print("  (or point INGREDIENTS_EMBED_MODEL at a tag you have; present: " + ", ".join(sorted(t for t in tags if t)) + ")")
+        print("  (or name a tag you have in config.local.yaml - embedding: / model: <tag>; present: " + ", ".join(sorted(t for t in tags if t)) + ")")
     print("Ready. Next: tools/py tools/registry.py index")
     return 0
 
