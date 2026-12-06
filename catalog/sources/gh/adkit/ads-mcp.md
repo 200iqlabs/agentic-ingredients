@@ -10,4 +10,4 @@ Repository of plugin adkit listed in gh:davepoon/buildwithclaude. Run and report
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [adkit](https://github.com/adkit/ads-mcp) |  |  |  | Run and report on ad campaigns from Claude Code: Meta, Google, TikTok, Reddit, LinkedIn, X, Microsoft and Pinterest Ads through AdKit's hosted MCP server, which can also search co… |
+| [adkit](https://github.com/adkit/ads-mcp) | agent-building, marketing |  |  | Run and report on ad campaigns from Claude Code: Meta, Google, TikTok, Reddit, LinkedIn, X, Microsoft and Pinterest Ads through AdKit's hosted MCP server, which can also search co… |

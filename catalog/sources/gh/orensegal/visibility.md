@@ -10,4 +10,4 @@ Repository of plugin visibility listed in gh:davepoon/buildwithclaude. Plan and 
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [visibility](https://github.com/OrenSegal/visibility) |  |  |  | Plan and run listings for a project on marketplaces and directories, from a catalog of 98 platforms and paying channels. plan scans for listable assets and ranks where the project… |
+| [visibility](https://github.com/OrenSegal/visibility) | devops-infrastructure, project-management, operations |  |  | Plan and run listings for a project on marketplaces and directories, from a catalog of 98 platforms and paying channels. plan scans for listable assets and ranks where the project… |

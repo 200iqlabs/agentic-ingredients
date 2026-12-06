@@ -10,4 +10,4 @@ Repository of plugin reevesagents listed in gh:davepoon/buildwithclaude. Lets Cl
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [reevesagents](https://github.com/mertkayacs/reevesagents-skill) |  |  |  | Lets Claude Code start other AI coding CLIs (Claude Code, Codex, Kimi, Qwen, OpenCode) in their own tmux windows, send them prompts, read their output and stop them, through the r… |
+| [reevesagents](https://github.com/mertkayacs/reevesagents-skill) | agent-building |  |  | Lets Claude Code start other AI coding CLIs (Claude Code, Codex, Kimi, Qwen, OpenCode) in their own tmux windows, send them prompts, read their output and stop them, through the r… |

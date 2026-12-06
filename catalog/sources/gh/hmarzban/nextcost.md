@@ -10,4 +10,4 @@ Repository of plugin nextcost listed in gh:davepoon/buildwithclaude. A band abov
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [nextcost](https://github.com/HMarzban/nextcost/tree/HEAD/plugins/nextcost) |  |  |  | A band above the prompt that prices the next message before it is sent: a countdown to the prompt cache going cold and what re-warming it will cost, plus session cost, context fil… |
+| [nextcost](https://github.com/HMarzban/nextcost/tree/HEAD/plugins/nextcost) | agent-building, ai-ml |  |  | A band above the prompt that prices the next message before it is sent: a countdown to the prompt cache going cold and what re-warming it will cost, plus session cost, context fil… |

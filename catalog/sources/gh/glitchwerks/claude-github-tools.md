@@ -10,4 +10,4 @@ Repository of plugin claude-github-tools listed in gh:davepoon/buildwithclaude. 
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [claude-github-tools](https://github.com/glitchwerks/claude-github-tools) |  |  |  | GitHub workflow skills for Claude Code - issue creation, PR review triage, backlog summaries/quick-wins, release status, and GitHub Actions authoring. Seven skills; three pure-LLM… |
+| [claude-github-tools](https://github.com/glitchwerks/claude-github-tools) | agent-building |  |  | GitHub workflow skills for Claude Code - issue creation, PR review triage, backlog summaries/quick-wins, release status, and GitHub Actions authoring. Seven skills; three pure-LLM… |

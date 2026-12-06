@@ -10,4 +10,4 @@ Repository linked from the list gh:voltagent/awesome-agent-skills. [https://gith
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [superpowers-lab](https://github.com/obra/superpowers-lab) |  |  |  | Experimental skills for Superpowers: tmux automation for interactive CLIs, MCP server discovery, duplicate function detection, headless Windows VM |
+| [superpowers-lab](https://github.com/obra/superpowers-lab) | agent-building |  |  | Experimental skills for Superpowers: tmux automation for interactive CLIs, MCP server discovery, duplicate function detection, headless Windows VM |

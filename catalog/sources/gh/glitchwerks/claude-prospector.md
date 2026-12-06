@@ -10,4 +10,4 @@ Repository of plugin claude-prospector listed in gh:davepoon/buildwithclaude. Cl
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [claude-prospector](https://github.com/glitchwerks/claude-prospector) |  |  |  | Claude Code efficiency and hygiene toolkit. Surfaces token spend across the 5h / 7d / Sonnet-7d billing windows with per-model / per-agent / per-skill attribution, and audits your… |
+| [claude-prospector](https://github.com/glitchwerks/claude-prospector) | agent-building |  |  | Claude Code efficiency and hygiene toolkit. Surfaces token spend across the 5h / 7d / Sonnet-7d billing windows with per-model / per-agent / per-skill attribution, and audits your… |

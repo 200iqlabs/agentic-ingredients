@@ -10,4 +10,4 @@ Repository of plugin convika listed in gh:davepoon/buildwithclaude. Publish a pa
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [convika](https://github.com/tomoyaf/convika-mcp/tree/HEAD/plugins/convika) |  |  |  | Publish a page Claude wrote, or an HTML file in your repo, at a convika.com address or on your own domain. Convika keeps signups from the page's form and counts visits, traffic so… |
+| [convika](https://github.com/tomoyaf/convika-mcp/tree/HEAD/plugins/convika) | marketing, agent-building |  |  | Publish a page Claude wrote, or an HTML file in your repo, at a convika.com address or on your own domain. Convika keeps signups from the page's form and counts visits, traffic so… |

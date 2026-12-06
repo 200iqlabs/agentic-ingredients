@@ -10,4 +10,4 @@ Repository of plugin testoptim listed in gh:davepoon/buildwithclaude. Run AI QA 
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [testoptim](https://github.com/TestOptim-AI/testoptim-mcp) |  |  |  | Run AI QA tests on your web app from Claude Code and fix the bugs they find. The testoptim-qa skill re-tests the pages you changed with TestOptim, reads the critical and high issu… |
+| [testoptim](https://github.com/TestOptim-AI/testoptim-mcp) | testing-qa |  |  | Run AI QA tests on your web app from Claude Code and fix the bugs they find. The testoptim-qa skill re-tests the pages you changed with TestOptim, reads the critical and high issu… |

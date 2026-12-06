@@ -10,4 +10,4 @@ Repository of plugin papi listed in gh:davepoon/buildwithclaude. Persistent proj
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [papi](https://github.com/getpapi/papi) |  |  |  | Persistent project management inside your AI coding tool. PAPI turns a plan into a cycle of scoped tasks, hands each one to your agent with a build spec, records what actually hap… |
+| [papi](https://github.com/getpapi/papi) | software-engineering |  |  | Persistent project management inside your AI coding tool. PAPI turns a plan into a cycle of scoped tasks, hands each one to your agent with a build spec, records what actually hap… |

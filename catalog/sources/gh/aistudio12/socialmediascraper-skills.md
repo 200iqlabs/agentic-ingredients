@@ -10,4 +10,4 @@ Repository of plugin socialmediascraper-research listed in gh:davepoon/buildwith
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [socialmediascraper-research](https://github.com/aistudio12/socialmediascraper-skills) |  |  |  | 20 MIT social media research Skills. Free installation; data operations need customer OAuth/API keys and prepaid API balance. Static metadata validation only; no paid end-to-end r… |
+| [socialmediascraper-research](https://github.com/aistudio12/socialmediascraper-skills) | research |  |  | 20 MIT social media research Skills. Free installation; data operations need customer OAuth/API keys and prepaid API balance. Static metadata validation only; no paid end-to-end r… |

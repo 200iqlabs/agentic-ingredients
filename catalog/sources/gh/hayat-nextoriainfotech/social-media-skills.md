@@ -10,4 +10,4 @@ Repository of plugin personaxpand-social-media-skills listed in gh:davepoon/buil
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [personaxpand-social-media-skills](https://github.com/hayat-nextoriainfotech/social-media-skills) |  |  |  | Draft replies to social media comments and DMs in your own voice, sort your inbox, design auto-reply rules, and write, plan and report on posts. Works on pasted text with no accou… |
+| [personaxpand-social-media-skills](https://github.com/hayat-nextoriainfotech/social-media-skills) | agent-building, personal-productivity |  |  | Draft replies to social media comments and DMs in your own voice, sort your inbox, design auto-reply rules, and write, plan and report on posts. Works on pasted text with no accou… |

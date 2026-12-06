@@ -10,4 +10,4 @@ Repository of plugin pinboard listed in gh:davepoon/buildwithclaude. Keep the re
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [pinboard](https://github.com/Eleven-Estudio/claude-pinboard) |  |  |  | Keep the replies, notes and checklists you still need in a side pane next to the chat, so they don't scroll away while you keep working: pin Claude's last reply with /pin, hover a… |
+| [pinboard](https://github.com/Eleven-Estudio/claude-pinboard) | agent-building, personal-productivity, project-management |  |  | Keep the replies, notes and checklists you still need in a side pane next to the chat, so they don't scroll away while you keep working: pin Claude's last reply with /pin, hover a… |

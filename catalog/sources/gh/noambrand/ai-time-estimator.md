@@ -10,4 +10,4 @@ Repository of plugin ai-time-estimator listed in gh:davepoon/buildwithclaude. An
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [ai-time-estimator](https://github.com/noambrand/ai-time-estimator) |  |  |  | Answers "how long will this take?" in Claude Code's own working minutes, measured from your local transcripts. A read-only subagent counts the work in 2-3 scenarios and a script t… |
+| [ai-time-estimator](https://github.com/noambrand/ai-time-estimator) | agent-building |  |  | Answers "how long will this take?" in Claude Code's own working minutes, measured from your local transcripts. A read-only subagent counts the work in 2-3 scenarios and a script t… |

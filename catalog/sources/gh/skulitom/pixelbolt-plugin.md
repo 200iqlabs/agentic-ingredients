@@ -10,4 +10,4 @@ Repository of plugin pixelbolt listed in gh:davepoon/buildwithclaude. Pixel art 
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [pixelbolt](https://github.com/skulitom/pixelbolt-plugin) |  |  |  | Pixel art and sprite animation from editable JSON recipes, with particle and fluid effects; exports PNG/GIF/APNG and atlases. |
+| [pixelbolt](https://github.com/skulitom/pixelbolt-plugin) | media-creative |  |  | Pixel art and sprite animation from editable JSON recipes, with particle and fluid effects; exports PNG/GIF/APNG and atlases. |

@@ -10,4 +10,4 @@ Repository of plugin pro-launch listed in gh:davepoon/buildwithclaude. Take an a
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [pro-launch](https://github.com/jack-reson8/pro-launch/tree/HEAD/plugins/pro-launch) |  |  |  | Take an app or product from idea to launch, taste-first: positioning, naming with domain and trademark checks, reference hunting, style frames beside named references, feature map… |
+| [pro-launch](https://github.com/jack-reson8/pro-launch/tree/HEAD/plugins/pro-launch) | product-management |  |  | Take an app or product from idea to launch, taste-first: positioning, naming with domain and trademark checks, reference hunting, style frames beside named references, feature map… |

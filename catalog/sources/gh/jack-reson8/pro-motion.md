@@ -10,4 +10,4 @@ Repository of plugin pro-motion listed in gh:davepoon/buildwithclaude. Audio-fir
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [pro-motion](https://github.com/jack-reson8/pro-motion/tree/HEAD/plugins/pro-motion) |  |  |  | Audio-first motion-graphics launch, brand and TVC films rendered in code (canvas to MP4) and cut to the music: music plan and generator prompts, beat analysis from the spectrogram… |
+| [pro-motion](https://github.com/jack-reson8/pro-motion/tree/HEAD/plugins/pro-motion) | media-creative |  |  | Audio-first motion-graphics launch, brand and TVC films rendered in code (canvas to MP4) and cut to the music: music plan and generator prompts, beat analysis from the spectrogram… |

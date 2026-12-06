@@ -10,4 +10,4 @@ Repository of plugin auten listed in gh:davepoon/buildwithclaude. Computer use f
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [auten](https://github.com/auten-ai/auten-mcp/tree/HEAD/plugin) |  |  |  | Computer use for Claude Code: click, type and read the screen on your Mac, Windows or Linux computer and your Android phone over USB (beta), even in apps with no API. Reads the ac… |
+| [auten](https://github.com/auten-ai/auten-mcp/tree/HEAD/plugin) | agent-building |  |  | Computer use for Claude Code: click, type and read the screen on your Mac, Windows or Linux computer and your Android phone over USB (beta), even in apps with no API. Reads the ac… |

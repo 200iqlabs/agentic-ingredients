@@ -10,4 +10,4 @@ Repository of plugin movoa listed in gh:davepoon/buildwithclaude. MCP server and
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [movoa](https://github.com/hanshs474/movoa-mcp) |  |  |  | MCP server and video generation skill for movoa.ai: generate short video clips with synchronized audio from text prompts or photos using your MOVOA_API_KEY. |
+| [movoa](https://github.com/hanshs474/movoa-mcp) | media-creative |  |  | MCP server and video generation skill for movoa.ai: generate short video clips with synchronized audio from text prompts or photos using your MOVOA_API_KEY. |

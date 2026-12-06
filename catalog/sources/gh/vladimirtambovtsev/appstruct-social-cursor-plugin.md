@@ -10,4 +10,4 @@ Repository of plugin appstruct-social listed in gh:davepoon/buildwithclaude. Con
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [appstruct-social](https://github.com/VladimirTambovtsev/appstruct-social-cursor-plugin) |  |  |  | Connect Claude Code to AppStruct Social to read channels and measured analytics and prepare unscheduled drafts for review. Includes a workflow skill and remote HTTP MCP connection… |
+| [appstruct-social](https://github.com/VladimirTambovtsev/appstruct-social-cursor-plugin) | agent-building, devops-infrastructure |  |  | Connect Claude Code to AppStruct Social to read channels and measured analytics and prepare unscheduled drafts for review. Includes a workflow skill and remote HTTP MCP connection… |

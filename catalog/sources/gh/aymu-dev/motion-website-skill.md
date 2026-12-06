@@ -10,4 +10,4 @@ Repository of plugin motion-website listed in gh:davepoon/buildwithclaude. Build
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [motion-website](https://github.com/aymu-dev/motion-website-skill/tree/HEAD/plugins/motion-website) |  |  |  | Builds websites and landing pages whose hero does something on screen (a camera fly-through into a photo, a WebGL particle portrait, a photo that moves like water) in Next.js, Rea… |
+| [motion-website](https://github.com/aymu-dev/motion-website-skill/tree/HEAD/plugins/motion-website) | media-creative, design-ux, software-engineering |  |  | Builds websites and landing pages whose hero does something on screen (a camera fly-through into a photo, a WebGL particle portrait, a photo that moves like water) in Next.js, Rea… |

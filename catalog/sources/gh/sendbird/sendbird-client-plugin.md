@@ -10,4 +10,4 @@ Repository of plugin sendbird-client listed in gh:davepoon/buildwithclaude. 18 s
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [sendbird-client](https://github.com/sendbird/sendbird-client-plugin/tree/HEAD/plugins/sendbird-client) |  |  |  | 18 skills and 4 agents that add Sendbird Chat (including authentication and sessions), UIKit, and Calls to iOS, Android, React, and React Native apps, writing code from Sendbird d… |
+| [sendbird-client](https://github.com/sendbird/sendbird-client-plugin/tree/HEAD/plugins/sendbird-client) | agent-building |  |  | 18 skills and 4 agents that add Sendbird Chat (including authentication and sessions), UIKit, and Calls to iOS, Android, React, and React Native apps, writing code from Sendbird d… |

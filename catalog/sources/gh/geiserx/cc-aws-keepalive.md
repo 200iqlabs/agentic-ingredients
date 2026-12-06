@@ -10,4 +10,4 @@ Repository of plugin cc-aws-keepalive listed in gh:davepoon/buildwithclaude. Kee
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [cc-aws-keepalive](https://github.com/GeiserX/cc-aws-keepalive) |  |  |  | Keeps Claude Code sessions on AWS Bedrock alive through credential expiry. Scripts for awsCredentialExport and awsAuthRefresh, added to settings.json by hand, read fresh credentia… |
+| [cc-aws-keepalive](https://github.com/GeiserX/cc-aws-keepalive) | security |  |  | Keeps Claude Code sessions on AWS Bedrock alive through credential expiry. Scripts for awsCredentialExport and awsAuthRefresh, added to settings.json by hand, read fresh credentia… |

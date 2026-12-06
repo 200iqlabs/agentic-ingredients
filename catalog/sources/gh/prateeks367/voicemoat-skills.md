@@ -10,4 +10,4 @@ Repository of plugin voicemoat-skills listed in gh:davepoon/buildwithclaude. Twe
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [voicemoat-skills](https://github.com/prateeks367/voicemoat-skills) |  |  |  | Twenty-six free skills for content on LinkedIn and Twitter: draft in your voice, audit a draft before you publish, draft comments, fix opening lines and endings, read your numbers… |
+| [voicemoat-skills](https://github.com/prateeks367/voicemoat-skills) | agent-building, content-writing |  |  | Twenty-six free skills for content on LinkedIn and Twitter: draft in your voice, audit a draft before you publish, draft comments, fix opening lines and endings, read your numbers… |

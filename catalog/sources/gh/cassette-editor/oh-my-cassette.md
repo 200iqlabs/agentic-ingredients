@@ -10,4 +10,4 @@ Repository linked from the list gh:awesome-opencode/awesome-opencode. [https://g
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [oh-my-cassette](https://github.com/Cassette-Editor/oh-my-cassette) |  |  |  | Plugin oh-my-cassette listed in gh:hashgraph-online/awesome-codex-plugins. |
+| [oh-my-cassette](https://github.com/Cassette-Editor/oh-my-cassette) | media-creative, industry-specific, software-engineering |  |  | Plugin oh-my-cassette listed in gh:hashgraph-online/awesome-codex-plugins. |

@@ -10,4 +10,4 @@ Repository of plugin nimply listed in gh:davepoon/buildwithclaude. Official Nimp
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [nimply](https://github.com/nimply/skills) |  |  |  | Official Nimply skill. Explains the AI social media workforce (agents, Planner, Inbox, automations, API, MCP) and designs a tailored setup for any business. Bundles the hosted Nim… |
+| [nimply](https://github.com/nimply/skills) | agent-building |  |  | Official Nimply skill. Explains the AI social media workforce (agents, Planner, Inbox, automations, API, MCP) and designs a tailored setup for any business. Bundles the hosted Nim… |

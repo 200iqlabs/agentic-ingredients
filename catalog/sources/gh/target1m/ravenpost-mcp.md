@@ -10,4 +10,4 @@ Repository of plugin ravenpost listed in gh:davepoon/buildwithclaude. Ravenpost 
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [ravenpost](https://github.com/target1m/ravenpost-mcp) |  |  |  | Ravenpost — draft, preview, schedule and publish social media posts to Instagram, TikTok, X, LinkedIn, Threads, Bluesky, YouTube, Pinterest and Telegram from Claude, and read foll… |
+| [ravenpost](https://github.com/target1m/ravenpost-mcp) | marketing |  |  | Ravenpost — draft, preview, schedule and publish social media posts to Instagram, TikTok, X, LinkedIn, Threads, Bluesky, YouTube, Pinterest and Telegram from Claude, and read foll… |

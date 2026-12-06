@@ -10,4 +10,4 @@ Repository of plugin ti-edgeai-skills listed in gh:davepoon/buildwithclaude. Tra
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [ti-edgeai-skills](https://github.com/saeedahmadicp/ti-edgeai-skills) |  |  |  | Train, compile, deploy and profile neural networks on Texas Instruments Edge AI processors (C7x/MMA with TIDL: TDA4VM, AM68A, AM69A, AM67A, AM62A). Five skills cover TIDL compilat… |
+| [ti-edgeai-skills](https://github.com/saeedahmadicp/ti-edgeai-skills) | agent-building, ai-ml |  |  | Train, compile, deploy and profile neural networks on Texas Instruments Edge AI processors (C7x/MMA with TIDL: TDA4VM, AM68A, AM69A, AM67A, AM62A). Five skills cover TIDL compilat… |

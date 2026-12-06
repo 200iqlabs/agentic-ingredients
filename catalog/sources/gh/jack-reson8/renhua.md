@@ -10,4 +10,4 @@ Repository of plugin renhua listed in gh:davepoon/buildwithclaude. Chinese writi
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [renhua](https://github.com/jack-reson8/renhua/tree/HEAD/plugins/renhua) |  |  |  | Chinese writing in a real person's voice for Xiaohongshu, X, diaries and product copy: removes AI tells (emoji lists, slogans, 不是而是 contrasts, stock closing questions), writes res… |
+| [renhua](https://github.com/jack-reson8/renhua/tree/HEAD/plugins/renhua) | content-writing |  |  | Chinese writing in a real person's voice for Xiaohongshu, X, diaries and product copy: removes AI tells (emoji lists, slogans, 不是而是 contrasts, stock closing questions), writes res… |

@@ -10,4 +10,4 @@ Repository of plugin meanwhile listed in gh:davepoon/buildwithclaude. Meet someo
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [meanwhile](https://github.com/radioheavy/meanwhile) |  |  |  | Meet someone while Claude Code works: type /mw, get matched 1:1 with another developer who's waiting on their agent, and chat in a side panel. 18+ only. Matching uses the gender y… |
+| [meanwhile](https://github.com/radioheavy/meanwhile) | agent-building |  |  | Meet someone while Claude Code works: type /mw, get matched 1:1 with another developer who's waiting on their agent, and chat in a side panel. 18+ only. Matching uses the gender y… |

@@ -10,4 +10,4 @@ Repository of plugin appstruct-docs listed in gh:davepoon/buildwithclaude. Conne
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [appstruct-docs](https://github.com/AppStructAI/appstruct-docs-claude-plugin) |  |  |  | Connect Claude Code to owned AppStruct Docs meeting notes and draft a source-grounded brief in the conversation. Includes a manually invoked workflow and HTTP MCP config. Requires… |
+| [appstruct-docs](https://github.com/AppStructAI/appstruct-docs-claude-plugin) | software-engineering, agent-building |  |  | Connect Claude Code to owned AppStruct Docs meeting notes and draft a source-grounded brief in the conversation. Includes a manually invoked workflow and HTTP MCP config. Requires… |

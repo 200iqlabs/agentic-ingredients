@@ -10,4 +10,4 @@ Repository of plugin theseoagent-seo-audit listed in gh:davepoon/buildwithclaude
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [theseoagent-seo-audit](https://github.com/jeremy665/theseoagent-mcp) |  |  |  | Technical SEO and AI Search (AEO) site audit workflow for Claude Code: crawlability, robots.txt, sitemaps, llms.txt, canonicals, structured data, and Core Web Vitals. Works standa… |
+| [theseoagent-seo-audit](https://github.com/jeremy665/theseoagent-mcp) | agent-building, security |  |  | Technical SEO and AI Search (AEO) site audit workflow for Claude Code: crawlability, robots.txt, sitemaps, llms.txt, canonicals, structured data, and Core Web Vitals. Works standa… |

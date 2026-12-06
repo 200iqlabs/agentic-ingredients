@@ -10,4 +10,4 @@ Repository of plugin render-policy listed in gh:davepoon/buildwithclaude. Two sk
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [render-policy](https://github.com/shteynu/render-policy/tree/HEAD/plugins/render-policy) |  |  |  | Two skills for rendering agent output safely: replace innerHTML with render-policy's sanitize-into-a-fragment renderers for plain DOM, React and Angular, with image, link and host… |
+| [render-policy](https://github.com/shteynu/render-policy/tree/HEAD/plugins/render-policy) | agent-building |  |  | Two skills for rendering agent output safely: replace innerHTML with render-policy's sanitize-into-a-fragment renderers for plain DOM, React and Angular, with image, link and host… |

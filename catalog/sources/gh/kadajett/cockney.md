@@ -10,4 +10,4 @@ Repository of plugin cockney listed in gh:davepoon/buildwithclaude. Cheeky Cockn
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [cockney](https://github.com/Kadajett/cockney) |  |  |  | Cheeky Cockney coding mode: terse replies, the smallest correct change, plain English for anything risky. |
+| [cockney](https://github.com/Kadajett/cockney) | security, software-engineering, education-learning |  |  | Cheeky Cockney coding mode: terse replies, the smallest correct change, plain English for anything risky. |

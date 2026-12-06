@@ -16,4 +16,4 @@ QuietHarness — AI 一人公司操作系统（AI One-Person Company OS）：机
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [quiet-harness](https://github.com/runesleo/quietharness/blob/main/templates/cursor/quiet-harness.mdc) |  | QuietHarness |  | QuietHarness baseline |
+| [quiet-harness](https://github.com/runesleo/quietharness/blob/main/templates/cursor/quiet-harness.mdc) | security | QuietHarness |  | QuietHarness baseline |

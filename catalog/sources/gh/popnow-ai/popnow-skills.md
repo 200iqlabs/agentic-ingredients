@@ -10,4 +10,4 @@ Repository of plugin popnow listed in gh:davepoon/buildwithclaude. Generate AI i
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [popnow](https://github.com/popnow-ai/popnow-skills) |  |  |  | Generate AI images, videos, music and speech from Claude Code through the PopNow API: Nano Banana, GPT Image, Seedream, FLUX, Kling, Seedance, MiniMax and Suno behind one key, plu… |
+| [popnow](https://github.com/popnow-ai/popnow-skills) | media-creative |  |  | Generate AI images, videos, music and speech from Claude Code through the PopNow API: Nano Banana, GPT Image, Seedream, FLUX, Kling, Seedance, MiniMax and Suno behind one key, plu… |

@@ -10,4 +10,4 @@ Repository of plugin nogpu listed in gh:davepoon/buildwithclaude. Finds your app
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [nogpu](https://github.com/doronp/nogpu-mcp/tree/HEAD/plugin) |  |  |  | Finds your app's recurring LLM classification or routing call (intent routing, ticket triage, moderation, pick-one-category) and extracts its past decisions locally into nogpu.jso… |
+| [nogpu](https://github.com/doronp/nogpu-mcp/tree/HEAD/plugin) | ai-ml |  |  | Finds your app's recurring LLM classification or routing call (intent routing, ticket triage, moderation, pick-one-category) and extracts its past decisions locally into nogpu.jso… |

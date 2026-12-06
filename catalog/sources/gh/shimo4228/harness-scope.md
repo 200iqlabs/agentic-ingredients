@@ -10,4 +10,4 @@ Repository of plugin harness-scope listed in gh:davepoon/buildwithclaude. A Clau
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [harness-scope](https://github.com/shimo4228/harness-scope/tree/HEAD/plugin) |  |  |  | A Claude Code mod that turns global skills, agents, instruction files (CLAUDE.md and rules) and tools on or off per repo through named profiles. A repo picks a profile with a one-… |
+| [harness-scope](https://github.com/shimo4228/harness-scope/tree/HEAD/plugin) | agent-building |  |  | A Claude Code mod that turns global skills, agents, instruction files (CLAUDE.md and rules) and tools on or off per repo through named profiles. A repo picks a profile with a one-… |

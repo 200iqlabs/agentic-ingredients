@@ -10,8 +10,8 @@ Ralph is an autonomous AI agent loop that runs repeatedly until all PRD items ar
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [prd](https://github.com/snarktank/ralph/tree/main/skills/prd) |  | Ralph |  | Generate a Product Requirements Document (PRD) for a new feature. Use when planning a feature, starting a new project, or when asked to create a PRD. Triggers on: create a prd, wr… |
-| [ralph](https://github.com/snarktank/ralph/tree/main/skills/ralph) |  | Ralph |  | Convert PRDs to prd.json format for the Ralph autonomous agent system. Use when you have an existing PRD and need to convert it to Ralph's JSON format. Triggers on: convert this p… |
+| [prd](https://github.com/snarktank/ralph/tree/main/skills/prd) | product-management | Ralph |  | Generate a Product Requirements Document (PRD) for a new feature. Use when planning a feature, starting a new project, or when asked to create a PRD. Triggers on: create a prd, wr… |
+| [ralph](https://github.com/snarktank/ralph/tree/main/skills/ralph) | agent-building | Ralph |  | Convert PRDs to prd.json format for the Ralph autonomous agent system. Use when you have an existing PRD and need to convert it to Ralph's JSON format. Triggers on: convert this p… |
 
 ## workflow (1)
 

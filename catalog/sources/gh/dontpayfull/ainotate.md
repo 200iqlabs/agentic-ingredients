@@ -10,4 +10,4 @@ Repository of plugin ainotate listed in gh:davepoon/buildwithclaude. AInotate le
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [ainotate](https://github.com/dontpayfull/AInotate) |  |  |  | AInotate lets AI agents answer "where is it?" with an annotated screenshot: numbered steps, arrows, boxes and labels, with emails and tokens redacted. |
+| [ainotate](https://github.com/dontpayfull/AInotate) | security, education-learning, industry-specific |  |  | AInotate lets AI agents answer "where is it?" with an annotated screenshot: numbered steps, arrows, boxes and labels, with emails and tokens redacted. |

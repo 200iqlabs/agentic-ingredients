@@ -10,4 +10,4 @@ Repository of plugin usage-limits listed in gh:davepoon/buildwithclaude. Reads h
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [usage-limits](https://github.com/ridelink0/claude-code-usage-limits) |  |  |  | Reads how much of your 5-hour and weekly Claude Code limit is left, converts it into turns of headroom rather than a percentage, and plans the work to fit inside it. Detects plan… |
+| [usage-limits](https://github.com/ridelink0/claude-code-usage-limits) | project-management, agent-building |  |  | Reads how much of your 5-hour and weekly Claude Code limit is left, converts it into turns of headroom rather than a percentage, and plans the work to fit inside it. Detects plan… |

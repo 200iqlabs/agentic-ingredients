@@ -10,4 +10,4 @@ Repository of plugin lead-finder listed in gh:davepoon/buildwithclaude. Finds B2
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [lead-finder](https://github.com/MachGTM/lead-finder) |  |  |  | Finds B2B companies that fit your ideal customer and show a buying signal now, with a source link and an exact quote for every claim. Anything it can't check stays "unknown" inste… |
+| [lead-finder](https://github.com/MachGTM/lead-finder) | sales, research |  |  | Finds B2B companies that fit your ideal customer and show a buying signal now, with a source link and an exact quote for every claim. Anything it can't check stays "unknown" inste… |

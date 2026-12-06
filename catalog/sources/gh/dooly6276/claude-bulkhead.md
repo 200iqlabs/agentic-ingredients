@@ -10,4 +10,4 @@ Repository of plugin bulkhead listed in gh:github/awesome-copilot. Guards for a 
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [bulkhead](https://github.com/dooly6276/claude-bulkhead) |  |  |  | PreToolUse hooks that keep several Claude Code sessions running on one machine from colliding. Blocks kills by program name (pkill node, taskkill /IM node.exe) and kills that reac… |
+| [bulkhead](https://github.com/dooly6276/claude-bulkhead) | agent-building, software-engineering, security |  |  | PreToolUse hooks that keep several Claude Code sessions running on one machine from colliding. Blocks kills by program name (pkill node, taskkill /IM node.exe) and kills that reac… |

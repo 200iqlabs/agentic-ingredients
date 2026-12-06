@@ -10,4 +10,4 @@ Repository of plugin superpowers-developing-for-claude-code listed in gh:obra/su
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [superpowers-developing-for-claude-code](https://github.com/obra/superpowers-developing-for-claude-code) |  |  |  | Skills and resources for developing Claude Code plugins, skills, MCP servers, and extensions. Includes comprehensive official documentation and self-update mechanism. |
+| [superpowers-developing-for-claude-code](https://github.com/obra/superpowers-developing-for-claude-code) | agent-building |  |  | Skills and resources for developing Claude Code plugins, skills, MCP servers, and extensions. Includes comprehensive official documentation and self-update mechanism. |

@@ -10,4 +10,4 @@ Repository of plugin codex-orchestrator listed in gh:davepoon/buildwithclaude. O
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [codex-orchestrator](https://github.com/tomtastisch/codex-orchestrator) |  |  |  | Orchestrate OpenAI Codex from Claude through supervised checkpoint slices, server-enforced quality gates, persistent plans and hypotheses, worktree isolation, and per-task model a… |
+| [codex-orchestrator](https://github.com/tomtastisch/codex-orchestrator) | agent-building |  |  | Orchestrate OpenAI Codex from Claude through supervised checkpoint slices, server-enforced quality gates, persistent plans and hypotheses, worktree isolation, and per-task model a… |

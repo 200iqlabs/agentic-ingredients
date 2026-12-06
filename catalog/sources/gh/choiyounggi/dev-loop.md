@@ -10,4 +10,4 @@ Repository of plugin dev-loop listed in gh:davepoon/buildwithclaude. Multi-agent
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [dev-loop](https://github.com/choiyounggi/dev-loop) |  |  |  | Multi-agent orchestration grounded in an LLM wiki. /dev-loop:orchestrate splits one goal into a dependency graph of parallel Claude Code sessions, each in its own worktree, and su… |
+| [dev-loop](https://github.com/choiyounggi/dev-loop) | agent-building |  |  | Multi-agent orchestration grounded in an LLM wiki. /dev-loop:orchestrate splits one goal into a dependency graph of parallel Claude Code sessions, each in its own worktree, and su… |

@@ -10,4 +10,4 @@ Repository linked from the list gh:voltagent/awesome-agent-skills. [https://gith
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [notfair](https://github.com/nowork-studio/notfair-plugin) |  |  |  | Open-source SEO, GEO, and marketing skills (48) with one hosted NotFair MCP connection (OAuth). Audit sites and content for search and AI-answer visibility, analyze GA4 and Search… |
+| [notfair](https://github.com/nowork-studio/notfair-plugin) | marketing, research |  |  | Open-source SEO, GEO, and marketing skills (48) with one hosted NotFair MCP connection (OAuth). Audit sites and content for search and AI-answer visibility, analyze GA4 and Search… |

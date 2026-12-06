@@ -10,4 +10,4 @@ Repository of plugin adr listed in gh:beevibe-ai/beevibe. Architecture Deep Rese
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [adr](https://github.com/beevibe-ai/architecture-deep-research/tree/HEAD/plugin) |  |  |  | Architecture Deep Research - scan a repo, draft a PRD, run live deep research, and get a cited handoff for system-design decisions. |
+| [adr](https://github.com/beevibe-ai/architecture-deep-research/tree/HEAD/plugin) | product-management |  |  | Architecture Deep Research - scan a repo, draft a PRD, run live deep research, and get a cited handoff for system-design decisions. |

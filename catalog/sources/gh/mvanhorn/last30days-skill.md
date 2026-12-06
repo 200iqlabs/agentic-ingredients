@@ -10,4 +10,4 @@ Single research skill that searches recent social discussion on a topic. [https:
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [last30days](https://github.com/mvanhorn/last30days-skill) |  |  |  | Research any topic across Reddit, X, YouTube, TikTok, Hacker News, Polymarket, GitHub, and the web from the last 30 days. Ranks results by real engagement (upvotes, likes, predict… |
+| [last30days](https://github.com/mvanhorn/last30days-skill) | research |  |  | Research any topic across Reddit, X, YouTube, TikTok, Hacker News, Polymarket, GitHub, and the web from the last 30 days. Ranks results by real engagement (upvotes, likes, predict… |

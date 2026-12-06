@@ -10,4 +10,4 @@ Repository of plugin mimikflow listed in gh:davepoon/buildwithclaude. MimikFlow 
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [mimikflow](https://github.com/mohamedalani/mimikflow-mcp) |  |  |  | MimikFlow connector and two skills for Claude Code. Work your hot leads from your AI assistant: buying signals, multichannel follow-up (LinkedIn, email, WhatsApp), who to call fir… |
+| [mimikflow](https://github.com/mohamedalani/mimikflow-mcp) | agent-building |  |  | MimikFlow connector and two skills for Claude Code. Work your hot leads from your AI assistant: buying signals, multichannel follow-up (LinkedIn, email, WhatsApp), who to call fir… |

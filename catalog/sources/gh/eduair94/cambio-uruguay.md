@@ -10,4 +10,4 @@ Repository of plugin cambio-uruguay listed in gh:davepoon/buildwithclaude. Urugu
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [cambio-uruguay](https://github.com/eduair94/cambio-uruguay/tree/HEAD/plugins/cambio-uruguay) |  |  |  | Uruguay money and prices for Claude: live buy/sell rates of 45 casas de cambio and banks with the best place to buy or sell (boards frozen for weeks are never named best), convers… |
+| [cambio-uruguay](https://github.com/eduair94/cambio-uruguay/tree/HEAD/plugins/cambio-uruguay) | agent-building |  |  | Uruguay money and prices for Claude: live buy/sell rates of 45 casas de cambio and banks with the best place to buy or sell (boards frozen for weeks are never named best), convers… |

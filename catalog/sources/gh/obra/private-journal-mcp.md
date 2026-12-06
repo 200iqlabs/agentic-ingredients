@@ -10,4 +10,4 @@ Repository of plugin private-journal-mcp listed in gh:obra/superpowers-marketpla
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [private-journal-mcp](https://github.com/obra/private-journal-mcp) |  |  |  | Private journaling MCP server with semantic search. Multi-section entries (reflections, observations, project notes, technical insights), local AI embeddings, and full-text retrie… |
+| [private-journal-mcp](https://github.com/obra/private-journal-mcp) | agent-building, ai-ml |  |  | Private journaling MCP server with semantic search. Multi-section entries (reflections, observations, project notes, technical insights), local AI embeddings, and full-text retrie… |

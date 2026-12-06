@@ -10,4 +10,4 @@ Repository of plugin site-traffic-teardown listed in gh:davepoon/buildwithclaude
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [site-traffic-teardown](https://github.com/zhuyansen/site-traffic-teardown) |  |  |  | Competitor traffic and SEO teardown for any website: finds the competitors (Semrush organic competitors), screens them by Similarweb visits, pulls one side-by-side table (3-month… |
+| [site-traffic-teardown](https://github.com/zhuyansen/site-traffic-teardown) | research |  |  | Competitor traffic and SEO teardown for any website: finds the competitors (Semrush organic competitors), screens them by Similarweb visits, pulls one side-by-side table (3-month… |

@@ -10,4 +10,4 @@ Repository of plugin episodic-memory listed in gh:obra/superpowers-marketplace. 
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [episodic-memory](https://github.com/obra/episodic-memory) |  |  |  | Semantic search for Claude Code and Codex conversations. Remember past discussions, decisions, and patterns across sessions. Gives you memory that persists between sessions. |
+| [episodic-memory](https://github.com/obra/episodic-memory) | agent-building |  |  | Semantic search for Claude Code and Codex conversations. Remember past discussions, decisions, and patterns across sessions. Gives you memory that persists between sessions. |

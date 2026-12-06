@@ -10,4 +10,4 @@ Repository of plugin ngx-json-render listed in gh:davepoon/buildwithclaude. Two 
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [ngx-json-render](https://github.com/shteynu/ngx-json-render/tree/HEAD/plugins/ngx-json-render) |  |  |  | Two skills for generative UI in Angular with ngx-json-render, the Angular renderer for Vercel's json-render: define a component catalog and registry, render model-written JSON spe… |
+| [ngx-json-render](https://github.com/shteynu/ngx-json-render/tree/HEAD/plugins/ngx-json-render) | media-creative |  |  | Two skills for generative UI in Angular with ngx-json-render, the Angular renderer for Vercel's json-render: define a component catalog and registry, render model-written JSON spe… |

@@ -10,4 +10,4 @@ Repository of plugin isitdone listed in gh:davepoon/buildwithclaude. Don't let C
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [isitdone](https://github.com/raimondasl/isitdone) |  |  |  | Don't let Claude say "done" until the tests actually pass. A Stop hook runs the repository's real test, typecheck and lint commands and blocks the turn until they pass; a PostTool… |
+| [isitdone](https://github.com/raimondasl/isitdone) | testing-qa |  |  | Don't let Claude say "done" until the tests actually pass. A Stop hook runs the repository's real test, typecheck and lint commands and blocks the turn until they pass; a PostTool… |

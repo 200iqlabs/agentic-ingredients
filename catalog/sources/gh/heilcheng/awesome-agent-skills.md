@@ -10,4 +10,4 @@ Tutorials, guides and directories for agent skills. [https://github.com/heilchen
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [copilot-instructions](https://github.com/heilcheng/awesome-agent-skills/blob/main/.github/copilot-instructions.md) |  |  |  | Before proposing any change to this repository, read and follow \[AGENTS.md\](../AGENTS.md). Skill submissions must meet every eligibility rule there; if one is not met, tell the us… |
+| [copilot-instructions](https://github.com/heilcheng/awesome-agent-skills/blob/main/.github/copilot-instructions.md) | agent-building |  |  | Before proposing any change to this repository, read and follow \[AGENTS.md\](../AGENTS.md). Skill submissions must meet every eligibility rule there; if one is not met, tell the us… |

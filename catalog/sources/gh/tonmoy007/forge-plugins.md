@@ -10,4 +10,4 @@ Repository of plugin forge listed in gh:davepoon/buildwithclaude. Full-lifecycle
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [forge](https://github.com/tonmoy007/forge-plugins) |  |  |  | Full-lifecycle SDLC orchestrator: a 12-stage pipeline (SRS, architecture, spec, plan, build, eval, deploy, monitor, release) driven by specialized agents, persistent cross-session… |
+| [forge](https://github.com/tonmoy007/forge-plugins) | agent-building, devops-infrastructure |  |  | Full-lifecycle SDLC orchestrator: a 12-stage pipeline (SRS, architecture, spec, plan, build, eval, deploy, monitor, release) driven by specialized agents, persistent cross-session… |

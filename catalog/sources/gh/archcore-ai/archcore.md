@@ -10,4 +10,4 @@ Repository linked from the list gh:voltagent/awesome-agent-skills. [https://gith
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [archcore](https://github.com/archcore-ai/archcore/tree/HEAD/plugins/archcore) |  |  |  | Spec-driven development and context engineering for AI coding agents, backed by project context in Git. |
+| [archcore](https://github.com/archcore-ai/archcore/tree/HEAD/plugins/archcore) | software-engineering, agent-building |  |  | Spec-driven development and context engineering for AI coding agents, backed by project context in Git. |

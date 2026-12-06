@@ -10,4 +10,4 @@ Repository of plugin subagent-tuner listed in gh:davepoon/buildwithclaude. Claud
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [subagent-tuner](https://github.com/Kruhlikau/subagent-tuner) |  |  |  | Claude Code mod that lets you choose the model and reasoning effort of every subagent: ask before it starts, take a recommendation by task kind, or let a saved default replace wha… |
+| [subagent-tuner](https://github.com/Kruhlikau/subagent-tuner) | agent-building |  |  | Claude Code mod that lets you choose the model and reasoning effort of every subagent: ask before it starts, take a recommendation by task kind, or let a saved default replace wha… |

@@ -10,4 +10,4 @@ Repository of plugin sonnaru-human-help listed in gh:davepoon/buildwithclaude. C
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [sonnaru-human-help](https://github.com/angelon000/sonnaru-mcp) |  |  |  | Connects Sonnaru's public remote MCP server (https://sonnaru.com/mcp/public, Streamable HTTP, no sign-in or API key, read-only) for AI work that needs a person in Korea: native Ko… |
+| [sonnaru-human-help](https://github.com/angelon000/sonnaru-mcp) | agent-building |  |  | Connects Sonnaru's public remote MCP server (https://sonnaru.com/mcp/public, Streamable HTTP, no sign-in or API key, read-only) for AI work that needs a person in Korea: native Ko… |

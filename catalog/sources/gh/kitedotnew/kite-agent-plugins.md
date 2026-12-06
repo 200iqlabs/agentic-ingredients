@@ -10,4 +10,4 @@ Repository of plugin kite listed in gh:davepoon/buildwithclaude. Design in Kite 
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [kite](https://github.com/kitedotnew/kite-agent-plugins/tree/HEAD/plugins/kite) |  |  |  | Design in Kite (kite.new), a canvas your agents and your team share: Claude creates real, editable frames, text, components and auto layout for app screens, user flows, landing pa… |
+| [kite](https://github.com/kitedotnew/kite-agent-plugins/tree/HEAD/plugins/kite) | agent-building |  |  | Design in Kite (kite.new), a canvas your agents and your team share: Claude creates real, editable frames, text, components and auto layout for app screens, user flows, landing pa… |

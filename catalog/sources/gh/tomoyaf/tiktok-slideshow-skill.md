@@ -10,4 +10,4 @@ Repository of plugin tiktok-slideshows listed in gh:davepoon/buildwithclaude. Pl
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [tiktok-slideshows](https://github.com/tomoyaf/tiktok-slideshow-skill) |  |  |  | Plan TikTok and Instagram slideshows that bring users to your app: hook shapes, eight slide-by-slide recipes and picture rules from a study of 131 slideshows that grew. Works by i… |
+| [tiktok-slideshows](https://github.com/tomoyaf/tiktok-slideshow-skill) | media-creative |  |  | Plan TikTok and Instagram slideshows that bring users to your app: hook shapes, eight slide-by-slide recipes and picture rules from a study of 131 slideshows that grew. Works by i… |

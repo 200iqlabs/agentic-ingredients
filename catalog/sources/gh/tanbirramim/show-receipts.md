@@ -10,4 +10,4 @@ Repository of plugin show-receipts listed in gh:davepoon/buildwithclaude. Stop h
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [show-receipts](https://github.com/TanbirRamim/show-receipts) |  |  |  | Stop hook for Claude Code and Codex. When the agent ends with "all tests pass", "the build succeeds" or "lint is clean", it checks the session transcript for a matching command th… |
+| [show-receipts](https://github.com/TanbirRamim/show-receipts) | agent-building |  |  | Stop hook for Claude Code and Codex. When the agent ends with "all tests pass", "the build succeeds" or "lint is clean", it checks the session transcript for a matching command th… |

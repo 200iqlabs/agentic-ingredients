@@ -10,4 +10,4 @@ Repository of plugin feedbacks listed in gh:davepoon/buildwithclaude. Read visua
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [feedbacks](https://github.com/Softinator-TechLabs/feedbacks-plugins/tree/HEAD/claude/feedbacks) |  |  |  | Read visual website feedback, marked screenshots, recordings and team discussion through a scoped MCP connection. Includes review-feedback and manage-feedbacks-context skills. Req… |
+| [feedbacks](https://github.com/Softinator-TechLabs/feedbacks-plugins/tree/HEAD/claude/feedbacks) | software-engineering |  |  | Read visual website feedback, marked screenshots, recordings and team discussion through a scoped MCP connection. Includes review-feedback and manage-feedbacks-context skills. Req… |

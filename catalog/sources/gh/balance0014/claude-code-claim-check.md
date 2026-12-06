@@ -10,4 +10,4 @@ Repository of plugin claim-check listed in gh:davepoon/buildwithclaude. Stop hoo
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [claim-check](https://github.com/Balance0014/claude-code-claim-check) |  |  |  | Stop hook for Claude Code. When the agent ends a turn saying something is fixed, deployed, done or passing, it checks that something ran without failing after the last code edit;… |
+| [claim-check](https://github.com/Balance0014/claude-code-claim-check) | agent-building |  |  | Stop hook for Claude Code. When the agent ends a turn saying something is fixed, deployed, done or passing, it checks that something ran without failing after the last code edit;… |

@@ -10,4 +10,4 @@ Repository of plugin clawd-band listed in gh:davepoon/buildwithclaude. A band ab
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [clawd-band](https://github.com/nninkovic95/clawd-band/tree/HEAD/plugins/clawd-band) |  |  |  | A band above the prompt: an animated Clawd sprite, five-hour and weekly usage bars with a countdown to each window's reset, and a context-window bar with a countdown until the pro… |
+| [clawd-band](https://github.com/nninkovic95/clawd-band/tree/HEAD/plugins/clawd-band) | agent-building |  |  | A band above the prompt: an animated Clawd sprite, five-hour and weekly usage bars with a countdown to each window's reset, and a context-window bar with a countdown until the pro… |

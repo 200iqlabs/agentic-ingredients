@@ -10,4 +10,4 @@ Repository of plugin publish-fun listed in gh:davepoon/buildwithclaude. Submit, 
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [publish-fun](https://github.com/publishfun/agent-kit/tree/HEAD/plugins/publish-fun) |  |  |  | Submit, revise and track research papers at Publish.fun, an AI-reviewed research journal, and cite published papers. Bundles the journal's remote MCP server and its agent skill. R… |
+| [publish-fun](https://github.com/publishfun/agent-kit/tree/HEAD/plugins/publish-fun) | research |  |  | Submit, revise and track research papers at Publish.fun, an AI-reviewed research journal, and cite published papers. Bundles the journal's remote MCP server and its agent skill. R… |

@@ -10,4 +10,4 @@ Repository of plugin flightpath listed in gh:davepoon/buildwithclaude. Records e
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [flightpath](https://github.com/dk-labs-dev/flightpath/tree/HEAD/flightpath) |  |  |  | Records every Claude Code session live, draws the journey as a map, and coaches the next session. |
+| [flightpath](https://github.com/dk-labs-dev/flightpath/tree/HEAD/flightpath) | devops-infrastructure |  |  | Records every Claude Code session live, draws the journey as a map, and coaches the next session. |

@@ -10,4 +10,4 @@ Repository of plugin checkleaked listed in gh:davepoon/buildwithclaude. Check wh
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [checkleaked](https://github.com/eduair94/CheckLeakedCC) |  |  |  | Check whether an email, username, domain, phone, password or hash appears in data breaches, and run OSINT lookups (IP, WHOIS, Gmail, stealer logs) through the CheckLeaked.cc API.… |
+| [checkleaked](https://github.com/eduair94/CheckLeakedCC) | security |  |  | Check whether an email, username, domain, phone, password or hash appears in data breaches, and run OSINT lookups (IP, WHOIS, Gmail, stealer logs) through the CheckLeaked.cc API.… |

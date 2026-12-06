@@ -10,4 +10,4 @@ Repository of plugin checklist listed in gh:davepoon/buildwithclaude. A per-sess
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [checklist](https://github.com/mjb-it/checklist) |  |  |  | A per-session checklist pane beside the chat: each item has a number, a title, an optional one-line detail, and a status of open, done, or dropped. /checklist adds, edits, moves,… |
+| [checklist](https://github.com/mjb-it/checklist) | agent-building |  |  | A per-session checklist pane beside the chat: each item has a number, a title, an optional one-line detail, and a status of open, done, or dropped. /checklist adds, edits, moves,… |

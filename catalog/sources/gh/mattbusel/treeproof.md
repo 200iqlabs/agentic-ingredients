@@ -10,4 +10,4 @@ Repository of plugin treeproof listed in gh:davepoon/buildwithclaude. Stop and T
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [treeproof](https://github.com/Mattbusel/treeproof/tree/HEAD/plugin) |  |  |  | Stop and TaskCompleted hooks: after Claude edits code, it cannot end the turn until a passing test run exists for the exact git tree on disk. Tests run through 'treeproof run -- &lt;… |
+| [treeproof](https://github.com/Mattbusel/treeproof/tree/HEAD/plugin) | testing-qa |  |  | Stop and TaskCompleted hooks: after Claude edits code, it cannot end the turn until a passing test run exists for the exact git tree on disk. Tests run through 'treeproof run -- &lt;… |

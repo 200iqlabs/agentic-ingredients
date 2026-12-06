@@ -10,4 +10,4 @@ Repository of plugin kuudo-skills listed in gh:davepoon/buildwithclaude. Agent S
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [kuudo-skills](https://github.com/KuudoAI/skills) |  |  |  | Agent Skills for Amazon sellers and advertisers: Ads audits and reporting, search-term mining, budget pacing, DSP and Amazon Marketing Cloud, listing optimization, product images,… |
+| [kuudo-skills](https://github.com/KuudoAI/skills) | agent-building |  |  | Agent Skills for Amazon sellers and advertisers: Ads audits and reporting, search-term mining, budget pacing, DSP and Amazon Marketing Cloud, listing optimization, product images,… |

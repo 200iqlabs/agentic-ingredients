@@ -10,4 +10,4 @@ Repository of plugin archlang listed in gh:davepoon/buildwithclaude. Floor plans
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [archlang](https://github.com/ChanMeng666/archlang/tree/HEAD/plugins/archlang) |  |  |  | Floor plans as code: Claude writes a plain-text .arch file and the ArchLang compiler draws a dimensioned plan (SVG, DXF, PDF) and reports what is wrong, with machine-applicable fi… |
+| [archlang](https://github.com/ChanMeng666/archlang/tree/HEAD/plugins/archlang) | agent-building |  |  | Floor plans as code: Claude writes a plain-text .arch file and the ArchLang compiler draws a dimensioned plan (SVG, DXF, PDF) and reports what is wrong, with machine-applicable fi… |

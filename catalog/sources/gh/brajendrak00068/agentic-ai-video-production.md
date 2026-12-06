@@ -10,4 +10,4 @@ Repository of plugin levea-video-editor listed in gh:davepoon/buildwithclaude. C
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [levea-video-editor](https://github.com/brajendrak00068/agentic-ai-video-production/tree/HEAD/claude-plugin) |  |  |  | Connect Claude Code to the hosted Levea AI video editor (https://api.livecore.ai/api/v1/misc/mcp) for viral clips, 200+ animated caption templates, 9:16 vertical reframing, B-roll… |
+| [levea-video-editor](https://github.com/brajendrak00068/agentic-ai-video-production/tree/HEAD/claude-plugin) | media-creative, agent-building |  |  | Connect Claude Code to the hosted Levea AI video editor (https://api.livecore.ai/api/v1/misc/mcp) for viral clips, 200+ animated caption templates, 9:16 vertical reframing, B-roll… |

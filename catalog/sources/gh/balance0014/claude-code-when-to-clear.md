@@ -10,4 +10,4 @@ Repository of plugin when-to-clear listed in gh:davepoon/buildwithclaude. Shows 
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [when-to-clear](https://github.com/Balance0014/claude-code-when-to-clear) |  |  |  | Shows how much of your Claude Code usage goes to re-reading long conversations, from the token counts already saved in your local transcripts. A Stop hook prints a one-line remind… |
+| [when-to-clear](https://github.com/Balance0014/claude-code-when-to-clear) | agent-building |  |  | Shows how much of your Claude Code usage goes to re-reading long conversations, from the token counts already saved in your local transcripts. A Stop hook prints a one-line remind… |

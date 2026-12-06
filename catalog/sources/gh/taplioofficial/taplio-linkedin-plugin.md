@@ -10,4 +10,4 @@ Repository of plugin taplio listed in gh:davepoon/buildwithclaude. Find leads, w
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [taplio](https://github.com/TaplioOfficial/taplio-linkedin-plugin) |  |  |  | Find leads, write, schedule and analyze LinkedIn posts, find inspiration, comment, like and connect. 27 LinkedIn skills that run on your Taplio account through the official Taplio… |
+| [taplio](https://github.com/TaplioOfficial/taplio-linkedin-plugin) | marketing, industry-specific, sales |  |  | Find leads, write, schedule and analyze LinkedIn posts, find inspiration, comment, like and connect. 27 LinkedIn skills that run on your Taplio account through the official Taplio… |

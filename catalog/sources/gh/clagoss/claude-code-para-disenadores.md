@@ -10,4 +10,4 @@ Repository of plugin lagos-diseno-es listed in gh:davepoon/buildwithclaude. Thre
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [lagos-diseno-es](https://github.com/Clagoss/claude-code-para-disenadores/tree/HEAD/plugins/lagos-diseno-es) |  |  |  | Three Claude Code skills for designers who build in Spanish: UI copy review in neutral Spanish with tú (voseo, vosotros, leftover English, title case, missing ¿¡), WCAG 2.2 contra… |
+| [lagos-diseno-es](https://github.com/Clagoss/claude-code-para-disenadores/tree/HEAD/plugins/lagos-diseno-es) | software-engineering, agent-building, design-ux |  |  | Three Claude Code skills for designers who build in Spanish: UI copy review in neutral Spanish with tú (voseo, vosotros, leftover English, title case, missing ¿¡), WCAG 2.2 contra… |

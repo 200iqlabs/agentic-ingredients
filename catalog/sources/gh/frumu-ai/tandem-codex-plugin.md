@@ -10,4 +10,4 @@ Repository of plugin tandem-codex-plugin listed in gh:hashgraph-online/awesome-c
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [tandem-codex-plugin](https://github.com/frumu-ai/tandem-codex-plugin/tree/HEAD/.) |  |  |  | Plugin tandem-codex-plugin listed in gh:hashgraph-online/awesome-codex-plugins. |
+| [tandem-codex-plugin](https://github.com/frumu-ai/tandem-codex-plugin/tree/HEAD/.) | industry-specific, software-engineering |  |  | Plugin tandem-codex-plugin listed in gh:hashgraph-online/awesome-codex-plugins. |

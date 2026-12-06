@@ -10,4 +10,4 @@ Repository of plugin linkbunny-exchange listed in gh:davepoon/buildwithclaude. C
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [linkbunny-exchange](https://github.com/hboon/linkbunny-exchange-claude) |  |  |  | Contextual nofollow link exchanges for sites you control. Bundles LinkBunny's hosted Exchange MCP server (browser OAuth sign-in, no API token) and a skill that walks Claude throug… |
+| [linkbunny-exchange](https://github.com/hboon/linkbunny-exchange-claude) | agent-building, industry-specific |  |  | Contextual nofollow link exchanges for sites you control. Bundles LinkBunny's hosted Exchange MCP server (browser OAuth sign-in, no API token) and a skill that walks Claude throug… |

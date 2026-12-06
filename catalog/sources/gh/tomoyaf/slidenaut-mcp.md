@@ -10,4 +10,4 @@ Repository of plugin slidenaut listed in gh:davepoon/buildwithclaude. Make TikTo
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [slidenaut](https://github.com/tomoyaf/slidenaut-mcp) |  |  |  | Make TikTok and Instagram slideshows for your app, post or schedule them, and read each post's views and saves. Connects the official Slidenaut MCP server (https://slidenaut.com/m… |
+| [slidenaut](https://github.com/tomoyaf/slidenaut-mcp) | media-creative |  |  | Make TikTok and Instagram slideshows for your app, post or schedule them, and read each post's views and saves. Connects the official Slidenaut MCP server (https://slidenaut.com/m… |

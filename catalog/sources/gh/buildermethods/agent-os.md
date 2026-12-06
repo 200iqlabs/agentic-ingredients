@@ -10,11 +10,11 @@ Agent OS is a system for injecting your codebase standards and writing better sp
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [discover-standards](https://github.com/buildermethods/agent-os/blob/main/commands/agent-os/discover-standards.md) |  | Agent OS |  | Extract tribal knowledge from your codebase into concise, documented standards. |
-| [index-standards](https://github.com/buildermethods/agent-os/blob/main/commands/agent-os/index-standards.md) |  | Agent OS |  | Rebuild and maintain the standards index file ('index.yml'). |
-| [inject-standards](https://github.com/buildermethods/agent-os/blob/main/commands/agent-os/inject-standards.md) |  | Agent OS |  | Inject relevant standards into the current context, formatted appropriately for the situation. |
-| [plan-product](https://github.com/buildermethods/agent-os/blob/main/commands/agent-os/plan-product.md) |  | Agent OS |  | Establish foundational product documentation through an interactive conversation. Creates mission, roadmap, and tech stack files in 'agent-os/product/'. |
-| [shape-spec](https://github.com/buildermethods/agent-os/blob/main/commands/agent-os/shape-spec.md) |  | Agent OS |  | Gather context and structure planning for significant work. **Run this command while in plan mode.** |
+| [discover-standards](https://github.com/buildermethods/agent-os/blob/main/commands/agent-os/discover-standards.md) | software-engineering | Agent OS |  | Extract tribal knowledge from your codebase into concise, documented standards. |
+| [index-standards](https://github.com/buildermethods/agent-os/blob/main/commands/agent-os/index-standards.md) | software-engineering | Agent OS |  | Rebuild and maintain the standards index file ('index.yml'). |
+| [inject-standards](https://github.com/buildermethods/agent-os/blob/main/commands/agent-os/inject-standards.md) | security, testing-qa | Agent OS |  | Inject relevant standards into the current context, formatted appropriately for the situation. |
+| [plan-product](https://github.com/buildermethods/agent-os/blob/main/commands/agent-os/plan-product.md) | product-management, agent-building | Agent OS |  | Establish foundational product documentation through an interactive conversation. Creates mission, roadmap, and tech stack files in 'agent-os/product/'. |
+| [shape-spec](https://github.com/buildermethods/agent-os/blob/main/commands/agent-os/shape-spec.md) | project-management | Agent OS |  | Gather context and structure planning for significant work. **Run this command while in plan mode.** |
 
 ## system (1)
 

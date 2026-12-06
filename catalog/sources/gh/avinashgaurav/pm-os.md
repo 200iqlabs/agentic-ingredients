@@ -10,4 +10,4 @@ Repository of plugin pm-os listed in gh:davepoon/buildwithclaude. Eight product-
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [pm-os](https://github.com/avinashgaurav/pm-os/tree/HEAD/plugin) |  |  |  | Eight product-manager skills: PRD, user stories, OKRs, backlog prioritization, funnel read, competitor profile, launch checklist and exec update. Every figure must come from your… |
+| [pm-os](https://github.com/avinashgaurav/pm-os/tree/HEAD/plugin) | product-management |  |  | Eight product-manager skills: PRD, user stories, OKRs, backlog prioritization, funnel read, competitor profile, launch checklist and exec update. Every figure must come from your… |

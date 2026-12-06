@@ -10,4 +10,4 @@ Repository of plugin callmemcp listed in gh:davepoon/buildwithclaude. Your agent
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [callmemcp](https://github.com/radres/callmemcp/tree/HEAD/plugin) |  |  |  | Your agent calls or texts your own phone (iPhone or Android) and gets your spoken answer back as text. Configuration only: an .mcp.json for the hosted server at https://callmemcp.… |
+| [callmemcp](https://github.com/radres/callmemcp/tree/HEAD/plugin) | agent-building |  |  | Your agent calls or texts your own phone (iPhone or Android) and gets your spoken answer back as text. Configuration only: an .mcp.json for the hosted server at https://callmemcp.… |

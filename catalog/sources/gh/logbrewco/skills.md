@@ -10,4 +10,4 @@ Repository of plugin logbrew listed in gh:davepoon/buildwithclaude. Error tracki
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [logbrew](https://github.com/LogBrewCo/skills/tree/HEAD/plugins/logbrew) |  |  |  | Error tracking, logs, APM, and product analytics your AI agent can read. Generous free tier, no card needed. Connects the hosted LogBrew MCP server over OAuth and adds 4 skills to… |
+| [logbrew](https://github.com/LogBrewCo/skills/tree/HEAD/plugins/logbrew) | agent-building, devops-infrastructure, software-engineering |  |  | Error tracking, logs, APM, and product analytics your AI agent can read. Generous free tier, no card needed. Connects the hosted LogBrew MCP server over OAuth and adds 4 skills to… |

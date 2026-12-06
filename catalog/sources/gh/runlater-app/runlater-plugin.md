@@ -10,4 +10,4 @@ Repository of plugin runlater listed in gh:davepoon/buildwithclaude. Schedule HT
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [runlater](https://github.com/runlater-app/runlater-plugin) |  |  |  | Schedule HTTP requests from Claude Code: call any public URL once at an exact time or on a cron schedule, with retries and a log of every run. A skill that previews each schedule… |
+| [runlater](https://github.com/runlater-app/runlater-plugin) | devops-infrastructure |  |  | Schedule HTTP requests from Claude Code: call any public URL once at an exact time or on a cron schedule, with retries and a log of every run. A skill that previews each schedule… |

@@ -10,4 +10,4 @@ Repository of plugin genaya listed in gh:davepoon/buildwithclaude. Ask Genaya ab
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [genaya](https://github.com/genaya-app/genaya-claude-plugins/tree/HEAD/plugins/genaya) |  |  |  | Ask Genaya about your own service business from Claude Code: today's schedule, who owes you, revenue, calls, clients and your team, answered from your Genaya records through the h… |
+| [genaya](https://github.com/genaya-app/genaya-claude-plugins/tree/HEAD/plugins/genaya) | agent-building |  |  | Ask Genaya about your own service business from Claude Code: today's schedule, who owes you, revenue, calls, clients and your team, answered from your Genaya records through the h… |

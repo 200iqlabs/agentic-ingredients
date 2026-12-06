@@ -10,5 +10,5 @@ Repository of plugin google-search-console-by-crakseo, seo-tools-by-crakseo list
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [google-search-console-by-crakseo](https://github.com/CrakSEO/crakseo-mcp-plugins/tree/HEAD/google-search-console-by-crakseo) |  |  |  | Free Google Search Console MCP with Bing Webmaster Tools. Connects the hosted CrakSEO Search Console server over OAuth and adds a skill: your own sites' search queries, clicks, im… |
-| [seo-tools-by-crakseo](https://github.com/CrakSEO/crakseo-mcp-plugins/tree/HEAD/seo-tools-by-crakseo) |  |  |  | SEO data for Claude Code: keyword research with search volume, difficulty and CPC, live Google and Bing SERPs with AI Overview sources, rank tracking and competitor keyword gaps,… |
+| [google-search-console-by-crakseo](https://github.com/CrakSEO/crakseo-mcp-plugins/tree/HEAD/google-search-console-by-crakseo) | agent-building, research |  |  | Free Google Search Console MCP with Bing Webmaster Tools. Connects the hosted CrakSEO Search Console server over OAuth and adds a skill: your own sites' search queries, clicks, im… |
+| [seo-tools-by-crakseo](https://github.com/CrakSEO/crakseo-mcp-plugins/tree/HEAD/seo-tools-by-crakseo) | research, agent-building |  |  | SEO data for Claude Code: keyword research with search volume, difficulty and CPC, live Google and Bing SERPs with AI Overview sources, rank tracking and competitor keyword gaps,… |

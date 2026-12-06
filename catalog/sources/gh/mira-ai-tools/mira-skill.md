@@ -10,4 +10,4 @@ Repository of plugin mira listed in gh:davepoon/buildwithclaude. Video transcrip
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [mira](https://github.com/Mira-AI-Tools/mira-skill/tree/HEAD/plugins/mira) |  |  |  | Video transcript for TikTok, Instagram Reels and YouTube: lets Claude watch Instagram, TikTok, YouTube, Pinterest, X and Facebook videos and read web pages: voiceover transcript,… |
+| [mira](https://github.com/Mira-AI-Tools/mira-skill/tree/HEAD/plugins/mira) | media-creative, personal-productivity |  |  | Video transcript for TikTok, Instagram Reels and YouTube: lets Claude watch Instagram, TikTok, YouTube, Pinterest, X and Facebook videos and read web pages: voiceover transcript,… |

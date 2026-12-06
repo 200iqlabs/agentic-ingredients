@@ -10,4 +10,4 @@ Repository of plugin double-shot-latte listed in gh:obra/superpowers-marketplace
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [double-shot-latte](https://github.com/obra/double-shot-latte) |  |  |  | Stop 'Would you like me to continue?' interruptions. Automatically evaluates whether Claude should continue working using Claude-judged decision making. |
+| [double-shot-latte](https://github.com/obra/double-shot-latte) | agent-building, industry-specific |  |  | Stop 'Would you like me to continue?' interruptions. Automatically evaluates whether Claude should continue working using Claude-judged decision making. |

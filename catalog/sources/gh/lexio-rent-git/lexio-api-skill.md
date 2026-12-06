@@ -10,4 +10,4 @@ Repository of plugin lexio-api listed in gh:davepoon/buildwithclaude. Build inte
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [lexio-api](https://github.com/lexio-rent-git/lexio-api-skill/tree/HEAD/plugins/lexio-api) |  |  |  | Build integrations with the Lexio Rent API v1, the REST API of the Lexio vehicle rental management software: availability and prices, quotes, rentals, pick-up and return, payments… |
+| [lexio-api](https://github.com/lexio-rent-git/lexio-api-skill/tree/HEAD/plugins/lexio-api) | software-engineering, industry-specific |  |  | Build integrations with the Lexio Rent API v1, the REST API of the Lexio vehicle rental management software: availability and prices, quotes, rentals, pick-up and return, payments… |

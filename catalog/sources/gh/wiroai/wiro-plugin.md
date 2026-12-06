@@ -10,4 +10,4 @@ Repository of plugin wiro-ai listed in gh:davepoon/buildwithclaude. Run 1,000+ g
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [wiro-ai](https://github.com/wiroai/Wiro-Plugin) |  |  |  | Run 1,000+ generative AI models on Wiro AI from Claude Code: images and image edits, video, speech, music, transcripts, 3D and LLMs, plus model workflows and hosted AI agents. Add… |
+| [wiro-ai](https://github.com/wiroai/Wiro-Plugin) | agent-building, ai-ml |  |  | Run 1,000+ generative AI models on Wiro AI from Claude Code: images and image edits, video, speech, music, transcripts, 3D and LLMs, plus model workflows and hosted AI agents. Add… |

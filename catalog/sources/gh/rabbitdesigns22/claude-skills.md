@@ -10,4 +10,4 @@ Repository of plugin rabbit-skills listed in gh:davepoon/buildwithclaude. 30 age
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [rabbit-skills](https://github.com/RabbitDesigns22/claude-skills) |  |  |  | 30 agent skills from a small agency that runs 20+ Claude Code sessions in parallel for real clients: get it right the first time, change without breaking, run many sessions withou… |
+| [rabbit-skills](https://github.com/RabbitDesigns22/claude-skills) | agent-building |  |  | 30 agent skills from a small agency that runs 20+ Claude Code sessions in parallel for real clients: get it right the first time, change without breaking, run many sessions withou… |

@@ -10,4 +10,4 @@ Repository of plugin anode listed in gh:davepoon/buildwithclaude. A hidden backg
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [anode](https://github.com/skulitom/Anode) |  |  |  | A hidden background Windows desktop for agents: GUI automation, UI Automation, screenshots and app testing without taking over your mouse. |
+| [anode](https://github.com/skulitom/Anode) | agent-building, design-ux, security |  |  | A hidden background Windows desktop for agents: GUI automation, UI Automation, screenshots and app testing without taking over your mouse. |

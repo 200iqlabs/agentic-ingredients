@@ -10,4 +10,4 @@ Repository of plugin active-memory listed in gh:davepoon/buildwithclaude. Switch
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [active-memory](https://github.com/Klopyy/active-memory) |  |  |  | Switch to a fresh Claude chat without losing a single rule, correction or number. /amhandoff writes a complete handoff file, and a code word plus checkpoints warn you when it is t… |
+| [active-memory](https://github.com/Klopyy/active-memory) | agent-building, devops-infrastructure, security |  |  | Switch to a fresh Claude chat without losing a single rule, correction or number. /amhandoff writes a complete handoff file, and a code word plus checkpoints warn you when it is t… |

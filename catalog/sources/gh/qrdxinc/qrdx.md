@@ -10,4 +10,4 @@ Repository of plugin qrdx listed in gh:davepoon/buildwithclaude. Styled, scannab
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [qrdx](https://github.com/qrdxinc/qrdx/tree/HEAD/plugins/agent) |  |  |  | Styled, scannable QR codes from Claude Code: a skill that runs the QRdx CLI (@qrdx/cli, pinned) on your machine, and the hosted QRdx MCP server for scan-checked designs, barcodes,… |
+| [qrdx](https://github.com/qrdxinc/qrdx/tree/HEAD/plugins/agent) | software-engineering, devops-infrastructure, security |  |  | Styled, scannable QR codes from Claude Code: a skill that runs the QRdx CLI (@qrdx/cli, pinned) on your machine, and the hosted QRdx MCP server for scan-checked designs, barcodes,… |

@@ -10,4 +10,4 @@ Repository of plugin orpheus listed in gh:davepoon/buildwithclaude. Connects the
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [orpheus](https://github.com/useorpheus/orpheus-statusline/tree/HEAD/plugins/orpheus) |  |  |  | Connects the Claude Code agents on a computer to the Orpheus board with one command, /orpheus:connect. The command prints a link and a code; approve it in the browser and the sess… |
+| [orpheus](https://github.com/useorpheus/orpheus-statusline/tree/HEAD/plugins/orpheus) | agent-building |  |  | Connects the Claude Code agents on a computer to the Orpheus board with one command, /orpheus:connect. The command prints a link and a code; approve it in the browser and the sess… |

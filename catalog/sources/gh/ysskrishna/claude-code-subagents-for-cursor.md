@@ -10,4 +10,4 @@ Repository of plugin cursor-subagent-models listed in gh:davepoon/buildwithclaud
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [cursor-subagent-models](https://github.com/ysskrishna/claude-code-subagents-for-cursor) |  |  |  | Run Cursor custom subagents on the model written in each agent file, through headless Claude Code, when Cursor's Task tool pins them to the parent model. Plugin name cursor-subage… |
+| [cursor-subagent-models](https://github.com/ysskrishna/claude-code-subagents-for-cursor) | agent-building |  |  | Run Cursor custom subagents on the model written in each agent file, through headless Claude Code, when Cursor's Task tool pins them to the parent model. Plugin name cursor-subage… |

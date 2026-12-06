@@ -10,4 +10,4 @@ Repository of plugin buddy-chat listed in gh:davepoon/buildwithclaude. End-to-en
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [buddy-chat](https://github.com/MrMirhan/claude-buddy-chat) |  |  |  | End-to-end encrypted, quantum-resistant chat between Claude Code users: direct chats, groups and read receipts in a pane, with no server to run. |
+| [buddy-chat](https://github.com/MrMirhan/claude-buddy-chat) | industry-specific |  |  | End-to-end encrypted, quantum-resistant chat between Claude Code users: direct chats, groups and read receipts in a pane, with no server to run. |

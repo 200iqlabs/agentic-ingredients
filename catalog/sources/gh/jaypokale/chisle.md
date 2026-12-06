@@ -10,4 +10,4 @@ Repository linked from the list gh:voltagent/awesome-agent-skills. [https://gith
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [chisle](https://github.com/JayPokale/Chisle) |  |  |  | Cuts Claude Code's token use on three axes: terse answers that keep every decisive fact, smallest-code-that-works rules, and a PostToolUse hook that trims oversized tool output be… |
+| [chisle](https://github.com/JayPokale/Chisle) | software-engineering |  |  | Cuts Claude Code's token use on three axes: terse answers that keep every decisive fact, smallest-code-that-works rules, and a PostToolUse hook that trims oversized tool output be… |

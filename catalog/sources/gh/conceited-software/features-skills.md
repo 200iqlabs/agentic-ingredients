@@ -10,4 +10,4 @@ Repository of plugin features listed in gh:davepoon/buildwithclaude. Send to Fea
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [features](https://github.com/conceited-software/features-skills) |  |  |  | Send to Features: a skill that hands a task from a Claude Code session to Features for Mac, where a lead coding agent per feature plans the work and starts a track in each reposit… |
+| [features](https://github.com/conceited-software/features-skills) | agent-building |  |  | Send to Features: a skill that hands a task from a Claude Code session to Features for Mac, where a lead coding agent per feature plans the work and starts a track in each reposit… |

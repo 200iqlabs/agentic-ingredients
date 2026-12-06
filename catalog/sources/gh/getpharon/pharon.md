@@ -10,4 +10,4 @@ Repository of plugin pharon listed in gh:davepoon/buildwithclaude. Pharon, the w
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [pharon](https://github.com/getpharon/pharon/tree/HEAD/pharon-plugin) |  |  |  | Pharon, the warning light for your stack: keeps a local inventory of your packages, runtimes, container images, CI actions and services, and alerts your team when a compromised re… |
+| [pharon](https://github.com/getpharon/pharon/tree/HEAD/pharon-plugin) | devops-infrastructure, security |  |  | Pharon, the warning light for your stack: keeps a local inventory of your packages, runtimes, container images, CI actions and services, and alerts your team when a compromised re… |

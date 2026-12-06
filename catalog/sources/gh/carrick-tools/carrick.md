@@ -10,4 +10,4 @@ Repository of plugin carrick listed in gh:davepoon/buildwithclaude. Claude Code 
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [carrick](https://github.com/carrick-tools/carrick/tree/HEAD/plugin) |  |  |  | Claude Code plugin for Carrick, which indexes TypeScript codebases across service and repository boundaries. After each edit it adds the file's routes, calls, and cross-service ty… |
+| [carrick](https://github.com/carrick-tools/carrick/tree/HEAD/plugin) | agent-building, software-engineering |  |  | Claude Code plugin for Carrick, which indexes TypeScript codebases across service and repository boundaries. After each edit it adds the file's routes, calls, and cross-service ty… |

@@ -10,4 +10,4 @@ Repository of plugin elements-of-style listed in gh:obra/superpowers-marketplace
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [elements-of-style](https://github.com/obra/the-elements-of-style) |  |  |  | Writing guidance based on William Strunk Jr.'s The Elements of Style (1918) - foundational rules for clear, concise, grammatically correct writing |
+| [elements-of-style](https://github.com/obra/the-elements-of-style) | design-ux |  |  | Writing guidance based on William Strunk Jr.'s The Elements of Style (1918) - foundational rules for clear, concise, grammatically correct writing |

@@ -10,4 +10,4 @@ Repository of plugin apmzoom-dongdaemun listed in gh:davepoon/buildwithclaude. S
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [apmzoom-dongdaemun](https://github.com/apmleokeo-gif/apmzoom-mcp/tree/HEAD/plugins/apmzoom-dongdaemun) |  |  |  | Search Dongdaemun (Seoul) wholesale fashion with apMZoomAI: items, new arrivals and stalls by building and floor, with links back to apMZoomAI. A read-only remote MCP server plus… |
+| [apmzoom-dongdaemun](https://github.com/apmleokeo-gif/apmzoom-mcp/tree/HEAD/plugins/apmzoom-dongdaemun) | industry-specific |  |  | Search Dongdaemun (Seoul) wholesale fashion with apMZoomAI: items, new arrivals and stalls by building and floor, with links back to apMZoomAI. A read-only remote MCP server plus… |

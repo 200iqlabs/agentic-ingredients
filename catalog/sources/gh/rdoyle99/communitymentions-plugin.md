@@ -10,4 +10,4 @@ Repository of plugin communitymentions listed in gh:davepoon/buildwithclaude. Wh
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [communitymentions](https://github.com/rdoyle99/communitymentions-plugin) |  |  |  | Which subreddits AI answers cite: describe a product or niche and it returns the subreddits where it fits, with how often AI answers (OpenAI models, Perplexity, Gemini) cited each… |
+| [communitymentions](https://github.com/rdoyle99/communitymentions-plugin) | research |  |  | Which subreddits AI answers cite: describe a product or niche and it returns the subreddits where it fits, with how often AI answers (OpenAI models, Perplexity, Gemini) cited each… |

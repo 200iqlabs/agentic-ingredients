@@ -10,4 +10,4 @@ Repository of plugin wingman listed in gh:hashgraph-online/awesome-codex-plugins
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [wingman](https://github.com/lsshym/wingman.ai) |  |  |  | Plugin wingman listed in gh:hashgraph-online/awesome-codex-plugins. |
+| [wingman](https://github.com/lsshym/wingman.ai) | industry-specific |  |  | Plugin wingman listed in gh:hashgraph-online/awesome-codex-plugins. |

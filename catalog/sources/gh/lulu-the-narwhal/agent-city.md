@@ -10,4 +10,4 @@ Repository of plugin agent-city listed in gh:davepoon/buildwithclaude. Watch you
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [agent-city](https://github.com/Lulu-The-Narwhal/agent-city/tree/HEAD/plugins/agent-city) |  |  |  | Watch your Claude Code sessions as gangs in Agent City, a local 3D open-world city. Watch-only: one Node hook forwards each session event to the Agent City daemon on 127.0.0.1 and… |
+| [agent-city](https://github.com/Lulu-The-Narwhal/agent-city/tree/HEAD/plugins/agent-city) | agent-building |  |  | Watch your Claude Code sessions as gangs in Agent City, a local 3D open-world city. Watch-only: one Node hook forwards each session event to the Agent City daemon on 127.0.0.1 and… |

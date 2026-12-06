@@ -10,4 +10,4 @@ Repository of plugin akc-cycle listed in gh:davepoon/buildwithclaude. Audit and 
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [akc-cycle](https://github.com/shimo4228/akc-cycle) |  |  |  | Audit and upkeep skills that keep the rules and skills in a Claude Code setup from piling up and going stale. Ask "audit my skills" and skill-stocktake proposes keep, merge or ret… |
+| [akc-cycle](https://github.com/shimo4228/akc-cycle) | agent-building |  |  | Audit and upkeep skills that keep the rules and skills in a Claude Code setup from piling up and going stale. Ask "audit my skills" and skill-stocktake proposes keep, merge or ret… |

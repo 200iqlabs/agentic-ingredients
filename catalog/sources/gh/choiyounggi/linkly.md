@@ -10,5 +10,5 @@ Repository of plugin lnpl, lnpl-mcp listed in gh:davepoon/buildwithclaude. Autho
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [lnpl](https://github.com/choiyounggi/linkly/tree/HEAD/plugins/lnpl) |  |  |  | Authoring and verification for LNPL, the language of the linkly LLM-native platform (declare entities, services and workflows; the compiler lowers them to a semantic IR that runs… |
-| [lnpl-mcp](https://github.com/choiyounggi/linkly/tree/HEAD/plugins/lnpl-mcp) |  |  |  | The LNPL compiler (linkly LLM-native platform) as MCP tools instead of a shell command. lnpl compile writes diagnostics to stderr and exits 0, so a caller that checks the exit cod… |
+| [lnpl](https://github.com/choiyounggi/linkly/tree/HEAD/plugins/lnpl) | ai-ml |  |  | Authoring and verification for LNPL, the language of the linkly LLM-native platform (declare entities, services and workflows; the compiler lowers them to a semantic IR that runs… |
+| [lnpl-mcp](https://github.com/choiyounggi/linkly/tree/HEAD/plugins/lnpl-mcp) | ai-ml |  |  | The LNPL compiler (linkly LLM-native platform) as MCP tools instead of a shell command. lnpl compile writes diagnostics to stderr and exits 0, so a caller that checks the exit cod… |

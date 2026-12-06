@@ -10,4 +10,4 @@ Repository of plugin whatsapp-data listed in gh:davepoon/buildwithclaude. Check 
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [whatsapp-data](https://github.com/eduair94/whatsapp-mcp-server) |  |  |  | Check whether phone numbers are on WhatsApp, read their public profile and business profile, clean phone lists in bulk, search a database of WhatsApp business records by country,… |
+| [whatsapp-data](https://github.com/eduair94/whatsapp-mcp-server) | security |  |  | Check whether phone numbers are on WhatsApp, read their public profile and business profile, clean phone lists in bulk, search a database of WhatsApp business records by country,… |

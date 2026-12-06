@@ -10,4 +10,4 @@ Repository of plugin yylo-skills listed in gh:davepoon/buildwithclaude. Reusable
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [yylo-skills](https://github.com/yylo-dev/yylo-skills) |  |  |  | Reusable agent skills maintained by YYLO. The canonical, independently versioned source for skills used by YYLO CLI and YYLO Ledger: ledger task management, wiki, workflow and art… |
+| [yylo-skills](https://github.com/yylo-dev/yylo-skills) | agent-building |  |  | Reusable agent skills maintained by YYLO. The canonical, independently versioned source for skills used by YYLO CLI and YYLO Ledger: ledger task management, wiki, workflow and art… |

@@ -10,4 +10,4 @@ Repository of plugin vibesenpai listed in gh:davepoon/buildwithclaude. Reads the
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [vibesenpai](https://github.com/vibesenpai/vibesenpai) |  |  |  | Reads the Claude Code session transcripts already on disk and shows where the agent went wrong: the turns where it misread intent, broke a stated constraint, misreported its own w… |
+| [vibesenpai](https://github.com/vibesenpai/vibesenpai) | agent-building |  |  | Reads the Claude Code session transcripts already on disk and shows where the agent went wrong: the turns where it misread intent, broke a stated constraint, misreported its own w… |

@@ -10,4 +10,4 @@ Repository of plugin symbioza listed in gh:davepoon/buildwithclaude. Run a GPU j
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [symbioza](https://github.com/symbioza/claude-plugin) |  |  |  | Run a GPU job under a hard dollar cap and collect the files it writes. |
+| [symbioza](https://github.com/symbioza/claude-plugin) | industry-specific |  |  | Run a GPU job under a hard dollar cap and collect the files it writes. |

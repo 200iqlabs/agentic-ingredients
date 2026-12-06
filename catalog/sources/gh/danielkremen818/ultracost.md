@@ -10,4 +10,4 @@ Repository of plugin ultracost listed in gh:davepoon/buildwithclaude. Per-stage 
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [ultracost](https://github.com/danielkremen818/ultracost) |  |  |  | Per-stage model routing + pre-flight cost gate for Claude Code ultracode dynamic workflows. Pins an explicit model + effort on every agent() subagent stage, estimates cost before… |
+| [ultracost](https://github.com/danielkremen818/ultracost) | agent-building |  |  | Per-stage model routing + pre-flight cost gate for Claude Code ultracode dynamic workflows. Pins an explicit model + effort on every agent() subagent stage, estimates cost before… |

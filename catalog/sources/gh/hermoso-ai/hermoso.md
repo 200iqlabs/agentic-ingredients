@@ -10,4 +10,4 @@ Repository linked from the list gh:voltagent/awesome-agent-skills. [https://gith
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [hermoso](https://github.com/hermoso-ai/hermoso) |  |  |  | Launch and market from your coding agent: put the site you built live with a domain, email and payments, then research ads, make image and video ads, post and schedule, and run ca… |
+| [hermoso](https://github.com/hermoso-ai/hermoso) | marketing |  |  | Launch and market from your coding agent: put the site you built live with a domain, email and payments, then research ads, make image and video ads, post and schedule, and run ca… |

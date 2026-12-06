@@ -10,4 +10,4 @@ Repository linked from the list gh:voltagent/awesome-agent-skills. [https://gith
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [kordoc](https://github.com/chrisryugj/kordoc/tree/HEAD/plugins/kordoc) |  |  |  | Read, create, fill, patch and compare Korean documents in Claude. One skill that runs the kordoc CLI via npx to convert HWP 3.x/5.x, HWPX, HWPML, PDF, DOCX and XLS/XLSX files to M… |
+| [kordoc](https://github.com/chrisryugj/kordoc/tree/HEAD/plugins/kordoc) | documents-office |  |  | Read, create, fill, patch and compare Korean documents in Claude. One skill that runs the kordoc CLI via npx to convert HWP 3.x/5.x, HWPX, HWPML, PDF, DOCX and XLS/XLSX files to M… |

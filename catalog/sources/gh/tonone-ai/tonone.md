@@ -10,4 +10,4 @@ Repository of plugin tonone listed in gh:davepoon/buildwithclaude. Open-source t
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [tonone](https://github.com/tonone-ai/tonone) |  |  |  | Open-source team of 140 specialist agents and 573 skills across 15 teams: engineering, product, revenue, marketing, finance, people, operations, support, legal, design, data scien… |
+| [tonone](https://github.com/tonone-ai/tonone) | industry-specific, agent-building |  |  | Open-source team of 140 specialist agents and 573 skills across 15 teams: engineering, product, revenue, marketing, finance, people, operations, support, legal, design, data scien… |

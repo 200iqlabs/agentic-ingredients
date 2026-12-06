@@ -10,4 +10,4 @@ Repository of plugin tinyeval listed in gh:davepoon/buildwithclaude. Checks prom
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [tinyeval](https://github.com/evalship-hq/tinyeval/tree/HEAD/plugin) |  |  |  | Checks prompt, model and LLM call changes on real inputs before and after, and keeps those checks as test cases in the repo. One bash file, any language. |
+| [tinyeval](https://github.com/evalship-hq/tinyeval/tree/HEAD/plugin) | software-engineering, security, testing-qa |  |  | Checks prompt, model and LLM call changes on real inputs before and after, and keeps those checks as test cases in the repo. One bash file, any language. |

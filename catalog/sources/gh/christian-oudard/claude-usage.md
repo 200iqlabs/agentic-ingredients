@@ -10,4 +10,4 @@ Repository of plugin claude-usage listed in gh:davepoon/buildwithclaude. Lets Cl
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [claude-usage](https://github.com/christian-oudard/claude-usage) |  |  |  | Lets Claude check its own claude.ai plan quota: percent used of the session and weekly limits (including per-model weekly limits), when each resets, and where usage is on pace to… |
+| [claude-usage](https://github.com/christian-oudard/claude-usage) | agent-building |  |  | Lets Claude check its own claude.ai plan quota: percent used of the session and weekly limits (including per-model weekly limits), when each resets, and where usage is on pace to… |

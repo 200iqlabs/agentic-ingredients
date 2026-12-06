@@ -10,4 +10,4 @@ Repository of plugin postel listed in gh:davepoon/buildwithclaude. Find what's g
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [postel](https://github.com/robinfaraj/postel-mcp) |  |  |  | Find what's going viral in your niche, write your version in your own voice, and schedule it to X, LinkedIn, Bluesky, Mastodon, YouTube and TikTok through your Postel account. A r… |
+| [postel](https://github.com/robinfaraj/postel-mcp) | media-creative, content-writing |  |  | Find what's going viral in your niche, write your version in your own voice, and schedule it to X, LinkedIn, Bluesky, Mastodon, YouTube and TikTok through your Postel account. A r… |

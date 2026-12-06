@@ -10,4 +10,4 @@ Repository of plugin pine listed in gh:davepoon/buildwithclaude. Connect Claude 
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [pine](https://github.com/19PINE-AI/pine-mcp-server/tree/HEAD/plugins/pine) |  |  |  | Connect Claude to Pine AI to handle real-world tasks and follow up on progress and results. |
+| [pine](https://github.com/19PINE-AI/pine-mcp-server/tree/HEAD/plugins/pine) | ai-ml, agent-building |  |  | Connect Claude to Pine AI to handle real-world tasks and follow up on progress and results. |

@@ -10,4 +10,4 @@ Repository of plugin bestax listed in gh:davepoon/buildwithclaude. Build with Be
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [bestax](https://github.com/allxsmith/bestax-skills) |  |  |  | Build with Bestax, React components for Bulma v1. Seven Agent Skills for forms, layouts, theming, icons, custom components, CSS size and migration from Bulma classes or older Reac… |
+| [bestax](https://github.com/allxsmith/bestax-skills) | agent-building, software-engineering |  |  | Build with Bestax, React components for Bulma v1. Seven Agent Skills for forms, layouts, theming, icons, custom components, CSS size and migration from Bulma classes or older Reac… |

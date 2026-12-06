@@ -10,58 +10,58 @@ Academic research suite for Claude Code: research, writing, review and revision 
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [academic-paper](https://github.com/Imbad0202/academic-research-skills/tree/main/academic-paper) |  | academic-research-skills |  | 12-agent academic paper writing pipeline. 11 modes (full/plan/outline/revision/revision-coach/abstract/lit-review/format-convert/citation-check/disclosure/rebuttal-audit). 6 paper… |
-| [academic-paper-reviewer](https://github.com/Imbad0202/academic-research-skills/tree/main/academic-paper-reviewer) |  | academic-research-skills |  | Multi-perspective academic paper review with dynamic reviewer personas. Runs a 5-seat, role-separated review panel (Journal-Fit Reviewer + 3 peer-review roles + Devil's Advocate)… |
-| [academic-pipeline](https://github.com/Imbad0202/academic-research-skills/tree/main/academic-pipeline) |  | academic-research-skills |  | Orchestrator for the full academic research pipeline: research -&gt; write -&gt; integrity check -&gt; review -&gt; revise -&gt; re-review -&gt; re-revise -&gt; final integrity check -&gt; finalize. Coor… |
-| [deep-research](https://github.com/Imbad0202/academic-research-skills/tree/main/deep-research) |  | academic-research-skills |  | Universal deep research agent team. 13-agent pipeline for rigorous academic research on any topic. 8 modes: full research, quick brief, paper review, lit-review, fact-check, three… |
-| [sr-screener](https://github.com/Imbad0202/academic-research-skills/tree/main/sr-screener) |  | academic-research-skills |  | Protocol-driven study screening for systematic, scoping and rapid reviews. Turns a proposal or PROSPERO protocol into confirmed eligibility rules, then screens titles/abstracts an… |
+| [academic-paper](https://github.com/Imbad0202/academic-research-skills/tree/main/academic-paper) | content-writing, software-engineering, agent-building | academic-research-skills |  | 12-agent academic paper writing pipeline. 11 modes (full/plan/outline/revision/revision-coach/abstract/lit-review/format-convert/citation-check/disclosure/rebuttal-audit). 6 paper… |
+| [academic-paper-reviewer](https://github.com/Imbad0202/academic-research-skills/tree/main/academic-paper-reviewer) | software-engineering | academic-research-skills |  | Multi-perspective academic paper review with dynamic reviewer personas. Runs a 5-seat, role-separated review panel (Journal-Fit Reviewer + 3 peer-review roles + Devil's Advocate)… |
+| [academic-pipeline](https://github.com/Imbad0202/academic-research-skills/tree/main/academic-pipeline) | operations, project-management, research | academic-research-skills |  | Orchestrator for the full academic research pipeline: research -&gt; write -&gt; integrity check -&gt; review -&gt; revise -&gt; re-review -&gt; re-revise -&gt; final integrity check -&gt; finalize. Coor… |
+| [deep-research](https://github.com/Imbad0202/academic-research-skills/tree/main/deep-research) | research | academic-research-skills |  | Universal deep research agent team. 13-agent pipeline for rigorous academic research on any topic. 8 modes: full research, quick brief, paper review, lit-review, fact-check, three… |
+| [sr-screener](https://github.com/Imbad0202/academic-research-skills/tree/main/sr-screener) | research, software-engineering | academic-research-skills |  | Protocol-driven study screening for systematic, scoping and rapid reviews. Turns a proposal or PROSPERO protocol into confirmed eligibility rules, then screens titles/abstracts an… |
 
 ## agent (5)
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [compliance_agent](https://github.com/Imbad0202/academic-research-skills/blob/main/shared/agents/compliance_agent.md) |  | academic-research-skills |  | Runs PRISMA-trAIce + RAISE compliance checks at Stage 2.5 / 4.5 integrity gates and emits Schema 12 compliance_report |
-| [report-compiler-agent](https://github.com/Imbad0202/academic-research-skills/blob/main/agents/report_compiler_agent.md) |  | academic-research-skills |  | Transforms research findings into polished APA 7.0 academic reports; activated in Phase 4 and Phase 6 |
-| [research-architect-agent](https://github.com/Imbad0202/academic-research-skills/blob/main/agents/research_architect_agent.md) |  | academic-research-skills |  | Designs the methodological blueprint; selects research paradigm, method, data strategy, and analytical framework |
-| [screening-reviewer-agent](https://github.com/Imbad0202/academic-research-skills/blob/main/agents/screening_reviewer_agent.md) |  | academic-research-skills |  | Blinded screening reviewer for sr-screener: applies a confirmed protocol to one batch of records or one full-text report and returns one decision per record |
-| [synthesis-agent](https://github.com/Imbad0202/academic-research-skills/blob/main/agents/synthesis_agent.md) |  | academic-research-skills |  | Integrates findings across sources, resolves evidence conflicts, and maps knowledge gaps |
+| [compliance_agent](https://github.com/Imbad0202/academic-research-skills/blob/main/shared/agents/compliance_agent.md) | agent-building, legal-compliance | academic-research-skills |  | Runs PRISMA-trAIce + RAISE compliance checks at Stage 2.5 / 4.5 integrity gates and emits Schema 12 compliance_report |
+| [report-compiler-agent](https://github.com/Imbad0202/academic-research-skills/blob/main/agents/report_compiler_agent.md) | research | academic-research-skills |  | Transforms research findings into polished APA 7.0 academic reports; activated in Phase 4 and Phase 6 |
+| [research-architect-agent](https://github.com/Imbad0202/academic-research-skills/blob/main/agents/research_architect_agent.md) | product-management | academic-research-skills |  | Designs the methodological blueprint; selects research paradigm, method, data strategy, and analytical framework |
+| [screening-reviewer-agent](https://github.com/Imbad0202/academic-research-skills/blob/main/agents/screening_reviewer_agent.md) | research, industry-specific | academic-research-skills |  | Blinded screening reviewer for sr-screener: applies a confirmed protocol to one batch of records or one full-text report and returns one decision per record |
+| [synthesis-agent](https://github.com/Imbad0202/academic-research-skills/blob/main/agents/synthesis_agent.md) | research, agent-building | academic-research-skills |  | Integrates findings across sources, resolves evidence conflicts, and maps knowledge gaps |
 
 ## command (16)
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [ars-3w](https://github.com/Imbad0202/academic-research-skills/blob/main/commands/ars-3w.md) |  | academic-research-skills |  | ARS deep-research 'three-way-scan' mode — WHY / HOW / WHAT paper comparison |
-| [ars-abstract](https://github.com/Imbad0202/academic-research-skills/blob/main/commands/ars-abstract.md) |  | academic-research-skills |  | ARS academic-paper 'abstract-only' mode — bilingual abstract + keywords |
-| [ars-cache-invalidate](https://github.com/Imbad0202/academic-research-skills/blob/main/commands/ars-cache-invalidate.md) |  | academic-research-skills |  | ARS /ars-cache-invalidate — drop cached verification entries for a citation key |
-| [ars-citation-check](https://github.com/Imbad0202/academic-research-skills/blob/main/commands/ars-citation-check.md) |  | academic-research-skills |  | ARS academic-paper 'citation-check' mode — citation error report |
-| [ars-disclosure](https://github.com/Imbad0202/academic-research-skills/blob/main/commands/ars-disclosure.md) |  | academic-research-skills |  | ARS academic-paper 'disclosure' mode — venue applicability/status bundle or policy-anchor render |
-| [ars-format-convert](https://github.com/Imbad0202/academic-research-skills/blob/main/commands/ars-format-convert.md) |  | academic-research-skills |  | ARS academic-paper 'format-convert' mode — convert to LaTeX / DOCX / PDF / Markdown |
-| [ars-full](https://github.com/Imbad0202/academic-research-skills/blob/main/commands/ars-full.md) |  | academic-research-skills |  | ARS full pipeline — research → write → review → revise → finalize |
-| [ars-lit-review](https://github.com/Imbad0202/academic-research-skills/blob/main/commands/ars-lit-review.md) |  | academic-research-skills |  | ARS academic-paper 'lit-review' mode — annotated bibliography in paper format |
-| [ars-mark-read](https://github.com/Imbad0202/academic-research-skills/blob/main/commands/ars-mark-read.md) |  | academic-research-skills |  | ARS /ars-mark-read — record a user-attested reading signal for one or more citation keys |
-| [ars-outline](https://github.com/Imbad0202/academic-research-skills/blob/main/commands/ars-outline.md) |  | academic-research-skills |  | ARS academic-paper 'outline-only' mode — detailed outline + evidence map |
-| [ars-plan](https://github.com/Imbad0202/academic-research-skills/blob/main/commands/ars-plan.md) |  | academic-research-skills |  | ARS academic-paper 'plan' mode — Socratic chapter-by-chapter planning |
-| [ars-rebuttal-audit](https://github.com/Imbad0202/academic-research-skills/blob/main/commands/ars-rebuttal-audit.md) |  | academic-research-skills |  | ARS academic-paper 'rebuttal-audit' mode — QA an existing rebuttal draft against reviewer comments |
-| [ars-reviewer](https://github.com/Imbad0202/academic-research-skills/blob/main/commands/ars-reviewer.md) |  | academic-research-skills |  | ARS academic-paper-reviewer 'full' mode — simulated peer-review panel |
-| [ars-revision](https://github.com/Imbad0202/academic-research-skills/blob/main/commands/ars-revision.md) |  | academic-research-skills |  | ARS academic-paper 'revision' mode — revised draft + R&R responses |
-| [ars-revision-coach](https://github.com/Imbad0202/academic-research-skills/blob/main/commands/ars-revision-coach.md) |  | academic-research-skills |  | ARS academic-paper 'revision-coach' — peer-review roadmap or source-accounted research-ethics-review response skeleton |
-| [ars-unmark-read](https://github.com/Imbad0202/academic-research-skills/blob/main/commands/ars-unmark-read.md) |  | academic-research-skills |  | ARS /ars-unmark-read — rescind a user-attested reading signal for one or more citation keys |
+| [ars-3w](https://github.com/Imbad0202/academic-research-skills/blob/main/commands/ars-3w.md) | research | academic-research-skills |  | ARS deep-research 'three-way-scan' mode — WHY / HOW / WHAT paper comparison |
+| [ars-abstract](https://github.com/Imbad0202/academic-research-skills/blob/main/commands/ars-abstract.md) | content-writing, industry-specific, research | academic-research-skills |  | ARS academic-paper 'abstract-only' mode — bilingual abstract + keywords |
+| [ars-cache-invalidate](https://github.com/Imbad0202/academic-research-skills/blob/main/commands/ars-cache-invalidate.md) | security | academic-research-skills |  | ARS /ars-cache-invalidate — drop cached verification entries for a citation key |
+| [ars-citation-check](https://github.com/Imbad0202/academic-research-skills/blob/main/commands/ars-citation-check.md) | research, security | academic-research-skills |  | ARS academic-paper 'citation-check' mode — citation error report |
+| [ars-disclosure](https://github.com/Imbad0202/academic-research-skills/blob/main/commands/ars-disclosure.md) | security | academic-research-skills |  | ARS academic-paper 'disclosure' mode — venue applicability/status bundle or policy-anchor render |
+| [ars-format-convert](https://github.com/Imbad0202/academic-research-skills/blob/main/commands/ars-format-convert.md) | documents-office | academic-research-skills |  | ARS academic-paper 'format-convert' mode — convert to LaTeX / DOCX / PDF / Markdown |
+| [ars-full](https://github.com/Imbad0202/academic-research-skills/blob/main/commands/ars-full.md) | software-engineering, research, project-management | academic-research-skills |  | ARS full pipeline — research → write → review → revise → finalize |
+| [ars-lit-review](https://github.com/Imbad0202/academic-research-skills/blob/main/commands/ars-lit-review.md) | research, software-engineering | academic-research-skills |  | ARS academic-paper 'lit-review' mode — annotated bibliography in paper format |
+| [ars-mark-read](https://github.com/Imbad0202/academic-research-skills/blob/main/commands/ars-mark-read.md) | research, security | academic-research-skills |  | ARS /ars-mark-read — record a user-attested reading signal for one or more citation keys |
+| [ars-outline](https://github.com/Imbad0202/academic-research-skills/blob/main/commands/ars-outline.md) | research | academic-research-skills |  | ARS academic-paper 'outline-only' mode — detailed outline + evidence map |
+| [ars-plan](https://github.com/Imbad0202/academic-research-skills/blob/main/commands/ars-plan.md) | project-management | academic-research-skills |  | ARS academic-paper 'plan' mode — Socratic chapter-by-chapter planning |
+| [ars-rebuttal-audit](https://github.com/Imbad0202/academic-research-skills/blob/main/commands/ars-rebuttal-audit.md) | software-engineering, security | academic-research-skills |  | ARS academic-paper 'rebuttal-audit' mode — QA an existing rebuttal draft against reviewer comments |
+| [ars-reviewer](https://github.com/Imbad0202/academic-research-skills/blob/main/commands/ars-reviewer.md) | software-engineering, design-ux, research | academic-research-skills |  | ARS academic-paper-reviewer 'full' mode — simulated peer-review panel |
+| [ars-revision](https://github.com/Imbad0202/academic-research-skills/blob/main/commands/ars-revision.md) | software-engineering, content-writing | academic-research-skills |  | ARS academic-paper 'revision' mode — revised draft + R&R responses |
+| [ars-revision-coach](https://github.com/Imbad0202/academic-research-skills/blob/main/commands/ars-revision-coach.md) | software-engineering, education-learning | academic-research-skills |  | ARS academic-paper 'revision-coach' — peer-review roadmap or source-accounted research-ethics-review response skeleton |
+| [ars-unmark-read](https://github.com/Imbad0202/academic-research-skills/blob/main/commands/ars-unmark-read.md) | research, security | academic-research-skills |  | ARS /ars-unmark-read — rescind a user-attested reading signal for one or more citation keys |
 
 ## hook (1)
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [repository hooks](https://github.com/Imbad0202/academic-research-skills/blob/main/hooks/hooks.json) |  | academic-research-skills |  | Hooks on: PreToolUse, SessionStart. |
+| [repository hooks](https://github.com/Imbad0202/academic-research-skills/blob/main/hooks/hooks.json) | software-engineering | academic-research-skills |  | Hooks on: PreToolUse, SessionStart. |
 
 ## plugin (2)
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [academic-research-skills](https://github.com/Imbad0202/academic-research-skills/blob/main/.claude-plugin/marketplace.json) |  | academic-research-skills |  | 5 skills + 35 modes + Material Passport pipeline. Includes v3.6.7 cross-model audit gate and v3.6.8 generator-evaluator contract. |
-| [academic-research-skills](https://github.com/Imbad0202/academic-research-skills) |  |  |  | Contract-audited academic research pipeline for Claude Code: research → write → review → revise → finalize. 5 skills, 35 modes, 43 prompt roles (4 plugin-exposed agents; the rest… |
+| [academic-research-skills](https://github.com/Imbad0202/academic-research-skills/blob/main/.claude-plugin/marketplace.json) | agent-building, ai-ml | academic-research-skills |  | 5 skills + 35 modes + Material Passport pipeline. Includes v3.6.7 cross-model audit gate and v3.6.8 generator-evaluator contract. |
+| [academic-research-skills](https://github.com/Imbad0202/academic-research-skills) | agent-building |  |  | Contract-audited academic research pipeline for Claude Code: research → write → review → revise → finalize. 5 skills, 35 modes, 43 prompt roles (4 plugin-exposed agents; the rest… |
 
 ## template (1)
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [copilot-instructions](https://github.com/Imbad0202/academic-research-skills/blob/main/.github/copilot-instructions.md) |  | academic-research-skills |  | AI-augmented academic research pipeline with integrity verification |
+| [copilot-instructions](https://github.com/Imbad0202/academic-research-skills/blob/main/.github/copilot-instructions.md) | research, industry-specific | academic-research-skills |  | AI-augmented academic research pipeline with integrity verification |

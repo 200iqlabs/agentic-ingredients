@@ -10,4 +10,4 @@ Repository of plugin asitis listed in gh:davepoon/buildwithclaude. Read-only lin
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [asitis](https://github.com/Katta041/asitis-agent-tools/tree/HEAD/plugins/asitis) |  |  |  | Read-only linter for CLAUDE.md, AGENTS.md, SKILL.md, Cursor rules and memory files. Shows what each agent loads at launch, about how many tokens that costs, and where hidden text… |
+| [asitis](https://github.com/Katta041/asitis-agent-tools/tree/HEAD/plugins/asitis) | agent-building |  |  | Read-only linter for CLAUDE.md, AGENTS.md, SKILL.md, Cursor rules and memory files. Shows what each agent loads at launch, about how many tokens that costs, and where hidden text… |

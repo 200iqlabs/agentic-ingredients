@@ -10,4 +10,4 @@ Repository of plugin usethisskill listed in gh:davepoon/buildwithclaude. Find ag
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [usethisskill](https://github.com/nodegenie/awesome-agent-skills/tree/HEAD/plugins/usethisskill) |  |  |  | Find agent skills for a task, read side-by-side proofs of what they change, and safety-check any skill (even straight from a GitHub link) before installing. Adds the find-proven-s… |
+| [usethisskill](https://github.com/nodegenie/awesome-agent-skills/tree/HEAD/plugins/usethisskill) | agent-building |  |  | Find agent skills for a task, read side-by-side proofs of what they change, and safety-check any skill (even straight from a GitHub link) before installing. Adds the find-proven-s… |

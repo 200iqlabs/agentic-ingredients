@@ -10,4 +10,4 @@ Repository of plugin figma-maxxing listed in gh:davepoon/buildwithclaude. Agent 
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [figma-maxxing](https://github.com/thiagoxikota/figma-maxxing) |  |  |  | Agent skills for real Figma files: Plugin API gotchas, checks before and after every write, comments to verified fixes, handoff gate. |
+| [figma-maxxing](https://github.com/thiagoxikota/figma-maxxing) | agent-building |  |  | Agent skills for real Figma files: Plugin API gotchas, checks before and after every write, comments to verified fixes, handoff gate. |

@@ -10,4 +10,4 @@ Repository linked from the list gh:voltagent/awesome-agent-skills. [https://gith
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [ai-agent-skills](https://github.com/ysskrishna/ai-agent-skills) |  |  |  | Thinking Methods: seventeen Agent Skills (SKILL.md) for structured thinking on real decisions—five whys, pre-mortem, trade-offs, prioritization, six thinking hats, and more, plus… |
+| [ai-agent-skills](https://github.com/ysskrishna/ai-agent-skills) | agent-building |  |  | Thinking Methods: seventeen Agent Skills (SKILL.md) for structured thinking on real decisions—five whys, pre-mortem, trade-offs, prioritization, six thinking hats, and more, plus… |

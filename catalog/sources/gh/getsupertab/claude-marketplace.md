@@ -10,4 +10,4 @@ Repository of plugin tokentab listed in gh:davepoon/buildwithclaude. See what Cl
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [tokentab](https://github.com/getsupertab/claude-marketplace/tree/HEAD/plugins/tokentab) |  |  |  | See what Claude Code is spending while you work: every API call priced from the first prompt, a live cost pane, and budget limits that warn or stop. No setup, no account, nothing… |
+| [tokentab](https://github.com/getsupertab/claude-marketplace/tree/HEAD/plugins/tokentab) | agent-building, software-engineering |  |  | See what Claude Code is spending while you work: every API call priced from the first prompt, a live cost pane, and budget limits that warn or stop. No setup, no account, nothing… |

@@ -10,4 +10,4 @@ Repository of plugin bestprice-shopping listed in gh:davepoon/buildwithclaude. R
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [bestprice-shopping](https://github.com/TheBestCo/bestprice-mcp) |  |  |  | Read-only shopping decisions for Greece from BestPrice.gr: product search, current offers from Greek stores with delivered prices, price history, and a buy-now-or-wait decision fo… |
+| [bestprice-shopping](https://github.com/TheBestCo/bestprice-mcp) | research, industry-specific |  |  | Read-only shopping decisions for Greece from BestPrice.gr: product search, current offers from Greek stores with delivered prices, price history, and a buy-now-or-wait decision fo… |

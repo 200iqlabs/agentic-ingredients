@@ -10,4 +10,4 @@ Repository of plugin game-marketing listed in gh:davepoon/buildwithclaude. 22 sk
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [game-marketing](https://github.com/manalens/game-marketing-skills/tree/HEAD/plugin) |  |  |  | 22 skills for indie game marketing: devlog ideas from git, Shorts scripts, Reddit plans checked against 200 subreddits' rules, Steam page review, capsules, pricing, launch timelin… |
+| [game-marketing](https://github.com/manalens/game-marketing-skills/tree/HEAD/plugin) | industry-specific |  |  | 22 skills for indie game marketing: devlog ideas from git, Shorts scripts, Reddit plans checked against 200 subreddits' rules, Steam page review, capsules, pricing, launch timelin… |

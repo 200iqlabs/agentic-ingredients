@@ -10,4 +10,4 @@ Repository of plugin looot listed in gh:davepoon/buildwithclaude. Search, price 
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [looot](https://github.com/loootai/looot-plugin/tree/HEAD/plugins/claude-code/looot) |  |  |  | Search, price and run 2,500+ data API endpoints (work emails, company and people search, Google results, web pages) with one prepaid balance. The agent sees the price before a cal… |
+| [looot](https://github.com/loootai/looot-plugin/tree/HEAD/plugins/claude-code/looot) | agent-building |  |  | Search, price and run 2,500+ data API endpoints (work emails, company and people search, Google results, web pages) with one prepaid balance. The agent sees the price before a cal… |

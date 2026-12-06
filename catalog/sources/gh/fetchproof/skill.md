@@ -10,4 +10,4 @@ Repository of plugin fetchproof listed in gh:hashgraph-online/awesome-codex-plug
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [fetchproof](https://github.com/fetchproof/skill) |  |  |  | Plugin fetchproof listed in gh:hashgraph-online/awesome-codex-plugins. |
+| [fetchproof](https://github.com/fetchproof/skill) | industry-specific, software-engineering |  |  | Plugin fetchproof listed in gh:hashgraph-online/awesome-codex-plugins. |

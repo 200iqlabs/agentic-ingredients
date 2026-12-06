@@ -10,4 +10,4 @@ Repository of plugin superpowers-chrome listed in gh:obra/superpowers-marketplac
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [superpowers-chrome](https://github.com/obra/superpowers-chrome) |  |  |  | Direct Chrome DevTools Protocol access via 'browsing' skill. Skill mode (CLI commands) + MCP mode (single use_browser tool). Zero dependencies, auto-starts Chrome. |
+| [superpowers-chrome](https://github.com/obra/superpowers-chrome) | agent-building |  |  | Direct Chrome DevTools Protocol access via 'browsing' skill. Skill mode (CLI commands) + MCP mode (single use_browser tool). Zero dependencies, auto-starts Chrome. |

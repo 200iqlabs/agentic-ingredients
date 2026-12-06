@@ -10,4 +10,4 @@ Repository of plugin any-subagent listed in gh:davepoon/buildwithclaude. Runs ot
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [any-subagent](https://github.com/yw0nam/any-subagent) |  |  |  | Runs other coding-agent CLIs (Codex, opencode, Pi, Antigravity, another Claude Code) as background subagents through one agent-send command. Each delegated conversation has a name… |
+| [any-subagent](https://github.com/yw0nam/any-subagent) | agent-building |  |  | Runs other coding-agent CLIs (Codex, opencode, Pi, Antigravity, another Claude Code) as background subagents through one agent-send command. Each delegated conversation has a name… |

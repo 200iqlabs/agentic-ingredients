@@ -10,4 +10,4 @@ Repository of plugin nattermatic listed in gh:davepoon/buildwithclaude. Sets up 
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [nattermatic](https://github.com/tombaldwin/nattermatic/tree/HEAD/plugins/nattermatic) |  |  |  | Sets up Nattermatic, so Claude Code sessions on different Claude accounts and machines can message each other as name@host, and an incoming message wakes an idle session. Agents c… |
+| [nattermatic](https://github.com/tombaldwin/nattermatic/tree/HEAD/plugins/nattermatic) | agent-building |  |  | Sets up Nattermatic, so Claude Code sessions on different Claude accounts and machines can message each other as name@host, and an incoming message wakes an idle session. Agents c… |

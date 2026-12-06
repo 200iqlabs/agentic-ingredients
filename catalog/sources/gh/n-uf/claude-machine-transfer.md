@@ -10,4 +10,4 @@ Repository of plugin machine-transfer listed in gh:davepoon/buildwithclaude. Mov
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [machine-transfer](https://github.com/n-uf/claude-machine-transfer) |  |  |  | Move a multi-session Claude Code workspace to another Mac by fresh restarts, one sidebar section at a time. Each lead session writes a handoff note and a branch ledger and pushes… |
+| [machine-transfer](https://github.com/n-uf/claude-machine-transfer) | devops-infrastructure |  |  | Move a multi-session Claude Code workspace to another Mac by fresh restarts, one sidebar section at a time. Each lead session writes a handoff note and a branch ledger and pushes… |

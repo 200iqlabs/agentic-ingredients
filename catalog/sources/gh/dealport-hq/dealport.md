@@ -10,4 +10,4 @@ Repository of plugin dealport listed in gh:davepoon/buildwithclaude. Research 28
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [dealport](https://github.com/Dealport-HQ/dealport/tree/HEAD/plugins/dealport) |  |  |  | Research 28M+ US private companies, 3.52M commercial and multifamily properties, 13M state registry filings, and verified human owners with primary public-filing citations. Connec… |
+| [dealport](https://github.com/Dealport-HQ/dealport/tree/HEAD/plugins/dealport) | research, industry-specific |  |  | Research 28M+ US private companies, 3.52M commercial and multifamily properties, 13M state registry filings, and verified human owners with primary public-filing citations. Connec… |

@@ -10,4 +10,4 @@ Repository of plugin asyntai-ai-chatbot listed in gh:davepoon/buildwithclaude. R
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [asyntai-ai-chatbot](https://github.com/asyntai/mcp-bridge) |  |  |  | Run the Asyntai AI chatbot on your website from Claude Code. Asyntai is an AI customer support agent and live chat widget for websites and online shops. The plugin connects the ho… |
+| [asyntai-ai-chatbot](https://github.com/asyntai/mcp-bridge) | agent-building |  |  | Run the Asyntai AI chatbot on your website from Claude Code. Asyntai is an AI customer support agent and live chat widget for websites and online shops. The plugin connects the ho… |

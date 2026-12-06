@@ -10,5 +10,5 @@ Repository of plugin memory-loop, guardrails listed in gh:davepoon/buildwithclau
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [guardrails](https://github.com/choiyounggi/groundwork/tree/HEAD/plugins/guardrails) |  |  |  | PreToolUse Bash guard for Claude Code that still holds under --dangerously-skip-permissions. Blocks pipe-to-shell installs, disk wipes and fork bombs; asks before rm -rf, force-pu… |
-| [memory-loop](https://github.com/choiyounggi/groundwork/tree/HEAD/plugins/memory-loop) |  |  |  | A lifecycle for Claude Code native file-based memory: a save gate that gives each memory a tier and an expiry, a sweep that archives expired memories instead of deleting them, a c… |
+| [guardrails](https://github.com/choiyounggi/groundwork/tree/HEAD/plugins/guardrails) | security, devops-infrastructure |  |  | PreToolUse Bash guard for Claude Code that still holds under --dangerously-skip-permissions. Blocks pipe-to-shell installs, disk wipes and fork bombs; asks before rm -rf, force-pu… |
+| [memory-loop](https://github.com/choiyounggi/groundwork/tree/HEAD/plugins/memory-loop) | agent-building, software-engineering, devops-infrastructure |  |  | A lifecycle for Claude Code native file-based memory: a save gate that gives each memory a tier and an expiry, a sweep that archives expired memories instead of deleting them, a c… |

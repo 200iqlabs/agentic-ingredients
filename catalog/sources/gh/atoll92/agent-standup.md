@@ -10,5 +10,5 @@ Repository of plugin agent-standup, agent-standup-band listed in gh:davepoon/bui
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [agent-standup](https://github.com/Atoll92/agent-standup/tree/HEAD/plugin) |  |  |  | Watch every Claude Code, Codex, Mistral Vibe and Cowork session on this computer, sub-agents included, as a live animated team call: who is working, stuck on a long command, waiti… |
-| [agent-standup-band](https://github.com/Atoll92/agent-standup/tree/HEAD/plugin-band) |  |  |  | Mod (function hooks, Claude Code 2.1.294+): a line above your prompt when another Claude Code session on this computer needs you (an approval, an answer), and a toast when one fin… |
+| [agent-standup](https://github.com/Atoll92/agent-standup/tree/HEAD/plugin) | agent-building |  |  | Watch every Claude Code, Codex, Mistral Vibe and Cowork session on this computer, sub-agents included, as a live animated team call: who is working, stuck on a long command, waiti… |
+| [agent-standup-band](https://github.com/Atoll92/agent-standup/tree/HEAD/plugin-band) | agent-building |  |  | Mod (function hooks, Claude Code 2.1.294+): a line above your prompt when another Claude Code session on this computer needs you (an approval, an answer), and a toast when one fin… |

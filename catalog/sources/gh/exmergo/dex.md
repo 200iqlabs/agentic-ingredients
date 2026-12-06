@@ -10,4 +10,4 @@ Repository of plugin dex listed in gh:davepoon/buildwithclaude. Analytics engine
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [dex](https://github.com/exmergo/dex) |  |  |  | Analytics engineering skills for warehouse exploration, dbt and semantic modeling, and schema-drift maintenance. Three skills (explore, transform, maintain) drive a local engine:… |
+| [dex](https://github.com/exmergo/dex) | agent-building, data-analytics |  |  | Analytics engineering skills for warehouse exploration, dbt and semantic modeling, and schema-drift maintenance. Three skills (explore, transform, maintain) drive a local engine:… |

@@ -10,48 +10,48 @@ Open-source AI job search agent and job finder: scan job boards, score each job 
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [career-ops](https://github.com/career-ops-hq/career-ops/tree/main/antigravity-directory/skills/career-ops) |  | career-ops |  | Open-source AI job search agent -- evaluate offers, generate CVs, scan portals, track applications. Use when the user pastes a job URL or JD, asks to scan portals, generate a CV/P… |
-| [career-ops](https://github.com/career-ops-hq/career-ops/tree/main/claude-directory/skills/career-ops) |  | career-ops | gh:career-ops-hq/career-ops#antigravity-directory/skills/ca… | Open-source AI job search agent -- evaluate offers, generate CVs, scan portals, track applications. Use when the user pastes a job URL or JD, asks to scan portals, generate a CV/P… |
-| [career-ops](https://github.com/career-ops-hq/career-ops/tree/main/cursor-directory/skills/career-ops) |  | career-ops | gh:career-ops-hq/career-ops#antigravity-directory/skills/ca… | Open-source AI job search agent -- evaluate offers, generate CVs, scan portals, track applications. Use when the user pastes a job URL or JD, asks to scan portals, generate a CV/P… |
-| [career-ops](https://github.com/career-ops-hq/career-ops/tree/main/openai-directory/skills/career-ops) |  | career-ops | gh:career-ops-hq/career-ops#antigravity-directory/skills/ca… | Open-source AI job search agent -- evaluate offers, generate CVs, scan portals, track applications. Use when the user pastes a job URL or JD, asks to scan portals, generate a CV/P… |
-| [career-ops-plugin-apify](https://github.com/career-ops-hq/career-ops/tree/main/plugins/apify) |  | career-ops |  | How to scan a job source through an Apify actor as a keyed provider. |
-| [career-ops-plugin-gmail](https://github.com/career-ops-hq/career-ops/tree/main/plugins/gmail) |  | career-ops |  | How to pull job leads from a Gmail label into the career-ops pipeline. |
-| [career-ops-plugin-notion](https://github.com/career-ops-hq/career-ops/tree/main/plugins/notion) |  | career-ops |  | How to mirror the career-ops tracker to a Notion database and read records back as job leads. |
-| [h1b-sponsor](https://github.com/career-ops-hq/career-ops/tree/main/plugins/h1b-sponsor) |  | career-ops |  | Use this plugin during 'oferta' evaluations of US roles to attach a factual sponsorship signal to Block G. |
+| [career-ops](https://github.com/career-ops-hq/career-ops/tree/main/antigravity-directory/skills/career-ops) | industry-specific, hr-recruiting | career-ops |  | Open-source AI job search agent -- evaluate offers, generate CVs, scan portals, track applications. Use when the user pastes a job URL or JD, asks to scan portals, generate a CV/P… |
+| [career-ops](https://github.com/career-ops-hq/career-ops/tree/main/claude-directory/skills/career-ops) | industry-specific, hr-recruiting | career-ops | gh:career-ops-hq/career-ops#antigravity-directory/skills/ca… | Open-source AI job search agent -- evaluate offers, generate CVs, scan portals, track applications. Use when the user pastes a job URL or JD, asks to scan portals, generate a CV/P… |
+| [career-ops](https://github.com/career-ops-hq/career-ops/tree/main/cursor-directory/skills/career-ops) | industry-specific, hr-recruiting | career-ops | gh:career-ops-hq/career-ops#antigravity-directory/skills/ca… | Open-source AI job search agent -- evaluate offers, generate CVs, scan portals, track applications. Use when the user pastes a job URL or JD, asks to scan portals, generate a CV/P… |
+| [career-ops](https://github.com/career-ops-hq/career-ops/tree/main/openai-directory/skills/career-ops) | industry-specific, hr-recruiting | career-ops | gh:career-ops-hq/career-ops#antigravity-directory/skills/ca… | Open-source AI job search agent -- evaluate offers, generate CVs, scan portals, track applications. Use when the user pastes a job URL or JD, asks to scan portals, generate a CV/P… |
+| [career-ops-plugin-apify](https://github.com/career-ops-hq/career-ops/tree/main/plugins/apify) | industry-specific | career-ops |  | How to scan a job source through an Apify actor as a keyed provider. |
+| [career-ops-plugin-gmail](https://github.com/career-ops-hq/career-ops/tree/main/plugins/gmail) | industry-specific | career-ops |  | How to pull job leads from a Gmail label into the career-ops pipeline. |
+| [career-ops-plugin-notion](https://github.com/career-ops-hq/career-ops/tree/main/plugins/notion) | industry-specific | career-ops |  | How to mirror the career-ops tracker to a Notion database and read records back as job leads. |
+| [h1b-sponsor](https://github.com/career-ops-hq/career-ops/tree/main/plugins/h1b-sponsor) | industry-specific | career-ops |  | Use this plugin during 'oferta' evaluations of US roles to attach a factual sponsorship signal to Block G. |
 
 ## agent (6)
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [address-review](https://github.com/career-ops-hq/career-ops/blob/main/.github/agents/address-review.agent.md) |  | career-ops |  | Resolve the open CodeRabbit review comments on a pull request that lives on a branch of this repository. Pushes fix commits to that branch, resolves only what it actually fixed, a… |
-| [adopt-pr](https://github.com/career-ops-hq/career-ops/blob/main/.github/agents/adopt-pr.agent.md) |  | career-ops |  | Adopt an abandoned pull request from an 'adoptable' issue. Carries the original commits with their authorship, resolves conflicts, runs the suite, opens one pull request crediting… |
-| [docs-drift](https://github.com/career-ops-hq/career-ops/blob/main/.github/agents/docs-drift.agent.md) |  | career-ops |  | Find documentation that no longer matches the code after recent changes. Read-only report, no edits, no pull request. |
-| [i18n-sync](https://github.com/career-ops-hq/career-ops/blob/main/.github/agents/i18n-sync.agent.md) |  | career-ops |  | Re-synchronize one localized mode file with its canonical English version. Structure and untranslated blocks only. Opens a pull request. |
-| [pr-brief](https://github.com/career-ops-hq/career-ops/blob/main/.github/agents/pr-brief.agent.md) |  | career-ops |  | Read a pull request and write a short brief for a reviewer. Read-only. Never modifies the pull request, never comments. |
-| [repro](https://github.com/career-ops-hq/career-ops/blob/main/.github/agents/repro.agent.md) |  | career-ops |  | Reproduce a reported bug in a clean environment and report evidence. Never fixes, never opens a pull request, never comments. |
+| [address-review](https://github.com/career-ops-hq/career-ops/blob/main/.github/agents/address-review.agent.md) | software-engineering | career-ops |  | Resolve the open CodeRabbit review comments on a pull request that lives on a branch of this repository. Pushes fix commits to that branch, resolves only what it actually fixed, a… |
+| [adopt-pr](https://github.com/career-ops-hq/career-ops/blob/main/.github/agents/adopt-pr.agent.md) | software-engineering, product-management | career-ops |  | Adopt an abandoned pull request from an 'adoptable' issue. Carries the original commits with their authorship, resolves conflicts, runs the suite, opens one pull request crediting… |
+| [docs-drift](https://github.com/career-ops-hq/career-ops/blob/main/.github/agents/docs-drift.agent.md) | software-engineering | career-ops |  | Find documentation that no longer matches the code after recent changes. Read-only report, no edits, no pull request. |
+| [i18n-sync](https://github.com/career-ops-hq/career-ops/blob/main/.github/agents/i18n-sync.agent.md) | software-engineering | career-ops |  | Re-synchronize one localized mode file with its canonical English version. Structure and untranslated blocks only. Opens a pull request. |
+| [pr-brief](https://github.com/career-ops-hq/career-ops/blob/main/.github/agents/pr-brief.agent.md) | software-engineering | career-ops |  | Read a pull request and write a short brief for a reviewer. Read-only. Never modifies the pull request, never comments. |
+| [repro](https://github.com/career-ops-hq/career-ops/blob/main/.github/agents/repro.agent.md) | software-engineering | career-ops |  | Reproduce a reported bug in a clean environment and report evidence. Never fixes, never opens a pull request, never comments. |
 
 ## command (3)
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [career-ops](https://github.com/career-ops-hq/career-ops/blob/main/.opencode/commands/career-ops.md) |  | career-ops |  | career-ops AI job search agent: evaluate offers, scan portals, track applications |
-| [career-ops-interview-intel](https://github.com/career-ops-hq/career-ops/blob/main/.opencode/commands/career-ops-interview-intel.md) |  | career-ops |  | Show the saved interview prep report for a company |
-| [career-ops-interview-prep](https://github.com/career-ops-hq/career-ops/blob/main/.opencode/commands/career-ops-interview-prep.md) |  | career-ops |  | Full interview prep package for a specific company and role |
+| [career-ops](https://github.com/career-ops-hq/career-ops/blob/main/.opencode/commands/career-ops.md) | industry-specific | career-ops |  | career-ops AI job search agent: evaluate offers, scan portals, track applications |
+| [career-ops-interview-intel](https://github.com/career-ops-hq/career-ops/blob/main/.opencode/commands/career-ops-interview-intel.md) | hr-recruiting | career-ops |  | Show the saved interview prep report for a company |
+| [career-ops-interview-prep](https://github.com/career-ops-hq/career-ops/blob/main/.opencode/commands/career-ops-interview-prep.md) | hr-recruiting, industry-specific | career-ops |  | Full interview prep package for a specific company and role |
 
 ## hook (1)
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [repository hooks](https://github.com/career-ops-hq/career-ops/blob/main/hooks/hooks.json) |  | career-ops |  | career-ops: install the plugin's Node packages and create the data folder |
+| [repository hooks](https://github.com/career-ops-hq/career-ops/blob/main/hooks/hooks.json) | devops-infrastructure, agent-building | career-ops |  | career-ops: install the plugin's Node packages and create the data folder |
 
 ## plugin (4)
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [career-ops](https://github.com/career-ops-hq/career-ops/tree/main/antigravity-directory) |  | career-ops |  | Open-source AI job search agent: finds openings, scores each job posting against your CV, tailors your CV and cover letter, and tracks applications. |
-| [career-ops](https://github.com/career-ops-hq/career-ops/tree/main/claude-directory) |  | career-ops |  | Open-source AI job search agent: finds openings at the companies you choose, scores each job posting against your CV (1-5, A-H report), tailors your CV and cover letter, preps int… |
-| [career-ops](https://github.com/career-ops-hq/career-ops/tree/main/cursor-directory) |  | career-ops |  | Open-source AI job search agent: finds openings at the companies you choose, scores each job posting against your CV (1-5, A-H report), tailors your CV and cover letter, preps int… |
-| [career-ops](https://github.com/career-ops-hq/career-ops/tree/main/openai-directory) |  | career-ops |  | Open-source AI job search agent: finds openings at the companies you choose, scores each job posting against your CV (1-5, A-H report), tailors your CV and cover letter, preps int… |
+| [career-ops](https://github.com/career-ops-hq/career-ops/tree/main/antigravity-directory) | industry-specific | career-ops |  | Open-source AI job search agent: finds openings, scores each job posting against your CV, tailors your CV and cover letter, and tracks applications. |
+| [career-ops](https://github.com/career-ops-hq/career-ops/tree/main/claude-directory) | industry-specific, hr-recruiting | career-ops |  | Open-source AI job search agent: finds openings at the companies you choose, scores each job posting against your CV (1-5, A-H report), tailors your CV and cover letter, preps int… |
+| [career-ops](https://github.com/career-ops-hq/career-ops/tree/main/cursor-directory) | industry-specific, hr-recruiting | career-ops |  | Open-source AI job search agent: finds openings at the companies you choose, scores each job posting against your CV (1-5, A-H report), tailors your CV and cover letter, preps int… |
+| [career-ops](https://github.com/career-ops-hq/career-ops/tree/main/openai-directory) | industry-specific, hr-recruiting | career-ops |  | Open-source AI job search agent: finds openings at the companies you choose, scores each job posting against your CV (1-5, A-H report), tailors your CV and cover letter, preps int… |
 
 ## system (1)
 
@@ -63,4 +63,4 @@ Open-source AI job search agent and job finder: scan job boards, score each job 
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [copilot-instructions](https://github.com/career-ops-hq/career-ops/blob/main/.github/copilot-instructions.md) |  | career-ops |  | This repository is two things at once, and which one you are working on depends on what you were asked. |
+| [copilot-instructions](https://github.com/career-ops-hq/career-ops/blob/main/.github/copilot-instructions.md) | software-engineering | career-ops |  | This repository is two things at once, and which one you are working on depends on what you were asked. |

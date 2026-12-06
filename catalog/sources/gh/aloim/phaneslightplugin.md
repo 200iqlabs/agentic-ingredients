@@ -10,4 +10,4 @@ Repository of plugin phaneslight listed in gh:davepoon/buildwithclaude. Multi-ag
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [phaneslight](https://github.com/Aloim/phaneslightplugin) |  |  |  | Multi-agent orchestration and project-memory system for Claude Code. One command turns a repository into a wired multi-agent environment: a project-specific agent roster, a docume… |
+| [phaneslight](https://github.com/Aloim/phaneslightplugin) | agent-building |  |  | Multi-agent orchestration and project-memory system for Claude Code. One command turns a repository into a wired multi-agent environment: a project-specific agent roster, a docume… |

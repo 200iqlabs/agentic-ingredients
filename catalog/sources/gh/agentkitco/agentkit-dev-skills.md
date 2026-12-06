@@ -10,4 +10,4 @@ Repository of plugin agentkit-dev-skills listed in gh:davepoon/buildwithclaude. 
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [agentkit-dev-skills](https://github.com/agentkitco/agentkit-dev-skills) |  |  |  | 13 MIT-licensed SKILL.md skills for everyday developer work: review-my-diff, repro-first-debugging, pr-description, safe-refactor, dependency-upgrade (shows the target version and… |
+| [agentkit-dev-skills](https://github.com/agentkitco/agentkit-dev-skills) | agent-building |  |  | 13 MIT-licensed SKILL.md skills for everyday developer work: review-my-diff, repro-first-debugging, pr-description, safe-refactor, dependency-upgrade (shows the target version and… |

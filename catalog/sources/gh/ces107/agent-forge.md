@@ -10,4 +10,4 @@ Repository of plugin done-gate listed in gh:davepoon/buildwithclaude. Stop/PostT
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [done-gate](https://github.com/Ces107/agent-forge/tree/HEAD/plugins/done-gate) |  |  |  | Stop/PostToolUse hook: after a code edit, Claude Code cannot end its turn until a recognised test command has run and passed after the last change. Piped, masked or failing runs d… |
+| [done-gate](https://github.com/Ces107/agent-forge/tree/HEAD/plugins/done-gate) | software-engineering, devops-infrastructure, testing-qa |  |  | Stop/PostToolUse hook: after a code edit, Claude Code cannot end its turn until a recognised test command has run and passed after the last change. Piped, masked or failing runs d… |

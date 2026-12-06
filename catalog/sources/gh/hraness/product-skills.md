@@ -10,6 +10,6 @@ Repository of plugin sponge, yaptake, textmock listed in gh:davepoon/buildwithcl
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [sponge](https://github.com/hraness/product-skills/tree/HEAD/plugins/sponge) |  |  |  | Find, read and cite passages from your Sponge reading library, a local-first library of saved articles and PDFs. The plugin adds one skill and a local MCP server that runs your in… |
-| [textmock](https://github.com/hraness/product-skills/tree/HEAD/plugins/textmock) |  |  |  | Make iMessage-style conversations and save them as images or videos with Textmock. The plugin adds one skill and a small dependency-free Node.js helper that turns a fictional conv… |
-| [yaptake](https://github.com/hraness/product-skills/tree/HEAD/plugins/yaptake) |  |  |  | Edit talking-head video in the Yaptake Mac app from Claude Code. The plugin adds one skill and a local MCP server that runs the installed 'yaptake mcp' command against the project… |
+| [sponge](https://github.com/hraness/product-skills/tree/HEAD/plugins/sponge) | agent-building |  |  | Find, read and cite passages from your Sponge reading library, a local-first library of saved articles and PDFs. The plugin adds one skill and a local MCP server that runs your in… |
+| [textmock](https://github.com/hraness/product-skills/tree/HEAD/plugins/textmock) | media-creative |  |  | Make iMessage-style conversations and save them as images or videos with Textmock. The plugin adds one skill and a small dependency-free Node.js helper that turns a fictional conv… |
+| [yaptake](https://github.com/hraness/product-skills/tree/HEAD/plugins/yaptake) | agent-building |  |  | Edit talking-head video in the Yaptake Mac app from Claude Code. The plugin adds one skill and a local MCP server that runs the installed 'yaptake mcp' command against the project… |

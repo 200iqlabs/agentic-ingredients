@@ -10,4 +10,4 @@ Repository of plugin curviate listed in gh:davepoon/buildwithclaude. Agent skill
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [curviate](https://github.com/curviate/curviate-plugin) |  |  |  | Agent skills for driving LinkedIn work through the Curviate CLI: profiles and companies, search, inbox and messaging, posts and comments, network, job postings, and the Sales Navi… |
+| [curviate](https://github.com/curviate/curviate-plugin) | agent-building |  |  | Agent skills for driving LinkedIn work through the Curviate CLI: profiles and companies, search, inbox and messaging, posts and comments, network, job postings, and the Sales Navi… |

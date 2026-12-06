@@ -10,13 +10,13 @@ The self-managing agent platform [https://github.com/agno-agi/agno](https://gith
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [code-review](https://github.com/agno-agi/agno/tree/main/cookbook/02_agents/16_skills/sample_skills/code-review) |  | Agno / AgentOS |  | Code review assistance with linting, style checking, and best practices |
-| [git-workflow](https://github.com/agno-agi/agno/tree/main/cookbook/02_agents/16_skills/sample_skills/git-workflow) |  | Agno / AgentOS |  | Git workflow guidance for commits, branches, and pull requests |
-| [haiku](https://github.com/agno-agi/agno/tree/main/cookbook/frameworks/antigravity/example_agent/skills/haiku) |  | Agno / AgentOS |  | When writing a haiku for this bot, follow these conventions: |
-| [intake](https://github.com/agno-agi/agno/tree/main/libs/agno/agno/company/skills/intake) |  | Agno / AgentOS |  | Inspect configured Sources and propose evidence-backed Backlog work. |
-| [refresh](https://github.com/agno-agi/agno/tree/main/libs/agno/agno/company/skills/refresh) |  | Agno / AgentOS |  | Refresh Goal status from current work and source evidence. |
-| [summary](https://github.com/agno-agi/agno/tree/main/libs/agno/agno/company/skills/summary) |  | Agno / AgentOS |  | Deliver the Goal summary through its configured interface and wiki. |
-| [system-info](https://github.com/agno-agi/agno/tree/main/cookbook/05_agent_os/23_skills/sample_skills/system-info) |  | Agno / AgentOS |  | Inspect the host operating system, Python runtime, and local files |
+| [code-review](https://github.com/agno-agi/agno/tree/main/cookbook/02_agents/16_skills/sample_skills/code-review) | software-engineering | Agno / AgentOS |  | Code review assistance with linting, style checking, and best practices |
+| [git-workflow](https://github.com/agno-agi/agno/tree/main/cookbook/02_agents/16_skills/sample_skills/git-workflow) | software-engineering | Agno / AgentOS |  | Git workflow guidance for commits, branches, and pull requests |
+| [haiku](https://github.com/agno-agi/agno/tree/main/cookbook/frameworks/antigravity/example_agent/skills/haiku) | agent-building, content-writing, software-engineering | Agno / AgentOS |  | When writing a haiku for this bot, follow these conventions: |
+| [intake](https://github.com/agno-agi/agno/tree/main/libs/agno/agno/company/skills/intake) | project-management | Agno / AgentOS |  | Inspect configured Sources and propose evidence-backed Backlog work. |
+| [refresh](https://github.com/agno-agi/agno/tree/main/libs/agno/agno/company/skills/refresh) | project-management | Agno / AgentOS |  | Refresh Goal status from current work and source evidence. |
+| [summary](https://github.com/agno-agi/agno/tree/main/libs/agno/agno/company/skills/summary) | project-management | Agno / AgentOS |  | Deliver the Goal summary through its configured interface and wiki. |
+| [system-info](https://github.com/agno-agi/agno/tree/main/cookbook/05_agent_os/23_skills/sample_skills/system-info) | software-engineering, security, devops-infrastructure | Agno / AgentOS |  | Inspect the host operating system, Python runtime, and local files |
 
 ## system (1)
 
@@ -28,4 +28,4 @@ The self-managing agent platform [https://github.com/agno-agi/agno](https://gith
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [rules](https://github.com/agno-agi/agno/blob/main/.cursorrules) |  | Agno / AgentOS |  | You are an expert in Python, Agno framework, and AI agent development. |
+| [rules](https://github.com/agno-agi/agno/blob/main/.cursorrules) | agent-building | Agno / AgentOS |  | You are an expert in Python, Agno framework, and AI agent development. |

@@ -10,4 +10,4 @@ Repository linked from the list gh:voltagent/awesome-agent-skills. [https://gith
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [new-term-radar](https://github.com/zhuyansen/new-term-radar) |  |  |  | Three skills that find the names of new AI models, products and repos on X, Hugging Face, GitHub and sitemaps, then size the search terms behind them with Google Ads volume and Da… |
+| [new-term-radar](https://github.com/zhuyansen/new-term-radar) | ai-ml, product-management, research |  |  | Three skills that find the names of new AI models, products and repos on X, Hugging Face, GitHub and sitemaps, then size the search terms behind them with Google Ads volume and Da… |

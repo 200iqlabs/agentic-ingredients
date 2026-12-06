@@ -10,4 +10,4 @@ Repository of plugin zeptap listed in gh:davepoon/buildwithclaude. Operate a rea
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [zeptap](https://github.com/Zeptap/mcp) |  |  |  | Operate a real iPhone from Claude Code through a local MCP server in the Zeptap Mac app. Claude sees the screen over USB and taps and types over Bluetooth, with nothing installed… |
+| [zeptap](https://github.com/Zeptap/mcp) | security |  |  | Operate a real iPhone from Claude Code through a local MCP server in the Zeptap Mac app. Claude sees the screen over USB and taps and types over Bluetooth, with nothing installed… |

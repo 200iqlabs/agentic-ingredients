@@ -10,4 +10,4 @@ Repository of plugin account-executive-jobs listed in gh:davepoon/buildwithclaud
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [account-executive-jobs](https://github.com/854Labs/account-executive-jobs) |  |  |  | Connects Claude to AccountExecutiveJobs.com through its hosted OAuth MCP server. Job seekers search account executive and sales jobs and apply after an exact preview and confirmat… |
+| [account-executive-jobs](https://github.com/854Labs/account-executive-jobs) | sales, industry-specific |  |  | Connects Claude to AccountExecutiveJobs.com through its hosted OAuth MCP server. Job seekers search account executive and sales jobs and apply after an exact preview and confirmat… |

@@ -10,4 +10,4 @@ Repository of plugin claude-session-driver listed in gh:obra/superpowers-marketp
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [claude-session-driver](https://github.com/obra/claude-session-driver) |  |  |  | Launch, control, and monitor other Claude Code sessions as workers via tmux |
+| [claude-session-driver](https://github.com/obra/claude-session-driver) | devops-infrastructure |  |  | Launch, control, and monitor other Claude Code sessions as workers via tmux |

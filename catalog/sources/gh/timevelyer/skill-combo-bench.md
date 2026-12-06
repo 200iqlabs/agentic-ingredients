@@ -10,4 +10,4 @@ Repository of plugin skill-combo-bench listed in gh:davepoon/buildwithclaude. Of
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [skill-combo-bench](https://github.com/Timevelyer/skill-combo-bench) |  |  |  | Offline-first, auditable benchmark for how skill combinations change agent behaviour: RC/TI/SS/CE/CPS/RS metrics, a deterministic mock loop, and evidence-producing adapter verific… |
+| [skill-combo-bench](https://github.com/Timevelyer/skill-combo-bench) | agent-building |  |  | Offline-first, auditable benchmark for how skill combinations change agent behaviour: RC/TI/SS/CE/CPS/RS metrics, a deterministic mock loop, and evidence-producing adapter verific… |

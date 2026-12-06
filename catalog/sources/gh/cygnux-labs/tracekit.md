@@ -10,4 +10,4 @@ Repository of plugin tracekit listed in gh:davepoon/buildwithclaude. Hooks that 
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [tracekit](https://github.com/Cygnux-Labs/Tracekit/tree/HEAD/plugin) |  |  |  | Hooks that send each Claude Code tool call to a local Tracekit signer before it runs: allowed, denied with the rule that matched, or held until you approve it from another termina… |
+| [tracekit](https://github.com/Cygnux-Labs/Tracekit/tree/HEAD/plugin) | agent-building, software-engineering |  |  | Hooks that send each Claude Code tool call to a local Tracekit signer before it runs: allowed, denied with the rule that matched, or held until you approve it from another termina… |

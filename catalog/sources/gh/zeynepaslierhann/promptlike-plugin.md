@@ -10,4 +10,4 @@ Repository of plugin promptlike listed in gh:davepoon/buildwithclaude. Your vers
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [promptlike](https://github.com/zeynepaslierhann/promptlike-plugin) |  |  |  | Your versioned prompt library inside Claude Code: fetch, fill and save prompts from your PromptLikeEngineer account, run them from the / menu, and get a local hint when a saved pr… |
+| [promptlike](https://github.com/zeynepaslierhann/promptlike-plugin) | agent-building, software-engineering |  |  | Your versioned prompt library inside Claude Code: fetch, fill and save prompts from your PromptLikeEngineer account, run them from the / menu, and get a local hint when a saved pr… |

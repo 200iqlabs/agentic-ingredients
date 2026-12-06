@@ -10,4 +10,4 @@ Repository of plugin cerver listed in gh:davepoon/buildwithclaude. Run work on y
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [cerver](https://github.com/eyal-gor/cerver-claude-plugin/tree/HEAD/plugins/cerver) |  |  |  | Run work on your own computers from Claude Code: your Macs and Linux boxes as one pool, plus cloud computers (E2B, Vercel) on demand. A remote MCP server with Sign in with Cerver… |
+| [cerver](https://github.com/eyal-gor/cerver-claude-plugin/tree/HEAD/plugins/cerver) | devops-infrastructure |  |  | Run work on your own computers from Claude Code: your Macs and Linux boxes as one pool, plus cloud computers (E2B, Vercel) on demand. A remote MCP server with Sign in with Cerver… |

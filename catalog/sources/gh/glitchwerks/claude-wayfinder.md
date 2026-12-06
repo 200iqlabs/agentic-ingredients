@@ -10,4 +10,4 @@ Repository of plugin claude-wayfinder listed in gh:davepoon/buildwithclaude. Hel
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [claude-wayfinder](https://github.com/glitchwerks/claude-wayfinder) |  |  |  | Helps Claude make deterministic, auditable choices about which agent and skills to use for a given task — replacing prose-scanning agent/skill selection with a typed scoring kerne… |
+| [claude-wayfinder](https://github.com/glitchwerks/claude-wayfinder) | agent-building |  |  | Helps Claude make deterministic, auditable choices about which agent and skills to use for a given task — replacing prose-scanning agent/skill selection with a typed scoring kerne… |

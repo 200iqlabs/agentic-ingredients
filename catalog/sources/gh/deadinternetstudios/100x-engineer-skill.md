@@ -10,4 +10,4 @@ Repository linked from the list gh:voltagent/awesome-agent-skills. [https://gith
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) |  |  |  | Skills that plan the work before coding and verify it with tests and formal checks before calling it done, for Claude Code, Cursor and Codex. One heads-up: its ship reference can… |
+| [100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) | agent-building, devops-infrastructure |  |  | Skills that plan the work before coding and verify it with tests and formal checks before calling it done, for Claude Code, Cursor and Codex. One heads-up: its ship reference can… |

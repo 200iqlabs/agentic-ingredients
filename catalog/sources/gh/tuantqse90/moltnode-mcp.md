@@ -10,4 +10,4 @@ Repository of plugin moltnode listed in gh:davepoon/buildwithclaude. MoltNode by
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [moltnode](https://github.com/tuantqse90/moltnode-mcp) |  |  |  | MoltNode by Chord: two hosted MCP servers and three skills, no API key. MoltNode reads 31 blockchains over JSON-RPC; Chord returns best-route DEX swap quotes and unsigned swap tra… |
+| [moltnode](https://github.com/tuantqse90/moltnode-mcp) | industry-specific, agent-building |  |  | MoltNode by Chord: two hosted MCP servers and three skills, no API key. MoltNode reads 31 blockchains over JSON-RPC; Chord returns best-route DEX swap quotes and unsigned swap tra… |

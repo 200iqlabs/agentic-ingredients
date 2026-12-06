@@ -10,4 +10,4 @@ Repository of plugin herdr-toolkit listed in gh:davepoon/buildwithclaude. One sk
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [herdr-toolkit](https://github.com/shimo4228/herdr-toolkit) |  |  |  | One skill for running Claude Code on Herdr, the terminal agent multiplexer. spawn-session starts a named, detached Claude Code Remote Control session for any project directory in… |
+| [herdr-toolkit](https://github.com/shimo4228/herdr-toolkit) | agent-building |  |  | One skill for running Claude Code on Herdr, the terminal agent multiplexer. spawn-session starts a named, detached Claude Code Remote Control session for any project directory in… |

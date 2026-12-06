@@ -10,4 +10,4 @@ Repository of plugin chordsi listed in gh:davepoon/buildwithclaude. ChordSI by C
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [chordsi](https://github.com/tuantqse90/chordsi) |  |  |  | ChordSI by Chord: 46 skills for crypto and market data, each a SKILL.md and a Python 3 standard library script that calls the Chord API (api.getchord.xyz), or a public keyless RPC… |
+| [chordsi](https://github.com/tuantqse90/chordsi) | industry-specific |  |  | ChordSI by Chord: 46 skills for crypto and market data, each a SKILL.md and a Python 3 standard library script that calls the Chord API (api.getchord.xyz), or a public keyless RPC… |

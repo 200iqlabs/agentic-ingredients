@@ -10,4 +10,4 @@ Repository of plugin animated-sketch-diagram listed in gh:davepoon/buildwithclau
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [animated-sketch-diagram](https://github.com/OLDyade/animated-sketch-diagram) |  |  |  | Creates hand-drawn animated technical diagrams as self-contained HTML and seamless-loop GIFs, with motion that follows branches, merges, and feedback loops in the system topology. |
+| [animated-sketch-diagram](https://github.com/OLDyade/animated-sketch-diagram) | media-creative |  |  | Creates hand-drawn animated technical diagrams as self-contained HTML and seamless-loop GIFs, with motion that follows branches, merges, and feedback loops in the system topology. |

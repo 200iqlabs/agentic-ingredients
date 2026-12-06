@@ -10,4 +10,4 @@ Repository of plugin ask-human-expert listed in gh:davepoon/buildwithclaude. Ask
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [ask-human-expert](https://github.com/Instant-Expert/skills) |  |  |  | Ask real executives, operators and domain experts a question through Instant Expert and get a written or voice answer or a short call. It finds people by description or reaches a… |
+| [ask-human-expert](https://github.com/Instant-Expert/skills) | customer-support, sales, industry-specific |  |  | Ask real executives, operators and domain experts a question through Instant Expert and get a written or voice answer or a short call. It finds people by description or reaches a… |

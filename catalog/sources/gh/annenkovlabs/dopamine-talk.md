@@ -10,4 +10,4 @@ Repository of plugin dopamine-talk listed in gh:hashgraph-online/awesome-codex-p
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [dopamine-talk](https://github.com/AnnenkovLabs/dopamine-talk) |  |  |  | Plugin dopamine-talk listed in gh:hashgraph-online/awesome-codex-plugins. |
+| [dopamine-talk](https://github.com/AnnenkovLabs/dopamine-talk) | industry-specific |  |  | Plugin dopamine-talk listed in gh:hashgraph-online/awesome-codex-plugins. |

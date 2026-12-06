@@ -10,4 +10,4 @@ Repository of plugin maestro listed in gh:hashgraph-online/awesome-codex-plugins
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [maestro](https://github.com/mbanderas/maestro) |  |  |  | Plugin maestro listed in gh:hashgraph-online/awesome-codex-plugins. |
+| [maestro](https://github.com/mbanderas/maestro) | industry-specific, software-engineering, agent-building |  |  | Plugin maestro listed in gh:hashgraph-online/awesome-codex-plugins. |

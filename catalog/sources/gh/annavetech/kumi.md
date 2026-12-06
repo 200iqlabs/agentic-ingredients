@@ -10,4 +10,4 @@ Repository of plugin kumi listed in gh:davepoon/buildwithclaude. A coordinated e
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [kumi](https://github.com/annavetech/kumi) |  |  |  | A coordinated engineering team of named AI specialists that remembers your project between sessions. Call yui to route work, or call any specialist directly: Go (jaan, siim, mart)… |
+| [kumi](https://github.com/annavetech/kumi) | agent-building, software-engineering, devops-infrastructure |  |  | A coordinated engineering team of named AI specialists that remembers your project between sessions. Call yui to route work, or call any specialist directly: Go (jaan, siim, mart)… |

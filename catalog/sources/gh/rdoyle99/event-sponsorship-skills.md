@@ -10,4 +10,4 @@ Repository of plugin event-sponsorship-skills listed in gh:davepoon/buildwithcla
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [event-sponsorship-skills](https://github.com/rdoyle99/event-sponsorship-skills) |  |  |  | Skills for event and conference sponsorship work on live data: sponsorship context, find sponsors for an event, price packages, draft a prospectus, draft sponsor outreach, vet a t… |
+| [event-sponsorship-skills](https://github.com/rdoyle99/event-sponsorship-skills) | agent-building |  |  | Skills for event and conference sponsorship work on live data: sponsorship context, find sponsors for an event, price packages, draft a prospectus, draft sponsor outreach, vet a t… |

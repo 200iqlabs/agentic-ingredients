@@ -10,4 +10,4 @@ Repository of plugin post listed in gh:davepoon/buildwithclaude. Share-image set
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [post](https://github.com/jack-reson8/post-skill/tree/HEAD/plugins/post) |  |  |  | Share-image sets for Xiaohongshu and X that look native: App Store poster layout, real screenshots, faithful app-UI mocks, charts instead of tables, covers and a series layer for… |
+| [post](https://github.com/jack-reson8/post-skill/tree/HEAD/plugins/post) | design-ux |  |  | Share-image sets for Xiaohongshu and X that look native: App Store poster layout, real screenshots, faithful app-UI mocks, charts instead of tables, covers and a series layer for… |

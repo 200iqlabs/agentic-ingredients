@@ -10,9 +10,9 @@ ChatDev 2.0: Dev All through LLM-powered Multi-Agent Collaboration [https://gith
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [greeting-demo](https://github.com/OpenBMB/ChatDev/tree/main/.agents/skills/greeting-demo) |  | ChatDev 2.0 (DevAll) |  | Greet the user in a distinctive, easy-to-verify format for skill activation demos. |
-| [python-scratchpad](https://github.com/OpenBMB/ChatDev/tree/main/.agents/skills/python-scratchpad) |  | ChatDev 2.0 (DevAll) |  | Use the existing Python execution tools as a scratchpad for calculations, data transformation, and quick script-based validation. |
-| [rest-api-caller](https://github.com/OpenBMB/ChatDev/tree/main/.agents/skills/rest-api-caller) |  | ChatDev 2.0 (DevAll) |  | Call REST APIs from Python, parse JSON responses, and report the useful fields back to the user. |
+| [greeting-demo](https://github.com/OpenBMB/ChatDev/tree/main/.agents/skills/greeting-demo) | media-creative, design-ux, security | ChatDev 2.0 (DevAll) |  | Greet the user in a distinctive, easy-to-verify format for skill activation demos. |
+| [python-scratchpad](https://github.com/OpenBMB/ChatDev/tree/main/.agents/skills/python-scratchpad) | testing-qa, devops-infrastructure, project-management | ChatDev 2.0 (DevAll) |  | Use the existing Python execution tools as a scratchpad for calculations, data transformation, and quick script-based validation. |
+| [rest-api-caller](https://github.com/OpenBMB/ChatDev/tree/main/.agents/skills/rest-api-caller) | software-engineering | ChatDev 2.0 (DevAll) |  | Call REST APIs from Python, parse JSON responses, and report the useful fields back to the user. |
 
 ## system (1)
 

@@ -10,4 +10,4 @@ Repository of plugin apple listed in gh:rshankras/claude-code-apple-skills. Swif
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [apple](https://github.com/rshankras/SwiftShip) |  |  |  | SwiftShip — 55 /apple:* workflow commands + 6 pinned agents: idea validation, roadmap, plan, build, review, TestFlight, App Store submission, and post-launch growth. Install apple… |
+| [apple](https://github.com/rshankras/SwiftShip) | agent-building |  |  | SwiftShip — 55 /apple:* workflow commands + 6 pinned agents: idea validation, roadmap, plan, build, review, TestFlight, App Store submission, and post-launch growth. Install apple… |

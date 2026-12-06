@@ -10,4 +10,4 @@ Repository of plugin golviva listed in gh:davepoon/buildwithclaude. Golviva's ho
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [golviva](https://github.com/target1m/golviva-mcp) |  |  |  | Golviva's hosted, read-only football (soccer) MCP server: match predictions for every match of 26 leagues, the European club competitions and national teams (win, draw and loss ch… |
+| [golviva](https://github.com/target1m/golviva-mcp) | research, data-analytics, industry-specific |  |  | Golviva's hosted, read-only football (soccer) MCP server: match predictions for every match of 26 leagues, the European club competitions and national teams (win, draw and loss ch… |

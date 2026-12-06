@@ -10,4 +10,4 @@ Repository of plugin kernel-development-skills listed in gh:davepoon/buildwithcl
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [kernel-development-skills](https://github.com/UtsavBalar1231/kernel-development-skills/tree/HEAD/plugins/kernel-development-skills) |  |  |  | Kernel Field Guide: Linux kernel development the way experienced kernel engineers work: driver code and teardown order, devicetree bindings and DTS, Kconfig, debugging by symptom,… |
+| [kernel-development-skills](https://github.com/UtsavBalar1231/kernel-development-skills/tree/HEAD/plugins/kernel-development-skills) | software-engineering |  |  | Kernel Field Guide: Linux kernel development the way experienced kernel engineers work: driver code and teardown order, devicetree bindings and DTS, Kconfig, debugging by symptom,… |

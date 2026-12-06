@@ -10,4 +10,4 @@ Repository of plugin backlogd listed in gh:davepoon/buildwithclaude. Turn Claude
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [backlogd](https://github.com/nicolai-bernsen/backlogd) |  |  |  | Turn Claude Code into a problem-driven scrum team. You file problems as Linear issues; an agent team runs the empirical Scrum loop (scope, solve, review, adapt) and owns the solut… |
+| [backlogd](https://github.com/nicolai-bernsen/backlogd) | devops-infrastructure, software-engineering, project-management |  |  | Turn Claude Code into a problem-driven scrum team. You file problems as Linear issues; an agent team runs the empirical Scrum loop (scope, solve, review, adapt) and owns the solut… |

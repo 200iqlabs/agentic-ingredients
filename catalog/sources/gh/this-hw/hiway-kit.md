@@ -10,4 +10,4 @@ Repository of plugin hiway-kit listed in gh:davepoon/buildwithclaude. Discipline
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [hiway-kit](https://github.com/This-HW/hiway-kit/tree/HEAD/plugins/common) |  |  |  | Discipline kit for coding agents: plan files with executable done-criteria, an automated develop-and-validate pipeline, adversarial code review with a security scan, and a complet… |
+| [hiway-kit](https://github.com/This-HW/hiway-kit/tree/HEAD/plugins/common) | agent-building |  |  | Discipline kit for coding agents: plan files with executable done-criteria, an automated develop-and-validate pipeline, adversarial code review with a security scan, and a complet… |

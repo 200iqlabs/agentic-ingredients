@@ -10,4 +10,4 @@ Repository of plugin kling-ai-cn listed in gh:davepoon/buildwithclaude. Official
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [kling-ai-cn](https://github.com/klingai-tech/claude-plugin-cn) |  |  |  | Official Kling AI China Claude Code plugin for image and video creation through the China Kling remote MCP service. OAuth required; generation uses China Kling credits. |
+| [kling-ai-cn](https://github.com/klingai-tech/claude-plugin-cn) | agent-building, media-creative |  |  | Official Kling AI China Claude Code plugin for image and video creation through the China Kling remote MCP service. OAuth required; generation uses China Kling credits. |

@@ -10,4 +10,4 @@ Repository of plugin speedhumanizer listed in gh:davepoon/buildwithclaude. Rewri
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [speedhumanizer](https://github.com/speedhumanizer/humanizer-skill) |  |  |  | Rewrites AI-sounding text so it reads naturally and checks it with an AI detector. One skill, a standard-library Python script and the hosted SpeedHumanizer MCP server (https://sp… |
+| [speedhumanizer](https://github.com/speedhumanizer/humanizer-skill) | content-writing, agent-building |  |  | Rewrites AI-sounding text so it reads naturally and checks it with an AI detector. One skill, a standard-library Python script and the hosted SpeedHumanizer MCP server (https://sp… |

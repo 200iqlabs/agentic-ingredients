@@ -10,4 +10,4 @@ Repository of plugin armorcodex listed in gh:hashgraph-online/awesome-codex-plug
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [armorcodex](https://github.com/armoriq/armorCodex) |  |  |  | Plugin armorcodex listed in gh:hashgraph-online/awesome-codex-plugins. |
+| [armorcodex](https://github.com/armoriq/armorCodex) | software-engineering, industry-specific |  |  | Plugin armorcodex listed in gh:hashgraph-online/awesome-codex-plugins. |

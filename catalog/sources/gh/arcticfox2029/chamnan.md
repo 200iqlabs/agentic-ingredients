@@ -10,4 +10,4 @@ Repository of plugin chamnan listed in gh:davepoon/buildwithclaude. Makes a repo
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [chamnan](https://github.com/ArcticFox2029/chamnan) |  |  |  | Makes a repository know itself and preserve the engineering context built while you work with it, so an agent stops rediscovering both. An architecture index and an impact map ins… |
+| [chamnan](https://github.com/ArcticFox2029/chamnan) | software-engineering |  |  | Makes a repository know itself and preserve the engineering context built while you work with it, so an agent stops rediscovering both. An architecture index and an impact map ins… |

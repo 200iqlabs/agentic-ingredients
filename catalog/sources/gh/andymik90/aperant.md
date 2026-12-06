@@ -10,7 +10,7 @@ Autonomous multi-session AI coding [https://github.com/AndyMik90/Aperant](https:
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [setup-statusline](https://github.com/AndyMik90/Aperant/blob/develop/.claude/commands/setup-statusline.md) |  | Aperant (formerly Auto Claude) |  | Configure ccstatusline to display real-time auto-claude progress in your Claude Code status bar. |
+| [setup-statusline](https://github.com/AndyMik90/Aperant/blob/develop/.claude/commands/setup-statusline.md) | agent-building, devops-infrastructure | Aperant (formerly Auto Claude) |  | Configure ccstatusline to display real-time auto-claude progress in your Claude Code status bar. |
 
 ## system (1)
 

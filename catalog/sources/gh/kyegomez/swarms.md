@@ -10,12 +10,12 @@ The Enterprise-Grade Multi-Agent Orchestration Framework. Website: https://swarm
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [code-review](https://github.com/kyegomez/swarms/tree/master/examples/single_agent/capabilities/skills/code-review) |  | Swarms |  | Perform comprehensive code reviews focusing on best practices, security vulnerabilities, performance optimization, and maintainability |
-| [code-review](https://github.com/kyegomez/swarms/tree/master/examples/single_agent/capabilities/skills/multiple_skill_dirs/team_skills/code-review) |  | Swarms |  | Review Python code for bugs, missing tests and security issues using the team's shared standards |
-| [commit-messages](https://github.com/kyegomez/swarms/tree/master/examples/single_agent/capabilities/skills/multiple_skill_dirs/my_skills/commit-messages) |  | Swarms |  | Write git commit messages and pull request titles in the WARP format used by the swarms repo |
-| [data-visualization](https://github.com/kyegomez/swarms/tree/master/examples/single_agent/capabilities/skills/data-visualization) |  | Swarms |  | Create effective data visualizations using best practices for clarity, accuracy, and visual communication of insights |
-| [financial-analysis](https://github.com/kyegomez/swarms/tree/master/examples/single_agent/capabilities/skills/financial-analysis) |  | Swarms |  | Perform comprehensive financial analysis including DCF modeling, ratio analysis, and financial statement evaluation for companies and investment opportunities |
-| [swarms](https://github.com/kyegomez/swarms/blob/master/SKILL.md) |  | Swarms |  | Build agents and multi-agent systems with the Swarms framework — the Agent class, tools, autonomous loops, memory, and the 15+ multi-agent architectures (SequentialWorkflow, Concu… |
+| [code-review](https://github.com/kyegomez/swarms/tree/master/examples/single_agent/capabilities/skills/code-review) | software-engineering | Swarms |  | Perform comprehensive code reviews focusing on best practices, security vulnerabilities, performance optimization, and maintainability |
+| [code-review](https://github.com/kyegomez/swarms/tree/master/examples/single_agent/capabilities/skills/multiple_skill_dirs/team_skills/code-review) | software-engineering | Swarms |  | Review Python code for bugs, missing tests and security issues using the team's shared standards |
+| [commit-messages](https://github.com/kyegomez/swarms/tree/master/examples/single_agent/capabilities/skills/multiple_skill_dirs/my_skills/commit-messages) | software-engineering | Swarms |  | Write git commit messages and pull request titles in the WARP format used by the swarms repo |
+| [data-visualization](https://github.com/kyegomez/swarms/tree/master/examples/single_agent/capabilities/skills/data-visualization) | data-analytics | Swarms |  | Create effective data visualizations using best practices for clarity, accuracy, and visual communication of insights |
+| [financial-analysis](https://github.com/kyegomez/swarms/tree/master/examples/single_agent/capabilities/skills/financial-analysis) | finance-accounting | Swarms |  | Perform comprehensive financial analysis including DCF modeling, ratio analysis, and financial statement evaluation for companies and investment opportunities |
+| [swarms](https://github.com/kyegomez/swarms/blob/master/SKILL.md) | agent-building | Swarms |  | Build agents and multi-agent systems with the Swarms framework — the Agent class, tools, autonomous loops, memory, and the 15+ multi-agent architectures (SequentialWorkflow, Concu… |
 
 ## system (1)
 
@@ -27,4 +27,4 @@ The Enterprise-Grade Multi-Agent Orchestration Framework. Website: https://swarm
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [copilot-instructions](https://github.com/kyegomez/swarms/blob/master/.github/copilot-instructions.md) |  | Swarms |  | This repository is **Swarms**, a multi-agent orchestration framework for Python. |
+| [copilot-instructions](https://github.com/kyegomez/swarms/blob/master/.github/copilot-instructions.md) | agent-building, software-engineering | Swarms |  | This repository is **Swarms**, a multi-agent orchestration framework for Python. |

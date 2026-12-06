@@ -10,23 +10,23 @@ Gas Town - multi-agent workspace manager [https://github.com/gastownhall/gastown
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [convoy](https://github.com/gastownhall/gastown/tree/main/docs/skills/convoy) |  | Gas Town |  | The definitive guide for working with gastown's convoy system -- batch work tracking, event-driven feeding, stage-launch workflow, and dispatch safety guards. Use when writing con… |
-| [crew-commit](https://github.com/gastownhall/gastown/tree/main/.claude/skills/crew-commit) |  | Gas Town |  | Canonical commit workflow for Gas Town crew members: pre-flight checks, branch creation, gt commit with agent identity, push, and PR creation. Use when ready to commit and submit… |
-| [gas-town-cursor](https://github.com/gastownhall/gastown/tree/main/.cursor/skills/gas-town-cursor) |  | Gas Town |  | Develop and operate Gas Town with the Cursor agent preset (cursor-agent CLI): gt flags, hooks at .cursor/hooks.json, session resume, and how this repo differs from README marketin… |
-| [ghi-list](https://github.com/gastownhall/gastown/tree/main/.claude/skills/ghi-list) |  | Gas Town |  | List GitHub issues in a formatted ASCII table. Supports filters like --state, --assignee, --label. Use for issue triage and tracking workflows. |
-| [pr-list](https://github.com/gastownhall/gastown/tree/main/.claude/skills/pr-list) |  | Gas Town |  | List GitHub PRs in a formatted ASCII table. Supports filters like --state, --author, --label. Use for PR review workflows and sheriff duties. |
-| [pr-sheriff](https://github.com/gastownhall/gastown/tree/main/.claude/skills/pr-sheriff) |  | Gas Town |  | PR Sheriff workflow: triage PRs into easy-wins and crew assignments. Prints recommendations inline - does NOT post to GitHub. |
+| [convoy](https://github.com/gastownhall/gastown/tree/main/docs/skills/convoy) | devops-infrastructure, project-management | Gas Town |  | The definitive guide for working with gastown's convoy system -- batch work tracking, event-driven feeding, stage-launch workflow, and dispatch safety guards. Use when writing con… |
+| [crew-commit](https://github.com/gastownhall/gastown/tree/main/.claude/skills/crew-commit) | devops-infrastructure | Gas Town |  | Canonical commit workflow for Gas Town crew members: pre-flight checks, branch creation, gt commit with agent identity, push, and PR creation. Use when ready to commit and submit… |
+| [gas-town-cursor](https://github.com/gastownhall/gastown/tree/main/.cursor/skills/gas-town-cursor) | agent-building | Gas Town |  | Develop and operate Gas Town with the Cursor agent preset (cursor-agent CLI): gt flags, hooks at .cursor/hooks.json, session resume, and how this repo differs from README marketin… |
+| [ghi-list](https://github.com/gastownhall/gastown/tree/main/.claude/skills/ghi-list) | software-engineering, project-management | Gas Town |  | List GitHub issues in a formatted ASCII table. Supports filters like --state, --assignee, --label. Use for issue triage and tracking workflows. |
+| [pr-list](https://github.com/gastownhall/gastown/tree/main/.claude/skills/pr-list) | software-engineering | Gas Town |  | List GitHub PRs in a formatted ASCII table. Supports filters like --state, --author, --label. Use for PR review workflows and sheriff duties. |
+| [pr-sheriff](https://github.com/gastownhall/gastown/tree/main/.claude/skills/pr-sheriff) | project-management, product-management, operations | Gas Town |  | PR Sheriff workflow: triage PRs into easy-wins and crew assignments. Prints recommendations inline - does NOT post to GitHub. |
 
 ## command (6)
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [backup](https://github.com/gastownhall/gastown/blob/main/.claude/commands/backup.md) |  | Gas Town |  | Run Dolt database backup — sync production DBs to backup remotes and iCloud |
-| [done](https://github.com/gastownhall/gastown/blob/main/internal/templates/commands/bodies/done.md) |  | Gas Town |  | Signal that your work is complete and ready for the merge queue. |
-| [handoff](https://github.com/gastownhall/gastown/blob/main/internal/templates/commands/bodies/handoff.md) |  | Gas Town |  | Hand off to a fresh session. |
-| [patrol](https://github.com/gastownhall/gastown/blob/main/.claude/commands/patrol.md) |  | Gas Town |  | Run a patrol cycle for the current agent role (witness, deacon, or refinery) |
-| [reaper](https://github.com/gastownhall/gastown/blob/main/.claude/commands/reaper.md) |  | Gas Town |  | Run the wisp reaper — scan, reap, purge, and auto-close stale beads across all Dolt databases |
-| [review](https://github.com/gastownhall/gastown/blob/main/internal/templates/commands/bodies/review.md) |  | Gas Town |  | Review code and provide a structured assessment with grading. |
+| [backup](https://github.com/gastownhall/gastown/blob/main/.claude/commands/backup.md) | devops-infrastructure | Gas Town |  | Run Dolt database backup — sync production DBs to backup remotes and iCloud |
+| [done](https://github.com/gastownhall/gastown/blob/main/internal/templates/commands/bodies/done.md) | project-management | Gas Town |  | Signal that your work is complete and ready for the merge queue. |
+| [handoff](https://github.com/gastownhall/gastown/blob/main/internal/templates/commands/bodies/handoff.md) | customer-support, education-learning | Gas Town |  | Hand off to a fresh session. |
+| [patrol](https://github.com/gastownhall/gastown/blob/main/.claude/commands/patrol.md) | agent-building | Gas Town |  | Run a patrol cycle for the current agent role (witness, deacon, or refinery) |
+| [reaper](https://github.com/gastownhall/gastown/blob/main/.claude/commands/reaper.md) | agent-building, industry-specific | Gas Town |  | Run the wisp reaper — scan, reap, purge, and auto-close stale beads across all Dolt databases |
+| [review](https://github.com/gastownhall/gastown/blob/main/internal/templates/commands/bodies/review.md) | software-engineering | Gas Town |  | Review code and provide a structured assessment with grading. |
 
 ## system (1)
 
@@ -38,4 +38,4 @@ Gas Town - multi-agent workspace manager [https://github.com/gastownhall/gastown
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [copilot-instructions](https://github.com/gastownhall/gastown/blob/main/internal/hooks/templates/copilot/copilot-instructions.md) |  | Gas Town |  | You are running inside Gas Town, a multi-agent workspace manager. |
+| [copilot-instructions](https://github.com/gastownhall/gastown/blob/main/internal/hooks/templates/copilot/copilot-instructions.md) | agent-building, industry-specific | Gas Town |  | You are running inside Gas Town, a multi-agent workspace manager. |

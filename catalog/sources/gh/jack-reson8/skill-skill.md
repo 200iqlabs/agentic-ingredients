@@ -10,4 +10,4 @@ Repository of plugin skill-skill listed in gh:davepoon/buildwithclaude. Write, u
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [skill-skill](https://github.com/jack-reson8/skill-skill/tree/HEAD/plugins/skill-skill) |  |  |  | Write, upgrade or audit Claude skills so they change what gets generated: distil rules from real corrections, turn them into required artifacts, gates and scripts, and lint any sk… |
+| [skill-skill](https://github.com/jack-reson8/skill-skill/tree/HEAD/plugins/skill-skill) | agent-building |  |  | Write, upgrade or audit Claude skills so they change what gets generated: distil rules from real corrections, turn them into required artifacts, gates and scripts, and lint any sk… |

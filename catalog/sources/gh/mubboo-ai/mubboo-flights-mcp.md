@@ -10,4 +10,4 @@ Repository of plugin mubboo-flights listed in gh:davepoon/buildwithclaude. Prepa
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [mubboo-flights](https://github.com/Mubboo-Ai/mubboo-flights-mcp) |  |  |  | Prepare flight comparisons with airport lookup, validated trip inputs and ready-to-open search links. Free hosted MCP; no API key, live fares or bookings. MIT connection plugin; p… |
+| [mubboo-flights](https://github.com/Mubboo-Ai/mubboo-flights-mcp) | software-engineering |  |  | Prepare flight comparisons with airport lookup, validated trip inputs and ready-to-open search links. Free hosted MCP; no API key, live fares or bookings. MIT connection plugin; p… |

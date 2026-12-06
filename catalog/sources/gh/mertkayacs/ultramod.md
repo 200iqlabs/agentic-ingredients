@@ -10,4 +10,4 @@ Repository of plugin ultramod listed in gh:davepoon/buildwithclaude. All-in-one 
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [ultramod](https://github.com/mertkayacs/ultramod/tree/HEAD/plugin) |  |  |  | All-in-one mod pack for Claude Code: a usage limits and context HUD, a guard with undo for rm -rf and git reset --hard, .env and secret protection, and a receipt for every turn. T… |
+| [ultramod](https://github.com/mertkayacs/ultramod/tree/HEAD/plugin) | agent-building, devops-infrastructure, software-engineering |  |  | All-in-one mod pack for Claude Code: a usage limits and context HUD, a guard with undo for rm -rf and git reset --hard, .env and secret protection, and a receipt for every turn. T… |
