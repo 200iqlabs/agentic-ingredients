@@ -16,7 +16,7 @@ import json
 import re
 from typing import Iterator
 
-from .core import slugify
+from .core import RegistryError, slugify
 from .web import NotFound, Refused
 from .webharvest import Ctx, Item, gh_origin, github_url_origin
 
@@ -406,6 +406,7 @@ def skills_sh(ctx: Ctx) -> Iterator[Item]:
     maps = [u for u in sitemap_locs(ctx, base + "/sitemap.xml") if "sitemap-skills" in u]
     max_pages = int(ctx.params.get("max_pages", 10 ** 9))
     done = 0
+    failures = 0  # consecutive skill pages that could not be read
     for sm in maps:
         for url in sitemap_locs(ctx, sm):
             segs = url.split("/")[3:]
@@ -427,6 +428,15 @@ def skills_sh(ctx: Ctx) -> Iterator[Item]:
                     raise
                 ctx.skip("page disallowed by robots.txt")
                 continue
+            except RegistryError:
+                # one page that keeps failing after the retries is one item less; several in a row mean the
+                # site is down, and then the run ends
+                failures += 1
+                if failures >= 5:
+                    raise
+                ctx.skip("page not read (network error after retries)")
+                continue
+            failures = 0
             o, r, skill = segs
             repo = d.get("repo") or f"{o}/{r}"
             name = (d.get("title") or "").split(" — ")[0].strip() or skill
