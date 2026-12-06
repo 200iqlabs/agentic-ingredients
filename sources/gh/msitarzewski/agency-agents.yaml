@@ -8,7 +8,7 @@ kinds: [agent]
 platforms: [claude-code, cursor, copilot, codex, gemini-cli, opencode]
 access: free
 size: ~271 agents (2026-12-06)
-popularity: {stars: 173305, as_of: 2026-12-06}
+popularity: {stars: 173307, as_of: 2026-12-06}
 license: MIT
 status: harvested
 status_note: ''
@@ -20,6 +20,13 @@ harvest_rules:
   exclude: [scripts/**, examples/**, integrations/**, .github/**]
   note: agents are <division>/*.md at top level
 scans:
+- on: 2026-12-06
+  method: git-clone
+  coverage: full
+  found: 271
+  ref: dca2ec4
+  by: registry.py harvest
+  note: 271 agent
 - on: 2026-12-06
   method: git-clone
   coverage: full

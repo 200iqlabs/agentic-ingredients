@@ -126,7 +126,7 @@ tools/py tools/registry.py ingredient set "gh:anthropics/skills#skills/pdf" \
 
 ## Jak przebudować indeks
 
-Indeks (`index/ingredients.sqlite`) jest pochodny i leży poza gitem; `tools/py tools/registry.py index` buduje go od zera na nowej stacji albo po zmianie modelu i odświeża przyrostowo po każdej zmianie w `ingredients/`. Wektory są też w pamięci podręcznej `.cache/embeddings.sqlite`, więc ten sam tekst nie jest liczony dwa razy. Na MacBooku z M1 pełne przeliczenie 825 rekordów trwało 32 s.
+Indeks (`index/ingredients.sqlite`) jest pochodny i leży poza gitem; `tools/py tools/registry.py index` buduje go od zera na nowej stacji albo po zmianie modelu i odświeża przyrostowo po każdej zmianie w `ingredients/`. Wektory są też w pamięci podręcznej `.cache/embeddings.sqlite`, więc ten sam tekst nie jest liczony dwa razy. Na MacBooku z M1 pełne przeliczenie 13 561 rekordów trwało 508 s (ok. 37 s na 1000), odświeżenie bez zmian ok. 1 s, a jedno zapytanie `find` ok. 0,5 s.
 
 ## Testy
 

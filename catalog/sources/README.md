@@ -15,7 +15,7 @@
 | [gh:wshobson/agents](gh/wshobson/agents.md) | agents | 584 | 43258 |
 | [gh:affaan-m/ecc](gh/affaan-m/ecc.md) | affaan-m/ECC | 527 | 317286 |
 | [gh:anthropics/knowledge-work-plugins](gh/anthropics/knowledge-work-plugins.md) | anthropics/knowledge-work-plugins | 315 | 37653 |
-| [gh:msitarzewski/agency-agents](gh/msitarzewski/agency-agents.md) | msitarzewski/agency-agents | 284 | 173305 |
+| [gh:msitarzewski/agency-agents](gh/msitarzewski/agency-agents.md) | msitarzewski/agency-agents | 284 | 173307 |
 | [gh:open-gsd/gsd-core](gh/open-gsd/gsd-core.md) | GSD Core (Get Shit Done) | 284 | 12073 |
 | [gh:microsoft/skills](gh/microsoft/skills.md) | microsoft/skills | 273 | 3314 |
 | [gh:patrickjs/awesome-cursorrules](gh/patrickjs/awesome-cursorrules.md) | PatrickJS/awesome-cursorrules | 257 | 41215 |
