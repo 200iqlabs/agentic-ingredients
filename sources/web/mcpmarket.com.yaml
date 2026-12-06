@@ -7,8 +7,9 @@ description: Directory of MCP servers and clients plus an Agent Skills section w
 kinds: [mcp-server, skill]
 platforms: [claude-code, cursor, codex, agent-skills]
 access: free
-status: queued
-status_note: ''
+status: skipped
+status_note: ~395k skill pages with origins only on detail pages and no listing that carries them; MCP
+  part out of scope; the same GitHub skills are listed by claudeskills.info and skills.sh
 priority: normal
 discovered:
   on: 2026-12-06
@@ -23,4 +24,11 @@ scans:
   found: 0
   by: aggregators-track agent
   note: 'checked live today: landing page, llms.txt/robots/sitemap and entry points'
+- on: 2026-12-06
+  method: scrape
+  coverage: sample
+  found: 0
+  by: web-sources-agent
+  note: 'robots.txt closes /api/; sitemap index: 79 skills sitemaps x 5,000 URLs (~395k skill pages) and
+    15 tools sitemaps; origin repositories only on detail pages, the leaderboard HTML has no GitHub links'
 notes: MCP part is out of scope in v1; only the Agent Skills section is worth harvesting.

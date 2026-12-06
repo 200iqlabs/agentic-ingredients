@@ -8,8 +8,9 @@ kinds: [skill]
 platforms: [agent-skills, claude-code, codex, cursor]
 access: free
 size: 1,731,395 skills (2,272 verified) from 101,248 authors (llms.txt, 2026-12-06)
-status: queued
-status_note: ''
+status: skipped
+status_note: 1.67M registry-hosted skills with no origin repository - no matching or dedupe against harvested
+  ingredients is possible; the 2,272 verified ones could be read from /v1/skills later if wanted
 priority: normal
 discovered:
   on: 2026-12-06
@@ -23,3 +24,10 @@ scans:
   found: 0
   by: aggregators-track agent
   note: 'checked live today: landing page, llms.txt/robots/sitemap and entry points'
+- on: 2026-12-06
+  method: api
+  coverage: sample
+  found: 0
+  by: web-sources-agent
+  note: 'api.skillmd.com/v1/skills is allowed by robots.txt; /api/stats: 1,731,395 skills (1,670,097 public,
+    2,272 verified, 33 verified authors); items are hosted by the registry with no link to an origin repository'

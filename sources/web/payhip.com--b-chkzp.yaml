@@ -7,11 +7,19 @@ description: Paid folder of five 'AI employees' for marketing and sales running 
 kinds: [team]
 platforms: [claude-code, claude-apps]
 access: paid
-status: queued
+status: harvested
 status_note: ''
 priority: low
 discovered:
   on: 2026-12-06
   via: search:web 'buy Claude Code agent team kit department agents gumroad'
 harvest_hint: by hand (product page)
+scans:
+- on: 2026-12-06
+  method: manual
+  coverage: full
+  found: 1
+  by: web-sources-agent
+  note: the one product of this Payhip page (AI Agent Business Kit) is in the registry from ingredient
+    import
 notes: ''

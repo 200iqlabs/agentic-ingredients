@@ -8,8 +8,9 @@ kinds: [skill]
 platforms: [agent-skills, claude-code, claude-apps, codex, cursor, opencode]
 access: mixed
 size: 832,576 skills from 19,559 authors, all scanned (llms.txt, 2026-12-06)
-status: queued
-status_note: ''
+status: skipped
+status_note: API needs a key (we use none) and is closed by robots.txt; 832k one-page-per-skill entries
+  are not worth a page adapter
 priority: high
 discovered:
   on: 2026-12-06
@@ -24,3 +25,10 @@ scans:
   found: 0
   by: aggregators-track agent
   note: 'checked live today: landing page, llms.txt/robots/sitemap and entry points'
+- on: 2026-12-06
+  method: manual
+  coverage: sample
+  found: 0
+  by: web-sources-agent
+  note: the REST API needs a key (free, 100 req/day) and robots.txt closes /api/; 832,576 skills only
+    as one page each via the sitemap

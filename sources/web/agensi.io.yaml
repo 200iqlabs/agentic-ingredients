@@ -8,12 +8,21 @@ kinds: [skill, team]
 platforms: [claude-code, codex, cursor, gemini-cli, copilot, opencode, windsurf]
 access: mixed
 size: 38,000+ skills claimed, 34 categories (2026-12-06)
-status: queued
-status_note: ''
+status: partial
+status_note: 'one bundle imported by hand; other bundles and single skills not read (paid marketplace:
+  no adapter by design - check its sitemap before a manual pass)'
 priority: normal
 discovered:
   on: 2026-12-06
   via: search:web 'gumroad claude code agents pack marketing sales team subagents'; search:web 'AI agent
     marketplace directory prompts agents skills 2026'
 harvest_hint: by hand; bundles under /bundles/<slug>; check for an API or sitemap before scraping
+scans:
+- on: 2026-12-06
+  method: manual
+  coverage: top-1
+  found: 1
+  by: web-sources-agent
+  note: one bundle (Marketing Crew Pack) is imported by hand; the other bundles under /bundles/<slug>
+    and the ~38k single skills were not read
 notes: mostly single skills - only bundles belong to this track

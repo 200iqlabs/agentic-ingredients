@@ -1,0 +1,13 @@
+id: gh:cursor/plugins
+name: plugins
+url: https://github.com/cursor/plugins
+type: collection
+description: Cursor plugin specification and official plugins
+kinds: [plugin, skill, mcp-server]
+access: free
+popularity: {stars: 22011, as_of: 2026-12-06}
+status: discovered
+status_note: ''
+priority: high
+discovered: {on: 2026-12-06, via: 'web:cursor.com/marketplace'}
+harvest_hint: git clone; the Cursor Marketplace pages link plugin files here (third_party/<name>/...)

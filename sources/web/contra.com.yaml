@@ -6,11 +6,20 @@ description: Freelancer marketplace that also sells digital products, including 
 kinds: [team, skill]
 platforms: [claude-code, codex, gemini-cli]
 access: mixed
-status: queued
-status_note: ''
+status: partial
+status_note: 'one product imported by hand; Contra''s product catalogue not browsed (shop: no adapter
+  by design)'
 priority: low
 discovered:
   on: 2026-12-06
   via: search:web 'gumroad claude code agents pack marketing sales team subagents'
 harvest_hint: by hand (product page)
+scans:
+- on: 2026-12-06
+  method: manual
+  coverage: top-1
+  found: 1
+  by: web-sources-agent
+  note: only the product page that led us here (The AI Agency Pack) is imported; the rest of Contra's
+    digital products was not browsed
 notes: ''

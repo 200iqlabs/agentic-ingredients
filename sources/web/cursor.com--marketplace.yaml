@@ -8,8 +8,9 @@ kinds: [plugin, skill, agent, command, hook, mcp-server, template]
 platforms: [cursor]
 access: free
 size: sitemap-marketplace.xml lists 4,642 URLs (4,310 publisher/plugin pages) (2026-12-06)
-status: queued
-status_note: ''
+status: skipped
+status_note: no API; ~4.3k plugin pages of ~2.5 MB each (~10 GB) - not worth a per-page adapter now; the
+  plugin files of many entries live in gh:cursor/plugins, added as a source to clone
 priority: high
 discovered:
   on: 2026-12-06
@@ -17,6 +18,7 @@ discovered:
 harvest_hint: 'Sitemap https://cursor.com/sitemap-marketplace.xml enumerates /marketplace/<publisher>/<slug>;
   pages show no GitHub links or install counts in fetched HTML - component contents likely need the Cursor
   app or JS. Note: cursor.com/llms.txt currently serves unrelated xAI docs (verify again).'
+leads_to: ['gh:cursor/plugins']
 scans:
 - on: 2026-12-06
   method: manual
@@ -24,3 +26,10 @@ scans:
   found: 0
   by: aggregators-track agent
   note: 'checked live today: landing page, llms.txt/robots/sitemap and entry points'
+- on: 2026-12-06
+  method: scrape
+  coverage: sample
+  found: 0
+  by: web-sources-agent
+  note: robots.txt allows /marketplace (closes /api/); sitemap-marketplace.xml lists 4,642 URLs; one plugin
+    page is ~2.5 MB of HTML (4,310 pages = ~10 GB) with a meta description and links into gh:cursor/plugins

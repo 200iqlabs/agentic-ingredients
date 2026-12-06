@@ -7,8 +7,9 @@ description: Automatically updated directory of skills (ranked by skills.sh inst
 kinds: [skill, mcp-server, plugin, workflow]
 platforms: [claude-code, codex, cursor, agent-skills]
 access: free
-status: queued
-status_note: ''
+status: skipped
+status_note: API closed by robots.txt; ~2k skill pages via the sitemap list GitHub repositories the other
+  directories already list - not worth a page adapter now
 priority: normal
 discovered: {on: 2026-12-06, via: 'search:web ''Claude 技能 市场 skills 目录 网站 skillhub'''}
 harvest_hint: 'No-key JSON API: GET https://skillselion.com/api/v1/listings?q=&type=skill&limit=, /api/v1/listings/{id};
@@ -21,3 +22,10 @@ scans:
   found: 0
   by: aggregators-track agent
   note: 'checked live today: landing page, llms.txt/robots/sitemap and entry points'
+- on: 2026-12-06
+  method: manual
+  coverage: sample
+  found: 0
+  by: web-sources-agent
+  note: 'robots.txt closes /api (also ?sort= and ?type=); sitemaps: skills-0 (2,000 skill pages), plugins-0,
+    marketplaces-0, mcp-0'

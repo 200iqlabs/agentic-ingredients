@@ -6,11 +6,19 @@ description: Paid Claude Code workflow pack sold through a Stan Store creator pa
 kinds: [system, skill]
 platforms: [claude-code]
 access: paid
-status: queued
+status: harvested
 status_note: ''
 priority: low
 discovered:
   on: 2026-12-06
   via: search:web '"AI operating system" Claude Code template for business whop OR lemonsqueezy'
 harvest_hint: by hand (product page)
+scans:
+- on: 2026-12-06
+  method: manual
+  coverage: full
+  found: 1
+  by: web-sources-agent
+  note: the store's agentic product (AI Business OS for Claude Code) is in the registry from ingredient
+    import
 notes: ''

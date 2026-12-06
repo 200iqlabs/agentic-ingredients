@@ -10,13 +10,14 @@ access: free
 size: 'homepage: 38.4K skills, 10.4K MCP, 117 subagents, 177 commands (2026-12-06)'
 popularity: {stars: 3834, as_of: 2026-12-06}
 license: MIT
-status: queued
+status: mined
 status_note: ''
 priority: normal
 discovered: {on: 2026-12-06, via: 'search:web ''claude code subagents directory website'''}
 harvest_hint: 'Next.js site, no public API or llms.txt found (llms.txt 404). Curated content lives in
   gh:davepoon/buildwithclaude (git clone: plugins/, agents, commands, hooks, .claude-plugin/marketplace.json);
   the large skills/MCP index is scraped from elsewhere - read the repo, not the site.'
+leads_to: ['gh:davepoon/buildwithclaude']
 scans:
 - on: 2026-12-06
   method: manual
@@ -24,3 +25,10 @@ scans:
   found: 0
   by: aggregators-track agent
   note: 'checked live today: landing page, llms.txt/robots/sitemap and entry points'
+- on: 2026-12-06
+  method: manual
+  coverage: full
+  found: 0
+  by: web-sources-agent
+  note: no public API or llms.txt; the curated part of the site (plugins, agents, commands, hooks) is
+    gh:davepoon/buildwithclaude, harvested by clone; the large skills/MCP index is copied from other directories
