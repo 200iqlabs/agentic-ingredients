@@ -1,0 +1,13 @@
+id: gh:sonatype/sonatype-guide-claude-plugin
+name: sonatype/sonatype-guide-claude-plugin
+url: https://github.com/sonatype/sonatype-guide-claude-plugin
+type: collection
+description: Repository of plugin sonatype-guide listed in gh:anthropics/claude-plugins-official. Sonatype
+  Guide MCP server for software supply chain intelligence and dependency security. Analyze dependencies
+  for vulnerabilities, get secure version recommendations, and check component quality metrics.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

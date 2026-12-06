@@ -1,0 +1,13 @@
+id: gh:automattic/claude-code-wordpress.com
+name: automattic/claude-code-wordpress.com
+url: https://github.com/Automattic/claude-code-wordpress.com
+type: collection
+description: Repository of plugin build-with-wordpress listed in gh:anthropics/claude-plugins-official.
+  Craft production-grade WordPress sites and applications. Everything from themes and plugins to commerce
+  and deployment.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

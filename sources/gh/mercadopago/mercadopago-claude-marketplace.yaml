@@ -1,0 +1,14 @@
+id: gh:mercadopago/mercadopago-claude-marketplace
+name: mercadopago/mercadopago-claude-marketplace
+url: https://github.com/mercadopago/mercadopago-claude-marketplace
+type: collection
+description: Repository of plugin mercadopago listed in gh:anthropics/claude-plugins-official. Mercado
+  Pago full-product integration toolkit. One agent routes to four orchestration skills (mp-integrate wizard,
+  mp-webhooks, mp-test-setup, mp-review) that pull every endpoint, payload, and snippet live from the
+  official Mercado Pago MCP server. The MCP must always be connected — there is no offline mode.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

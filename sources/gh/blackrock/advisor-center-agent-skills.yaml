@@ -1,0 +1,14 @@
+id: gh:blackrock/advisor-center-agent-skills
+name: blackrock/advisor-center-agent-skills
+url: https://github.com/blackrock/advisor-center-agent-skills
+type: collection
+description: 'Repository of plugin blackrock-advisor-center-plugin listed in gh:anthropics/claude-plugins-official.
+  BlackRock Advisor Center 360° skills for financial advisors: portfolio review, opportunity and fund-health
+  checks, guided benchmark selection, guided portfolio building, wealth projections, and routing to Advisor
+  Center web workflows. Requires the BlackRock Advisor Center connector and an Advisor…'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

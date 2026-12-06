@@ -1,0 +1,14 @@
+id: gh:leadfeeder/leadfeeder-mcp-plugin
+name: leadfeeder/leadfeeder-mcp-plugin
+url: https://github.com/Leadfeeder/leadfeeder-mcp-plugin
+type: collection
+description: 'Repository of plugin leadfeeder listed in gh:anthropics/claude-plugins-official. Turn website
+  visitor signals into pipeline with Leadfeeder: daily visitor briefs, visitor company research, buyer
+  and contact discovery, personalised outreach drafts, and adding companies to your Leadfeeder lists,
+  via the Leadfeeder connector. Requires a Leadfeeder account.'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

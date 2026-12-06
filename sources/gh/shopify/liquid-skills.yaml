@@ -1,0 +1,12 @@
+id: gh:shopify/liquid-skills
+name: shopify/liquid-skills
+url: https://github.com/Shopify/liquid-skills
+type: collection
+description: Repository of plugin liquid-lsp, liquid-skills listed in gh:anthropics/claude-plugins-official.
+  LSP integration for Shopify Liquid templates via the Shopify CLI theme language server.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

@@ -1,0 +1,14 @@
+id: gh:shopify/shopify-ai-toolkit
+name: shopify/shopify-ai-toolkit
+url: https://github.com/Shopify/Shopify-AI-Toolkit
+type: collection
+description: Repository of plugin shopify-ai-toolkit listed in gh:anthropics/claude-plugins-official.
+  Shopify's AI Toolkit provides 18 development skills for building on the Shopify platform, covering documentation
+  search, API schema access, GraphQL and Liquid code validation, Hydrogen storefronts, Polaris UI extensions,
+  store management via CLI, and onboarding guidance for both developers and merchants.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

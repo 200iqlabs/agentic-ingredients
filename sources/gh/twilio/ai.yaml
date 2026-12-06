@@ -1,0 +1,13 @@
+id: gh:twilio/ai
+name: twilio/ai
+url: https://github.com/twilio/ai
+type: collection
+description: Repository of plugin twilio-developer-kit listed in gh:anthropics/claude-plugins-official.
+  Twilio Skills provide procedural knowledge for AI coding agents — which APIs to use, in what order,
+  and what to avoid. Covers SMS, Voice, WhatsApp, Verify, SendGrid, Compliance, and 30+ products.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

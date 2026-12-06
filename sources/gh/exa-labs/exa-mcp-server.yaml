@@ -1,0 +1,13 @@
+id: gh:exa-labs/exa-mcp-server
+name: exa-labs/exa-mcp-server
+url: https://github.com/exa-labs/exa-mcp-server
+type: collection
+description: Repository of plugin exa listed in gh:anthropics/claude-plugins-official. Exa AI web search,
+  deep research, and content extraction. Provides MCP tools and research skills for comprehensive web
+  search, people discovery, company research, academic papers, and more.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

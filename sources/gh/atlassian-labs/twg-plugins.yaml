@@ -1,0 +1,14 @@
+id: gh:atlassian-labs/twg-plugins
+name: atlassian-labs/twg-plugins
+url: https://github.com/atlassian-labs/twg-plugins
+type: collection
+description: 'Repository of plugin atlassian-twg-cli listed in gh:anthropics/claude-plugins-official.
+  Teamwork Graph CLI is Atlassian''s agent-first interface to your entire work context: Jira issues, Confluence
+  pages, Bitbucket PRs, along with your connected third-party data sources. Purpose-built for coding agents
+  like Claude Code (terminal or desktop), and powered by Atlassian''s context graph. Try: "draft a…'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

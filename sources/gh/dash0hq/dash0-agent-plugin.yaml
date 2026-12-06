@@ -1,0 +1,13 @@
+id: gh:dash0hq/dash0-agent-plugin
+name: dash0hq/dash0-agent-plugin
+url: https://github.com/dash0hq/dash0-agent-plugin
+type: collection
+description: Repository of plugin dash0 listed in gh:anthropics/claude-plugins-official. OpenTelemetry
+  observability for Claude Code sessions. Captures tool calls, LLM invocations, token usage, and errors
+  as OTel traces. Send telemetry to Dash0 or any OpenTelemetry-compatible backend.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

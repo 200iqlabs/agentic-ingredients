@@ -1,0 +1,14 @@
+id: gh:vantainc/vanta-mcp-plugin
+name: vantainc/vanta-mcp-plugin
+url: https://github.com/VantaInc/vanta-mcp-plugin
+type: collection
+description: Repository of plugin vanta, vanta-mcp-plugin listed in gh:anthropics/claude-plugins-official.
+  The Vanta plugin connects Claude Code to Vanta's security and compliance platform through the Vanta
+  MCP server. It combines Vanta's test-specific remediation intelligence with your local repository context
+  to help you fix compliance failures faster.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

@@ -1,0 +1,13 @@
+id: gh:duckdb/duckdb-skills
+name: duckdb/duckdb-skills
+url: https://github.com/duckdb/duckdb-skills
+type: collection
+description: 'Repository of plugin duckdb-skills listed in gh:anthropics/claude-plugins-official. DuckDB-powered
+  skills for Claude Code: read any data file, attach and query DuckDB databases, search DuckDB/DuckLake
+  docs, search past session logs, and install/update DuckDB extensions.'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

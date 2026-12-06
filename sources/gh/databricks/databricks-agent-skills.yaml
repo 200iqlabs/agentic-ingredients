@@ -1,0 +1,13 @@
+id: gh:databricks/databricks-agent-skills
+name: databricks/databricks-agent-skills
+url: https://github.com/databricks/databricks-agent-skills
+type: collection
+description: Repository of plugin databricks listed in gh:anthropics/claude-plugins-official. Databricks
+  skills for the CLI, Apps, Lakebase, Model Serving, Lakeflow Jobs, Spark Declarative Pipelines, Declarative
+  Automation Bundles (DABs), and classic-to-serverless migration.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

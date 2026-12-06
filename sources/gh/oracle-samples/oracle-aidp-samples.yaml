@@ -1,0 +1,14 @@
+id: gh:oracle-samples/oracle-aidp-samples
+name: oracle-samples/oracle-aidp-samples
+url: https://github.com/oracle-samples/oracle-aidp-samples
+type: collection
+description: Repository of plugin oracle-ai-data-platform-workbench-databricks-migrator, oracle-ai-data-platform-workbench-engineer-agent,
+  oracle-ai-data-platform-workbench-spark-connectors listed in gh:anthropics/claude-plugins-official.
+  Drive the Oracle AI Data Platform (AIDP) Databricks Migration Toolkit in natural language. Plans and
+  executes automated Databricks → AIDP migrations of notebooks, jobs, sche…
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

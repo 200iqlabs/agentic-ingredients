@@ -1,0 +1,13 @@
+id: gh:ui5/plugins-coding-agents
+name: ui5/plugins-coding-agents
+url: https://github.com/UI5/plugins-coding-agents
+type: collection
+description: Repository of plugin ui5, ui5-modernization, ui5-typescript-conversion listed in gh:anthropics/claude-plugins-official.
+  SAPUI5 / OpenUI5 plugin for coding agents. Create and validate UI5 projects, access API documentation,
+  run UI5 linter, get development guidelines and best practices for UI5 development.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

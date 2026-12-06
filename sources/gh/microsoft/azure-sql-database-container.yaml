@@ -1,0 +1,14 @@
+id: gh:microsoft/azure-sql-database-container
+name: microsoft/azure-sql-database-container
+url: https://github.com/microsoft/azure-sql-database-container
+type: collection
+description: Repository of plugin azure-sql-developer listed in gh:anthropics/claude-plugins-official.
+  Agent skills for Azure SQL Developer, the Azure SQL Database engine running locally in a container.
+  Teaches your agent to run the engine, connect, migrate, scaffold, build RAG, wire CI, and go local-to-cloud,
+  using the real Private Preview image instead of the SQL Server image.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

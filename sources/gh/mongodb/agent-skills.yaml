@@ -1,0 +1,14 @@
+id: gh:mongodb/agent-skills
+name: mongodb/agent-skills
+url: https://github.com/mongodb/agent-skills
+type: collection
+description: Repository of plugin mongodb, mongodb-atlas listed in gh:anthropics/claude-plugins-official.
+  Official Claude plugin for MongoDB (MCP Server + Skills). Connect to databases, explore data, manage
+  collections, optimize queries, generate reliable code, implement best practices, develop advanced features,
+  and more.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

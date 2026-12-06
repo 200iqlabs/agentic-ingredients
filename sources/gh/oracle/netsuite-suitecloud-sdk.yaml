@@ -1,0 +1,14 @@
+id: gh:oracle/netsuite-suitecloud-sdk
+name: oracle/netsuite-suitecloud-sdk
+url: https://github.com/oracle/netsuite-suitecloud-sdk
+type: collection
+description: 'Repository of plugin netsuite-ai-companion, netsuite-finance-analyst, netsuite-suitecloud
+  listed in gh:anthropics/claude-plugins-official. Guides AI assistants that use the NetSuite AI Connector:
+  tool-selection order, output formatting, NetSuite domain knowledge, multi-subsidiary and currency handling,
+  and SuiteQL safety guardrails. Requires the NetSuite AI Connector Service.'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

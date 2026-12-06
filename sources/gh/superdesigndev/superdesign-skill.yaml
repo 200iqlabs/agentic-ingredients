@@ -1,0 +1,13 @@
+id: gh:superdesigndev/superdesign-skill
+name: superdesigndev/superdesign-skill
+url: https://github.com/superdesigndev/superdesign-skill
+type: collection
+description: Repository of plugin superdesign listed in gh:anthropics/claude-plugins-official. Design
+  or redesign frontend UI and marketing graphics on the Superdesign infinite canvas. Reads your codebase
+  for context, sets up a design system, and generates branchable design drafts you refine.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

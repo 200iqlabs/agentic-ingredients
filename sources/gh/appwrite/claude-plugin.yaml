@@ -1,0 +1,12 @@
+id: gh:appwrite/claude-plugin
+name: appwrite/claude-plugin
+url: https://github.com/appwrite/claude-plugin
+type: collection
+description: Repository of plugin appwrite listed in gh:anthropics/claude-plugins-official. Appwrite tools
+  for Claude Code, including SDK skills, Appwrite MCP servers, and deployment commands.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

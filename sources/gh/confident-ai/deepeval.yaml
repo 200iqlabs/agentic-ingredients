@@ -1,0 +1,13 @@
+id: gh:confident-ai/deepeval
+name: confident-ai/deepeval
+url: https://github.com/confident-ai/deepeval
+type: collection
+description: Repository of plugin deepeval listed in gh:anthropics/claude-plugins-official. Skills for
+  adding DeepEval evaluations, tracing, datasets, Confident AI reports, and iterative improvement loops
+  to AI applications.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

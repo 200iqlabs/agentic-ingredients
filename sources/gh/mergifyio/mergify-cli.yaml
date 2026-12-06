@@ -1,0 +1,13 @@
+id: gh:mergifyio/mergify-cli
+name: mergifyio/mergify-cli
+url: https://github.com/mergifyio/mergify-cli
+type: collection
+description: 'Repository of plugin mergify listed in gh:anthropics/claude-plugins-official. Skills for
+  the Mergify CLI: manage merge queues, stacked pull requests, Test Insights (flaky tests, quarantine),
+  merge protections, and Mergify configuration directly from the terminal.'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

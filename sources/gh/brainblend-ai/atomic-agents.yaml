@@ -1,0 +1,14 @@
+id: gh:brainblend-ai/atomic-agents
+name: brainblend-ai/atomic-agents
+url: https://github.com/BrainBlend-AI/atomic-agents
+type: collection
+description: Repository of plugin atomic-agents listed in gh:anthropics/claude-plugins-official. Comprehensive
+  development workflow for building AI agents with the Atomic Agents framework. Includes specialized agents
+  for schema design, architecture planning, code review, and tool development. Features guided workflows,
+  progressive-disclosure skills, and best practice validation.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

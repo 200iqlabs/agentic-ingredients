@@ -1,0 +1,14 @@
+id: gh:postmanlabs/postman-plugin
+name: postmanlabs/postman-plugin
+url: https://github.com/postmanlabs/postman-plugin
+type: collection
+description: 'Repository of plugin postman listed in gh:anthropics/claude-plugins-official. Work with
+  Postman from your agent: bootstrap a repo''s Postman setup, mock an API before it''s implemented, run
+  collection and governance checks in CI, monitor a live endpoint, deploy and debug Postman Flows, and
+  publish generated API documentation.'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

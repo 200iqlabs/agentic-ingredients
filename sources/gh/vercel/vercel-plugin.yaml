@@ -1,0 +1,13 @@
+id: gh:vercel/vercel-plugin
+name: vercel/vercel-plugin
+url: https://github.com/vercel/vercel-plugin
+type: collection
+description: Repository of plugin vercel listed in gh:anthropics/claude-plugins-official. Vercel deployment
+  platform integration. Manage deployments, check build status, access logs, configure domains, and control
+  your frontend infrastructure directly from Claude Code.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

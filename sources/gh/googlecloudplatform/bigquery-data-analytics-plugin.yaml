@@ -1,0 +1,12 @@
+id: gh:googlecloudplatform/bigquery-data-analytics-plugin
+name: googlecloudplatform/bigquery-data-analytics-plugin
+url: https://github.com/GoogleCloudPlatform/bigquery-data-analytics-plugin
+type: collection
+description: Repository of plugin bigquery-data-analytics listed in gh:anthropics/claude-plugins-official.
+  Connect, query, and generate data insights for BigQuery datasets and data.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

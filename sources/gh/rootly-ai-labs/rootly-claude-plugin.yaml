@@ -1,0 +1,12 @@
+id: gh:rootly-ai-labs/rootly-claude-plugin
+name: rootly-ai-labs/rootly-claude-plugin
+url: https://github.com/Rootly-AI-Labs/rootly-claude-plugin
+type: collection
+description: 'Repository of plugin rootly listed in gh:anthropics/claude-plugins-official. Full-lifecycle
+  incident management: deploy safety, incident response, on-call management, and retrospectives.'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

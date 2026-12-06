@@ -1,0 +1,13 @@
+id: gh:nvidia/skills
+name: nvidia/skills
+url: https://github.com/NVIDIA/skills
+type: collection
+description: Repository of plugin nvidia-skills listed in gh:anthropics/claude-plugins-official. Find
+  the right NVIDIA skill for GPU acceleration, CUDA, AI agents, data loading, training, inference, robotics,
+  Physical AI, Omniverse, simulation, and other NVIDIA-powered workflows.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

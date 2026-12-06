@@ -1,0 +1,12 @@
+id: gh:stripe/ai
+name: stripe/ai
+url: https://github.com/stripe/ai
+type: collection
+description: Repository of plugin stripe listed in gh:anthropics/claude-plugins-official. Stripe development
+  plugin for Claude
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

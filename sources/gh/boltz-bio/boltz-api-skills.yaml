@@ -1,0 +1,12 @@
+id: gh:boltz-bio/boltz-api-skills
+name: boltz-bio/boltz-api-skills
+url: https://github.com/boltz-bio/boltz-api-skills
+type: collection
+description: Repository of plugin boltz listed in gh:anthropics/claude-plugins-official. Predict structures,
+  screen molecules and proteins, and design binders with Boltz from Claude Code.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

@@ -1,0 +1,14 @@
+id: gh:firecrawl/firecrawl-claude-plugin
+name: firecrawl/firecrawl-claude-plugin
+url: https://github.com/firecrawl/firecrawl-claude-plugin
+type: collection
+description: Repository of plugin firecrawl listed in gh:anthropics/claude-plugins-official. Web scraping
+  and crawling powered by Firecrawl. Turn any website into clean, LLM-ready markdown or structured data.
+  Scrape single pages, crawl entire sites, search the web, and extract structured information. Includes
+  an AI agent for autonomous multi-source data gathering - just describe what you need and it finds, na…
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

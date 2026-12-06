@@ -1,0 +1,13 @@
+id: gh:heygen-com/hyperframes
+name: heygen-com/hyperframes
+url: https://github.com/heygen-com/hyperframes
+type: collection
+description: Repository of plugin hyperframes listed in gh:anthropics/claude-plugins-official. HyperFrames
+  by HeyGen. Write HTML, render video. Compositions, GSAP and runtime adapter animations, captions, voiceovers,
+  audio-reactive visuals, and website-to-video capture for HyperFrames.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

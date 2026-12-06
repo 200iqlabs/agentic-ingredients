@@ -1,0 +1,14 @@
+id: gh:chronograph-pe/chronograph-lp-claude-plugin
+name: chronograph-pe/chronograph-lp-claude-plugin
+url: https://github.com/chronograph-pe/chronograph-lp-claude-plugin
+type: collection
+description: 'Repository of plugin chronograph-lp listed in gh:anthropics/claude-plugins-official. Portfolio
+  monitoring and analytics for private-capital LP teams using the Chronograph connector: cashflow forecasting,
+  commitment pacing, look-through exposure scans and GP-meeting prep. Requires a Chronograph account and
+  the Chronograph connector.'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

@@ -1,0 +1,13 @@
+id: gh:amplitude/mcp-marketplace
+name: amplitude/mcp-marketplace
+url: https://github.com/amplitude/mcp-marketplace
+type: collection
+description: Repository of plugin amplitude listed in gh:anthropics/claude-plugins-official. Use Amplitude
+  as an expert analyst — instrument Amplitude, discover product opportunities, analyze charts, create
+  dashboards, manage experiments, and understand users and accounts.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

@@ -1,0 +1,13 @@
+id: gh:theqtcompanyrnd/agent-skills
+name: theqtcompanyrnd/agent-skills
+url: https://github.com/TheQtCompanyRnD/agent-skills
+type: collection
+description: Repository of plugin qt-development-skills listed in gh:anthropics/claude-plugins-official.
+  Agentic engineering skills for Qt software development — Qt C++/QML code review, QML coding, and Qt
+  C++/QML code documentation.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

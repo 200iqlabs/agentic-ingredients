@@ -1,0 +1,13 @@
+id: gh:supabase-community/supabase-plugin
+name: supabase-community/supabase-plugin
+url: https://github.com/supabase-community/supabase-plugin
+type: collection
+description: Repository of plugin supabase listed in gh:anthropics/claude-plugins-official. Supabase MCP
+  integration for database operations, authentication, storage, and real-time subscriptions. Manage your
+  Supabase projects, run SQL queries, and interact with your backend directly.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

@@ -1,0 +1,14 @@
+id: gh:codspeedhq/codspeed
+name: codspeedhq/codspeed
+url: https://github.com/CodSpeedHQ/codspeed
+type: collection
+description: Repository of plugin codspeed listed in gh:anthropics/claude-plugins-official. CodSpeed is
+  the all-in-one performance testing toolkit. Dive into benchmarking results, flamegraphs, and performance
+  comparisons — give Claude granular profiling context to pinpoint bottlenecks and autonomously iterate
+  on performance via the CodSpeed MCP server.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

@@ -1,0 +1,14 @@
+id: gh:sap/ui-theme-designer-plugins-for-coding-agents
+name: sap/ui-theme-designer-plugins-for-coding-agents
+url: https://github.com/SAP/ui-theme-designer-plugins-for-coding-agents
+type: collection
+description: 'Repository of plugin ui-theme-designer listed in gh:anthropics/claude-plugins-official.
+  Plugin for coding agents working with UI theme designer. Bundles two skills: how-to and conceptual answers
+  about UI theme designer on BTP, and questions about the SAP Design System and SAP Fiori design tokens
+  — theme parameters and component-level parameter usage in UI5, UI5 Web Components, and Fundamental Sty…'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

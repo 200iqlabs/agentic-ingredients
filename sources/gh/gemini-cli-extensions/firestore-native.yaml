@@ -1,0 +1,12 @@
+id: gh:gemini-cli-extensions/firestore-native
+name: gemini-cli-extensions/firestore-native
+url: https://github.com/gemini-cli-extensions/firestore-native
+type: collection
+description: Repository of plugin firestore-native listed in gh:anthropics/claude-plugins-official. Connect
+  and interact with Firestore databases, collections, and documents.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

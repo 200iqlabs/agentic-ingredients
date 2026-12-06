@@ -1,0 +1,13 @@
+id: gh:sap-samples/hana-cli-claude-plugin
+name: sap-samples/hana-cli-claude-plugin
+url: https://github.com/SAP-samples/hana-cli-claude-plugin
+type: collection
+description: Repository of plugin sap-hana-cli listed in gh:anthropics/claude-plugins-official. 150+ SAP
+  HANA database tools for AI assistants. Query tables, import/export data, profile data quality, compare
+  schemas, manage backups, monitor performance, and more. Connects to SAP HANA Cloud and on-premise databases.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

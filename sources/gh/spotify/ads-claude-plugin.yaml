@@ -1,0 +1,13 @@
+id: gh:spotify/ads-claude-plugin
+name: spotify/ads-claude-plugin
+url: https://github.com/spotify/ads-claude-plugin
+type: collection
+description: Repository of plugin spotify-ads-api listed in gh:anthropics/claude-plugins-official. Manage
+  Spotify ad campaigns with natural language. Create campaigns, ad sets, ads, pull reports, and handle
+  OAuth — all through conversation.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

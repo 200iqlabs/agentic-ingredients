@@ -1,0 +1,13 @@
+id: gh:pagerduty/claude-code-plugins
+name: pagerduty/claude-code-plugins
+url: https://github.com/PagerDuty/claude-code-plugins
+type: collection
+description: Repository of plugin pagerduty listed in gh:anthropics/claude-plugins-official. Enhance code
+  quality and security through PagerDuty risk scoring and incident correlation. Score pre-commit diffs
+  against historical incident data and surface deployment risk before you ship.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

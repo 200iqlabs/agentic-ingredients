@@ -1,0 +1,12 @@
+id: gh:gemini-cli-extensions/looker
+name: gemini-cli-extensions/looker
+url: https://github.com/gemini-cli-extensions/looker
+type: collection
+description: Repository of plugin looker listed in gh:anthropics/claude-plugins-official. Connect to Looker
+  and interact with your data using LookML.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

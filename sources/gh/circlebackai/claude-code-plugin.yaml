@@ -1,0 +1,12 @@
+id: gh:circlebackai/claude-code-plugin
+name: circlebackai/claude-code-plugin
+url: https://github.com/circlebackai/claude-code-plugin
+type: collection
+description: Repository of plugin circleback listed in gh:anthropics/claude-plugins-official. Circleback
+  conversational context integration. Search and access meetings, emails, calendar events, and more.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

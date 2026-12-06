@@ -1,0 +1,14 @@
+id: gh:sumup/sumup-skills
+name: sumup/sumup-skills
+url: https://github.com/sumup/sumup-skills
+type: collection
+description: Repository of plugin sumup listed in gh:anthropics/claude-plugins-official. SumUp payment
+  integrations across terminal and online checkout flows. Build Android and iOS POS apps with SumUp card
+  readers, online checkout with server SDKs and the checkout widget, and control card readers remotely
+  via Cloud API.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

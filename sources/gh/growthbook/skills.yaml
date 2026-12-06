@@ -1,0 +1,12 @@
+id: gh:growthbook/skills
+name: growthbook/skills
+url: https://github.com/growthbook/skills
+type: collection
+description: Repository of plugin growthbook listed in gh:anthropics/claude-plugins-official. A suite
+  of agent skills for the full GrowthBook feature flag and experimentation lifecycle.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

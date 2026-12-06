@@ -1,0 +1,13 @@
+id: gh:apolloio/apollo-mcp-plugin
+name: apolloio/apollo-mcp-plugin
+url: https://github.com/apolloio/apollo-mcp-plugin
+type: collection
+description: Repository of plugin apollo listed in gh:anthropics/claude-plugins-official. Prospect, enrich
+  leads, load outreach sequences, and query sales analytics with Apollo.io — one-click MCP server integration
+  for Claude Code and Cowork.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

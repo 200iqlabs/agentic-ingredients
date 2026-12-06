@@ -1,0 +1,12 @@
+id: gh:getsentry/cli
+name: getsentry/cli
+url: https://github.com/getsentry/cli
+type: collection
+description: Repository of plugin sentry-cli listed in gh:anthropics/claude-plugins-official. Skills for
+  using the Sentry CLI to interact with Sentry from the command line
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

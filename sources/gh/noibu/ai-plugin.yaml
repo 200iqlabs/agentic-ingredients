@@ -1,0 +1,14 @@
+id: gh:noibu/ai-plugin
+name: noibu/ai-plugin
+url: https://github.com/Noibu/ai-plugin
+type: collection
+description: 'Repository of plugin noibu listed in gh:anthropics/claude-plugins-official. Built for ecommerce,
+  the Noibu plugin bridges the gap between customer experience and revenue by connecting Claude directly
+  to your store''s session, error, and conversion data through Noibu — and to the marketing, support,
+  and commerce platforms that put insight into motion. Go beyond analysis: surface what''s costing you…'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

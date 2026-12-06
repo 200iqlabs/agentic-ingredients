@@ -1,0 +1,14 @@
+id: gh:amzn/selling-partner-agentic-toolkit
+name: amzn/selling-partner-agentic-toolkit
+url: https://github.com/amzn/selling-partner-agentic-toolkit
+type: collection
+description: Repository of plugin amazon-selling-partner listed in gh:anthropics/claude-plugins-official.
+  Connect your Amazon Seller Central account to Claude. Ask about sales, inventory, and listing performance
+  and get recommendations grounded in your own data, then review and approve every listing, inventory
+  or FBA action before it runs. Bundles the Amazon Selling Partner MCP server (Seller Central OAuth on…
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

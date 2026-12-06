@@ -1,0 +1,13 @@
+id: gh:pixeltable/pixeltable-skill
+name: pixeltable/pixeltable-skill
+url: https://github.com/pixeltable/pixeltable-skill
+type: collection
+description: Repository of plugin pixeltable listed in gh:anthropics/claude-plugins-official. Build multimodal
+  AI applications with Pixeltable -- tables, computed columns, embedding search, UDFs, tool-calling agents,
+  and 25+ AI provider integrations.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

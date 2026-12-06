@@ -1,0 +1,13 @@
+id: gh:scandit/skills
+name: scandit/skills
+url: https://github.com/Scandit/skills
+type: collection
+description: Repository of plugin scandit-sdk listed in gh:anthropics/claude-plugins-official. AI agent
+  skills for integrating the Scandit Data Capture SDK — product selection, documentation, and implementation
+  guides for barcode scanning, ID capture, and smart label capture.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

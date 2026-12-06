@@ -1,0 +1,14 @@
+id: gh:forcedotcom/informatica-claude-plugins
+name: forcedotcom/informatica-claude-plugins
+url: https://github.com/forcedotcom/informatica-claude-plugins
+type: collection
+description: 'Repository of plugin informatica-for-claude-platform listed in gh:anthropics/claude-plugins-official.
+  Governed catalog discovery for Informatica Intelligent Data Management Cloud (CDGC): find tables, columns,
+  files, glossary terms and policies across the enterprise catalog, check ownership, certification, sensitivity
+  and applicable policy, and get safe-usage guidance grounded in catalog metadata…'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

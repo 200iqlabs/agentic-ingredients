@@ -1,0 +1,12 @@
+id: gh:fastly/fastly-agent-toolkit
+name: fastly/fastly-agent-toolkit
+url: https://github.com/fastly/fastly-agent-toolkit
+type: collection
+description: Repository of plugin fastly-agent-toolkit listed in gh:anthropics/claude-plugins-official.
+  Fastly development tools and platform skills
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

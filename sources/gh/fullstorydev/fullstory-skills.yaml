@@ -1,0 +1,12 @@
+id: gh:fullstorydev/fullstory-skills
+name: fullstorydev/fullstory-skills
+url: https://github.com/fullstorydev/fullstory-skills
+type: collection
+description: Repository of plugin fullstory listed in gh:anthropics/claude-plugins-official. Connect Claude
+  to Fullstory to query behavioral analytics, session replays, and customer experience insights.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

@@ -1,0 +1,12 @@
+id: gh:zapier/zapier-mcp
+name: zapier/zapier-mcp
+url: https://github.com/zapier/zapier-mcp
+type: collection
+description: Repository of plugin zapier listed in gh:anthropics/claude-plugins-official. Connect 8,000+
+  apps to your AI workflow. Discover, enable, and execute Zapier actions directly from your client.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

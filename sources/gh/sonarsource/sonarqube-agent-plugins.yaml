@@ -1,0 +1,14 @@
+id: gh:sonarsource/sonarqube-agent-plugins
+name: sonarsource/sonarqube-agent-plugins
+url: https://github.com/SonarSource/sonarqube-agent-plugins
+type: collection
+description: Repository of plugin sonarqube listed in gh:anthropics/claude-plugins-official. Automatically
+  enforce SonarQube code quality and security in the agent coding loop — 7,000+ rules, secrets scanning,
+  agentic analysis, and quality gates across 40+ languages. PostToolUse hooks run analysis after every
+  file edit. Pre-tool secrets scanning prevents 450+ patterns from reaching the LLM. Slash commands giv…
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

@@ -1,0 +1,14 @@
+id: gh:linq-lab/linq-alpha-plugin
+name: linq-lab/linq-alpha-plugin
+url: https://github.com/linq-lab/linq-alpha-plugin
+type: collection
+description: 'Repository of plugin linq-alpha listed in gh:anthropics/claude-plugins-official. LinqAlpha
+  financial research in Claude: guided setup for the LinqAlpha connector, capability-based source selection
+  for fundamentals, estimates, transcripts, filings and market data, and an optional, opt-in default-source
+  preference you can remove at any time. Requires a LinqAlpha account.'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

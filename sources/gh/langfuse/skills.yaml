@@ -1,0 +1,13 @@
+id: gh:langfuse/skills
+name: langfuse/skills
+url: https://github.com/langfuse/skills
+type: collection
+description: Repository of plugin langfuse listed in gh:anthropics/claude-plugins-official. Skills for
+  working with Langfuse, the open-source LLM engineering platform for tracing, prompt management, and
+  evaluation.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

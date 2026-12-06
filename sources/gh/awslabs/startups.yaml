@@ -1,0 +1,14 @@
+id: gh:awslabs/startups
+name: awslabs/startups
+url: https://github.com/awslabs/startups
+type: collection
+description: Repository of plugin migration-to-aws listed in gh:anthropics/claude-plugins-official. Plan
+  a migration from Google Cloud Platform (and OpenAI/Gemini AI workloads) to AWS. Analyzes your Infrastructure-as-Code
+  files, app code, and GCP billing data to discover resources, design an AWS architecture, estimate costs,
+  and generate migration artifacts — including AI-provider mapping to Amazon Bedrock. P…
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

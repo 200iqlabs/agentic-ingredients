@@ -1,0 +1,14 @@
+id: gh:browser-use/plugins
+name: browser-use/plugins
+url: https://github.com/browser-use/plugins
+type: collection
+description: 'Repository of plugin browser-use listed in gh:anthropics/claude-plugins-official. Give Claude
+  a real browser — your Chrome or a Browser Use Cloud browser. Use it whenever a task involves a website
+  or web app: browsing, scraping and data extraction, filling forms, testing sites, taking screenshots,
+  automating web workflows.'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

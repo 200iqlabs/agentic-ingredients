@@ -1,0 +1,14 @@
+id: gh:42crunch-ai/claude-plugins
+name: 42crunch-ai/claude-plugins
+url: https://github.com/42Crunch-AI/claude-plugins
+type: collection
+description: Repository of plugin 42crunch-api-security-testing listed in gh:anthropics/claude-plugins-official.
+  Automate API security directly in Claude Code with 42Crunch - automatically audit OpenAPI specs, detect
+  vulnerabilities aligned with OWASP API Security risks (including BOLA/BFLA), and apply AI-powered fixes.
+  Designed for AI-assisted development workflows, it provides continuous guardrails through…
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

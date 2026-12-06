@@ -1,0 +1,14 @@
+id: gh:crowdstrike/fusion-skills
+name: crowdstrike/fusion-skills
+url: https://github.com/CrowdStrike/fusion-skills
+type: collection
+description: Repository of plugin crowdstrike-falcon-fusion listed in gh:anthropics/claude-plugins-official.
+  CrowdStrike Falcon Fusion skills for authoring, deploying, and executing Fusion workflows. Includes
+  live action discovery, YAML authoring with schema validation, workflow import and release, execution
+  monitoring, and Falcon Next-Gen SIEM lookup files.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

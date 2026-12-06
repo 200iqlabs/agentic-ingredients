@@ -1,0 +1,13 @@
+id: gh:gitkraken/claude-plugin
+name: gitkraken/claude-plugin
+url: https://github.com/gitkraken/claude-plugin
+type: collection
+description: 'Repository of plugin gitkraken listed in gh:anthropics/claude-plugins-official. Gives Claude
+  access to your real Git and project context: commits, branches, pull requests, and issues across every
+  repo you work in. Works with GitHub, GitLab, Azure DevOps, Bitbucket, and Jira.'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

@@ -1,0 +1,14 @@
+id: gh:altimateai/altimate-claude-plugin
+name: altimateai/altimate-claude-plugin
+url: https://github.com/AltimateAI/altimate-claude-plugin
+type: collection
+description: Repository of plugin altimate-code listed in gh:anthropics/claude-plugins-official. Delegates
+  dbt and warehouse work to altimate-code, a specialized CLI agent with 100+ purpose-built data tools
+  (SQL analysis, column-level lineage, dbt build/test/run, warehouse profiling, FinOps, connectivity to
+  Snowflake, BigQuery, Redshift, Databricks, Postgres, MySQL, DuckDB).
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

@@ -1,0 +1,14 @@
+id: gh:hubspot/hubspot-mcp-plugins
+name: hubspot/hubspot-mcp-plugins
+url: https://github.com/HubSpot/hubspot-mcp-plugins
+type: collection
+description: 'Repository of plugin hubspot-sales listed in gh:anthropics/claude-plugins-official. Run
+  your HubSpot sales workflow directly from Claude. Adds skills that cover the full sales day: import
+  contacts and deals into HubSpot, get a prioritised morning brief, prep for any call with full CRM context,
+  draft personalised follow-ups grounded in deal history, log calls and update records by describing what…'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

@@ -1,0 +1,14 @@
+id: gh:pendo-io/claude-pendo-plugin
+name: pendo-io/claude-pendo-plugin
+url: https://github.com/pendo-io/claude-pendo-plugin
+type: collection
+description: 'Repository of plugin pendo-analytics, pendo-guides, pendo-orchestrate listed in gh:anthropics/claude-plugins-official.
+  Bring Pendo product analytics into Claude Code: account health, feature adoption, session replay lookup
+  and triage, feedback analysis, and data-informed planning grounded in real usage data. Requires the
+  Pendo connector and a Pendo subscription.'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

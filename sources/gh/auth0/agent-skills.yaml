@@ -1,0 +1,12 @@
+id: gh:auth0/agent-skills
+name: auth0/agent-skills
+url: https://github.com/auth0/agent-skills
+type: collection
+description: Repository of plugin auth0 listed in gh:anthropics/claude-plugins-official. Enterprise-grade
+  auth, easy to implement. Add login, SSO, MFA, and access control to any app with framework-aware guidance.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

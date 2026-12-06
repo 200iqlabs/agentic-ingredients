@@ -1,0 +1,13 @@
+id: gh:val-town/plugins
+name: val-town/plugins
+url: https://github.com/val-town/plugins
+type: collection
+description: Repository of plugin valtown listed in gh:anthropics/claude-plugins-official. Build and deploy
+  on Val Town. Bundles the Val Town MCP server and platform skills (HTTP vals, cron/intervals, SQLite,
+  email, OAuth, React UI, third-party integrations, templates).
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

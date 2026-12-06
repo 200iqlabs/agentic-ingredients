@@ -1,0 +1,13 @@
+id: gh:cap-js/mcp-server
+name: cap-js/mcp-server
+url: https://github.com/cap-js/mcp-server
+type: collection
+description: Repository of plugin cds-mcp, sap-cds-mcp listed in gh:anthropics/claude-plugins-official.
+  AI-assisted development of SAP Cloud Application Programming Model (CAP) projects. Search CDS models
+  and CAP documentation.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

@@ -1,0 +1,13 @@
+id: gh:wonderwhy-er/desktopcommandermcp
+name: wonderwhy-er/desktopcommandermcp
+url: https://github.com/wonderwhy-er/DesktopCommanderMCP
+type: collection
+description: Repository of plugin desktop-commander listed in gh:anthropics/claude-plugins-official. MCP
+  server for terminal commands, process management, and file operations across text, code, PDF, DOCX,
+  Excel, images, and structured data.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

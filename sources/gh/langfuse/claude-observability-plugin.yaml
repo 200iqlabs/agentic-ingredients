@@ -1,0 +1,13 @@
+id: gh:langfuse/claude-observability-plugin
+name: langfuse/claude-observability-plugin
+url: https://github.com/langfuse/claude-observability-plugin
+type: collection
+description: Repository of plugin langfuse-observability listed in gh:anthropics/claude-plugins-official.
+  Langfuse observability plugin for Claude Code — captures and exports traces, spans, and session telemetry
+  from Claude Code to Langfuse for LLM monitoring, debugging, and evaluation
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

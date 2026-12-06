@@ -1,0 +1,13 @@
+id: gh:ory/lumen
+name: ory/lumen
+url: https://github.com/ory/lumen
+type: collection
+description: Repository of plugin lumen listed in gh:anthropics/claude-plugins-official. Precise local
+  semantic code search via MCP. Indexes your codebase with Go AST parsing, embeds with Ollama or LM Studio,
+  and exposes vector search to Claude through an MCP server — no cloud, no npm.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

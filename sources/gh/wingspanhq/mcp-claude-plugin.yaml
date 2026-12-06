@@ -1,0 +1,14 @@
+id: gh:wingspanhq/mcp-claude-plugin
+name: wingspanhq/mcp-claude-plugin
+url: https://github.com/wingspanHQ/mcp-claude-plugin
+type: collection
+description: Repository of plugin wingspan listed in gh:anthropics/claude-plugins-official. Ask Claude
+  about the contractors you pay through Wingspan, what you owe them, and what is holding up a payment,
+  then onboard contractors and log payments as drafts, with a preview before anything is written. Requires
+  a Wingspan account; bundles the Wingspan MCP server (OAuth on first use).
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

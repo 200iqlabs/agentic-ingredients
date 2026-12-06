@@ -1,0 +1,14 @@
+id: gh:runwayml/skills
+name: runwayml/skills
+url: https://github.com/runwayml/skills
+type: collection
+description: Repository of plugin runway-api listed in gh:anthropics/claude-plugins-official. Get guidance
+  for integrating video, image and audio generation with the Runway API and official SDKs. Connect to
+  your Runway Dev account to inspect available models and task errors, manage Model Routers and existing
+  real-time avatars, and inspect recorded routing decisions.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

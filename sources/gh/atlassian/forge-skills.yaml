@@ -1,0 +1,14 @@
+id: gh:atlassian/forge-skills
+name: atlassian/forge-skills
+url: https://github.com/atlassian/forge-skills
+type: collection
+description: 'Repository of plugin forge-skills listed in gh:anthropics/claude-plugins-official. Forge-focused
+  skills and MCP configuration for Atlassian Forge: scaffold and deploy apps (forge create, templates,
+  dev spaces), build Teamwork Graph connectors for Rovo Search/Rovo Chat, pre-deploy review, systematic
+  debugging, plus Forge docs and Atlassian Design System lookups via MCP.'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

@@ -1,0 +1,13 @@
+id: gh:aiven/aiven-ai-plugins
+name: aiven/aiven-ai-plugins
+url: https://github.com/aiven/aiven-ai-plugins
+type: collection
+description: Repository of plugin aiven listed in gh:anthropics/claude-plugins-official. Easily deploy
+  managed PostgreSQL (pg), Kafka, OpenSearch, Clickhouse and other databases, streaming and apps. Free
+  tier available, up and running in minutes.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

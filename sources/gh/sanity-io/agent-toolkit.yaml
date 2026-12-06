@@ -1,0 +1,13 @@
+id: gh:sanity-io/agent-toolkit
+name: sanity-io/agent-toolkit
+url: https://github.com/sanity-io/agent-toolkit
+type: collection
+description: Repository of plugin sanity listed in gh:anthropics/claude-plugins-official. Sanity content
+  platform integration with MCP server, agent skills, and slash commands. Query and author content, build
+  and optimize GROQ queries, design schemas, and set up Visual Editing.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

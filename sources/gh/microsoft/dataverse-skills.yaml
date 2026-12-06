@@ -1,0 +1,13 @@
+id: gh:microsoft/dataverse-skills
+name: microsoft/dataverse-skills
+url: https://github.com/microsoft/Dataverse-skills
+type: collection
+description: Repository of plugin dataverse listed in gh:anthropics/claude-plugins-official. Agent skills
+  for building on, analyzing, and managing Microsoft Dataverse — with Dataverse MCP, PAC CLI, and Python
+  SDK.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

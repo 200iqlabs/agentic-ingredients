@@ -1,0 +1,14 @@
+id: gh:incident-io/skills
+name: incident-io/skills
+url: https://github.com/incident-io/skills
+type: collection
+description: 'Repository of plugin incident-io listed in gh:anthropics/claude-plugins-official. Work with
+  incident.io from Claude: respond to and investigate incidents, check on-call schedules and escalations,
+  and author the runbooks, skills and architecture docs that incident.io investigations draw on. Bundles
+  the official incident.io MCP server (OAuth on first use).'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

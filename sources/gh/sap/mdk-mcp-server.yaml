@@ -1,0 +1,13 @@
+id: gh:sap/mdk-mcp-server
+name: sap/mdk-mcp-server
+url: https://github.com/SAP/mdk-mcp-server
+type: collection
+description: Repository of plugin sap-mdk-server listed in gh:anthropics/claude-plugins-official. MCP
+  server for SAP Mobile Development Kit (MDK). Build and modify MDK applications with AI assistance —
+  schema lookups, action validation, rule editing, and project scaffolding.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

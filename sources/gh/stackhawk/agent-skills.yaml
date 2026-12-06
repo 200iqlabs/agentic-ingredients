@@ -1,0 +1,14 @@
+id: gh:stackhawk/agent-skills
+name: stackhawk/agent-skills
+url: https://github.com/stackhawk/agent-skills
+type: collection
+description: Repository of plugin stackhawk-hawkscan, stackhawk-api listed in gh:anthropics/claude-plugins-official.
+  Configure, run, and interpret HawkScan DAST results inside Claude Code. Generates stackhawk.yml configs,
+  runs scans via CLI or Docker, and transforms security findings into prioritized fix tasks for your coding
+  agent.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

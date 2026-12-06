@@ -1,0 +1,13 @@
+id: gh:datadog-labs/claude-code-plugin
+name: datadog-labs/claude-code-plugin
+url: https://github.com/datadog-labs/claude-code-plugin
+type: collection
+description: Repository of plugin datadog listed in gh:anthropics/claude-plugins-official. Use Datadog
+  directly in Claude Code through a preconfigured Datadog MCP server. Query logs, metrics, traces, dashboards,
+  and more through natural conversation. This plugin is in preview.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

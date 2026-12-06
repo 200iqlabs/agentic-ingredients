@@ -1,0 +1,14 @@
+id: gh:airtable/skills
+name: airtable/skills
+url: https://github.com/Airtable/skills
+type: collection
+description: Repository of plugin airtable listed in gh:anthropics/claude-plugins-official. Airtable is
+  the database and operations layer for your agents — whether running product, marketing, sales, ops,
+  HR, or a custom business app. It combines structured data with multiplayer visual surfaces (grid, kanban,
+  calendar, gallery, timeline) humans and agents share — plus sync integrations to Jira, Salesforce, Zen…
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

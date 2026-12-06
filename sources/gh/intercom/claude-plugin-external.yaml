@@ -1,0 +1,14 @@
+id: gh:intercom/claude-plugin-external
+name: intercom/claude-plugin-external
+url: https://github.com/intercom/claude-plugin-external
+type: collection
+description: Repository of plugin intercom listed in gh:anthropics/claude-plugins-official. Intercom integration
+  for Claude Code. Search conversations, analyze customer support patterns, look up contacts and companies,
+  and install the Intercom Messenger. Connect your Intercom workspace to get real-time insights from customer
+  data.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

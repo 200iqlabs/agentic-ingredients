@@ -1,0 +1,12 @@
+id: gh:rilldata/agent-skills
+name: rilldata/agent-skills
+url: https://github.com/rilldata/agent-skills
+type: collection
+description: Repository of plugin rill listed in gh:anthropics/claude-plugins-official. Skills for developing
+  and querying projects in the Rill business intelligence platform
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

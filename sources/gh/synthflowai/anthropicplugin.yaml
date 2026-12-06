@@ -1,0 +1,13 @@
+id: gh:synthflowai/anthropicplugin
+name: synthflowai/anthropicplugin
+url: https://github.com/SynthFlowAI/AnthropicPlugin
+type: collection
+description: Repository of plugin synthflow listed in gh:anthropics/claude-plugins-official. Connects
+  Claude Code to the Synthflow AI voice-agent platform through its hosted MCP server, with skills for
+  reviewing calls and auditing agent prompts, plus a docs-search connector.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

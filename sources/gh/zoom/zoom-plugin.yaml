@@ -1,0 +1,13 @@
+id: gh:zoom/zoom-plugin
+name: zoom/zoom-plugin
+url: https://github.com/zoom/zoom-plugin
+type: collection
+description: Repository of plugin zoom-plugin listed in gh:anthropics/claude-plugins-official. Claude
+  plugin for planning, building, and debugging Zoom integrations across REST APIs, SDKs, webhooks, bots,
+  and MCP workflows.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

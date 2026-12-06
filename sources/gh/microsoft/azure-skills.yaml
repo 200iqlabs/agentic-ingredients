@@ -1,0 +1,14 @@
+id: gh:microsoft/azure-skills
+name: microsoft/azure-skills
+url: https://github.com/microsoft/azure-skills
+type: collection
+description: 'Repository of plugin azure listed in gh:anthropics/claude-plugins-official. Transform Claude
+  into an Azure expert. This plugin integrates the Azure MCP server and specialized Azure skills to move
+  beyond generic advice. It enables Claude to perform real-world tasks: listing resources, validating
+  deployments, diagnosing infrastructure issues, and optimizing costs across 50+ Azure services.'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

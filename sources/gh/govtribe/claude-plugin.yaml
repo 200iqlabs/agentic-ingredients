@@ -1,0 +1,13 @@
+id: gh:govtribe/claude-plugin
+name: govtribe/claude-plugin
+url: https://github.com/GovTribe/claude-plugin
+type: collection
+description: 'Repository of plugin govtribe listed in gh:anthropics/claude-plugins-official. Government
+  contracting research and capture workflows in Claude: opportunity and pipeline briefs, bid/no-bid and
+  competitor analysis, price-to-win and proposal prep, powered by the GovTribe connector.'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

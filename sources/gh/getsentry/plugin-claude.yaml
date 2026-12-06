@@ -1,0 +1,13 @@
+id: gh:getsentry/plugin-claude
+name: getsentry/plugin-claude
+url: https://github.com/getsentry/plugin-claude
+type: collection
+description: Repository of plugin sentry listed in gh:anthropics/claude-plugins-official. Sentry error
+  monitoring integration. Access error reports, analyze stack traces, search issues by fingerprint, and
+  debug production errors directly from your development environment.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

@@ -1,0 +1,12 @@
+id: gh:endorlabs/ai-plugins
+name: endorlabs/ai-plugins
+url: https://github.com/endorlabs/ai-plugins
+type: collection
+description: Repository of plugin ai-plugins listed in gh:anthropics/claude-plugins-official. Set up endorctl
+  and use Endor Labs to scan, prioritize, and fix security risks across your software supply chain
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

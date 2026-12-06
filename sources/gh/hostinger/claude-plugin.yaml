@@ -1,0 +1,15 @@
+id: gh:hostinger/claude-plugin
+name: hostinger/claude-plugin
+url: https://github.com/hostinger/claude-plugin
+type: collection
+description: 'Repository of plugin hostinger listed in gh:anthropics/claude-plugins-official. Deploy,
+  manage and monitor your Hostinger services directly from Claude Code. The plugin connects Claude to
+  Hostinger''s remote MCP server, so you can ship sites and apps, manage domains and DNS, run WordPress
+  and operate VPS servers without leaving your coding environment. There''s nothing to install on your
+  machine: n…'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

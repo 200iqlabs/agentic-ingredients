@@ -1,0 +1,14 @@
+id: gh:clickhouse/clickhouse-claude-code-plugin
+name: clickhouse/clickhouse-claude-code-plugin
+url: https://github.com/ClickHouse/clickhouse-claude-code-plugin
+type: collection
+description: Repository of plugin clickhouse listed in gh:anthropics/claude-plugins-official. Connect
+  Claude to your ClickHouse Cloud databases. Browse organizations, services, databases, and table schemas.
+  Run read-only SQL queries against your data and get instant analytical answers. Monitor service backups,
+  review billing costs, and inspect ClickPipe configurations - all through natural conversation.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

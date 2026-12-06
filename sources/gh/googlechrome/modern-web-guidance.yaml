@@ -1,0 +1,12 @@
+id: gh:googlechrome/modern-web-guidance
+name: googlechrome/modern-web-guidance
+url: https://github.com/GoogleChrome/modern-web-guidance
+type: collection
+description: Repository of plugin modern-web-guidance listed in gh:anthropics/claude-plugins-official.
+  Keep your coding agent up to date with the latest web best practices
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

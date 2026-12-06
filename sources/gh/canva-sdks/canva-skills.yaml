@@ -1,0 +1,12 @@
+id: gh:canva-sdks/canva-skills
+name: canva-sdks/canva-skills
+url: https://github.com/canva-sdks/canva-skills
+type: collection
+description: Repository of plugin canva listed in gh:anthropics/claude-plugins-official. Create, edit,
+  review, resize, and brand-check Canva designs with the Canva MCP server.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

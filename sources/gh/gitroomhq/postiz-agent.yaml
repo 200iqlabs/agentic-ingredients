@@ -1,0 +1,13 @@
+id: gh:gitroomhq/postiz-agent
+name: gitroomhq/postiz-agent
+url: https://github.com/gitroomhq/postiz-agent
+type: collection
+description: Repository of plugin postiz listed in gh:anthropics/claude-plugins-official. Social media
+  automation CLI for scheduling posts, managing integrations, uploading media, and tracking analytics
+  across 28+ platforms including X, LinkedIn, Reddit, YouTube, TikTok, Instagram, and more
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

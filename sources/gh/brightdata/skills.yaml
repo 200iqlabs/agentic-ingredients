@@ -1,0 +1,15 @@
+id: gh:brightdata/skills
+name: brightdata/skills
+url: https://github.com/brightdata/skills
+type: collection
+description: 'Repository of plugin brightdata-plugin listed in gh:anthropics/claude-plugins-official.
+  Web scraping, Google search, structured data extraction, and MCP server integration powered by Bright
+  Data. Includes 7 skills: scrape any webpage as markdown (with bot detection/CAPTCHA bypass), search
+  Google with structured JSON results, extract data from 40+ websites (Amazon, LinkedIn, Instagram, TikTok,
+  You…'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

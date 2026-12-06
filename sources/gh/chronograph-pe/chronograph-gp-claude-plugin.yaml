@@ -1,0 +1,14 @@
+id: gh:chronograph-pe/chronograph-gp-claude-plugin
+name: chronograph-pe/chronograph-gp-claude-plugin
+url: https://github.com/chronograph-pe/chronograph-gp-claude-plugin
+type: collection
+description: 'Repository of plugin chronograph-gp listed in gh:anthropics/claude-plugins-official. Portfolio
+  monitoring, valuations and analytics for private-capital GP teams using the Chronograph connector: portfolio-company
+  one-pagers, fund quarterly review packs, markup/markdown briefs, TVPI attribution and budget-vs-actuals.
+  Requires a Chronograph account and the Chronograph connector.'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

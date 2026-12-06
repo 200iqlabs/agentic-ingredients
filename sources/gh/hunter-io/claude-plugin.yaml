@@ -1,0 +1,12 @@
+id: gh:hunter-io/claude-plugin
+name: hunter-io/claude-plugin
+url: https://github.com/hunter-io/claude-plugin
+type: collection
+description: Repository of plugin hunter listed in gh:anthropics/claude-plugins-official. Find and verify
+  professional email addresses, search contacts by domain, and enrich company data -- directly in Claude.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

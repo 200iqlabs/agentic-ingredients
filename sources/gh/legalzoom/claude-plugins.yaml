@@ -1,0 +1,14 @@
+id: gh:legalzoom/claude-plugins
+name: legalzoom/claude-plugins
+url: https://github.com/legalzoom/claude-plugins
+type: collection
+description: Repository of plugin legalzoom listed in gh:anthropics/claude-plugins-official. Attorney
+  guidance and legal tools for business and personal needs. AI-powered document review identifies critical
+  risks and important clauses, advises when to engage an attorney, and routes to LegalZoom's network when
+  professional expertise is needed.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

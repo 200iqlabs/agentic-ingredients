@@ -1,0 +1,15 @@
+id: gh:clay-run/agent-plugins
+name: clay-run/agent-plugins
+url: https://github.com/clay-run/agent-plugins
+type: collection
+description: 'Repository of plugin clay listed in gh:anthropics/claude-plugins-official. Work with Clay
+  from Claude Code: set up and sign in to the clay CLI, query and analyze Clay tables, search Clay''s
+  GTM database for people and companies, manage audiences, signals, routines and workflows, and draft
+  and review Sequencer campaigns. Includes hooks that auto-approve the plugin''s own clay CLI calls and
+  Clay skil…'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

@@ -1,0 +1,12 @@
+id: gh:qodo-ai/qodo-skills
+name: qodo-ai/qodo-skills
+url: https://github.com/qodo-ai/qodo-skills
+type: collection
+description: Repository of plugin qodo, qodo-standards listed in gh:anthropics/claude-plugins-official.
+  Bring Qodo's codebase intelligence, coding standards, and code review into your coding agent.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

@@ -1,0 +1,15 @@
+id: gh:googlecloudplatform/data-agent-kit-plugin
+name: googlecloudplatform/data-agent-kit-plugin
+url: https://github.com/GoogleCloudPlatform/data-agent-kit-plugin
+type: collection
+description: Repository of plugin data-agent-kit listed in gh:anthropics/claude-plugins-official. This
+  plugin provides a specialized suite of skills for data engineers and database practitioners working
+  on Google Cloud. It acts as an expert assistant, allowing you to use natural language prompts in your
+  preferred coding agent to architect complex data pipelines, transform data with dbt, write Spark and
+  BigQue…
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

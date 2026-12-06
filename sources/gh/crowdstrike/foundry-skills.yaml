@@ -1,0 +1,14 @@
+id: gh:crowdstrike/foundry-skills
+name: crowdstrike/foundry-skills
+url: https://github.com/CrowdStrike/foundry-skills
+type: collection
+description: Repository of plugin crowdstrike-falcon-foundry listed in gh:anthropics/claude-plugins-official.
+  CrowdStrike Falcon Foundry development skills for building cybersecurity applications on the Falcon
+  platform. Includes UI development, collections, functions, workflows, API integration, security patterns,
+  and debugging workflows.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

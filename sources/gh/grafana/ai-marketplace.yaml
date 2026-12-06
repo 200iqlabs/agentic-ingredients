@@ -1,0 +1,12 @@
+id: gh:grafana/ai-marketplace
+name: grafana/ai-marketplace
+url: https://github.com/grafana/ai-marketplace
+type: collection
+description: Repository of plugin grafana-assistant, grafana-cloud-mcp, grafana-mcp listed in gh:anthropics/claude-plugins-official.
+  Skills and rules for developing and using the Grafana Assistant app and CLI.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

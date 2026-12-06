@@ -1,0 +1,87 @@
+id: gh:anthropics/claude-plugins-official
+name: Claude Code official plugin directory
+url: https://github.com/anthropics/claude-plugins-official
+type: marketplace
+description: Official, Anthropic-managed directory of high quality Claude Code Plugins.
+kinds: [agent, command, hook, mcp-server, plugin, skill]
+platforms: [claude-code]
+access: free
+size: 220 ingredients (2026-12-06)
+popularity: {stars: 49253, as_of: 2026-12-06}
+license: Apache-2.0
+status: harvested
+status_note: ''
+priority: high
+discovered: {on: 2026-12-06, via: known}
+harvest_hint: git clone; .claude-plugin/marketplace.json lists local and external plugins
+leads_to: ['gh:42crunch-ai/claude-plugins', 'gh:activecampaign/activecampaign-plugin', 'gh:adobe/skills',
+  'gh:aikidosec/aikido-claude-plugin', 'gh:airtable/skills', 'gh:airwallex/airwallex-marketplace', 'gh:aiven/aiven-ai-plugins',
+  'gh:altimateai/altimate-claude-plugin', 'gh:amd/skills', 'gh:amplitude/mcp-marketplace', 'gh:amzn/selling-partner-agentic-toolkit',
+  'gh:apollographql/skills', 'gh:apolloio/apollo-mcp-plugin', 'gh:appwrite/claude-plugin', 'gh:astronomer/agents',
+  'gh:atlanhq/agent-toolkit', 'gh:atlassian-labs/twg-plugins', 'gh:atlassian/atlassian-mcp-server', 'gh:atlassian/forge-skills',
+  'gh:auth0/agent-skills', 'gh:automattic/claude-code-wordpress.com', 'gh:aws/agent-toolkit-for-aws',
+  'gh:awslabs/agent-plugins', 'gh:awslabs/startups', 'gh:azurecosmosdb/cosmosdb-claude-code-plugin', 'gh:base44/skills',
+  'gh:bigdata-com/bigdata-plugins-marketplace', 'gh:blackrock/advisor-center-agent-skills', 'gh:boltz-bio/boltz-api-skills',
+  'gh:box/skills', 'gh:brainblend-ai/atomic-agents', 'gh:brightdata/skills', 'gh:browser-use/plugins',
+  'gh:buildkite/skills', 'gh:canva-sdks/canva-skills', 'gh:cap-js/mcp-server', 'gh:carboneio/carbone-skill',
+  'gh:carta/plugins', 'gh:catalystbyzoho/claude-plugin', 'gh:chromedevtools/chrome-devtools-mcp', 'gh:chronograph-pe/chronograph-gp-claude-plugin',
+  'gh:chronograph-pe/chronograph-lp-claude-plugin', 'gh:circlebackai/claude-code-plugin', 'gh:circlefin/skills',
+  'gh:ckeditor/skills', 'gh:clay-run/agent-plugins', 'gh:clickhouse/agent-skills', 'gh:clickhouse/clickhouse-claude-code-plugin',
+  'gh:cloudflare/skills', 'gh:cloudinary-devs/cloudinary-plugin', 'gh:cockroachdb/claude-plugin', 'gh:coderabbitai/skills',
+  'gh:codspeedhq/codspeed', 'gh:confident-ai/deepeval', 'gh:confluentinc/agent-skills', 'gh:coursera/skills',
+  'gh:crowdsecurity/crowdsec-skill', 'gh:crowdstrike/foundry-skills', 'gh:crowdstrike/fusion-skills',
+  'gh:dash0hq/dash0-agent-plugin', 'gh:databricks/databricks-agent-skills', 'gh:datadog-labs/claude-code-plugin',
+  'gh:datahub-project/datahub-skills', 'gh:datarobot-oss/datarobot-agent-skills', 'gh:digital-process-tools/claude-remember',
+  'gh:dominodatalab/domino-claude-plugin', 'gh:dropbox/dropbox-ai-plugins', 'gh:duckdb/duckdb-skills',
+  'gh:duendesoftware/duende-skills', 'gh:dynatrace/dynatrace-for-ai', 'gh:endorlabs/ai-plugins', 'gh:epicgames/unreal-engine-skills-for-claude-code-plugin',
+  'gh:exa-labs/exa-mcp-server', 'gh:explorium-ai/vibeprospecting-plugin', 'gh:expo/skills', 'gh:fastly/fastly-agent-toolkit',
+  'gh:figma/mcp-server-guide', 'gh:firecrawl/firecrawl-claude-plugin', 'gh:forcedotcom/informatica-claude-plugins',
+  'gh:forcedotcom/sf-skills', 'gh:fullstorydev/fullstory-skills', 'gh:gc-ai-inc/gc-ai-claude-plugin',
+  'gh:gemini-cli-extensions/alloydb', 'gh:gemini-cli-extensions/alloydb-omni', 'gh:gemini-cli-extensions/cloud-sql-mysql',
+  'gh:gemini-cli-extensions/cloud-sql-postgresql', 'gh:gemini-cli-extensions/cloud-sql-sqlserver', 'gh:gemini-cli-extensions/dataproc',
+  'gh:gemini-cli-extensions/firestore-native', 'gh:gemini-cli-extensions/google-cloud-storage', 'gh:gemini-cli-extensions/knowledge-catalog',
+  'gh:gemini-cli-extensions/looker', 'gh:gemini-cli-extensions/oracledb', 'gh:gemini-cli-extensions/spanner',
+  'gh:getsentry/cli', 'gh:getsentry/plugin-claude', 'gh:gitkraken/claude-plugin', 'gh:gitroomhq/postiz-agent',
+  'gh:googlechrome/modern-web-guidance', 'gh:googlecloudplatform/bigquery-data-analytics-plugin', 'gh:googlecloudplatform/data-agent-kit-plugin',
+  'gh:gopigment/ai-plugins', 'gh:goshippo/ai', 'gh:govtribe/claude-plugin', 'gh:grafana/ai-marketplace',
+  'gh:greptileai/skills', 'gh:growthbook/skills', 'gh:growthxai/output', 'gh:heygen-com/hyperframes',
+  'gh:honeycombio/agent-skill', 'gh:hostinger/claude-plugin', 'gh:hubspot/hubspot-mcp-plugins', 'gh:huggingface/skills',
+  'gh:hunter-io/claude-plugin', 'gh:incident-io/skills', 'gh:intercom/claude-plugin-external', 'gh:intuit/quickbooks-claude-plugin',
+  'gh:jetbrains/teamcity-cli', 'gh:jfrog/claude-plugin', 'gh:langfuse/claude-observability-plugin', 'gh:langfuse/skills',
+  'gh:leadfeeder/leadfeeder-mcp-plugin', 'gh:legalzoom/claude-plugins', 'gh:linq-lab/linq-alpha-plugin',
+  'gh:logrocket/logrocket-claude-plugin', 'gh:lovablelabs/mcp', 'gh:lusha-oss/lusha-mcp-plugin', 'gh:makenotion/claude-code-notion-plugin',
+  'gh:mapbox/mapbox-agent-skills', 'gh:mattpocock/skills', 'gh:mercadopago/mercadopago-claude-marketplace',
+  'gh:mergifyio/mergify-cli', 'gh:microsoft/azure-skills', 'gh:microsoft/azure-sql-database-container',
+  'gh:microsoft/dataverse-skills', 'gh:microsoftdocs/mcp', 'gh:mintlify/mintlify-claude-plugin', 'gh:miroapp/miro-ai',
+  'gh:mlflow/skills', 'gh:modelcontextprotocol/ext-apps', 'gh:mondaycom/mcp', 'gh:mongodb/agent-skills',
+  'gh:neondatabase/agent-skills', 'gh:netlify/context-and-tools', 'gh:newrelic/claude-code-plugin', 'gh:nimbleway/agent-skills',
+  'gh:noibu/ai-plugin', 'gh:nvidia/skills', 'gh:nvsecurity/nightvision-skills', 'gh:obra/superpowers',
+  'gh:oracle-samples/oracle-aidp-samples', 'gh:oracle/netsuite-suitecloud-sdk', 'gh:ory/lumen', 'gh:pagerduty/claude-code-plugins',
+  'gh:paypal/ai-toolkit', 'gh:pendo-io/claude-pendo-plugin', 'gh:pinecone-io/pinecone-claude-code-plugin',
+  'gh:pixeltable/pixeltable-skill', 'gh:planetscale/claude-plugin', 'gh:posthog/ai-plugin', 'gh:postmanlabs/postman-plugin',
+  'gh:preset-io/agent-skills', 'gh:prisma/claude-plugin', 'gh:pydantic/skills', 'gh:qdrant/skills', 'gh:qodo-ai/qodo-skills',
+  'gh:quarkusio/quarkus-agent-mcp', 'gh:railwayapp/railway-skills', 'gh:redis/agent-skills', 'gh:render-oss/render-plugin-claude-code',
+  'gh:resend/resend-skills', 'gh:revenuecat/rc-claude-code-plugin', 'gh:rilldata/agent-skills', 'gh:rootly-ai-labs/rootly-claude-plugin',
+  'gh:runwayml/skills', 'gh:sanity-io/agent-toolkit', 'gh:sap-samples/hana-cli-claude-plugin', 'gh:sap/mdk-mcp-server',
+  'gh:sap/open-ux-tools', 'gh:sap/ui-theme-designer-plugins-for-coding-agents', 'gh:scandit/skills', 'gh:semgrep/mcp-marketplace',
+  'gh:servicenow/sdk', 'gh:shopify/liquid-skills', 'gh:shopify/shopify-ai-toolkit', 'gh:slackapi/slack-mcp-plugin',
+  'gh:snowflake-labs/snowflake-ai-kit', 'gh:sonarsource/sonarqube-agent-plugins', 'gh:sonatype/sonatype-guide-claude-plugin',
+  'gh:sourcegraph-community/sourcegraph-claudecode-plugin', 'gh:spotify/ads-claude-plugin', 'gh:spotify/confidence-ai-plugins',
+  'gh:spotify/save-to-spotify', 'gh:stackhawk/agent-skills', 'gh:stripe/ai', 'gh:sumup/sumup-skills',
+  'gh:supabase-community/supabase-plugin', 'gh:superdesigndev/superdesign-skill', 'gh:synthflowai/anthropicplugin',
+  'gh:taosdata/agent-skills', 'gh:tavily-ai/skills', 'gh:theqtcompanyrnd/agent-skills', 'gh:togethercomputer/skills',
+  'gh:twilio/ai', 'gh:ui5/plugins-coding-agents', 'gh:unity-technologies/unity-agent-plugin', 'gh:val-town/plugins',
+  'gh:vanguard-oss/vanguard-advisor-tools', 'gh:vantainc/vanta-mcp-plugin', 'gh:vercel/vercel-plugin',
+  'gh:villagesql/villagesql-skills', 'gh:voxel51/fiftyone-skills', 'gh:windsor-ai/claude-windsor-ai-plugin',
+  'gh:wingspanhq/mcp-claude-plugin', 'gh:wix/skills', 'gh:wonderwhy-er/desktopcommandermcp', 'gh:workos/skills',
+  'gh:youdotcom-oss/agent-skills', 'gh:zapier/zapier-mcp', 'gh:zilliztech/zilliz-plugin', 'gh:zocks-communications/zocks-agent-plugins',
+  'gh:zoom/zoom-plugin', 'gh:zoominfo/zoominfo-mcp-plugin', 'gh:zscaler/zscaler-mcp-server', 'gh:zytedata/claude-skills']
+scans:
+- on: 2026-12-06
+  method: git-clone
+  coverage: full
+  found: 220
+  ref: '6690391'
+  by: registry.py harvest
+  note: 45 agent, 33 command, 8 hook, 15 mcp-server, 57 plugin, 62 skill, 225 leads to other repositories,
+    1 non-GitHub entries not followed

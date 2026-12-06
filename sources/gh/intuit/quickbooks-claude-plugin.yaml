@@ -1,0 +1,15 @@
+id: gh:intuit/quickbooks-claude-plugin
+name: intuit/quickbooks-claude-plugin
+url: https://github.com/intuit/quickbooks-claude-plugin
+type: collection
+description: 'Repository of plugin intuit-quickbooks listed in gh:anthropics/claude-plugins-official.
+  QuickBooks business insights and actions: financial health briefings across P&L, cash flow, balance
+  sheet and A/R, industry benchmarking, payroll cost analysis, overdue-invoice reminders, estimate/invoice
+  drafting from email, payroll onboarding and base-pay changes (with confirmation), and QuickBooks Capital
+  l…'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

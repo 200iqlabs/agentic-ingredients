@@ -1,0 +1,13 @@
+id: gh:major7apps/pensyve
+name: major7apps/pensyve
+url: https://github.com/major7apps/pensyve
+type: collection
+description: Repository of plugin pensyve listed in gh:wshobson/agents. Universal memory runtime for Claude
+  Code with cross-session memory, entity-aware recall, lifecycle hooks, skills, commands, and memory-curator
+  agents
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:wshobson/agents'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

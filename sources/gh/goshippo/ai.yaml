@@ -1,0 +1,14 @@
+id: gh:goshippo/ai
+name: goshippo/ai
+url: https://github.com/goshippo/ai
+type: collection
+description: Repository of plugin shippo listed in gh:anthropics/claude-plugins-official. Shippo connects
+  you to USPS, UPS, FedEx, DHL, and 40+ carriers, so you can handle a shipment end to end right inside
+  Claude. Compare live rates and pick the cheapest or best option, buy and print labels (domestic and
+  international, with customs declarations), validate and standardize addresses, and track packages across…
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

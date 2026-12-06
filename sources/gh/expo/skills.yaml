@@ -1,0 +1,14 @@
+id: gh:expo/skills
+name: expo/skills
+url: https://github.com/expo/skills
+type: collection
+description: Repository of plugin expo listed in gh:anthropics/claude-plugins-official. Official Expo
+  skills for building, deploying, upgrading, and debugging React Native apps with Expo. Covers UI development
+  with Expo Router, SwiftUI and Jetpack Compose components, Tailwind CSS setup, API routes, data fetching,
+  CI/CD workflows, App Store and Play Store deployment, SDK upgrades, DOM components, and dev clien…
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

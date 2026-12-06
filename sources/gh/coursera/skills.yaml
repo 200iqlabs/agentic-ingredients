@@ -1,0 +1,14 @@
+id: gh:coursera/skills
+name: coursera/skills
+url: https://github.com/coursera/skills
+type: collection
+description: Repository of plugin learn-with-coursera listed in gh:anthropics/claude-plugins-official.
+  Turn any learning intent into a personalized Coursera experience. Asks three quick questions (topic,
+  familiarity, preferred format), searches Coursera's catalog, and delivers the right next step — a course,
+  hands-on project, short video, or live roleplay — then maps a path forward. Requires the Coursera conn…
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

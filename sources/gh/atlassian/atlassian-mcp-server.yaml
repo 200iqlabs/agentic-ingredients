@@ -1,0 +1,13 @@
+id: gh:atlassian/atlassian-mcp-server
+name: atlassian/atlassian-mcp-server
+url: https://github.com/atlassian/atlassian-mcp-server
+type: collection
+description: Repository of plugin atlassian listed in gh:anthropics/claude-plugins-official. Connect to
+  Atlassian products including Jira and Confluence. Search and create issues, access documentation, manage
+  sprints, and integrate your development workflow with Atlassian's collaboration tools.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

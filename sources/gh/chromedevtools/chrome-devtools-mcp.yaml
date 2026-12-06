@@ -1,0 +1,14 @@
+id: gh:chromedevtools/chrome-devtools-mcp
+name: chromedevtools/chrome-devtools-mcp
+url: https://github.com/ChromeDevTools/chrome-devtools-mcp
+type: collection
+description: Repository of plugin chrome-devtools-mcp listed in gh:anthropics/claude-plugins-official.
+  Control and inspect a live Chrome browser from your coding agent. Record performance traces, analyze
+  network requests, check console messages with source-mapped stack traces, and automate browser actions
+  with Puppeteer.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

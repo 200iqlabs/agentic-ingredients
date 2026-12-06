@@ -1,0 +1,12 @@
+id: gh:logrocket/logrocket-claude-plugin
+name: logrocket/logrocket-claude-plugin
+url: https://github.com/LogRocket/logrocket-claude-plugin
+type: collection
+description: Repository of plugin logrocket listed in gh:anthropics/claude-plugins-official. Connect Claude
+  Code to LogRocket to query session replays, metrics, issues, and user behavior using natural language.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

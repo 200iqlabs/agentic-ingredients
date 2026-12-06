@@ -1,0 +1,14 @@
+id: gh:zocks-communications/zocks-agent-plugins
+name: zocks-communications/zocks-agent-plugins
+url: https://github.com/zocks-communications/zocks-agent-plugins
+type: collection
+description: 'Repository of plugin zocks-advisor listed in gh:anthropics/claude-plugins-official. Seven
+  skills for financial advisors built on Zocks meeting intelligence: client behavioral profiles, attrition-risk
+  ranking, held-away asset radar, client journey dossiers, household review packs, next-best-action analysis
+  and a tax opportunity scan. Requires the Zocks connector and a Zocks account.'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

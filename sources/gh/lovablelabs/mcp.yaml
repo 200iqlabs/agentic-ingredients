@@ -1,0 +1,14 @@
+id: gh:lovablelabs/mcp
+name: lovablelabs/mcp
+url: https://github.com/lovablelabs/mcp
+type: collection
+description: Repository of plugin lovable listed in gh:anthropics/claude-plugins-official. Build, iterate
+  on, deploy, and manage Lovable apps from Claude Code. Bundles the official Lovable MCP server (remote,
+  OAuth 2.1) and adds focused commands for the common build/iterate/database workflows, with credit- and
+  publish-safety prompts.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

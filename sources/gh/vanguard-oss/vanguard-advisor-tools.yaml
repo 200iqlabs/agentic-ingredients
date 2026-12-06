@@ -1,0 +1,13 @@
+id: gh:vanguard-oss/vanguard-advisor-tools
+name: vanguard-oss/vanguard-advisor-tools
+url: https://github.com/Vanguard-oss/vanguard-advisor-tools
+type: collection
+description: 'Repository of plugin vanguard-advisor-tools listed in gh:anthropics/claude-plugins-official.
+  Vanguard Advisor Tools for financial professionals: research and compare funds and ETFs across the industry
+  and prepare for client conversations, using Vanguard''s advisor connector in Claude.'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

@@ -1,0 +1,14 @@
+id: gh:epicgames/unreal-engine-skills-for-claude-code-plugin
+name: epicgames/unreal-engine-skills-for-claude-code-plugin
+url: https://github.com/EpicGames/unreal-engine-skills-for-claude-code-plugin
+type: collection
+description: 'Repository of plugin unreal-engine-skills-for-claude-code listed in gh:anthropics/claude-plugins-official.
+  Control Unreal Editor directly from Claude Code via MCP. Hundreds of tools exposed via Unreal''s ToolsetRegistry
+  across 30+ toolsets: actors, blueprints, materials, Niagara, Control Rigs, Sequencer, State Trees, widgets,
+  Gameplay Ability System, automation testing, and more.'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

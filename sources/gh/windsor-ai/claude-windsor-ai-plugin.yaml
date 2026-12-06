@@ -1,0 +1,14 @@
+id: gh:windsor-ai/claude-windsor-ai-plugin
+name: windsor-ai/claude-windsor-ai-plugin
+url: https://github.com/windsor-ai/claude-windsor-ai-plugin
+type: collection
+description: Repository of plugin windsor-ai listed in gh:anthropics/claude-plugins-official. Connect
+  Claude Code to 325+ business data sources via Windsor.ai. Query marketing, sales, CRM, ecommerce, finance,
+  and analytics data from Google Ads, Meta, HubSpot, Salesforce, Shopify, Stripe, and hundreds more —
+  directly from your terminal.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

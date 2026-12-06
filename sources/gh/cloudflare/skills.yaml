@@ -1,0 +1,13 @@
+id: gh:cloudflare/skills
+name: cloudflare/skills
+url: https://github.com/cloudflare/skills
+type: collection
+description: 'Repository of plugin cloudflare listed in gh:anthropics/claude-plugins-official. Skills
+  for the Cloudflare developer platform: Workers, Durable Objects, Agents SDK, MCP servers, Wrangler CLI,
+  and web performance.'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

@@ -1,0 +1,12 @@
+id: gh:modelcontextprotocol/ext-apps
+name: modelcontextprotocol/ext-apps
+url: https://github.com/modelcontextprotocol/ext-apps
+type: collection
+description: Repository of plugin mcp-apps listed in gh:anthropics/claude-plugins-official. Skills for
+  creating MCP Apps with the MCP Apps SDK
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

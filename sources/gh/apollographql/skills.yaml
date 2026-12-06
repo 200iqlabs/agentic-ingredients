@@ -1,0 +1,14 @@
+id: gh:apollographql/skills
+name: apollographql/skills
+url: https://github.com/apollographql/skills
+type: collection
+description: Repository of plugin apollo-skills listed in gh:anthropics/claude-plugins-official. Apollo
+  GraphQL agent skills for Claude Code — Apollo Client, Server, Federation, Connectors, Router, Rover
+  CLI, iOS, Kotlin, and the Apollo MCP server. Covers schema design, query optimization, and GraphQL best
+  practices.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

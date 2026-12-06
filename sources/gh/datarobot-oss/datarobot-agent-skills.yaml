@@ -1,0 +1,13 @@
+id: gh:datarobot-oss/datarobot-agent-skills
+name: datarobot-oss/datarobot-agent-skills
+url: https://github.com/datarobot-oss/datarobot-agent-skills
+type: collection
+description: Repository of plugin datarobot-agent-skills listed in gh:anthropics/claude-plugins-official.
+  DataRobot skills for AI/ML workflows — model training, deployment, predictions, feature engineering,
+  monitoring, explainability, data preparation, App Framework CI/CD, and external agent monitoring.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

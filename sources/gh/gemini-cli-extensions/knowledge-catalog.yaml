@@ -1,0 +1,13 @@
+id: gh:gemini-cli-extensions/knowledge-catalog
+name: gemini-cli-extensions/knowledge-catalog
+url: https://github.com/gemini-cli-extensions/knowledge-catalog
+type: collection
+description: Repository of plugin knowledge-catalog listed in gh:anthropics/claude-plugins-official. Connect
+  to Knowledge Catalog to discover, manage, monitor, and govern data and AI artifacts across your data
+  platform
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

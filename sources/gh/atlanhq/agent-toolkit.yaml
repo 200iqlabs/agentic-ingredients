@@ -1,0 +1,14 @@
+id: gh:atlanhq/agent-toolkit
+name: atlanhq/agent-toolkit
+url: https://github.com/atlanhq/agent-toolkit
+type: collection
+description: Repository of plugin atlan listed in gh:anthropics/claude-plugins-official. Atlan data catalog
+  plugin for Claude Code. Search, explore, govern, and manage your data assets through natural language.
+  Powered by the Atlan MCP server with semantic search, lineage traversal, glossary management, data quality
+  rules, and more.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

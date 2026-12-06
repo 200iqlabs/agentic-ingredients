@@ -1,0 +1,13 @@
+id: gh:prisma/claude-plugin
+name: prisma/claude-plugin
+url: https://github.com/prisma/claude-plugin
+type: collection
+description: Repository of plugin prisma listed in gh:anthropics/claude-plugins-official. Prisma MCP integration
+  for Postgres database management, schema migrations, SQL queries, and connection string management.
+  Provision Prisma Postgres databases, run migrations, and interact with your data directly.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

@@ -1,0 +1,13 @@
+id: gh:mintlify/mintlify-claude-plugin
+name: mintlify/mintlify-claude-plugin
+url: https://github.com/mintlify/mintlify-claude-plugin
+type: collection
+description: Repository of plugin mintlify listed in gh:anthropics/claude-plugins-official. Build beautiful
+  documentation sites with Mintlify. Convert non-markdown files into properly formatted MDX pages, add
+  and modify content with correct component use, and automate documentation updates.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

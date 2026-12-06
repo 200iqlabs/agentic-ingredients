@@ -1,0 +1,12 @@
+id: gh:servicenow/sdk
+name: servicenow/sdk
+url: https://github.com/ServiceNow/sdk
+type: collection
+description: Repository of plugin servicenow-sdk listed in gh:anthropics/claude-plugins-official. Create,
+  edit, and deploy ServiceNow applications with the Fluent SDK effortlessly through Claude AI.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

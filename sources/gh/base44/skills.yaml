@@ -1,0 +1,12 @@
+id: gh:base44/skills
+name: base44/skills
+url: https://github.com/base44/skills
+type: collection
+description: Repository of plugin base44 listed in gh:anthropics/claude-plugins-official. Build and deploy
+  Base44 full-stack apps with CLI project management and JavaScript/TypeScript SDK development skills
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

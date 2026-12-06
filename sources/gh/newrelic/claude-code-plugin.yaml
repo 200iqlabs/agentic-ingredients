@@ -1,0 +1,14 @@
+id: gh:newrelic/claude-code-plugin
+name: newrelic/claude-code-plugin
+url: https://github.com/newrelic/claude-code-plugin
+type: collection
+description: Repository of plugin newrelic listed in gh:anthropics/claude-plugins-official. New Relic
+  observability intelligence for Claude Code. Investigate APM performance, analyze cloud costs, debug
+  Kubernetes, write NRQL queries, and respond to alerts — all from your terminal using New Relic telemetry
+  data.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

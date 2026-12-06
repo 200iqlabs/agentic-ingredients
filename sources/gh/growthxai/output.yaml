@@ -1,0 +1,15 @@
+id: gh:growthxai/output
+name: growthxai/output
+url: https://github.com/growthxai/output
+type: collection
+description: Repository of plugin outputai listed in gh:anthropics/claude-plugins-official. Output.ai
+  workflow development toolkit for Claude Code. Adds 5 specialist agents (planner, builder, debugger,
+  prompt writer, quality reviewer), 40+ slash-command skills covering scaffolding, debugging, evaluation,
+  and credential management, plus a SessionStart hook that auto-loads Output SDK conventions so Claude
+  under…
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

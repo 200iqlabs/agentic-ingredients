@@ -1,0 +1,12 @@
+id: gh:tavily-ai/skills
+name: tavily-ai/skills
+url: https://github.com/tavily-ai/skills
+type: collection
+description: Repository of plugin tavily listed in gh:anthropics/claude-plugins-official. Build AI applications
+  with real-time web data using Tavily's search, extract, crawl, and research APIs.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

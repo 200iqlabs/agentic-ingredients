@@ -1,0 +1,14 @@
+id: gh:amd/skills
+name: amd/skills
+url: https://github.com/amd/skills
+type: collection
+description: 'Repository of plugin amd-skills listed in gh:anthropics/claude-plugins-official. AMD''s
+  verified Agent Skills in one plugin: route image/audio through local AI on Ryzen AI, serve LLMs on AMD
+  Instinct GPUs with vLLM, optimize inference throughput with Hyperloom, and analyze GPU kernel and PyTorch
+  trace performance.'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

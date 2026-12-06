@@ -1,0 +1,12 @@
+id: gh:cloudinary-devs/cloudinary-plugin
+name: cloudinary-devs/cloudinary-plugin
+url: https://github.com/cloudinary-devs/cloudinary-plugin
+type: collection
+description: Repository of plugin cloudinary listed in gh:anthropics/claude-plugins-official. Use Cloudinary
+  directly in Claude. Manage assets, apply transformations, optimize media, and more through natural conversation.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

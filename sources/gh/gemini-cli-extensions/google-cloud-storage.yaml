@@ -1,0 +1,13 @@
+id: gh:gemini-cli-extensions/google-cloud-storage
+name: gemini-cli-extensions/google-cloud-storage
+url: https://github.com/gemini-cli-extensions/google-cloud-storage
+type: collection
+description: Repository of plugin google-cloud-storage listed in gh:anthropics/claude-plugins-official.
+  Official Google Cloud Storage (GCS) plugin. Manage buckets and objects, transfer data, and configure
+  MCP, FUSE, IAM, security, lifecycle rules, signed URLs, Terraform, and the CLI.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

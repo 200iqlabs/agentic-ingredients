@@ -1,0 +1,14 @@
+id: gh:preset-io/agent-skills
+name: preset-io/agent-skills
+url: https://github.com/preset-io/agent-skills
+type: collection
+description: Repository of plugin preset-cli-skills listed in gh:anthropics/claude-plugins-official. Preset
+  CLI skills for explicit shell, scripting, and CI/CD workflows driven by the `sup` CLI (PyPI package
+  `superset-sup`). Use only for CLI workflows; do not use for MCP-only work or as a substitute for direct
+  API calls when the user wants HTTP/SDK code.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

@@ -1,0 +1,14 @@
+id: gh:togethercomputer/skills
+name: togethercomputer/skills
+url: https://github.com/togethercomputer/skills
+type: collection
+description: Repository of plugin togetherai-skills listed in gh:anthropics/claude-plugins-official. Agent
+  Skills for Together AI platform — inference, training, embeddings, audio, video, images, function calling,
+  and infrastructure. Covers serverless chat completions, image/video generation, fine-tuning, batch inference,
+  evaluations, sandboxes, dedicated endpoints, and GPU clusters.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

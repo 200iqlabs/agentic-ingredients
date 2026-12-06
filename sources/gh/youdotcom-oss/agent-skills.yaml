@@ -1,0 +1,14 @@
+id: gh:youdotcom-oss/agent-skills
+name: youdotcom-oss/agent-skills
+url: https://github.com/youdotcom-oss/agent-skills
+type: collection
+description: Repository of plugin youdotcom-agent-skills listed in gh:anthropics/claude-plugins-official.
+  You.com agent skills for web search, research with citations, and content extraction. Guided integrations
+  for Vercel AI SDK, Claude Agent SDK, OpenAI Agents SDK, crewAI, LangChain, Microsoft Teams.ai, direct
+  REST API, and bash CLI.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

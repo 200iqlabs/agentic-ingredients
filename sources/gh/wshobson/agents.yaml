@@ -1,0 +1,26 @@
+id: gh:wshobson/agents
+name: agents
+url: https://github.com/wshobson/agents
+type: collection
+description: Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity
+  CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation
+  and evals.
+kinds: [agent, command, hook, plugin, skill]
+platforms: [claude-code]
+access: free
+size: 580 ingredients (2026-12-06)
+popularity: {stars: 43258, as_of: 2026-12-06}
+license: MIT
+status: harvested
+status_note: ''
+discovered: {on: 2026-12-06, via: known}
+harvest_hint: git clone; plugins/*/ with agents, skills, commands; .claude-plugin/marketplace.json
+leads_to: ['gh:major7apps/pensyve', 'gh:vshulcz/deja-vu']
+scans:
+- on: 2026-12-06
+  method: git-clone
+  coverage: full
+  found: 580
+  ref: e66c24f
+  by: registry.py harvest
+  note: 199 agent, 103 command, 2 hook, 91 plugin, 185 skill, 2 leads to other repositories

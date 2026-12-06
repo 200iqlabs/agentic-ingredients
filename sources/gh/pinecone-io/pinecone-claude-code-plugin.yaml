@@ -1,0 +1,14 @@
+id: gh:pinecone-io/pinecone-claude-code-plugin
+name: pinecone-io/pinecone-claude-code-plugin
+url: https://github.com/pinecone-io/pinecone-claude-code-plugin
+type: collection
+description: Repository of plugin pinecone listed in gh:anthropics/claude-plugins-official. Pinecone vector
+  database integration. Streamline your Pinecone development with powerful tools for managing vector indexes,
+  querying data, and rapid prototyping. Use slash commands like /quickstart to generate AGENTS.md files
+  and initialize Python projects and /query to quickly explore indexes. Access the Pinecone MCP…
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

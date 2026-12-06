@@ -1,0 +1,13 @@
+id: gh:pydantic/skills
+name: pydantic/skills
+url: https://github.com/pydantic/skills
+type: collection
+description: Repository of plugin logfire, pydantic-ai listed in gh:anthropics/claude-plugins-official.
+  Add Logfire observability to Python applications with auto-instrumentation for FastAPI, httpx, asyncpg,
+  SQLAlchemy, and more
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

@@ -1,0 +1,13 @@
+id: gh:nvsecurity/nightvision-skills
+name: nvsecurity/nightvision-skills
+url: https://github.com/nvsecurity/nightvision-skills
+type: collection
+description: Repository of plugin nightvision listed in gh:anthropics/claude-plugins-official. Skills
+  for working with NightVision, a DAST and API Discovery platform that finds exploitable vulnerabilities
+  in web applications and REST APIs
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

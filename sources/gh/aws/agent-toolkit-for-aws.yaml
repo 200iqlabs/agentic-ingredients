@@ -1,0 +1,13 @@
+id: gh:aws/agent-toolkit-for-aws
+name: aws/agent-toolkit-for-aws
+url: https://github.com/aws/agent-toolkit-for-aws
+type: collection
+description: Repository of plugin aws-agents, aws-agents-for-devsecops, aws-core listed in gh:anthropics/claude-plugins-official.
+  Build, deploy, and operate AI agents on AWS. Skills for scaffolding agents with Amazon Bedrock AgentCore,
+  connecting tools, memory, policies, evaluation, debugging, and production hardening.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

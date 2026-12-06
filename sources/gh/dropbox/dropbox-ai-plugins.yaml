@@ -1,0 +1,14 @@
+id: gh:dropbox/dropbox-ai-plugins
+name: dropbox/dropbox-ai-plugins
+url: https://github.com/dropbox/dropbox-ai-plugins
+type: collection
+description: Repository of plugin dropbox listed in gh:anthropics/claude-plugins-official. The Dropbox
+  plugin for Claude connects your Dropbox files directly to Claude, so you can search, organize, save
+  generated content, and create sharing links without switching tools. It respects your existing Dropbox
+  permissions, and Claude only works with files you already have access to.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

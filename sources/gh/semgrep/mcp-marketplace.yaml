@@ -1,0 +1,12 @@
+id: gh:semgrep/mcp-marketplace
+name: semgrep/mcp-marketplace
+url: https://github.com/semgrep/mcp-marketplace
+type: collection
+description: Repository of plugin semgrep listed in gh:anthropics/claude-plugins-official. Semgrep catches
+  security vulnerabilities in real-time and guides Claude to write secure code from the start.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

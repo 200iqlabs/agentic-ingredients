@@ -1,0 +1,13 @@
+id: gh:crowdsecurity/crowdsec-skill
+name: crowdsecurity/crowdsec-skill
+url: https://github.com/crowdsecurity/crowdsec-skill
+type: collection
+description: Repository of plugin crowdsec listed in gh:anthropics/claude-plugins-official. Operational
+  skill for installing, configuring, operating, and debugging CrowdSec (cscli, LAPI/CAPI, hub, bouncers,
+  WAF/AppSec) across bare-metal, Docker, and Kubernetes.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

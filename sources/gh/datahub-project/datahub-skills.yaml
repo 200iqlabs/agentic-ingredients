@@ -1,0 +1,13 @@
+id: gh:datahub-project/datahub-skills
+name: datahub-project/datahub-skills
+url: https://github.com/datahub-project/datahub-skills
+type: collection
+description: Repository of plugin datahub-skills listed in gh:anthropics/claude-plugins-official. DataHub
+  development and interaction toolkit with connector planning, PR review, catalog search, metadata enrichment,
+  lineage tracing, data quality management, and connection setup skills
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

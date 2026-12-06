@@ -1,0 +1,14 @@
+id: gh:qdrant/skills
+name: qdrant/skills
+url: https://github.com/qdrant/skills
+type: collection
+description: Repository of plugin qdrant-skills listed in gh:anthropics/claude-plugins-official. Agent
+  skills for Qdrant vector search covering scaling, performance optimization, search quality, monitoring,
+  deployment, model migration, version upgrades, and SDK usage across Python, TypeScript, Rust, Go, .NET,
+  and Java.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

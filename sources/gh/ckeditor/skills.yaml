@@ -1,0 +1,12 @@
+id: gh:ckeditor/skills
+name: ckeditor/skills
+url: https://github.com/ckeditor/skills
+type: collection
+description: Repository of plugin ckeditor listed in gh:anthropics/claude-plugins-official. Install, configure,
+  and integrate CKEditor 5 (free and premium) in any JavaScript project.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

@@ -1,0 +1,14 @@
+id: gh:zscaler/zscaler-mcp-server
+name: zscaler/zscaler-mcp-server
+url: https://github.com/zscaler/zscaler-mcp-server
+type: collection
+description: Repository of plugin zscaler listed in gh:anthropics/claude-plugins-official. Manage Zscaler
+  cloud security platform including ZPA (private access), ZIA (internet access), ZDX (digital experience),
+  ZCC (client connector), EASM (attack surface), and Z-Insights (analytics). Create and manage policies,
+  troubleshoot connectivity, audit security configurations, and investigate incidents across the ful…
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

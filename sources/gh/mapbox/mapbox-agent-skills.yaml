@@ -1,0 +1,13 @@
+id: gh:mapbox/mapbox-agent-skills
+name: mapbox/mapbox-agent-skills
+url: https://github.com/mapbox/mapbox-agent-skills
+type: collection
+description: Repository of plugin mapbox listed in gh:anthropics/claude-plugins-official. Mapbox skills
+  and MCP servers for building location-aware applications with AI. Includes geospatial tools, style management,
+  and patterns for web, iOS, Android, and AI agent frameworks.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

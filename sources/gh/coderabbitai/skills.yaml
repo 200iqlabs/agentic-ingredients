@@ -1,0 +1,14 @@
+id: gh:coderabbitai/skills
+name: coderabbitai/skills
+url: https://github.com/coderabbitai/skills
+type: collection
+description: Repository of plugin coderabbit listed in gh:anthropics/claude-plugins-official. Your code
+  review partner. CodeRabbit provides external validation using a specialized AI architecture and 40+
+  integrated static analyzers—offering a different perspective that catches bugs, security vulnerabilities,
+  logic errors, and edge cases. Context-aware analysis via AST parsing and codegraph relationships. Auto…
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

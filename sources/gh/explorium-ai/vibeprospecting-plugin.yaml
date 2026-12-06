@@ -1,0 +1,14 @@
+id: gh:explorium-ai/vibeprospecting-plugin
+name: explorium-ai/vibeprospecting-plugin
+url: https://github.com/explorium-ai/vibeprospecting-plugin
+type: collection
+description: Repository of plugin vibe-prospecting listed in gh:anthropics/claude-plugins-official. Vibe
+  Prospecting connects Claude to live B2B company and contact data so users can search, match, enrich,
+  filter, and export prospects at scale. It turns natural-language requests into structured GTM workflows
+  for lead generation, CRM enrichment, company research, executive discovery, and multi-step prospecting…
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

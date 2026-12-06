@@ -1,0 +1,15 @@
+id: gh:mondaycom/mcp
+name: mondaycom/mcp
+url: https://github.com/mondaycom/mcp
+type: collection
+description: Repository of plugin monday-crm listed in gh:anthropics/claude-plugins-official. Run your
+  monday CRM in plain language. Build a pipeline from scratch, start the day with a ranked deal briefing,
+  spin up a forecast dashboard, audit board health, clean up messy data in bulk, and turn meeting notes
+  into deal updates. Every skill writes back into monday as a real update, doc, or dashboard. Built on
+  th…
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

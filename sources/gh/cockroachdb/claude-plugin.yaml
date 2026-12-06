@@ -1,0 +1,14 @@
+id: gh:cockroachdb/claude-plugin
+name: cockroachdb/claude-plugin
+url: https://github.com/cockroachdb/claude-plugin
+type: collection
+description: Repository of plugin cockroachdb listed in gh:anthropics/claude-plugins-official. Connect
+  Claude Code directly to your CockroachDB clusters for hands-on database work — explore schemas, write
+  optimized SQL, debug queries, and manage distributed database clusters. This plugin provides 14 tools
+  across two active MCP backends (self-hosted MCP Toolbox and managed CockroachDB Cloud MCP Server), three…
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

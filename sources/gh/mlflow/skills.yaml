@@ -1,0 +1,13 @@
+id: gh:mlflow/skills
+name: mlflow/skills
+url: https://github.com/mlflow/skills
+type: collection
+description: 'Repository of plugin mlflow listed in gh:anthropics/claude-plugins-official. Skills for
+  tracing, evaluating, and improving AI agents with MLflow. Supports the full agent improvement loop:
+  instrument → trace → evaluate → iterate → validate.'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

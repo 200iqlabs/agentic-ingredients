@@ -1,0 +1,12 @@
+id: gh:gemini-cli-extensions/cloud-sql-postgresql
+name: gemini-cli-extensions/cloud-sql-postgresql
+url: https://github.com/gemini-cli-extensions/cloud-sql-postgresql
+type: collection
+description: Repository of plugin cloud-sql-postgresql listed in gh:anthropics/claude-plugins-official.
+  Create, connect, and interact with a Cloud SQL for PostgreSQL database and data.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

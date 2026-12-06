@@ -1,0 +1,12 @@
+id: gh:nimbleway/agent-skills
+name: nimbleway/agent-skills
+url: https://github.com/Nimbleway/agent-skills
+type: collection
+description: Repository of plugin nimble listed in gh:anthropics/claude-plugins-official. Nimble web data
+  toolkit — search, extract, map, crawl the web and work with structured data agents
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

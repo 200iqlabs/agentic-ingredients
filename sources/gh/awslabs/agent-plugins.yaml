@@ -1,0 +1,13 @@
+id: gh:awslabs/agent-plugins
+name: awslabs/agent-plugins
+url: https://github.com/awslabs/agent-plugins
+type: collection
+description: Repository of plugin amazon-location-service, aws-amplify, aws-serverless listed in gh:anthropics/claude-plugins-official.
+  Guide developers through adding maps, places search, geocoding, routing, and other geospatial features
+  with Amazon Location Service, including authentication setup, SDK integration, and best practices.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

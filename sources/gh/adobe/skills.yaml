@@ -1,0 +1,13 @@
+id: gh:adobe/skills
+name: adobe/skills
+url: https://github.com/adobe/skills
+type: collection
+description: Repository of plugin adobe-for-creativity listed in gh:anthropics/claude-plugins-official.
+  Harness Adobe's creative AI-powered tools to edit images, automate design workflows, and bring creative
+  visions to life — from background removal to vectorization and professional retouching.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

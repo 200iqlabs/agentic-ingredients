@@ -1,0 +1,12 @@
+id: gh:gopigment/ai-plugins
+name: gopigment/ai-plugins
+url: https://github.com/gopigment/ai-plugins
+type: collection
+description: Repository of plugin pigment listed in gh:anthropics/claude-plugins-official. Analyze business
+  data and build custom Pigment models, metrics, and boards through natural language.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json
