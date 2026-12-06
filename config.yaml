@@ -58,3 +58,18 @@ views:
   # Kind and domain pages in catalog/ list at most this many ingredients (most starred first);
   # every ingredient is on its source's page.
   page_max: 300
+  # A source page lists every ingredient of the source up to this many; a larger source (an
+  # aggregator with tens of thousands of seeds) lists the most starred and points at its JSONL file.
+  source_page_max: 1000
+
+web:
+  # Reading web sources (docs/contract.md -> Web sources). A generic client name, no contact data.
+  user_agent: agentic-ingredients-registry/0.1
+  per_domain_rps: 2
+  retries: 4
+  timeout_s: 60
+  max_response_bytes: 60000000
+  # Raw (or trimmed) responses, outside git, so a re-run does not ask the site again.
+  cache: .cache/web
+  # After a complete run, at most this many origin repositories we do not know become `discovered`.
+  max_leads: 200

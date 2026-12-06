@@ -12,18 +12,18 @@ from . import store
 from .core import RegistryError, Repo
 from .embed import Cache, Ollama, embed_cached, text_hash
 
-SCHEMA_VERSION = "2"
+SCHEMA_VERSION = "3"
 SCHEMA = """
 CREATE TABLE IF NOT EXISTS meta (key TEXT PRIMARY KEY, value TEXT);
 CREATE TABLE IF NOT EXISTS items (
   id TEXT PRIMARY KEY, name TEXT, kind TEXT, source TEXT, url TEXT,
   domains TEXT, platforms TEXT, pricing TEXT, price TEXT, duplicate_of TEXT,
   part_of TEXT, part_of_name TEXT, part_of_kind TEXT,
-  stars INTEGER, access TEXT, snippet TEXT, text_hash TEXT, vec BLOB
+  stars INTEGER, access TEXT, snippet TEXT, added_by TEXT, origin TEXT, text_hash TEXT, vec BLOB
 );
 """
 COLUMNS = ["name", "kind", "source", "url", "domains", "platforms", "pricing", "price", "duplicate_of",
-           "part_of", "part_of_name", "part_of_kind", "stars", "access", "snippet"]
+           "part_of", "part_of_name", "part_of_kind", "stars", "access", "snippet", "added_by", "origin"]
 
 
 def document_text(repo: Repo, rec: dict) -> str:
@@ -115,7 +115,8 @@ def build(repo: Repo, embedder=None, log=print) -> dict:
         fields = (r.get("name"), r.get("kind"), r.get("source"), r.get("url"), _bar(r.get("domains")),
                   _bar(r.get("platforms")), r.get("pricing") or "", r.get("price") or "", r.get("duplicate_of") or "",
                   r.get("part_of") or "", whole[0] or "", whole[1] or "",
-                  int((r.get("popularity") or {}).get("stars") or 0), access.get(r.get("source"), ""), desc[:snip])
+                  int((r.get("popularity") or {}).get("stars") or 0), access.get(r.get("source"), ""), desc[:snip],
+                  r.get("added_by") or "", r.get("origin") or "")
         if iid in vecs:
             new_rows.append((iid, *fields, hashes[iid], vecs[iid].astype(np.float32).tobytes()))
         else:
@@ -131,7 +132,8 @@ def build(repo: Repo, embedder=None, log=print) -> dict:
 
 
 def find(repo: Repo, query: str, *, kind=None, domain=None, platform=None, pricing=None,
-         top: int | None = None, copies: bool = False, embedder=None) -> tuple[list[dict], list[str]]:
+         top: int | None = None, copies: bool = False, min_stars: int | None = None,
+         embedder=None) -> tuple[list[dict], list[str]]:
     """Return (results, warnings)."""
     path = repo.path("index")
     if not path.exists():
@@ -160,6 +162,9 @@ def find(repo: Repo, query: str, *, kind=None, domain=None, platform=None, prici
                 args.append(f"%|{val}|%")
         if not copies:
             where.append("(duplicate_of IS NULL OR duplicate_of = '')")
+        if min_stars:
+            where.append("stars >= ?")
+            args.append(int(min_stars))
         sql = "SELECT id, " + ", ".join(COLUMNS) + ", vec FROM items"
         if where:
             sql += " WHERE " + " AND ".join(where)
@@ -179,7 +184,8 @@ def find(repo: Repo, query: str, *, kind=None, domain=None, platform=None, prici
         r["score"] = round(float(scores[i]), 4)
         r["domains"] = [d for d in (r["domains"] or "").split("|") if d]
         r["platforms"] = [p for p in (r["platforms"] or "").split("|") if p]
-        for key in ("pricing", "price", "duplicate_of", "part_of", "part_of_name", "part_of_kind", "access"):
+        for key in ("pricing", "price", "duplicate_of", "part_of", "part_of_name", "part_of_kind", "access",
+                    "added_by", "origin"):
             r[key] = r[key] or None
         out.append(r)
     return out, warnings

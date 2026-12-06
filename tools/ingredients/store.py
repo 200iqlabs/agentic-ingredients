@@ -5,12 +5,13 @@ Two groups of fields: auto ones are rewritten by every harvest, curated ones are
 """
 from __future__ import annotations
 
+import re
 from pathlib import Path
 
 from .core import (DATE_RE, RegistryError, Repo, check_source_id, ingredients_file, read_jsonl,
                    source_id_from_file, split_ingredient_id, today, write_jsonl)
 
-FIELD_ORDER = ["id", "name", "kind", "kind_by", "description", "summary", "source", "url", "path",
+FIELD_ORDER = ["id", "name", "kind", "kind_by", "description", "summary", "source", "origin", "url", "path",
                "ref", "content_hash", "duplicate_of", "platforms", "part_of", "contains", "author",
                "license", "popularity", "pricing", "price", "requires", "seen_in", "domains",
                "domains_by", "tags", "review", "added_by", "removed", "harvested"]
@@ -125,8 +126,16 @@ def check(repo: Repo, rec: dict) -> list[str]:
             check_source_id(s)
         except RegistryError as exc:
             errs.append(f"seen_in: {exc}")
-    if rec.get("added_by") not in (None, "harvest", "import", "lead"):
-        errs.append("added_by must be harvest, import or lead")
+    if rec.get("added_by") not in (None, "harvest", "import", "lead", "aggregator"):
+        errs.append("added_by must be harvest, import, lead or aggregator")
+    origin = rec.get("origin")
+    if origin is not None:
+        if rec.get("added_by") != "aggregator":
+            errs.append("origin is written only on seeds (added_by: aggregator)")
+        elif not isinstance(origin, str) or not re.match(r"^gh:[a-z0-9_.-]+/[a-z0-9_.-]+(#.+)?$", origin):
+            errs.append(f"origin {origin!r} must be gh:<owner>/<repo>[#<path>]")
+    elif rec.get("added_by") == "aggregator" and not sid.startswith("web:"):
+        errs.append("a seed (added_by: aggregator) lives in a web source's file")
     return errs
 
 
@@ -154,6 +163,16 @@ def merge_curated(new: dict, old: dict | None) -> dict:
             new[key] = merged
     if old.get("duplicate_of") and old.get("content_hash") == new.get("content_hash"):
         new["duplicate_of"] = old["duplicate_of"]
+    # what aggregators said about the item (web adapters) outlives a re-harvest of its origin
+    if old.get("seen_in"):
+        new["seen_in"] = sorted(set(new.get("seen_in") or []) | set(old["seen_in"]))
+    old_pop = old.get("popularity") or {}
+    if old_pop.get("installs") is not None and (new.get("popularity") or {}).get("installs") is None:
+        pop = dict(new.get("popularity") or {"as_of": old_pop.get("as_of")})
+        pop["installs"] = old_pop["installs"]
+        if old_pop.get("installs_from"):
+            pop["installs_from"] = old_pop["installs_from"]
+        new["popularity"] = pop
     return new
 
 

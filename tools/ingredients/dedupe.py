@@ -30,6 +30,17 @@ def dedupe(repo: Repo, upstream: set[str] | None = None) -> dict:
         for r in members[1:]:
             target[r["id"]] = members[0]["id"]
             copies += 1
+    # a seed (listed by an aggregator) whose origin has since been harvested is a copy of that record
+    from .webharvest import Matcher
+    aliases = {a: sid for sid, r in _sources(repo).items() for a in (r.get("aliases") or [])}
+    matcher = Matcher(recs, lambda s: aliases.get(s, s))
+    seeds = 0
+    for r in recs:
+        if r.get("added_by") == "aggregator" and store.live(r) and r.get("origin"):
+            hit = matcher.find(r["origin"], r["kind"], r["name"], [r["id"].rstrip("/").rsplit("/", 1)[-1]])
+            if hit and hit != r["id"]:
+                target[r["id"]] = hit
+                seeds += 1
     by_file: dict = {}
     changed_files = set()
     for r in recs:
@@ -43,5 +54,10 @@ def dedupe(repo: Repo, upstream: set[str] | None = None) -> dict:
             changed_files.add(r["_file"])
     for path in changed_files:
         store.write_source(repo, store.source_of_file(repo, path), by_file[path])
-    return {"groups": sum(1 for m in groups.values() if len(m) > 1), "copies": copies,
+    return {"groups": sum(1 for m in groups.values() if len(m) > 1), "copies": copies, "seeds": seeds,
             "files_changed": len(changed_files)}
+
+
+def _sources(repo: Repo) -> dict:
+    from . import sources
+    return sources.load_all(repo)

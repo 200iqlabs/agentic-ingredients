@@ -12,7 +12,7 @@ FIELD_ORDER = ["id", "name", "url", "type", "description", "kinds", "platforms",
 REQUIRED = ["id", "name", "url", "type", "description", "kinds", "access", "status", "status_note",
             "discovered"]
 NOTE_REQUIRED = {"skipped", "out-of-scope", "dead", "partial"}
-SCAN_FIELDS = ["on", "method", "coverage", "found", "ref", "by", "note"]
+SCAN_FIELDS = ["on", "method", "coverage", "found", "listed", "new", "matched", "ref", "by", "note"]
 
 
 def canonical(rec: dict) -> dict:
@@ -134,8 +134,16 @@ def check(repo: Repo, rec: dict) -> list[str]:
             except RegistryError as exc:
                 errs.append(f"{key}: {exc}")
     if "harvest_rules" in rec:
-        from .layouts import check_rules
-        errs += check_rules(rec["harvest_rules"], repo.vocab("platforms"))
+        rules = rec["harvest_rules"]
+        if isinstance(rules, dict) and "adapter" in rules:
+            from .adapters import ADAPTERS
+            if not sid.startswith("web:"):
+                errs.append("harvest_rules.adapter is for web sources (a GitHub source is cloned)")
+            elif rules["adapter"] not in ADAPTERS:
+                errs.append(f"harvest_rules.adapter {rules['adapter']!r} unknown (known: {', '.join(sorted(ADAPTERS))})")
+        else:
+            from .layouts import check_rules
+            errs += check_rules(rules, repo.vocab("platforms"))
     return errs
 
 

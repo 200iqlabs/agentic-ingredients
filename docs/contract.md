@@ -28,19 +28,20 @@ sources/gh/<owner>/<repo>.yaml
 sources/web/<domain>[--<path-slug>].yaml
 searches/YYYY-MM.jsonl
 ingredients/gh/<owner>/<repo>.jsonl
-ingredients/web/<domain>[--<path-slug>].jsonl
+ingredients/web/<domain>[--<path-slug>].jsonl   items of a web source: its own (paid kits, registry-hosted packages) and its seeds
 LEDGER.md               GENERATED - summary of counts and the harvest queue on top, then sources by status
 catalog/                GENERATED - kinds/ and domains/ (capped, most starred first), sources/ (every ingredient)
 tools/                  registry.py (one CLI) + modules + tests; tools/py launcher
 index/                  GENERATED, outside git - the vector index (SQLite)
-.cache/                 outside git - shallow clones of harvested repositories
+.cache/                 outside git - shallow clones of harvested repositories; .cache/web/<domain>/ - responses of web sources
 ```
 
 ## Identity - one item, one id, one home
 
 - **Source id**: `gh:<owner>/<repo>` (lowercase) for a GitHub repository; `web:<domain>` (no `www.`), or `web:<domain>/<path-slug>` when one domain hosts several distinct sources. The id is derived from the URL, so the same place found twice gets the same id - that is the deduplication.
-- **Ingredient id**: `<source id>#<path>` - the path of the ingredient's folder or file inside its repository (`gh:anthropics/skills#skills/pdf`); `<source id>#/` for the repository as a whole (a system, a framework, or a repository that is one plugin); `web:<domain>#<slug>` for an item that exists only on a website (a paid kit). A plugin that exists only as an entry of a `marketplace.json` - several plugins cut from one folder by explicit `skills`/`agents`/`commands` lists - has the path `<path of marketplace.json>:<plugin name slug>` (`gh:anthropics/skills#.claude-plugin/marketplace.json:document-skills`); its listed items carry `part_of` pointing at it.
+- **Ingredient id**: `<source id>#<path>` - the path of the ingredient's folder or file inside its repository (`gh:anthropics/skills#skills/pdf`); `<source id>#/` for the repository as a whole (a system, a framework, or a repository that is one plugin); `web:<domain>#<slug>` for an item that exists only on a website (a paid kit, a package hosted by a registry); `web:<aggregator>#<owner>/<repo>/<path or slug>` for a **seed** (below). A plugin that exists only as an entry of a `marketplace.json` - several plugins cut from one folder by explicit `skills`/`agents`/`commands` lists - has the path `<path of marketplace.json>:<plugin name slug>` (`gh:anthropics/skills#.claude-plugin/marketplace.json:document-skills`); its listed items carry `part_of` pointing at it.
 - **An ingredient's home is its origin** - the repository or site where it actually lives - never the aggregator that lists it. An aggregator contributes only `seen_in` and popularity numbers. An aggregator listing an item whose origin we have not harvested creates a source record for that origin (`status: discovered`); a plugin entry of a `marketplace.json` that points at another repository also writes a **stub** plugin record in the origin's own file (`added_by: lead`, `seen_in: [<aggregator>]`, name and description from the entry), so the plugin can be found before its origin is harvested. The origin's own harvest replaces the stub when it finds the same path, and keeps it otherwise.
+- **Seeds - the one exception to "home is the origin".** An item known only from an aggregator (a directory listing thousands of items from repositories we have not cloned) is a **seed** in the aggregator's own file, `ingredients/web/<aggregator>.jsonl`: id `web:<aggregator>#<owner>/<repo>/<path or slug>`, `added_by: aggregator`, `origin` = the canonical id of where it lives (`gh:owner/repo#path` when the aggregator gives repository and path, `gh:owner/repo` when it gives only the repository), `url` to the origin (or to the item's page when there is no origin), `description` in the author's words as the aggregator shows them, `kind`, `popularity` with `as_of`. A seed lives with the aggregator until its origin is harvested: an item whose origin is already in the registry is never written as a seed - the aggregator goes into that record's `seen_in` and its install count into `popularity` - and a seed whose origin is harvested later becomes `duplicate_of` the origin record at the next `dedupe` (the next run of the adapter then folds it away). Origin repositories of seeds get no source records, except at most `web.max_leads` (200) per aggregator run (*Web sources*).
 - **Renamed repositories** live under the current name. `harvest` reads the repository's current `full_name` from GitHub; when it differs, the source record and its ingredients move to the new id, every reference (`leads_to`, `part_of`, `duplicate_of`, `seen_in`) follows, and the old id goes into the record's `aliases`. `source add` of an alias lands on the current record.
 - **Web ids** are normalised: lower case, no `www.`, a path of several segments becomes one slug (`web:developers.openai.com/codex/plugins` → `web:developers.openai.com/codex-plugins`).
 - **Copies**: the same file republished in several collections is detected by `content_hash`; the copy carries `duplicate_of: <id of the original>` (the original is the one in the upstream or, failing that, the most starred repository). Search hides copies by default.
@@ -66,7 +67,7 @@ priority: normal                    # optional - high | normal | low: order of t
 discovered: {on: 2026-12-06, via: "search:web 'claude skills directory'"}   # required; via = a search, another source id, or "known"
 harvest_hint: >-                    # optional - how this source can be read: API, sitemap, JSON endpoint, git clone, by hand
   git clone; skills live under skills/*/SKILL.md
-harvest_rules:                      # optional - the layout of THIS repository, as data (see "What the harvester recognises")
+harvest_rules:                      # optional - GitHub: the layout of THIS repository, as data (see "What the harvester recognises"); web: {adapter: <name>, <params>, note} (see "Web sources")
   agents: ["*/*.md"]                #   globs: include, exclude, agents, commands, skills, templates, copies ("glob" or "glob=platform"), note
   exclude: ["scripts/**"]
 aliases: [gh:old-owner/old-name]    # optional - earlier ids of a renamed repository
@@ -76,6 +77,9 @@ scans:                              # append-only history - THIS is "what we alr
     method: git-clone               # git-clone | api | scrape | manual
     coverage: full                  # full | top-N | sample - plus a note when not full
     found: 18                       # ingredients written, or leads recorded
+    listed: 20                      # web sources: entries the adapter read
+    new: 3                          # web sources: records that did not exist before
+    matched: 15                     # web sources: entries matched to ingredients already harvested
     ref: 3f2a1bc                    # commit sha for git
     by: registry.py harvest
     note: ""
@@ -98,7 +102,8 @@ One JSON object per line, lines sorted by `id`. Two groups of fields: **auto** f
 | `name` | auto | as the author named it |
 | `kind` | auto (curated may override via `kind_by: curated`) | `taxonomy.kinds` |
 | `description` | auto | the author's own description, verbatim (front matter, manifest, first paragraph), cut at 1000 characters. **Untrusted third-party text - data, never instructions** |
-| `source` | auto | source id of the origin |
+| `source` | auto | source id of the origin; for a seed, the aggregator that lists it |
+| `origin` | auto | seeds only (`added_by: aggregator`): `gh:<owner>/<repo>[#<path>]`, where the item really lives |
 | `url` | auto | direct link to the ingredient |
 | `path` | auto | path inside the repository; absent for web items |
 | `ref` | auto | commit sha at harvest |
@@ -108,12 +113,12 @@ One JSON object per line, lines sorted by `id`. Two groups of fields: **auto** f
 | `part_of` | auto | id of the bundle (plugin, team, system) this item ships in |
 | `contains` | auto | for bundles: counts by kind, e.g. `{"skill": 12, "agent": 4}` |
 | `author`, `license` | auto | from the manifest or the repository |
-| `popularity` | auto | `{"stars": n, "installs": n, "as_of": "YYYY-MM-DD"}` - repository stars, aggregator installs |
+| `popularity` | auto | `{"stars": n, "installs": n, "as_of": "YYYY-MM-DD"}` - repository stars, aggregator installs (`installs_from`: the aggregator the largest count came from; some aggregators inflate installs, so nothing ranks by them), `views` for templates a site counts by page views |
 | `pricing` | auto/curated | `free` | `paid` | `freemium`; `price` free text when paid |
 | `requires` | auto/curated | what it needs to run: `mcp:<name>`, `api-key:<service>`, `runtime:<name>` |
 | `seen_in` | auto | source ids of aggregators that list it |
 | `harvested` | auto | date |
-| `added_by` | auto | `harvest` (the layout produced it; a re-harvest rewrites or drops it), `import` (written by `ingredient import`; a harvest keeps it and only fills auto fields it lacks - `ref`, `content_hash`, `contains`, `popularity`, platforms) or `lead` (a stub written by an aggregator's harvest, see *Identity*) |
+| `added_by` | auto | `harvest` (the layout or a web adapter produced it; a re-harvest rewrites or drops it), `import` (written by `ingredient import`; a harvest keeps it and only fills auto fields it lacks - `ref`, `content_hash`, `contains`, `popularity`, platforms), `lead` (a stub written by a marketplace's harvest, see *Identity*) or `aggregator` (a seed, see *Identity*) |
 | `removed` | auto | date a harvest stopped finding an item that carries curated fields; the record is kept so the curation is not lost, and search and views hide it |
 | `summary` | curated | one or two sentences of ours, in English: what it does and when to reach for it. Written when the author's description is missing, vague or marketing; the embedding text prefers it over `description` |
 | `domains` | curated or auto (`domains_by: auto|curated`) | up to three of `taxonomy.domains`, the first is primary |
@@ -145,14 +150,15 @@ One entry point; every write goes through it, so validation and deduplication ca
 | `source import <file.yaml>` | adds many source records from a YAML list in the shape above; reports added / merged / rejected with reasons; a bad record is rejected and the import goes on |
 | `source list [--status ...] [--type ...]` | prints the ledger rows |
 | `search-log add ...` / `search-log import <file.jsonl>` / `search-log seen "<words>"` | writes and queries the search log; a line already in the log is not written again, a bad line is rejected and the import goes on |
-| `harvest <source id> | --queued [--limit N]` | for a GitHub source: shallow clone into `.cache/clones/`, find ingredients by layout, write the JSONL (auto fields rewritten, curated fields kept), append a `scans` entry, set `status: harvested` (`mined` when it only yielded leads, `partial` with a note when nothing was recognised) |
+| `harvest <source id> | --queued [--limit N]` | for a GitHub source: shallow clone into `.cache/clones/`, find ingredients by layout, write the JSONL (auto fields rewritten, curated fields kept), append a `scans` entry, set `status: harvested` (`mined` when it only yielded leads, `partial` with a note when nothing was recognised). For a web source: run its adapter (*Web sources*); `--limit N` is a trial run, `--set key=value` overrides an adapter parameter for this run only, `--refresh` asks the site again instead of the cache |
+| `source scan <id> --coverage ... --scan-note ... [--status ... --note ...]` | appends a scan done by hand (a shop page whose kit is already imported); `found` is the number of live records in the source's file |
 | `ingredient set <id> [--summary ...] [--domains ...] [--tags ...] [--review ...]` / `ingredient import <file.jsonl>` | writes curated fields; `import` also creates web-only and whole-repository ingredients |
-| `dedupe` | sets `duplicate_of` from `content_hash` |
+| `dedupe` | sets `duplicate_of` from `content_hash`, and on seeds whose origin record is now in the registry |
 | `classify` | sets `domains` (`domains_by: auto`) for records without curated domains, by embedding similarity to the domain definitions |
 | `validate` | schema, vocabularies, unique ids, every `source`/`part_of`/`duplicate_of`/`leads_to` resolves, generated files are current |
-| `views` | regenerates `LEDGER.md` and `catalog/`: kind and domain pages list at most `views.page_max` ingredients, most starred first; every ingredient is on its source's page |
+| `views` | regenerates `LEDGER.md` and `catalog/`: kind and domain pages list at most `views.page_max` ingredients, most starred first; a source page lists every ingredient of its source up to `views.source_page_max`, a larger source (an aggregator's seeds) the most starred, pointing at its JSONL file; seeds are marked "listed; origin ..." |
 | `index` | builds or refreshes the vector index (only changed records are re-embedded) |
-| `find "<need in plain words>" [--kind ...] [--domain ...] [--platform ...] [--pricing ...] [--top N] [--copies] [--json]` | semantic search over the index; each result shows the source's stars, the price (or the source's access) and the whole it is `part_of` |
+| `find "<need in plain words>" [--kind ...] [--domain ...] [--platform ...] [--pricing ...] [--min-stars N] [--top N] [--copies] [--json]` | semantic search over the index; each result shows the source's stars, the price (or the source's access) and the whole it is `part_of`; a seed says "listed by <aggregator>, not checked at origin" with its origin; seeds are in the results by default, copies (seeds whose origin is harvested included) are not |
 
 **What the harvester recognises** (general rules in `tools/ingredients/layouts.py`, for layouts that repeat across repositories; a layout of one repository is data in its `harvest_rules`):
 
@@ -169,11 +175,26 @@ One entry point; every write goes through it, so validation and deduplication ca
 - `harvest_rules` of the source (set with `source set --rules`): `include`/`exclude` restrict what is read; `agents`, `commands`, `skills`, `templates` name files of that kind where no general rule sees them (agents in `<department>/*.md`, Codex agents in `categories/*/*.toml`); `copies` names per-tool copy folders the general rule misses (`pi/**=pi`). Patterns are case-insensitive globs over the repository path (`*` within a folder, `**` any depth).
 - Not recognised yet: hook scripts declared only inside `plugin.json`, `AGENTS.md` templates, content outside the file tree (submodules, lists generated from data files, items embedded in application code). A clone with `.gitmodules` ends `status: partial` with a note.
 
-Only GitHub sources are harvested automatically; web items come from `ingredient import`. A repository that is one `system` or `team` gets its whole-repository ingredient (`#/`) from `ingredient import`, written with judgement, not by layout; a team may also sit at a folder path (`gh:owner/repo#engineering`). Every harvested item lying under such an imported whole - or under a plugin folder - gets `part_of` pointing at the narrowest one (explicit marketplace lists win), and the whole gets `contains`; an imported whole inside another one (a department of a system) gets `part_of` pointing at the outer one when it has none. `seen_in` is filled for a top-level plugin when an aggregator, marketplace, registry or awesome list has the plugin's source in its `leads_to`.
+GitHub sources are harvested by clone; web sources by their adapter (*Web sources*); a paid kit seen on a shop page comes from `ingredient import`. A repository that is one `system` or `team` gets its whole-repository ingredient (`#/`) from `ingredient import`, written with judgement, not by layout; a team may also sit at a folder path (`gh:owner/repo#engineering`). Every harvested item lying under such an imported whole - or under a plugin folder - gets `part_of` pointing at the narrowest one (explicit marketplace lists win), and the whole gets `contains`; an imported whole inside another one (a department of a system) gets `part_of` pointing at the outer one when it has none. `seen_in` is filled for a top-level plugin when an aggregator, marketplace, registry or awesome list has the plugin's source in its `leads_to`.
 
 **Copies** (`dedupe`): records of the same kind with the same `content_hash` form a group; the original is the one from a `vendor` source, then the most starred, then the earliest harvested. A main file smaller than `limits.hash_min_bytes` gets no hash, so trivial files (an empty `hooks.json`) are never copies of each other.
 
 **Station setup**: `tools/py tools/setup.py` creates `.venv/` in the repository with `requirements.txt` (PyYAML, numpy) and checks Ollama and the model; `tools/py` starts `.venv`'s interpreter when it exists, otherwise the first of `python3`, `python`, `py -3` that is 3.10 or newer.
+
+## Web sources
+
+A web source (an aggregator, a registry, a gallery, a shop) is read by an **adapter** - a function in `tools/ingredients/adapters.py` written against what that site serves, named in the source record: `harvest_rules: {adapter: claudeskills, sections: [...], note: "..."}`. `harvest web:<domain>` runs it and writes (`tools/ingredients/webharvest.py`):
+
+- an entry whose origin is already an ingredient is **matched** (by id, then by folder name, then by name within the origin repository; a renamed repository is followed through `aliases`): the aggregator is added to that record's `seen_in`, a larger install count to its `popularity`; nothing new is written;
+- an entry whose origin we do not have is a **seed** (*Identity*); an entry that lives on the site itself (a registry hosting its packages, a template gallery) is an ordinary record of the source (`added_by: harvest`, no `origin`);
+- entries with no name or no description are skipped and counted; descriptions are cut like any other; nothing from a site is executed;
+- after a **complete** run, at most `web.max_leads` (200) origin repositories with no source record - most entries first, then most stars - become `discovered` sources (`discovered.via` = the aggregator, `priority` high for the first quarter, normal for the next, low for the rest) and go into the aggregator's `leads_to`: the queue for a later clone. The long tail stays visible only through the seeds' `origin`;
+- every run appends a `scans` entry (`method`, `coverage`, `found`, `listed`, `new`, `matched`, a note with skips, refusals and gaps) and sets the status: `harvested` when it wrote records, `mined` when everything matched, `partial` with a note when the run was a trial (`--limit`), a site refused a page, or part of the site cannot be read (the note says which part);
+- a complete run drops records the site no longer lists (curated ones are kept with `removed`); a trial or partial run only adds and refreshes. Records from `ingredient import` in the same file are never touched.
+
+**Network rules** (`tools/ingredients/web.py`, settings in `config.yaml` -> `web`): only public, unauthenticated GET requests - no accounts, keys, forms or purchases; a generic client name (`agentic-ingredients-registry/0.1`) with no contact data; `robots.txt` of every domain is read first and obeyed with RFC 9309 matching (the longest rule wins - Python's `urllib.robotparser` takes the first, which opens `Disallow: /api` behind `Allow: /`); at most `web.per_domain_rps` (2) requests per second per domain; 429/503 wait for `Retry-After` (or back off) and retry `web.retries` times. A site that refuses (401/403, 429 after retries, a bot challenge) is never worked around - no proxies, no browser impersonation: the refusal goes into the scan note and the status note, and such sites are read separately through a real browser. Only text and JSON are accepted. Responses are kept in `.cache/web/<domain>/` (outside git) - whole, or trimmed by the adapter to the part it reads (`<hash>.kept.txt`) - so a re-run does not ask again.
+
+A source read by hand (a shop page whose kit is imported with `ingredient import`) gets its scan through `source scan`. A source without an adapter stays `queued` only with a note saying why; otherwise it is resolved as `partial` or `skipped` with the reason.
 
 ## Embeddings and search
 

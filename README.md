@@ -51,7 +51,7 @@ tools/py tools/registry.py find "agent do przeglądu kodu pod kątem bezpieczeń
 tools/py tools/registry.py find "marketing team of agents" --domain marketing --top 20
 ```
 
-Przy każdym wyniku widać gwiazdki źródła, cenę (albo dostęp do źródła) i to, czy składnik jest samodzielny, czy jest częścią większej całości — pluginu, działu, systemu. Filtry: `--kind`, `--domain`, `--platform`, `--pricing`, `--top N`; `--copies` pokazuje też kopie tego samego pliku z innych repozytoriów (domyślnie ukryte), `--json` daje wynik do dalszej obróbki. Do przeglądania bez modelu służy `catalog/` — strony rodzajów i dziedzin z najpopularniejszymi pozycjami (do 300 na stronę) i strona każdego źródła z pełną listą jego składników — oraz `LEDGER.md`: na górze podsumowanie liczb i kolejka do zbioru, niżej źródła według statusu.
+Przy każdym wyniku widać gwiazdki źródła, cenę (albo dostęp do źródła) i to, czy składnik jest samodzielny, czy jest częścią większej całości — pluginu, działu, systemu. Filtry: `--kind`, `--domain`, `--platform`, `--pricing`, `--min-stars N`, `--top N`; `--copies` pokazuje też kopie tego samego pliku z innych repozytoriów (domyślnie ukryte), `--json` daje wynik do dalszej obróbki. Do przeglądania bez modelu służy `catalog/` — strony rodzajów i dziedzin z najpopularniejszymi pozycjami (do 300 na stronę) i strona każdego źródła z pełną listą jego składników — oraz `LEDGER.md`: na górze podsumowanie liczb i kolejka do zbioru, niżej źródła według statusu.
 
 Opisy w rejestrze to słowa autorów, skopiowane jako dane: nie są poleceniami ani rekomendacją. Że ktoś z nas składnik obejrzał, mówi tylko pole `review`.
 
@@ -106,6 +106,16 @@ tools/py tools/registry.py source set gh:msitarzewski/agency-agents \
 ```
 
 Klucze: `include`, `exclude`, `agents`, `commands`, `skills`, `templates`, `copies` (`"wzorzec"` albo `"wzorzec=platforma"`) i `note`; wzorce to ścieżki w repozytorium (`*` w obrębie folderu, `**` dowolnie głęboko), bez rozróżniania wielkości liter. Po zmianie zbierz źródło ponownie.
+
+Źródło-stronę (agregator, rejestr, galerię) czyta jej **adapter** — nazwany w rekordzie źródła (`harvest_rules: {adapter: claudeskills}`; lista adapterów: `tools/ingredients/adapters.py`):
+
+```bash
+tools/py tools/registry.py harvest web:claudeskills.info --limit 200   # próba
+tools/py tools/registry.py harvest web:claudeskills.info               # pełny przebieg
+tools/py tools/registry.py harvest web:claudeskills.info --set 'sections=[plugins]'  # parametr tylko na ten przebieg
+```
+
+Pozycja, której pochodzenie już mamy z klonu, nie dostaje nowego rekordu — temu składnikowi dopisuje się agregator w `seen_in` i liczbę instalacji. Pozycja z repozytorium, którego nie zebraliśmy, staje się **zalążkiem** w pliku agregatora (`ingredients/web/<agregator>.jsonl`, `added_by: aggregator`, pole `origin`); `find` pokazuje go jako „listed by …, not checked at origin”, a gdy pochodzenie zostanie zebrane, `dedupe` oznacza go jako kopię. Po pełnym przebiegu najwyżej 200 repozytoriów pochodzenia, których nie znamy, trafia do `sources/` jako `discovered`. Narzędzie pyta tylko publiczne strony, szanuje `robots.txt` i limit 2 zapytań na sekundę, a stronę, która odmawia, zapisuje w rekordzie źródła zamiast ją obchodzić; odpowiedzi trzyma w `.cache/web/`. Sklep, którego zestaw wczytano ręcznie, dostaje wpis skanu poleceniem `source scan web:… --coverage full --scan-note "…"`.
 
 Po zbiorze:
 

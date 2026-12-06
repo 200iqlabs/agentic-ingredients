@@ -185,6 +185,11 @@ def cmd_harvest(repo: Repo, args) -> int:
         raise RegistryError("give a source id or --queued")
     failed = 0
     for sid in ids:
+        if sid.startswith("web:"):
+            failed += _harvest_web(repo, sid, args)
+            continue
+        if args.limit and not args.queued:
+            raise RegistryError("--limit with a source id is for web sources (a trial run of the adapter)")
         try:
             res = harvest_mod.harvest(repo, sid, log=out)
         except RegistryError as exc:
@@ -216,6 +221,44 @@ def cmd_harvest(repo: Repo, args) -> int:
     return 1 if failed else 0
 
 
+def _harvest_web(repo: Repo, sid: str, args) -> int:
+    from tools.ingredients import webharvest
+    from tools.ingredients.core import loads_yaml
+    overrides = {}
+    for item in args.set or []:
+        key, _, val = item.partition("=")
+        overrides[key.strip()] = loads_yaml(val) if val else None
+    if overrides:
+        out(f"{sid}: this run only: " + ", ".join(f"{k}={v}" for k, v in overrides.items()))
+    try:
+        res = webharvest.harvest_web(repo, sid, limit=args.limit, log=out, refresh=args.refresh, overrides=overrides)
+    except RegistryError as exc:
+        out(f"error: {sid}: {exc}")
+        return 1
+    out(f"{sid}: {res['listed']} listed, {res['taken']} taken; {res['hosted']} hosted by the site, "
+        f"{res['seeds']} seeds, {res['new']} new records; {res['matched']} matched to harvested ingredients "
+        f"({res['annotated']} updated); {res['leads']} new discovered sources; status {res['status']}")
+    out(f"  requests {res['requests']}, from cache {res['cache_hits']}")
+    for reason, n in sorted(res["skipped"].items()):
+        out(f"  skipped {n}: {reason}")
+    for r in res["refused"]:
+        out(f"  REFUSED: {r}")
+    for g in res["gaps"]:
+        out(f"  not read: {g}")
+    if res["dropped"]:
+        out(f"  dropped {res['dropped']} records the site no longer lists")
+    return 0
+
+
+def cmd_source_scan(repo: Repo, args) -> int:
+    from tools.ingredients import webharvest
+    rec = webharvest.record_manual_scan(repo, args.id, coverage=args.coverage, note=args.scan_note,
+                                        status=args.status, status_note=args.note, method=args.method, by=args.by)
+    scan = rec["scans"][-1]
+    out(f"recorded {scan['method']} scan of {rec['id']} ({scan['coverage']}, found {scan['found']}); status {rec['status']}")
+    return 0
+
+
 def cmd_ingredient_set(repo: Repo, args) -> int:
     review = None
     if args.review:
@@ -244,7 +287,8 @@ def cmd_ingredient_import(repo: Repo, args) -> int:
 
 def cmd_dedupe(repo: Repo, args) -> int:
     res = dedupe_mod.dedupe(repo)
-    out(f"{res['groups']} groups of identical files, {res['copies']} copies marked; {res['files_changed']} files rewritten")
+    out(f"{res['groups']} groups of identical files, {res['copies']} copies marked; "
+        f"{res['seeds']} seeds whose origin is harvested marked as copies; {res['files_changed']} files rewritten")
     return 0
 
 
@@ -280,7 +324,7 @@ def cmd_index(repo: Repo, args) -> int:
 def cmd_find(repo: Repo, args) -> int:
     results, warnings = search.find(repo, args.query, kind=args.kind, domain=args.domain,
                                     platform=args.platform, pricing=args.pricing, top=args.top,
-                                    copies=args.copies)
+                                    copies=args.copies, min_stars=args.min_stars)
     for w in warnings:
         sys.stderr.write(f"warning: {w}\n")
     if args.json:
@@ -301,7 +345,11 @@ def cmd_find(repo: Repo, args) -> int:
         out(f"{n:>2}. {r['score']:.3f}  {r['name']}  [{r['kind']}; {doms}]")
         whole = (f"part of {r['part_of_kind'] or 'bundle'} {r['part_of_name']}" if r.get("part_of_name")
                  else "standalone")
-        out(f"    {whole}; source {r['source']} ({stars}); {price}{copy}")
+        if r.get("added_by") == "aggregator":
+            where = f"listed by {r['source']}, not checked at origin" + (f" ({r['origin']}" + f", {stars})" if r.get("origin") else f" ({stars})")
+        else:
+            where = f"source {r['source']} ({stars})"
+        out(f"    {whole}; {where}; {price}{copy}")
         out(f"    {r['url']}")
         if r.get("snippet"):
             out(f"    {' '.join(r['snippet'].split())}")
@@ -354,6 +402,16 @@ def build_parser() -> argparse.ArgumentParser:
     i.add_argument("-v", "--verbose", action="store_true")
     i.set_defaults(func=cmd_source_import)
 
+    sc = src.add_parser("scan", help="record a scan done by hand (a shop page, kits imported with `ingredient import`)")
+    sc.add_argument("id")
+    sc.add_argument("--coverage", required=True, help="full | top-N | sample - plus a note when not full")
+    sc.add_argument("--scan-note", required=True, help="what was looked at and what was found")
+    sc.add_argument("--method", default="manual", help="manual | scrape | api")
+    sc.add_argument("--status", help="new status of the source")
+    sc.add_argument("--note", help="status_note (required for skipped, partial, out-of-scope, dead)")
+    sc.add_argument("--by", default="", help="who looked")
+    sc.set_defaults(func=cmd_source_scan)
+
     ls = src.add_parser("list", help="print the ledger rows")
     ls.add_argument("--status")
     ls.add_argument("--type")
@@ -381,11 +439,14 @@ def build_parser() -> argparse.ArgumentParser:
     lsn.add_argument("--top", type=int, default=10)
     lsn.set_defaults(func=cmd_log_seen)
 
-    h = sub.add_parser("harvest", help="clone a GitHub source and record its ingredients")
+    h = sub.add_parser("harvest", help="harvest a source: clone a GitHub repository, or read a web source with its adapter")
     h.add_argument("id", nargs="?")
     h.add_argument("--queued", action="store_true", help="harvest sources with status queued")
     h.add_argument("--limit", type=int)
     h.add_argument("--priority", help="with --queued: only this priority (high | normal | low)")
+    h.add_argument("--refresh", action="store_true", help="web sources: ask the site again instead of using .cache/web/")
+    h.add_argument("--set", action="append", metavar="KEY=VALUE",
+                   help="web sources: override an adapter parameter for this run only (repeatable)")
     h.add_argument("--no-followup", action="store_true", help=argparse.SUPPRESS)
     h.set_defaults(func=cmd_harvest)
 
@@ -427,6 +488,7 @@ def build_parser() -> argparse.ArgumentParser:
     f.add_argument("--pricing")
     f.add_argument("--top", type=int)
     f.add_argument("--copies", action="store_true", help="include copies (duplicate_of)")
+    f.add_argument("--min-stars", type=int, help="only items whose repository has at least N stars")
     f.add_argument("--json", action="store_true")
     f.set_defaults(func=cmd_find)
     return p

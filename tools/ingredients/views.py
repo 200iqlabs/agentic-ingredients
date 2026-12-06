@@ -99,6 +99,8 @@ def _row(r: dict, snip: int, names: dict, prefix: str) -> str:
     stars = _stars(r)
     whole = names.get(r.get("part_of") or "")
     src = f"[{md(r['source'])}]({prefix}{_source_page(r['source'])})"
+    if r.get("added_by") == "aggregator":
+        src += f" (listed; origin {md(r.get('origin') or '?')})"
     return (f"| {link(r['name'], r.get('url', ''))} | {r['kind']} | {', '.join(r.get('domains') or [])} | "
             f"{src} | {stars or ''} | {md(whole, 40) if whole else ''} | "
             f"{md(r.get('summary') or r.get('description'), snip)} |")
@@ -112,6 +114,7 @@ def catalog(repo: Repo) -> dict[str, str]:
     on the page of its source (catalog/sources/...)."""
     snip = repo.limit("snippet_chars")
     page_max = int((repo.config.get("views") or {}).get("page_max", 300))
+    source_max = int((repo.config.get("views") or {}).get("source_page_max", 1000))
     recs = [r for r in store.load_all(repo) if store.live(r)]
     names = {r["id"]: r["name"] for r in recs}
     originals = [r for r in recs if not r.get("duplicate_of")]
@@ -173,11 +176,21 @@ def catalog(repo: Repo) -> dict[str, str]:
         stars = int((srec.get("popularity") or {}).get("stars") or 0)
         src_idx.append(f"| [{md(sid)}]({page[len('sources/'):]}) | {md(srec.get('name'), 50)} | "
                        f"{len(by_source[sid])} | {stars or ''} |")
-        lines = [HEADER, f"# {md(sid)}\n", UNTRUSTED,
-                 f"{md(srec.get('description'), 300)} [{md(srec.get('url', ''))}]({srec.get('url', '')}) - "
-                 f"status {srec.get('status', '?')}, {len(by_source[sid])} ingredients.\n"]
+        members = by_source[sid]
+        intro = (f"{md(srec.get('description'), 300)} [{md(srec.get('url', ''))}]({srec.get('url', '')}) - "
+                 f"status {srec.get('status', '?')}, {len(members)} ingredients.")
+        seeds = sum(1 for r in members if r.get("added_by") == "aggregator")
+        if seeds:
+            intro += (f" {seeds} of them are seeds: listed by this site, not checked at their origin "
+                      "(column Copy of: the origin record once it is harvested).")
+        if len(members) > source_max:
+            members = sorted(members, key=rank)[:source_max]
+            rel = Path(repo.config["paths"]["ingredients"]) / (page[len("sources/"):-3] + ".jsonl")
+            intro += (f" This page lists the {source_max} most starred; all of them are in `{rel.as_posix()}` "
+                      "and in `registry.py find`.")
+        lines = [HEADER, f"# {md(sid)}\n", UNTRUSTED, intro + "\n"]
         group: dict[str, list[dict]] = {}
-        for r in by_source[sid]:
+        for r in members:
             group.setdefault(r["kind"], []).append(r)
         for kind in repo.vocab("kinds"):
             if kind not in group:

@@ -8,8 +8,14 @@ from .core import RegistryError, Repo, source_file, source_id_from_file
 def validate(repo: Repo, check_views: bool = True) -> list[str]:
     errs: list[str] = []
 
+    rels: dict = {}
+
     def rel(p):
-        return p.relative_to(repo.root).as_posix()
+        # one relative path per file, not per record (relative_to costs ~0.1 ms, x records x2)
+        r = rels.get(p)
+        if r is None:
+            r = rels[p] = p.relative_to(repo.root).as_posix()
+        return r
 
     # taxonomy shape
     for name in ("kinds", "domains", "platforms", "source_types", "source_statuses"):
@@ -51,6 +57,7 @@ def validate(repo: Repo, check_views: bool = True) -> list[str]:
         if sid not in srcs:
             errs.append(f"{rel(path)}: no source record {sid}")
     prev: dict = {}
+    file_sid: dict = {}
     for r in recs:
         where = f"{rel(r['_file'])}:{r['_line']}"
         clean = {k: v for k, v in r.items() if not k.startswith("_")}
@@ -60,11 +67,13 @@ def validate(repo: Repo, check_views: bool = True) -> list[str]:
         if iid in ids:
             errs.append(f"{where}: duplicate id {iid} (first in {ids[iid]})")
         ids.setdefault(iid, where)
-        try:
-            if r.get("source") and source_id_from_file(repo, r["_file"]) != r["source"]:
-                errs.append(f"{where}: record of {r['source']} lies in another source's file")
-        except RegistryError:
-            pass
+        if r["_file"] not in file_sid:
+            try:
+                file_sid[r["_file"]] = source_id_from_file(repo, r["_file"])
+            except RegistryError:
+                file_sid[r["_file"]] = None
+        if r.get("source") and file_sid[r["_file"]] not in (None, r["source"]):
+            errs.append(f"{where}: record of {r['source']} lies in another source's file")
         last = prev.get(r["_file"])
         if last is not None and iid < last:
             errs.append(f"{where}: lines are not sorted by id")
