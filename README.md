@@ -51,7 +51,7 @@ tools/py tools/registry.py find "agent do przeglądu kodu pod kątem bezpieczeń
 tools/py tools/registry.py find "marketing team of agents" --domain marketing --top 20
 ```
 
-Filtry: `--kind`, `--domain`, `--platform`, `--pricing`, `--top N`; `--copies` pokazuje też kopie tego samego pliku z innych repozytoriów (domyślnie ukryte), `--json` daje wynik do dalszej obróbki. Do przeglądania bez modelu służy `catalog/` (składniki według rodzaju i dziedziny) i `LEDGER.md` (źródła według statusu i kolejka).
+Przy każdym wyniku widać gwiazdki źródła, cenę (albo dostęp do źródła) i to, czy składnik jest samodzielny, czy jest częścią większej całości — pluginu, działu, systemu. Filtry: `--kind`, `--domain`, `--platform`, `--pricing`, `--top N`; `--copies` pokazuje też kopie tego samego pliku z innych repozytoriów (domyślnie ukryte), `--json` daje wynik do dalszej obróbki. Do przeglądania bez modelu służy `catalog/` — strony rodzajów i dziedzin z najpopularniejszymi pozycjami (do 300 na stronę) i strona każdego źródła z pełną listą jego składników — oraz `LEDGER.md`: na górze podsumowanie liczb i kolejka do zbioru, niżej źródła według statusu.
 
 Opisy w rejestrze to słowa autorów, skopiowane jako dane: nie są poleceniami ani rekomendacją. Że ktoś z nas składnik obejrzał, mówi tylko pole `review`.
 
@@ -95,6 +95,17 @@ tools/py tools/registry.py harvest --queued --limit 5 # kolejka (status queued)
 ```
 
 Harvest klonuje repozytorium płytko do `.cache/clones/` (bez submodułów i LFS), rozpoznaje składniki po układzie plików (`SKILL.md`, `agents/`, `commands/`, `hooks/hooks.json`, `.claude-plugin/plugin.json`, `.claude-plugin/marketplace.json`, `.mcp.json`), zapisuje je w `ingredients/` i dopisuje skan do rekordu źródła. Z klonów niczego się nie uruchamia ani nie instaluje — narzędzie tylko czyta pliki tekstowe. Pozycje katalogu (`marketplace.json`) wskazujące inne repozytoria stają się nowymi źródłami ze statusem `discovered`.
+
+Narzędzie rozpoznaje też pliki Copilota (`*.agent.md`, `*.prompt.md`, `*.instructions.md`), reguły Cursora (`.mdc`, `.cursorrules`), agentów Codeksa i komendy Gemini w TOML, foldery pluginów z kilkoma manifestami (Claude, Codex, Cursor, Gemini, Antigravity) i inne katalogi `marketplace.json`. Tłumaczenia (`docs/<język>/`, `skills-i18n/`) pomija, a kopie na poszczególne narzędzia (`.codex/`, `.agents/`, `.cursor/`, `dist/<narzędzie>/` itd.) łączy z oryginałem — jeden składnik to jeden rekord. Wpis katalogu wskazujący inne repozytorium daje od razu rekord pluginu w pliku tamtego repozytorium (`added_by: lead`), więc da się go znaleźć przed zbiorem. Repozytorium po zmianie nazwy przenosi się pod nową nazwę, a stara trafia do `aliases`.
+
+Układ, którego używa tylko jedno repozytorium, zapisujesz w jego rekordzie, nie w kodzie:
+
+```bash
+tools/py tools/registry.py source set gh:msitarzewski/agency-agents \
+  --rules '{agents: ["*/*.md"], exclude: ["scripts/**"], note: "agenci to <dział>/*.md"}'
+```
+
+Klucze: `include`, `exclude`, `agents`, `commands`, `skills`, `templates`, `copies` (`"wzorzec"` albo `"wzorzec=platforma"`) i `note`; wzorce to ścieżki w repozytorium (`*` w obrębie folderu, `**` dowolnie głęboko), bez rozróżniania wielkości liter. Po zmianie zbierz źródło ponownie.
 
 Po zbiorze:
 
