@@ -140,6 +140,7 @@ class LayoutTest(ZooCase):
         self.assertEqual(recs["plugins/kit/skills/tool"]["part_of"], f"{SID}#plugins/kit")
         self.assertEqual(recs["plugins/kit"]["part_of"], f"{SID}#/")
         self.assertEqual(recs["engineering"]["contains"], {"agent": 1})
+        self.assertEqual(recs["engineering"]["part_of"], f"{SID}#/")
         self.run_harvest()
         self.assertEqual(self.recs()["/"]["name"], "Zoo OS")
         self.assertEqual(validate.validate(self.repo, check_views=False), [])

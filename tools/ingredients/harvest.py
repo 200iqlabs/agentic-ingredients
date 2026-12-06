@@ -282,6 +282,13 @@ def harvest(repo: Repo, sid: str, *, clone_url: str | None = None,
             kept.append(o)
         else:
             dropped.append(iid)
+    # an imported whole inside another imported whole (a department of a system) points at it
+    for cpath, cid in containers.items():
+        crec = next((r for r in new_records + kept if r["id"] == cid), None)
+        if crec is not None and not crec.get("part_of") and cpath != "/":
+            outer = [c for c in containers if c != cpath and under(cpath, c)]
+            if outer:
+                crec["part_of"] = containers[max(outer, key=lambda c: -1 if c == "/" else len(c))]
     for r in new_records + kept:
         if r["id"] in counts_by_part and not r.get("removed"):
             r["contains"] = dict(sorted(counts_by_part[r["id"]].items()))
