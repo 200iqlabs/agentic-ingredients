@@ -39,7 +39,7 @@ index/                  GENERATED, outside git - the vector index (SQLite)
 ## Identity - one item, one id, one home
 
 - **Source id**: `gh:<owner>/<repo>` (lowercase) for a GitHub repository; `web:<domain>` (no `www.`), or `web:<domain>/<path-slug>` when one domain hosts several distinct sources. The id is derived from the URL, so the same place found twice gets the same id - that is the deduplication.
-- **Ingredient id**: `<source id>#<path>` - the path of the ingredient's folder or file inside its repository (`gh:anthropics/skills#skills/pdf`); `<source id>#/` for the repository as a whole (a system, a framework); `web:<domain>#<slug>` for an item that exists only on a website (a paid kit).
+- **Ingredient id**: `<source id>#<path>` - the path of the ingredient's folder or file inside its repository (`gh:anthropics/skills#skills/pdf`); `<source id>#/` for the repository as a whole (a system, a framework, or a repository that is one plugin); `web:<domain>#<slug>` for an item that exists only on a website (a paid kit). A plugin that exists only as an entry of a `marketplace.json` - several plugins cut from one folder by explicit `skills`/`agents`/`commands` lists - has the path `<path of marketplace.json>:<plugin name slug>` (`gh:anthropics/skills#.claude-plugin/marketplace.json:document-skills`); its listed items carry `part_of` pointing at it.
 - **An ingredient's home is its origin** - the repository or site where it actually lives - never the aggregator that lists it. An aggregator contributes only `seen_in` and popularity numbers. An aggregator listing an item whose origin we have not harvested creates a source record for that origin (`status: discovered`), not an ingredient.
 - **Copies**: the same file republished in several collections is detected by `content_hash`; the copy carries `duplicate_of: <id of the original>` (the original is the one in the upstream or, failing that, the most starred repository). Search hides copies by default.
 
@@ -84,7 +84,7 @@ One line per query actually run: `{"on": "2026-12-06", "engine": "web|github|<si
 
 ## Ingredient record (`ingredients/**.jsonl`)
 
-One JSON object per line, lines sorted by `id`. Two groups of fields: **auto** fields are rewritten by every harvest; **curated** fields are written by a person or an agent and survive a re-harvest untouched.
+One JSON object per line, lines sorted by `id`. Two groups of fields: **auto** fields are rewritten by every harvest; **curated** fields are written by a person or an agent and survive a re-harvest untouched. Fields marked auto/curated merge on a re-harvest: list values (`platforms`, `requires`) keep what was there and add what the harvest found; a scalar (`pricing`, `price`) keeps an existing value; `kind` and `domains` keep the curated value when `kind_by`/`domains_by` is `curated`, and automatic `domains` are kept only while the description and `content_hash` stay the same. An item gone upstream is dropped, unless it carries curated fields - then it gets `removed`.
 
 | Field | Group | Meaning |
 |---|---|---|
@@ -107,6 +107,8 @@ One JSON object per line, lines sorted by `id`. Two groups of fields: **auto** f
 | `requires` | auto/curated | what it needs to run: `mcp:<name>`, `api-key:<service>`, `runtime:<name>` |
 | `seen_in` | auto | source ids of aggregators that list it |
 | `harvested` | auto | date |
+| `added_by` | auto | `harvest` (the layout produced it; a re-harvest rewrites or drops it) or `import` (written by `ingredient import`; a harvest never touches it) |
+| `removed` | auto | date a harvest stopped finding an item that carries curated fields; the record is kept so the curation is not lost, and search and views hide it |
 | `summary` | curated | one or two sentences of ours, in English: what it does and when to reach for it. Written when the author's description is missing, vague or marketing; the embedding text prefers it over `description` |
 | `domains` | curated or auto (`domains_by: auto|curated`) | up to three of `taxonomy.domains`, the first is primary |
 | `tags` | curated | free lower-case keywords, at most eight |
@@ -137,7 +139,7 @@ One entry point; every write goes through it, so validation and deduplication ca
 | `source import <file.yaml>` | adds many source records from a YAML list in the shape above; reports added / merged / rejected with reasons |
 | `source list [--status ...] [--type ...]` | prints the ledger rows |
 | `search-log add ...` / `search-log import <file.jsonl>` / `search-log seen "<words>"` | writes and queries the search log |
-| `harvest <source id> | --queued [--limit N]` | for a GitHub source: shallow clone into `.cache/clones/`, find ingredients by layout, write the JSONL (auto fields rewritten, curated fields kept), append a `scans` entry, set `status: harvested` |
+| `harvest <source id> | --queued [--limit N]` | for a GitHub source: shallow clone into `.cache/clones/`, find ingredients by layout, write the JSONL (auto fields rewritten, curated fields kept), append a `scans` entry, set `status: harvested` (`mined` when it only yielded leads, `partial` with a note when nothing was recognised) |
 | `ingredient set <id> [--summary ...] [--domains ...] [--tags ...] [--review ...]` / `ingredient import <file.jsonl>` | writes curated fields; `import` also creates web-only and whole-repository ingredients |
 | `dedupe` | sets `duplicate_of` from `content_hash` |
 | `classify` | sets `domains` (`domains_by: auto`) for records without curated domains, by embedding similarity to the domain definitions |
@@ -146,14 +148,19 @@ One entry point; every write goes through it, so validation and deduplication ca
 | `index` | builds or refreshes the vector index (only changed records are re-embedded) |
 | `find "<need in plain words>" [--kind ...] [--domain ...] [--platform ...] [--pricing ...] [--top N] [--copies] [--json]` | semantic search over the index |
 
-**What the harvester recognises** (extend as sources demand): `**/SKILL.md` → `skill`; `agents/**/*.md` and `.claude/agents/**/*.md` with front matter → `agent`; `commands/**/*.md` and `.claude/commands/**/*.md` → `command`; `hooks/hooks.json` and hook scripts declared in a manifest → `hook`; `.claude-plugin/plugin.json` → `plugin` (its skills, agents and commands get `part_of`); `.claude-plugin/marketplace.json` → one `plugin` per entry; `.mcp.json` / an MCP server manifest → `mcp-server`; other harness layouts (`.cursor/rules`, `.codex`, `.gemini`, `AGENTS.md` templates) where a source uses them. A repository that is one `system` or `team` gets its whole-repository ingredient (`#/`) from `ingredient import`, written with judgement, not by layout.
+**What the harvester recognises** (extend as sources demand): `**/SKILL.md` → `skill`; `.md` files under any `agents/` folder (so `.claude/agents/` and `plugins/*/agents/` too) whose front matter has `name` or `description` → `agent`; `.md` files under any `commands/` folder → `command`; agents and commands inside a skill's folder belong to that skill and are not recorded on their own; README-like files are never items; `hooks/hooks.json` → `hook`; `.claude-plugin/plugin.json` → `plugin` (its skills, agents, commands, hooks and MCP files get `part_of`, the plugin gets `contains`); `.claude-plugin/marketplace.json` → one `plugin` per entry: an entry with a local folder is that folder's plugin, an entry pointing at another GitHub repository is a lead (a `discovered` source with `via: <this source id>`, listed in `leads_to`), an entry pointing elsewhere is counted in the scan note and not followed; `.mcp.json` → one `mcp-server` per file, `requires: mcp:<server>` per declared server. Not recognised yet: hook scripts declared only inside `plugin.json`, `.cursor/rules`, `.codex`, `.gemini`, `AGENTS.md` templates. Only GitHub sources are harvested automatically; web items come from `ingredient import`. A repository that is one `system` or `team` gets its whole-repository ingredient (`#/`) from `ingredient import`, written with judgement, not by layout. `seen_in` is filled for a top-level plugin when an aggregator, marketplace, registry or awesome list has the plugin's source in its `leads_to`.
+
+**Copies** (`dedupe`): records of the same kind with the same `content_hash` form a group; the original is the one from a `vendor` source, then the most starred, then the earliest harvested. A main file smaller than `limits.hash_min_bytes` gets no hash, so trivial files (an empty `hooks.json`) are never copies of each other.
+
+**Station setup**: `tools/py tools/setup.py` creates `.venv/` in the repository with `requirements.txt` (PyYAML, numpy) and checks Ollama and the model; `tools/py` starts `.venv`'s interpreter when it exists, otherwise the first of `python3`, `python`, `py -3` that is 3.10 or newer.
 
 ## Embeddings and search
 
 - Model: **EmbeddingGemma 2** through a local Ollama server (`127.0.0.1:11434`); nothing leaves the station. The model tag lives in `config.yaml` (`embedding.model`, default `embeddinggemma-2:270m-q8_0-text`, 768 dimensions); a station may override it with the environment variable `INGREDIENTS_EMBED_MODEL`.
 - Text embedded for an ingredient: `title: <name> | text: <kind>. <summary or description> Domains: <domains>. Tags: <tags>. Platforms: <platforms>.`; for a query: `task: search result | query: <question>`. Both templates live in `config.yaml`.
 - Index: one SQLite file `index/ingredients.sqlite` (outside git) - a row per ingredient with the fields used for filtering, a hash of the embedded text, the model tag and the vector as a float32 blob. Search filters rows in SQL, then compares the query vector with all remaining vectors by cosine in `numpy`. Vectors of two different model tags are never compared: `find` refuses an index built with another tag and says how to rebuild.
-- The index is derived: `registry.py index` rebuilds it from `ingredients/` on any station.
+- The index is derived: `registry.py index` rebuilds it from `ingredients/` on any station. Vectors are also kept in `.cache/embeddings.sqlite` (outside git) by model tag and text hash, so a rebuild or `classify` re-embeds only text it has not seen. `find` warns when the index is older than `ingredients/`; `index` and `classify` stop with the `ollama pull <tag>` command when the configured tag is not on the station.
+- **Classifier** (`classify`): each domain is embedded as a search query from its definition and keywords, each ingredient as a document (`title: <name> | text: <summary or description>`, without the kind - "agent." pulled agents into `agent-building`); the best-scoring domain is primary, a second and third are kept when within `classify.secondary_margin` of the first. Templates and margin live in `config.yaml`.
 
 ## Safety
 
