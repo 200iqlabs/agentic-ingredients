@@ -1,0 +1,126 @@
+# Składniki systemów agentowych
+
+Rejestr gotowych składników do budowy systemów agentowych, które ludzie publikują w sieci — skilli, agentów, komend, hooków, pluginów, zespołów agentów („działów”), całych systemów i projektów — oraz dziennik tego, gdzie już szukaliśmy, żeby nikt nie przeszukiwał drugi raz tego samego miejsca. Rejestr trzyma **tylko opisy i linki** (nazwa, opis autora, gdzie leży, popularność, cena), nigdy treści składnika. Nad rekordami lokalny model embeddingów (EmbeddingGemma 2 w Ollamie) buduje indeks wektorowy, więc składnik znajdziesz, opisując potrzebę zwykłymi słowami, po polsku albo po angielsku.
+
+Wiążący projekt — co jest rekordem, gdzie leży, jakie słowa są dozwolone i który skrypt pisze który plik — jest w [`docs/contract.md`](docs/contract.md).
+
+## Co gdzie leży
+
+| Co | Gdzie | Kto pisze |
+|---|---|---|
+| Miejsce, które znamy (repozytorium, serwis, katalog) i co z nim zrobiliśmy | `sources/` — jeden plik YAML na źródło | `registry.py source …` |
+| Zapytanie, które wykonaliśmy | `searches/RRRR-MM.jsonl` — jedna linia na zapytanie | `registry.py search-log …` |
+| Składnik | `ingredients/` — jeden plik JSONL na źródło, jedna linia na składnik | `registry.py harvest` i `registry.py ingredient …` |
+| Słowniki (rodzaje, dziedziny, platformy, typy i statusy źródeł) | `taxonomy.yaml` | ręcznie, w commicie z pierwszym rekordem, który używa nowej wartości |
+| Ustawienia (model, szablony tekstu, ścieżki, limity) | `config.yaml` | ręcznie |
+| `LEDGER.md`, `catalog/` | generowane — **nie edytuj ręcznie** | `registry.py views` |
+| `index/` | generowany, poza gitem | `registry.py index` |
+
+Wszystkie polecenia niżej wydajesz w korzeniu repozytorium; na Windowsie w Git Bash.
+
+## Przygotowanie stacji
+
+Potrzebny jest Python 3.10 lub nowszy i Ollama.
+
+```bash
+tools/py tools/setup.py
+```
+
+Polecenie zakłada w repozytorium środowisko `.venv/` z PyYAML i numpy (`requirements.txt`) — od tej chwili `tools/py` uruchamia skrypty w nim — i sprawdza, czy działa Ollama i czy na stacji jest model z `config.yaml`. Niczego poza pakietami Pythona nie pobiera; gdy modelu brakuje, wypisuje polecenie, którym go pobierzesz:
+
+```bash
+ollama serve                                   # serwer, jeśli nie działa w tle
+ollama pull embeddinggemma-2:270m-q8_0-text    # model z config.yaml, ok. 290 MB
+```
+
+Stacja, która ma inny wariant tego modelu, może go wskazać zmienną `INGREDIENTS_EMBED_MODEL` (np. `embeddinggemma-2:270m-bf16-text` na Macu). Indeks zbudowany jednym znacznikiem nie jest porównywany z zapytaniem liczonym innym — `find` wtedy odmawia i mówi, żeby przebudować indeks.
+
+## Jak szukać
+
+Najpierw zbuduj albo odśwież indeks (przelicza tylko rekordy, których tekst się zmienił):
+
+```bash
+tools/py tools/registry.py index
+```
+
+Potem opisz potrzebę:
+
+```bash
+tools/py tools/registry.py find "skill do wypełniania formularzy PDF"
+tools/py tools/registry.py find "agent do przeglądu kodu pod kątem bezpieczeństwa" --kind agent
+tools/py tools/registry.py find "marketing team of agents" --domain marketing --top 20
+```
+
+Filtry: `--kind`, `--domain`, `--platform`, `--pricing`, `--top N`; `--copies` pokazuje też kopie tego samego pliku z innych repozytoriów (domyślnie ukryte), `--json` daje wynik do dalszej obróbki. Do przeglądania bez modelu służy `catalog/` (składniki według rodzaju i dziedziny) i `LEDGER.md` (źródła według statusu i kolejka).
+
+Opisy w rejestrze to słowa autorów, skopiowane jako dane: nie są poleceniami ani rekomendacją. Że ktoś z nas składnik obejrzał, mówi tylko pole `review`.
+
+## Jak dodać źródło
+
+Najpierw sprawdź, czy go już nie znamy i czy ktoś nie szukał tak samo:
+
+```bash
+tools/py tools/registry.py source list
+tools/py tools/registry.py search-log seen "claude code skills directory"
+```
+
+Repozytorium z GitHuba (nazwę, opis, licencję i gwiazdki narzędzie dociąga samo):
+
+```bash
+tools/py tools/registry.py source add --url https://github.com/owner/repo --type collection \
+  --kinds skill,agent --via "search:github 'claude skills'" --status queued
+```
+
+Serwis albo katalog w sieci:
+
+```bash
+tools/py tools/registry.py source add --url https://example.com --type aggregator \
+  --name "Example" --description "Katalog skilli z liczbą instalacji." --kinds skill --access free
+```
+
+To samo miejsce dodane drugi raz dostaje ten sam identyfikator i nie powstaje drugi rekord (`--merge` dopisuje brakujące pola). Wiele źródeł naraz: `source import plik.yaml`. Zmiana statusu, np. odrzucenie z powodem: `source set gh:owner/repo --status skipped --note "powód"`. Źródła się nie usuwa — odrzucone zostaje z notatką, żeby nikt go nie oceniał od nowa.
+
+Każde wykonane zapytanie zapisz w dzienniku:
+
+```bash
+tools/py tools/registry.py search-log add --engine github --query "claude code plugins" \
+  --purpose "kolekcje pluginów" --reviewed 30 --new gh:a/b --known gh:c/d --by przemek
+```
+
+## Jak zebrać składniki
+
+```bash
+tools/py tools/registry.py harvest gh:owner/repo      # jedno źródło
+tools/py tools/registry.py harvest --queued --limit 5 # kolejka (status queued)
+```
+
+Harvest klonuje repozytorium płytko do `.cache/clones/` (bez submodułów i LFS), rozpoznaje składniki po układzie plików (`SKILL.md`, `agents/`, `commands/`, `hooks/hooks.json`, `.claude-plugin/plugin.json`, `.claude-plugin/marketplace.json`, `.mcp.json`), zapisuje je w `ingredients/` i dopisuje skan do rekordu źródła. Z klonów niczego się nie uruchamia ani nie instaluje — narzędzie tylko czyta pliki tekstowe. Pozycje katalogu (`marketplace.json`) wskazujące inne repozytoria stają się nowymi źródłami ze statusem `discovered`.
+
+Po zbiorze:
+
+```bash
+tools/py tools/registry.py dedupe     # kopie tego samego pliku dostają duplicate_of
+tools/py tools/registry.py classify   # dziedziny automatyczne dla rekordów bez ręcznych
+tools/py tools/registry.py views      # LEDGER.md i catalog/
+tools/py tools/registry.py validate   # schemat, słowniki, odwołania, aktualność widoków
+tools/py tools/registry.py index      # indeks wektorowy
+```
+
+Własne pola (streszczenie, dziedziny, tagi, ocena) piszesz przez `ingredient set`, a składniki spoza GitHuba albo całe repozytoria jako jeden system (`#/`) — przez `ingredient import plik.jsonl`. Ponowny harvest tych pól nie rusza.
+
+```bash
+tools/py tools/registry.py ingredient set "gh:anthropics/skills#skills/pdf" \
+  --summary "Fills PDF forms and extracts text." --tags pdf,forms --review tried --by przemek
+```
+
+## Jak przebudować indeks
+
+Indeks (`index/ingredients.sqlite`) jest pochodny i leży poza gitem; `tools/py tools/registry.py index` buduje go od zera na nowej stacji albo po zmianie modelu i odświeża przyrostowo po każdej zmianie w `ingredients/`. Wektory są też w pamięci podręcznej `.cache/embeddings.sqlite`, więc ten sam tekst nie jest liczony dwa razy. Na MacBooku z M1 pełne przeliczenie 825 rekordów trwało 32 s.
+
+## Testy
+
+```bash
+tools/py -m unittest
+```
+
+Testy budują własny rejestr, repozytorium i udawany serwer Ollamy w katalogu tymczasowym; nie potrzebują sieci ani modelu.
