@@ -1,0 +1,21 @@
+id: web:osofnotion.gumroad.com
+name: Osof No Code (Gumroad)
+url: https://osofnotion.gumroad.com
+type: marketplace
+description: Gumroad seller of single business AI agents (LeadGen AI $79, SalesCloser AI $99, CommerceAgent
+  AI $149), an agent architecture & governance playbook ($59) and build services.
+kinds: [agent, workflow]
+access: paid
+status: skipped
+status_note: Product pages do not name a platform; LeadGen AI lists its delivery as one WEBP image file
+  (31.8 KB) - not a verifiable ingredient. High review counts (77-101 per product).
+priority: low
+discovered: {on: 2026-12-06, via: 'search:gumroad.com ''AI agent team'''}
+harvest_hint: by hand
+scans:
+- on: 2026-12-06
+  method: manual
+  coverage: sample
+  found: 0
+  by: browser-track agent
+  note: LeadGen AI page read

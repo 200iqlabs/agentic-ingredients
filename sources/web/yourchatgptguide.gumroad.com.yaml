@@ -1,0 +1,22 @@
+id: web:yourchatgptguide.gumroad.com
+name: Ziks - Your AI Guy (Gumroad)
+url: https://yourchatgptguide.gumroad.com/l/ClaudeOS
+type: marketplace
+description: Gumroad seller of "Claude OS" - 10 Claude masterclasses plus 500+ skills sold as an operating
+  system for Claude; prompt bundles.
+kinds: [system, skill]
+platforms: [claude-apps, claude-code]
+access: paid
+status: discovered
+status_note: ''
+priority: low
+discovered: {on: 2026-12-06, via: 'search:gumroad.com ''claude code skills'''}
+harvest_hint: by hand (product page); Gumroad search JSON gumroad.com/products/search?query=...
+scans:
+- on: 2026-12-06
+  method: manual
+  coverage: sample
+  found: 1
+  by: browser-track agent
+  note: one product page read; 40 ratings, 4.9
+notes: Marketing-heavy listing (presale scarcity, price ladder); contents not verifiable before purchase.

@@ -1,0 +1,24 @@
+id: web:septimlabs-hq.pages.dev
+name: Septim Labs (Cloudflare Pages host)
+url: https://septimlabs-hq.pages.dev/agents/
+type: vendor
+description: Small studio selling Claude Code sub-agent packs (Septim Agents Pack - executive-team personas
+  for ~/.claude/agents), a Claude Code mastery bundle and custom builds.
+kinds: [team, skill, command]
+platforms: [claude-code]
+access: paid
+size: '"TOOL 04 / 22" - 22 tools/products on the site (2026-12-06); agents pack $49'
+status: discovered
+status_note: ''
+priority: low
+discovered: {on: 2026-12-06, via: 'search:web ''"Septim Labs" Claude Code agents'''}
+harvest_hint: by hand (product pages); delivery is an invite to a private GitHub repo septim/agents-pack
+  after purchase.
+scans:
+- on: 2026-12-06
+  method: manual
+  coverage: sample
+  found: 1
+  by: browser-track agent
+  note: read /agents/ only; the old host septimlabs.vercel.app shows "Deployment Paused" (HTTP 402)
+notes: Live mirror of web:septimlabs.vercel.app. Also a public gist gist.github.com/septimlabs-code.

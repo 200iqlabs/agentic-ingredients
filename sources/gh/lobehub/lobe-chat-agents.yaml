@@ -1,0 +1,16 @@
+id: gh:lobehub/lobe-chat-agents
+name: LobeHub legacy agent index
+url: https://github.com/lobehub/lobe-chat-agents
+type: collection
+description: Legacy JSON index of LobeHub agent personas (system prompts); the live Agent Market on lobehub.com/agent
+  now claims 320,649 agents.
+kinds: [agent]
+platforms: [generic]
+access: free
+popularity: {stars: 1253, as_of: 2026-12-06}
+status: discovered
+status_note: ''
+priority: low
+discovered: {on: 2026-12-06, via: 'web:lobehub.com'}
+harvest_hint: git clone; JSON agent files (src/*.json); mostly chat personas, low value for agentic systems.
+scans: []

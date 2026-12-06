@@ -1,0 +1,17 @@
+id: gh:cursor/community-plugins
+name: Cursor community plugins (data repo of cursor.directory)
+url: https://github.com/cursor/community-plugins
+type: collection
+description: Data repository behind cursor.directory (now grok-build.directory) - community plugin and
+  rules submissions; formerly leerob/directories.
+kinds: [plugin, template, skill, mcp-server]
+platforms: [cursor]
+access: free
+popularity: {stars: 4026, as_of: 2026-12-06}
+status: discovered
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'web:cursor.directory'}
+harvest_hint: git clone; check layout - site submissions may not all be in the repo. The directory site
+  links each plugin to its own origin repository, so the repo is mostly rules (.mdc) and listing metadata.
+scans: []

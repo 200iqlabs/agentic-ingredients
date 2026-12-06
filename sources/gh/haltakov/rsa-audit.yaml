@@ -1,0 +1,15 @@
+id: gh:haltakov/rsa-audit
+name: rsa-audit
+url: https://github.com/haltakov/rsa-audit
+type: project
+description: Skill that audits a laptop or server for cryptography that would fail if RSA is broken and
+  writes a read-only report.
+kinds: [skill]
+platforms: [agent-skills]
+access: free
+status: discovered
+status_note: ''
+priority: low
+discovered: {on: 2026-12-06, via: 'web:skillsmp.com'}
+harvest_hint: git clone; skill folder skills-rsa-audit
+scans: []

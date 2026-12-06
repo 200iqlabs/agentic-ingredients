@@ -4,10 +4,11 @@ url: https://github.com/satriahq/taskaid-plugins
 type: collection
 description: Repository listed by web:claude.com/plugins with 1 item(s) (plugin), e.g. Taskaid.
 kinds: [plugin]
+platforms: [cursor]
 access: free
 status: discovered
 status_note: ''
 priority: low
-discovered: {on: 2026-12-06, via: 'web:claude.com/plugins'}
+discovered: {on: 2026-12-06, via: 'web:claude.com/plugins; web:cursor.directory'}
 harvest_hint: git clone; seeds from web:claude.com/plugins point here (ingredients/web/ file of web:claude.com/plugins,
   field origin)

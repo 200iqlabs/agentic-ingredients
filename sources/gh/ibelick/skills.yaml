@@ -1,0 +1,16 @@
+id: gh:ibelick/skills
+name: ibelick skills
+url: https://github.com/ibelick/skills
+type: collection
+description: Julien Thibeaut's skills, incl. skills-session-reels (turns past coding-agent sessions into
+  short replayable video reels).
+kinds: [skill]
+platforms: [agent-skills, claude-code]
+access: free
+status: discovered
+status_note: ''
+priority: low
+discovered: {on: 2026-12-06, via: 'web:skillsmp.com'}
+harvest_hint: git clone; skills/*/SKILL.md
+scans: []
+notes: Found in SkillsMP community feed (X post 2026-11-30). The registry already has gh:ibelick/ui-skills.
