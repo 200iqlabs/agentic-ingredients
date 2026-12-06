@@ -1,0 +1,15 @@
+id: gh:annavetech/kumi
+name: annavetech/kumi
+url: https://github.com/annavetech/kumi
+type: collection
+description: 'Repository of plugin kumi listed in gh:davepoon/buildwithclaude. A coordinated engineering
+  team of named AI specialists that remembers your project between sessions. Call yui to route work, or
+  call any specialist directly: Go (jaan, siim, mart), Angular (liis, kadi, tiiu), iOS (ren, shu, ryo),
+  Python (eero, anu, ivo), React (noa, rui, aki), SQL (saku), NoSQL (remo), architecture for any stack
+  (ka…'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

@@ -1,0 +1,14 @@
+id: gh:choiyounggi/groundwork
+name: choiyounggi/groundwork
+url: https://github.com/choiyounggi/groundwork
+type: collection
+description: 'Repository of plugin memory-loop, guardrails listed in gh:davepoon/buildwithclaude. A lifecycle
+  for Claude Code native file-based memory: a save gate that gives each memory a tier and an expiry, a
+  sweep that archives expired memories instead of deleting them, a consolidation pass that merges duplicates
+  and resolves contradictions only after you confirm, and a correction-signal hook that feeds an…'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

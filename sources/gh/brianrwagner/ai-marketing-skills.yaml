@@ -1,0 +1,11 @@
+id: gh:brianrwagner/ai-marketing-skills
+name: brianrwagner/ai-marketing-skills
+url: https://github.com/BrianRWagner/ai-marketing-skills
+type: collection
+description: Repository linked from the list gh:heilcheng/awesome-agent-skills.
+kinds: [skill]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:heilcheng/awesome-agent-skills'}
+harvest_hint: git clone; found as a link in a list - layout unknown

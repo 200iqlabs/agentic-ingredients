@@ -1,0 +1,11 @@
+id: gh:xiaolai/codex-octopus
+name: xiaolai/codex-octopus
+url: https://github.com/xiaolai/codex-octopus
+type: collection
+description: Repository linked from the list gh:roggeohta/awesome-codex-cli.
+kinds: [skill, agent, plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:roggeohta/awesome-codex-cli'}
+harvest_hint: git clone; found as a link in a list - layout unknown

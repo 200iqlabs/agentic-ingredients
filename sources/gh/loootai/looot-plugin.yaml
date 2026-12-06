@@ -1,0 +1,16 @@
+id: gh:loootai/looot-plugin
+name: loootai/looot-plugin
+url: https://github.com/loootai/looot-plugin
+type: collection
+description: Repository of plugin looot listed in gh:davepoon/buildwithclaude. Search, price and run 2,500+
+  data API endpoints (work emails, company and people search, Google results, web pages) with one prepaid
+  balance. The agent sees the price before a call runs, and a failed call costs nothing. Remote MCP server
+  with browser sign-in plus one skill.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered:
+  on: 2026-12-06
+  via: gh:davepoon/buildwithclaude; gh:hashgraph-online/awesome-codex-plugins
+harvest_hint: git clone; listed as a plugin in a marketplace.json

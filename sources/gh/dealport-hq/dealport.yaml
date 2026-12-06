@@ -1,0 +1,15 @@
+id: gh:dealport-hq/dealport
+name: dealport-hq/dealport
+url: https://github.com/Dealport-HQ/dealport
+type: collection
+description: Repository of plugin dealport listed in gh:davepoon/buildwithclaude. Research 28M+ US private
+  companies, 3.52M commercial and multifamily properties, 13M state registry filings, and verified human
+  owners with primary public-filing citations. Connects Dealport's 47-tool Streamable HTTP MCP server
+  (https://app.dealport.com/api/mcp, OAuth 2.1 or API key) and sourcing skill ($0.00 market sizing via
+  p…
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

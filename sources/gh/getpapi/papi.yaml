@@ -1,0 +1,14 @@
+id: gh:getpapi/papi
+name: getpapi/papi
+url: https://github.com/getpapi/papi
+type: collection
+description: Repository of plugin papi listed in gh:davepoon/buildwithclaude. Persistent project management
+  inside your AI coding tool. PAPI turns a plan into a cycle of scoped tasks, hands each one to your agent
+  with a build spec, records what actually happened, and keeps every decision alive across sessions —
+  so a new session resumes where the last one stopped instead of starting from nothing. Connects to t…
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

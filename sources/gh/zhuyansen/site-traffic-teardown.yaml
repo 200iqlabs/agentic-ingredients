@@ -1,0 +1,15 @@
+id: gh:zhuyansen/site-traffic-teardown
+name: zhuyansen/site-traffic-teardown
+url: https://github.com/zhuyansen/site-traffic-teardown
+type: collection
+description: 'Repository of plugin site-traffic-teardown listed in gh:davepoon/buildwithclaude. Competitor
+  traffic and SEO teardown for any website: finds the competitors (Semrush organic competitors), screens
+  them by Similarweb visits, pulls one side-by-side table (3-month trend, channel mix, Semrush keywords
+  and backlinks, Ahrefs DR) and reads it into growth-engine types and three opportunities. Each stage
+  q…'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

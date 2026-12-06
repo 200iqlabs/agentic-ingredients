@@ -4,7 +4,10 @@
 
 | Source | Name | Ingredients | Stars |
 |---|---|---|---|
+| [gh:sickn33/agentic-awesome-skills](gh/sickn33/agentic-awesome-skills.md) | sickn33/agentic-awesome-skills | 10738 | 50908 |
+| [gh:hashgraph-online/awesome-codex-plugins](gh/hashgraph-online/awesome-codex-plugins.md) | hashgraph-online/awesome-codex-plugins | 5038 | 1650 |
 | [gh:davila7/claude-code-templates](gh/davila7/claude-code-templates.md) | davila7/claude-code-templates | 1852 | 34833 |
+| [gh:davepoon/buildwithclaude](gh/davepoon/buildwithclaude.md) | davepoon/buildwithclaude | 1408 | 3834 |
 | [gh:sanjeed5/awesome-cursor-rules-mdc](gh/sanjeed5/awesome-cursor-rules-mdc.md) | sanjeed5/awesome-cursor-rules-mdc | 1120 | 3588 |
 | [gh:github/awesome-copilot](gh/github/awesome-copilot.md) | github/awesome-copilot | 1027 | 41867 |
 | [gh:alirezarezvani/claude-skills](gh/alirezarezvani/claude-skills.md) | alirezarezvani/claude-skills | 888 | 30958 |
@@ -14,161 +17,266 @@
 | [gh:mukul975/anthropic-cybersecurity-skills](gh/mukul975/anthropic-cybersecurity-skills.md) | mukul975/Anthropic-Cybersecurity-Skills | 820 | 37204 |
 | [gh:wshobson/agents](gh/wshobson/agents.md) | agents | 584 | 43258 |
 | [gh:affaan-m/ecc](gh/affaan-m/ecc.md) | affaan-m/ECC | 527 | 317286 |
+| [gh:aitytech/agentkits-marketing](gh/aitytech/agentkits-marketing.md) | AgentKits Marketing (open source) | 393 | 12 |
+| [gh:managedcode/dotnet-skills](gh/managedcode/dotnet-skills.md) | managedcode/dotnet-skills | 383 | 530 |
 | [gh:anthropics/knowledge-work-plugins](gh/anthropics/knowledge-work-plugins.md) | anthropics/knowledge-work-plugins | 315 | 37653 |
+| [gh:qdhenry/claude-command-suite](gh/qdhenry/claude-command-suite.md) | qdhenry/Claude-Command-Suite | 314 | 1363 |
 | [gh:msitarzewski/agency-agents](gh/msitarzewski/agency-agents.md) | msitarzewski/agency-agents | 284 | 173307 |
+| [gh:neolabhq/context-engineering-kit](gh/neolabhq/context-engineering-kit.md) | NeoLabHQ/context-engineering-kit | 284 | 1874 |
 | [gh:open-gsd/gsd-core](gh/open-gsd/gsd-core.md) | GSD Core (Get Shit Done) | 284 | 12073 |
 | [gh:microsoft/skills](gh/microsoft/skills.md) | microsoft/skills | 273 | 3314 |
 | [gh:patrickjs/awesome-cursorrules](gh/patrickjs/awesome-cursorrules.md) | PatrickJS/awesome-cursorrules | 257 | 41215 |
+| [gh:gotalab/cc-sdd](gh/gotalab/cc-sdd.md) | cc-sdd | 254 | 3794 |
 | [gh:google/skills](gh/google/skills.md) | google/skills | 239 | 25640 |
+| [gh:deanpeters/product-manager-skills](gh/deanpeters/product-manager-skills.md) | deanpeters/Product-Manager-Skills | 228 | 8277 |
+| [gh:wondelai/skills](gh/wondelai/skills.md) | wondelai/skills | 222 | 3046 |
 | [gh:anthropics/claude-plugins-official](gh/anthropics/claude-plugins-official.md) | Claude Code official plugin directory | 220 | 49254 |
+| [gh:wanshuiyin/auto-claude-code-research-in-sleep](gh/wanshuiyin/auto-claude-code-research-in-sleep.md) | wanshuiyin/Auto-claude-code-research-in-sleep | 202 | 20483 |
 | [gh:anthropics/financial-services](gh/anthropics/financial-services.md) | Claude for Financial Services | 198 | 41697 |
+| [gh:microsoft/power-platform-skills](gh/microsoft/power-platform-skills.md) | microsoft/power-platform-skills | 189 | 1213 |
+| [gh:nousresearch/hermes-agent](gh/nousresearch/hermes-agent.md) | Hermes Agent | 186 | 268638 |
+| [gh:rshankras/claude-code-apple-skills](gh/rshankras/claude-code-apple-skills.md) | rshankras/claude-code-apple-skills | 186 | 929 |
 | [gh:trailofbits/skills](gh/trailofbits/skills.md) | trailofbits/skills | 186 | 8665 |
 | [gh:k-dense-ai/scientific-agent-skills](gh/k-dense-ai/scientific-agent-skills.md) | K-Dense-AI/scientific-agent-skills | 178 | 59702 |
 | [gh:voltagent/awesome-claude-code-subagents](gh/voltagent/awesome-claude-code-subagents.md) | VoltAgent/awesome-claude-code-subagents | 176 | 26966 |
 | [gh:voltagent/awesome-codex-subagents](gh/voltagent/awesome-codex-subagents.md) | VoltAgent/awesome-codex-subagents | 176 | 6595 |
+| [gh:tradermonty/claude-trading-skills](gh/tradermonty/claude-trading-skills.md) | tradermonty/claude-trading-skills | 175 | 9967 |
+| [gh:0xfurai/claude-code-subagents](gh/0xfurai/claude-code-subagents.md) | 0xfurai/claude-code-subagents | 139 | 1032 |
+| [gh:daymade/claude-code-skills](gh/daymade/claude-code-skills.md) | daymade/claude-code-skills | 135 | 1564 |
 | [gh:phuryn/pm-skills](gh/phuryn/pm-skills.md) | phuryn/pm-skills | 123 | 28557 |
+| [gh:catlog22/maestro-flow](gh/catlog22/maestro-flow.md) | Maestro Flow | 122 | 583 |
 | [gh:orchestra-research/ai-research-skills](gh/orchestra-research/ai-research-skills.md) | Orchestra-Research/AI-Research-SKILLs | 121 | 15046 |
+| [gh:superclaude-org/superclaude_framework](gh/superclaude-org/superclaude_framework.md) | SuperClaude Framework | 111 | 23985 |
 | [gh:danielmiessler/lifeos](gh/danielmiessler/lifeos.md) | LifeOS (formerly PAI) | 103 | 20789 |
+| [gh:elementalsouls/claude-bughunter](gh/elementalsouls/claude-bughunter.md) | elementalsouls/Claude-BugHunter | 102 | 35639 |
+| [gh:dpearson2699/swift-ios-skills](gh/dpearson2699/swift-ios-skills.md) | dpearson2699/swift-ios-skills | 99 | 1345 |
+| [gh:jeffallan/claude-skills](gh/jeffallan/claude-skills.md) | Jeffallan/claude-skills | 95 | 12612 |
+| [gh:gamedev-skills/awesome-gamedev-agent-skills](gh/gamedev-skills/awesome-gamedev-agent-skills.md) | gamedev-skills/awesome-gamedev-agent-skills | 91 | 13581 |
+| [gh:zeenie-ai/opencompany](gh/zeenie-ai/opencompany.md) | OpenCompany | 89 | 1125 |
+| [gh:composio-community/awesome-claude-plugins](gh/composio-community/awesome-claude-plugins.md) | composio-community/awesome-claude-plugins | 88 | 2014 |
+| [gh:eyaltoledano/claude-task-master](gh/eyaltoledano/claude-task-master.md) | Taskmaster AI | 81 | 28597 |
 | [gh:coleam00/archon](gh/coleam00/archon.md) | Archon | 78 | 24070 |
+| [gh:humanlayer/humanlayer](gh/humanlayer/humanlayer.md) | HumanLayer | 77 | 13006 |
+| [gh:elastic/agent-skills](gh/elastic/agent-skills.md) | elastic/agent-skills | 69 | 615 |
+| [gh:agricidaniel/claude-seo](gh/agricidaniel/claude-seo.md) | AgriciDaniel/claude-seo | 66 | 34848 |
+| [gh:trailofbits/skills-curated](gh/trailofbits/skills-curated.md) | trailofbits/skills-curated | 66 | 550 |
 | [gh:markfulton/ai-employees](gh/markfulton/ai-employees.md) | AI Employees | 63 | 958 |
+| [gh:omnigent-ai/omnigent](gh/omnigent-ai/omnigent.md) | Omnigent | 62 | 11692 |
 | [gh:bmad-code-org/bmad-method](gh/bmad-code-org/bmad-method.md) | BMad Method | 61 | 56248 |
 | [gh:coreyhaines31/marketingskills](gh/coreyhaines31/marketingskills.md) | coreyhaines31/marketingskills | 54 | 64623 |
+| [gh:eugeniughelbur/obsidian-second-brain](gh/eugeniughelbur/obsidian-second-brain.md) | obsidian-second-brain | 52 | 5575 |
+| [gh:karanb192/claude-code-hooks](gh/karanb192/claude-code-hooks.md) | karanb192/claude-code-hooks | 52 | 593 |
+| [gh:google/elephant-goldfish-model](gh/google/elephant-goldfish-model.md) | Elephant-Goldfish Model (EGM) | 48 | 25375 |
+| [gh:samber/cc-skills-golang](gh/samber/cc-skills-golang.md) | samber/cc-skills-golang | 48 | 4081 |
 | [gh:openai/skills](gh/openai/skills.md) | openai/skills | 44 | 29341 |
 | [gh:addyosmani/agent-skills](gh/addyosmani/agent-skills.md) | addyosmani/agent-skills | 43 | 122938 |
+| [gh:android/skills](gh/android/skills.md) | android/skills | 43 | 10893 |
 | [gh:everyinc/compound-engineering-plugin](gh/everyinc/compound-engineering-plugin.md) | EveryInc/compound-engineering-plugin | 42 | 26348 |
+| [gh:anthropics/claude-plugins-community](gh/anthropics/claude-plugins-community.md) | anthropics/claude-plugins-community | 41 | 4985 |
+| [gh:mdiri-ai/soduwork](gh/mdiri-ai/soduwork.md) | SoduWork | 40 | 10169 |
+| [gh:10legs/freelance-developer-harness](gh/10legs/freelance-developer-harness.md) | Freelance Developer Harness | 39 | 33 |
 | [gh:github/spec-kit](gh/github/spec-kit.md) | Spec Kit | 39 | 154040 |
+| [gh:getsentry/skills](gh/getsentry/skills.md) | getsentry/skills | 33 | 1228 |
+| [gh:imbad0202/academic-research-skills](gh/imbad0202/academic-research-skills.md) | Imbad0202/academic-research-skills | 30 | 59774 |
+| [gh:orchestratorinc/agent-orchestrator](gh/orchestratorinc/agent-orchestrator.md) | Orchestrator.inc agent-orchestrator | 30 | 15508 |
+| [gh:bytedance/deer-flow](gh/bytedance/deer-flow.md) | DeerFlow | 29 | 86174 |
 | [gh:muratcankoylan/agent-skills-for-context-engineering](gh/muratcankoylan/agent-skills-for-context-engineering.md) | muratcankoylan/Agent-Skills-for-Context-Engineeri… | 28 | 18489 |
+| [gh:agent0ai/agent-zero](gh/agent0ai/agent-zero.md) | Agent Zero | 27 | 20065 |
+| [gh:aden-hive/hive](gh/aden-hive/hive.md) | Hive | 25 | 11205 |
 | [gh:anthropics/skills](gh/anthropics/skills.md) | Anthropic Skills | 25 | 204891 |
+| [gh:career-ops-hq/career-ops](gh/career-ops-hq/career-ops.md) | career-ops | 24 | 86661 |
+| [gh:jimliu/baoyu-skills](gh/jimliu/baoyu-skills.md) | JimLiu/baoyu-skills | 24 | 28244 |
+| [gh:xbtlin/ai-berkshire](gh/xbtlin/ai-berkshire.md) | AI Berkshire | 24 | 17371 |
 | [gh:emilkowalski/skills](gh/emilkowalski/skills.md) | emilkowalski/skills | 22 | 63095 |
+| [gh:google/adk-python](gh/google/adk-python.md) | Agent Development Kit (ADK) | 22 | 22569 |
+| [gh:hashicorp/agent-skills](gh/hashicorp/agent-skills.md) | hashicorp/agent-skills | 22 | 950 |
 | [gh:heyitsnoah/claudesidian](gh/heyitsnoah/claudesidian.md) | Claudesidian | 21 | 2619 |
+| [gh:ai-job-search-dev/ai-job-search](gh/ai-job-search-dev/ai-job-search.md) | AI Job Search | 19 | 74702 |
+| [gh:google-labs-code/stitch-skills](gh/google-labs-code/stitch-skills.md) | google-labs-code/stitch-skills | 19 | 16833 |
+| [gh:openai/openai-agents-python](gh/openai/openai-agents-python.md) | OpenAI Agents SDK | 19 | 31062 |
+| [gh:czlonkowski/n8n-skills](gh/czlonkowski/n8n-skills.md) | czlonkowski/n8n-skills | 18 | 6763 |
 | [gh:fission-ai/openspec](gh/fission-ai/openspec.md) | OpenSpec | 18 | 76500 |
+| [gh:gastownhall/gastown](gh/gastownhall/gastown.md) | Gas Town | 14 | 19010 |
+| [gh:remotion-dev/skills](gh/remotion-dev/skills.md) | remotion-dev/skills | 14 | 8862 |
+| [gh:significant-gravitas/autogpt](gh/significant-gravitas/autogpt.md) | AutoGPT Platform | 14 | 188303 |
+| [gh:cloudrepo-io/founder-os](gh/cloudrepo-io/founder-os.md) | founder-os | 11 | 25 |
+| [gh:agno-agi/agno](gh/agno-agi/agno.md) | Agno / AgentOS | 9 | 43405 |
 | [gh:microsoft/azure-dev-tools](gh/microsoft/azure-dev-tools.md) | microsoft/azure-dev-tools | 9 |  |
 | [gh:microsoft/azure-skills](gh/microsoft/azure-skills.md) | microsoft/azure-skills | 9 | 1693 |
+| [gh:openhands/openhands](gh/openhands/openhands.md) | OpenHands Agent Canvas | 9 | 94980 |
 | [gh:vercel-labs/agent-skills](gh/vercel-labs/agent-skills.md) | vercel-labs/agent-skills | 9 | 35504 |
+| [gh:kyegomez/swarms](gh/kyegomez/swarms.md) | Swarms | 8 | 7423 |
 | [gh:obsidianmd/obsidian-skills](gh/obsidianmd/obsidian-skills.md) | obsidianmd/obsidian-skills | 8 | 56555 |
 | [gh:awslabs/agent-plugins](gh/awslabs/agent-plugins.md) | awslabs/agent-plugins | 7 | 958 |
+| [gh:camel-ai/camel](gh/camel-ai/camel.md) | CAMEL | 7 | 18085 |
+| [gh:eigent-ai/eigent](gh/eigent-ai/eigent.md) | Eigent | 7 | 15968 |
+| [gh:nateherkai/ais-os](gh/nateherkai/ais-os.md) | AIS-OS | 7 | 1971 |
+| [gh:beevibe-ai/beevibe](gh/beevibe-ai/beevibe.md) | beevibe | 6 | 341 |
+| [gh:buildermethods/agent-os](gh/buildermethods/agent-os.md) | Agent OS | 6 | 5676 |
 | [gh:aws/agent-toolkit-for-aws](gh/aws/agent-toolkit-for-aws.md) | aws/agent-toolkit-for-aws | 5 | 3773 |
 | [gh:pendo-io/claude-pendo-plugin](gh/pendo-io/claude-pendo-plugin.md) | pendo-io/claude-pendo-plugin | 5 | 2 |
+| [gh:inhotel-io/govisit-toolkit](gh/inhotel-io/govisit-toolkit.md) | inhotel-io/govisit-toolkit | 4 |  |
+| [gh:openbmb/chatdev](gh/openbmb/chatdev.md) | ChatDev 2.0 (DevAll) | 4 | 34929 |
+| [gh:uxkin/agent](gh/uxkin/agent.md) | uxkin/agent | 4 |  |
 | [gh:carta/plugins](gh/carta/plugins.md) | carta/plugins | 3 | 16 |
 | [gh:dotnet/skills](gh/dotnet/skills.md) | dotnet/skills | 3 |  |
 | [gh:grafana/ai-marketplace](gh/grafana/ai-marketplace.md) | grafana/ai-marketplace | 3 | 21 |
+| [gh:hraness/product-skills](gh/hraness/product-skills.md) | hraness/product-skills | 3 |  |
 | [gh:oracle-samples/oracle-aidp-samples](gh/oracle-samples/oracle-aidp-samples.md) | oracle-samples/oracle-aidp-samples | 3 | 63 |
 | [gh:oracle/netsuite-suitecloud-sdk](gh/oracle/netsuite-suitecloud-sdk.md) | oracle/netsuite-suitecloud-sdk | 3 | 389 |
+| [gh:snarktank/ralph](gh/snarktank/ralph.md) | Ralph | 3 | 22414 |
 | [gh:ui5/plugins-coding-agents](gh/ui5/plugins-coding-agents.md) | ui5/plugins-coding-agents | 3 | 48 |
+| [gh:andymik90/aperant](gh/andymik90/aperant.md) | Aperant (formerly Auto Claude) | 2 | 14627 |
+| [gh:atoll92/agent-standup](gh/atoll92/agent-standup.md) | atoll92/agent-standup | 2 |  |
+| [gh:automazeio/ccpm](gh/automazeio/ccpm.md) | CCPM | 2 | 8486 |
+| [gh:choiyounggi/groundwork](gh/choiyounggi/groundwork.md) | choiyounggi/groundwork | 2 |  |
+| [gh:choiyounggi/linkly](gh/choiyounggi/linkly.md) | choiyounggi/linkly | 2 |  |
+| [gh:crakseo/crakseo-mcp-plugins](gh/crakseo/crakseo-mcp-plugins.md) | crakseo/crakseo-mcp-plugins | 2 |  |
 | [gh:forcedotcom/sf-skills](gh/forcedotcom/sf-skills.md) | forcedotcom/sf-skills | 2 | 1213 |
 | [gh:microsoft/winappcli](gh/microsoft/winappcli.md) | microsoft/winappcli | 2 |  |
 | [gh:mongodb/agent-skills](gh/mongodb/agent-skills.md) | mongodb/agent-skills | 2 | 212 |
 | [gh:postmanlabs/postman-plugin](gh/postmanlabs/postman-plugin.md) | postmanlabs/postman-plugin | 2 |  |
 | [gh:pydantic/skills](gh/pydantic/skills.md) | pydantic/skills | 2 | 163 |
 | [gh:qodo-ai/qodo-skills](gh/qodo-ai/qodo-skills.md) | qodo-ai/qodo-skills | 2 | 60 |
+| [gh:runesleo/quietharness](gh/runesleo/quietharness.md) | QuietHarness | 2 | 716 |
 | [gh:sbroenne/mcp-server-excel-plugins](gh/sbroenne/mcp-server-excel-plugins.md) | sbroenne/mcp-server-excel-plugins | 2 |  |
 | [gh:shopify/liquid-skills](gh/shopify/liquid-skills.md) | shopify/liquid-skills | 2 | 38 |
 | [gh:stackhawk/agent-skills](gh/stackhawk/agent-skills.md) | stackhawk/agent-skills | 2 | 17 |
 | [gh:stripe/ai](gh/stripe/ai.md) | stripe/ai | 2 |  |
+| [gh:vrsen/agency-swarm](gh/vrsen/agency-swarm.md) | Agency Swarm | 2 | 4648 |
 | [web:agentkit.best](web/agentkit.best.md) | AgentKit (formerly ClaudeKit) | 2 |  |
-| [gh:10legs/freelance-developer-harness](gh/10legs/freelance-developer-harness.md) | Freelance Developer Harness | 1 | 33 |
+| [gh:19pine-ai/pine-mcp-server](gh/19pine-ai/pine-mcp-server.md) | 19pine-ai/pine-mcp-server | 1 |  |
 | [gh:42crunch-ai/claude-plugins](gh/42crunch-ai/claude-plugins.md) | 42crunch-ai/claude-plugins | 1 | 1 |
+| [gh:854labs/account-executive-jobs](gh/854labs/account-executive-jobs.md) | 854labs/account-executive-jobs | 1 |  |
 | [gh:aaronpowell/github-copilot-dependabot-canvas](gh/aaronpowell/github-copilot-dependabot-canvas.md) | aaronpowell/github-copilot-dependabot-canvas | 1 |  |
 | [gh:accoil/product-tracking-skills](gh/accoil/product-tracking-skills.md) | accoil/product-tracking-skills | 1 |  |
 | [gh:activecampaign/activecampaign-plugin](gh/activecampaign/activecampaign-plugin.md) | activecampaign/activecampaign-plugin | 1 |  |
-| [gh:aden-hive/hive](gh/aden-hive/hive.md) | Hive | 1 | 11205 |
+| [gh:adkit/ads-mcp](gh/adkit/ads-mcp.md) | adkit/ads-mcp | 1 |  |
 | [gh:adobe/skills](gh/adobe/skills.md) | adobe/skills | 1 | 345 |
 | [gh:ag2ai/ag2](gh/ag2ai/ag2.md) | AG2 (formerly AutoGen) | 1 | 5107 |
-| [gh:agent0ai/agent-zero](gh/agent0ai/agent-zero.md) | Agent Zero | 1 | 20065 |
-| [gh:agno-agi/agno](gh/agno-agi/agno.md) | Agno / AgentOS | 1 | 43404 |
-| [gh:ai-job-search-dev/ai-job-search](gh/ai-job-search-dev/ai-job-search.md) | AI Job Search | 1 | 74699 |
+| [gh:agentkitco/agentkit-dev-skills](gh/agentkitco/agentkit-dev-skills.md) | agentkitco/agentkit-dev-skills | 1 |  |
+| [gh:agiflow/ai-plugin](gh/agiflow/ai-plugin.md) | agiflow/ai-plugin | 1 |  |
 | [gh:aikidosec/aikido-claude-plugin](gh/aikidosec/aikido-claude-plugin.md) | aikidosec/aikido-claude-plugin | 1 | 17 |
 | [gh:airtable/skills](gh/airtable/skills.md) | airtable/skills | 1 | 56 |
 | [gh:airwallex/airwallex-marketplace](gh/airwallex/airwallex-marketplace.md) | airwallex/airwallex-marketplace | 1 | 8 |
-| [gh:aitytech/agentkits-marketing](gh/aitytech/agentkits-marketing.md) | AgentKits Marketing (open source) | 1 | 12 |
+| [gh:aistudio12/socialmediascraper-skills](gh/aistudio12/socialmediascraper-skills.md) | aistudio12/socialmediascraper-skills | 1 |  |
 | [gh:aiven/aiven-ai-plugins](gh/aiven/aiven-ai-plugins.md) | aiven/aiven-ai-plugins | 1 | 1 |
 | [gh:alfredoperez/speckit-companion](gh/alfredoperez/speckit-companion.md) | alfredoperez/speckit-companion | 1 |  |
+| [gh:allxsmith/bestax-skills](gh/allxsmith/bestax-skills.md) | allxsmith/bestax-skills | 1 |  |
+| [gh:aloim/phaneslightplugin](gh/aloim/phaneslightplugin.md) | aloim/phaneslightplugin | 1 |  |
 | [gh:altimateai/altimate-claude-plugin](gh/altimateai/altimate-claude-plugin.md) | altimateai/altimate-claude-plugin | 1 | 5 |
 | [gh:amd/skills](gh/amd/skills.md) | amd/skills | 1 | 525 |
 | [gh:amekala/adspirer-mcp-plugin](gh/amekala/adspirer-mcp-plugin.md) | amekala/adspirer-mcp-plugin | 1 |  |
 | [gh:amplitude/mcp-marketplace](gh/amplitude/mcp-marketplace.md) | amplitude/mcp-marketplace | 1 | 50 |
 | [gh:amzn/selling-partner-agentic-toolkit](gh/amzn/selling-partner-agentic-toolkit.md) | amzn/selling-partner-agentic-toolkit | 1 |  |
-| [gh:andymik90/aperant](gh/andymik90/aperant.md) | Aperant (formerly Auto Claude) | 1 | 14627 |
+| [gh:anchorcoteam/greenbar](gh/anchorcoteam/greenbar.md) | anchorcoteam/greenbar | 1 |  |
+| [gh:angelon000/sonnaru-mcp](gh/angelon000/sonnaru-mcp.md) | angelon000/sonnaru-mcp | 1 |  |
+| [gh:annavetech/kumi](gh/annavetech/kumi.md) | annavetech/kumi | 1 |  |
+| [gh:annenkovlabs/dopamine-talk](gh/annenkovlabs/dopamine-talk.md) | annenkovlabs/dopamine-talk | 1 |  |
 | [gh:anthropics/claude-for-financial-advisors](gh/anthropics/claude-for-financial-advisors.md) | anthropics/claude-for-financial-advisors | 1 |  |
 | [gh:apify/apify-github-copilot-plugin](gh/apify/apify-github-copilot-plugin.md) | apify/apify-github-copilot-plugin | 1 |  |
+| [gh:apmleokeo-gif/apmzoom-mcp](gh/apmleokeo-gif/apmzoom-mcp.md) | apmleokeo-gif/apmzoom-mcp | 1 |  |
 | [gh:apollographql/skills](gh/apollographql/skills.md) | apollographql/skills | 1 |  |
 | [gh:apolloio/apollo-mcp-plugin](gh/apolloio/apollo-mcp-plugin.md) | apolloio/apollo-mcp-plugin | 1 |  |
+| [gh:appstructai/appstruct-docs-claude-plugin](gh/appstructai/appstruct-docs-claude-plugin.md) | appstructai/appstruct-docs-claude-plugin | 1 |  |
 | [gh:appwrite/claude-plugin](gh/appwrite/claude-plugin.md) | appwrite/claude-plugin | 1 |  |
 | [gh:arafattehsin/cache-stats-extension](gh/arafattehsin/cache-stats-extension.md) | arafattehsin/cache-stats-extension | 1 |  |
+| [gh:archcore-ai/archcore](gh/archcore-ai/archcore.md) | archcore-ai/archcore | 1 |  |
+| [gh:arcticfox2029/chamnan](gh/arcticfox2029/chamnan.md) | arcticfox2029/chamnan | 1 |  |
 | [gh:arilivigni/gh-skills-builder](gh/arilivigni/gh-skills-builder.md) | arilivigni/gh-skills-builder | 1 |  |
 | [gh:arjith/copilot-kubuntu-desktop-kit](gh/arjith/copilot-kubuntu-desktop-kit.md) | arjith/copilot-kubuntu-desktop-kit | 1 |  |
+| [gh:armoriq/armorcodex](gh/armoriq/armorcodex.md) | armoriq/armorcodex | 1 |  |
 | [gh:artemnovichkov/foundation-models-plugin](gh/artemnovichkov/foundation-models-plugin.md) | artemnovichkov/foundation-models-plugin | 1 |  |
 | [gh:astronomer/agents](gh/astronomer/agents.md) | astronomer/agents | 1 | 466 |
+| [gh:asyntai/mcp-bridge](gh/asyntai/mcp-bridge.md) | asyntai/mcp-bridge | 1 |  |
 | [gh:atlanhq/agent-toolkit](gh/atlanhq/agent-toolkit.md) | atlanhq/agent-toolkit | 1 |  |
 | [gh:atlassian-labs/twg-plugins](gh/atlassian-labs/twg-plugins.md) | atlassian-labs/twg-plugins | 1 |  |
 | [gh:atlassian/atlassian-mcp-server](gh/atlassian/atlassian-mcp-server.md) | atlassian/atlassian-mcp-server | 1 |  |
 | [gh:atlassian/forge-skills](gh/atlassian/forge-skills.md) | atlassian/forge-skills | 1 |  |
+| [gh:auten-ai/auten-mcp](gh/auten-ai/auten-mcp.md) | auten-ai/auten-mcp | 1 |  |
 | [gh:auth0/agent-skills](gh/auth0/agent-skills.md) | auth0/agent-skills | 1 |  |
 | [gh:automattic/claude-code-wordpress.com](gh/automattic/claude-code-wordpress.com.md) | automattic/claude-code-wordpress.com | 1 |  |
-| [gh:automazeio/ccpm](gh/automazeio/ccpm.md) | CCPM | 1 | 8486 |
+| [gh:avinashgaurav/pm-os](gh/avinashgaurav/pm-os.md) | avinashgaurav/pm-os | 1 |  |
 | [gh:avyayalaya/agent-council](gh/avyayalaya/agent-council.md) | avyayalaya/agent-council | 1 |  |
 | [gh:avyayalaya/pm-skills-arsenal](gh/avyayalaya/pm-skills-arsenal.md) | avyayalaya/pm-skills-arsenal | 1 |  |
 | [gh:awslabs/startups](gh/awslabs/startups.md) | awslabs/startups | 1 |  |
+| [gh:aymu-dev/motion-website-skill](gh/aymu-dev/motion-website-skill.md) | aymu-dev/motion-website-skill | 1 |  |
 | [gh:azure/azure-resiliency-agent](gh/azure/azure-resiliency-agent.md) | azure/azure-resiliency-agent | 1 |  |
 | [gh:azure/connectors](gh/azure/connectors.md) | azure/connectors | 1 |  |
 | [gh:azure/git-ape](gh/azure/git-ape.md) | azure/git-ape | 1 |  |
 | [gh:azurecosmosdb/cosmosdb-claude-code-plugin](gh/azurecosmosdb/cosmosdb-claude-code-plugin.md) | azurecosmosdb/cosmosdb-claude-code-plugin | 1 |  |
 | [gh:b12io/b12-claude-plugin](gh/b12io/b12-claude-plugin.md) | b12io/b12-claude-plugin | 1 |  |
+| [gh:balance0014/claude-code-claim-check](gh/balance0014/claude-code-claim-check.md) | balance0014/claude-code-claim-check | 1 |  |
+| [gh:balance0014/claude-code-when-to-clear](gh/balance0014/claude-code-when-to-clear.md) | balance0014/claude-code-when-to-clear | 1 |  |
 | [gh:baronkhan/stacked-prs](gh/baronkhan/stacked-prs.md) | baronkhan/stacked-prs | 1 |  |
+| [gh:bartdudzic/keepmacawake](gh/bartdudzic/keepmacawake.md) | bartdudzic/keepmacawake | 1 |  |
 | [gh:base44/skills](gh/base44/skills.md) | base44/skills | 1 |  |
-| [gh:beevibe-ai/beevibe](gh/beevibe-ai/beevibe.md) | beevibe | 1 | 341 |
-| [gh:bennettxai/founderos](gh/bennettxai/founderos.md) | FounderOS | 1 | 1629 |
+| [gh:beevibe-ai/architecture-deep-research](gh/beevibe-ai/architecture-deep-research.md) | beevibe-ai/architecture-deep-research | 1 |  |
+| [gh:bennettxai/founderos](gh/bennettxai/founderos.md) | FounderOS | 1 | 1631 |
 | [gh:bigdata-com/bigdata-plugins-marketplace](gh/bigdata-com/bigdata-plugins-marketplace.md) | bigdata-com/bigdata-plugins-marketplace | 1 |  |
 | [gh:bitdriftlabs/bd-skills](gh/bitdriftlabs/bd-skills.md) | bitdriftlabs/bd-skills | 1 |  |
 | [gh:blackrock/advisor-center-agent-skills](gh/blackrock/advisor-center-agent-skills.md) | blackrock/advisor-center-agent-skills | 1 |  |
 | [gh:boltz-bio/boltz-api-skills](gh/boltz-bio/boltz-api-skills.md) | boltz-bio/boltz-api-skills | 1 |  |
 | [gh:box/skills](gh/box/skills.md) | box/skills | 1 |  |
 | [gh:brainblend-ai/atomic-agents](gh/brainblend-ai/atomic-agents.md) | brainblend-ai/atomic-agents | 1 |  |
+| [gh:brajendrak00068/agentic-ai-video-production](gh/brajendrak00068/agentic-ai-video-production.md) | brajendrak00068/agentic-ai-video-production | 1 |  |
+| [gh:brianhuang813/clawd-actor](gh/brianhuang813/clawd-actor.md) | brianhuang813/clawd-actor | 1 |  |
 | [gh:brightdata/skills](gh/brightdata/skills.md) | brightdata/skills | 1 |  |
 | [gh:browser-use/plugins](gh/browser-use/plugins.md) | browser-use/plugins | 1 |  |
-| [gh:buildermethods/agent-os](gh/buildermethods/agent-os.md) | Agent OS | 1 | 5676 |
+| [gh:btike/bulk-bg-remove](gh/btike/bulk-bg-remove.md) | btike/bulk-bg-remove | 1 |  |
 | [gh:buildkite/skills](gh/buildkite/skills.md) | buildkite/skills | 1 |  |
-| [gh:bytedance/deer-flow](gh/bytedance/deer-flow.md) | DeerFlow | 1 | 86173 |
-| [gh:camel-ai/camel](gh/camel-ai/camel.md) | CAMEL | 1 | 18085 |
 | [gh:camel-ai/owl](gh/camel-ai/owl.md) | OWL (Optimized Workforce Learning) | 1 | 20199 |
 | [gh:canva-sdks/canva-skills](gh/canva-sdks/canva-skills.md) | canva-sdks/canva-skills | 1 |  |
 | [gh:cap-js/mcp-server](gh/cap-js/mcp-server.md) | cap-js/mcp-server | 1 | 120 |
 | [gh:carboneio/carbone-skill](gh/carboneio/carbone-skill.md) | carboneio/carbone-skill | 1 |  |
-| [gh:career-ops-hq/career-ops](gh/career-ops-hq/career-ops.md) | career-ops | 1 | 86656 |
+| [gh:carrick-tools/carrick](gh/carrick-tools/carrick.md) | carrick-tools/carrick | 1 |  |
+| [gh:cassette-editor/oh-my-cassette](gh/cassette-editor/oh-my-cassette.md) | cassette-editor/oh-my-cassette | 1 |  |
 | [gh:catalystbyzoho/claude-plugin](gh/catalystbyzoho/claude-plugin.md) | catalystbyzoho/claude-plugin | 1 |  |
 | [gh:catalystbyzoho/copilot-plugin](gh/catalystbyzoho/copilot-plugin.md) | catalystbyzoho/copilot-plugin | 1 |  |
-| [gh:catlog22/maestro-flow](gh/catlog22/maestro-flow.md) | Maestro Flow | 1 | 583 |
+| [gh:ces107/agent-forge](gh/ces107/agent-forge.md) | ces107/agent-forge | 1 |  |
 | [gh:cft0808/edict](gh/cft0808/edict.md) | Edict (Three Departments and Six Ministries) | 1 | 17157 |
+| [gh:chanmeng666/archlang](gh/chanmeng666/archlang.md) | chanmeng666/archlang | 1 |  |
+| [gh:choiyounggi/dev-loop](gh/choiyounggi/dev-loop.md) | choiyounggi/dev-loop | 1 |  |
+| [gh:chrisryugj/kordoc](gh/chrisryugj/kordoc.md) | chrisryugj/kordoc | 1 |  |
+| [gh:chrisryugj/korean-law-mcp](gh/chrisryugj/korean-law-mcp.md) | chrisryugj/korean-law-mcp | 1 |  |
+| [gh:christian-oudard/claude-usage](gh/christian-oudard/claude-usage.md) | christian-oudard/claude-usage | 1 |  |
 | [gh:chromedevtools/chrome-devtools-mcp](gh/chromedevtools/chrome-devtools-mcp.md) | chromedevtools/chrome-devtools-mcp | 1 | 61104 |
 | [gh:chronograph-pe/chronograph-gp-claude-plugin](gh/chronograph-pe/chronograph-gp-claude-plugin.md) | chronograph-pe/chronograph-gp-claude-plugin | 1 |  |
 | [gh:chronograph-pe/chronograph-lp-claude-plugin](gh/chronograph-pe/chronograph-lp-claude-plugin.md) | chronograph-pe/chronograph-lp-claude-plugin | 1 |  |
 | [gh:circlebackai/claude-code-plugin](gh/circlebackai/claude-code-plugin.md) | circlebackai/claude-code-plugin | 1 |  |
 | [gh:circlefin/skills](gh/circlefin/skills.md) | circlefin/skills | 1 |  |
 | [gh:ckeditor/skills](gh/ckeditor/skills.md) | ckeditor/skills | 1 |  |
+| [gh:clagoss/claude-code-para-disenadores](gh/clagoss/claude-code-para-disenadores.md) | clagoss/claude-code-para-disenadores | 1 |  |
 | [gh:claw-company/clawcompany](gh/claw-company/clawcompany.md) | ClawCompany | 1 | 489 |
 | [gh:clay-run/agent-plugins](gh/clay-run/agent-plugins.md) | clay-run/agent-plugins | 1 |  |
+| [gh:click6067-ship-it/token-tv](gh/click6067-ship-it/token-tv.md) | click6067-ship-it/token-tv | 1 |  |
 | [gh:clickhouse/agent-skills](gh/clickhouse/agent-skills.md) | clickhouse/agent-skills | 1 | 582 |
 | [gh:clickhouse/clickhouse-claude-code-plugin](gh/clickhouse/clickhouse-claude-code-plugin.md) | clickhouse/clickhouse-claude-code-plugin | 1 |  |
+| [gh:clivejefferies/mobile-debug-tools](gh/clivejefferies/mobile-debug-tools.md) | clivejefferies/mobile-debug-tools | 1 |  |
 | [gh:cloudflare/skills](gh/cloudflare/skills.md) | cloudflare/skills | 1 | 3606 |
 | [gh:cloudinary-devs/cloudinary-plugin](gh/cloudinary-devs/cloudinary-plugin.md) | cloudinary-devs/cloudinary-plugin | 1 |  |
-| [gh:cloudrepo-io/founder-os](gh/cloudrepo-io/founder-os.md) | founder-os | 1 | 25 |
 | [gh:cockroachdb/claude-plugin](gh/cockroachdb/claude-plugin.md) | cockroachdb/claude-plugin | 1 |  |
 | [gh:cockroachdb/copilot-plugin](gh/cockroachdb/copilot-plugin.md) | cockroachdb/copilot-plugin | 1 |  |
 | [gh:code-yeongyu/oh-my-openagent](gh/code-yeongyu/oh-my-openagent.md) | code-yeongyu/oh-my-openagent | 1 | 71335 |
 | [gh:coderabbitai/skills](gh/coderabbitai/skills.md) | coderabbitai/skills | 1 |  |
 | [gh:codspeedhq/codspeed](gh/codspeedhq/codspeed.md) | codspeedhq/codspeed | 1 |  |
+| [gh:commentkeyword/agent-toolkit](gh/commentkeyword/agent-toolkit.md) | commentkeyword/agent-toolkit | 1 |  |
 | [gh:community-access/accessibility-agents](gh/community-access/accessibility-agents.md) | community-access/accessibility-agents | 1 |  |
+| [gh:conceited-software/features-skills](gh/conceited-software/features-skills.md) | conceited-software/features-skills | 1 |  |
 | [gh:confident-ai/deepeval](gh/confident-ai/deepeval.md) | confident-ai/deepeval | 1 |  |
 | [gh:confluentinc/agent-skills](gh/confluentinc/agent-skills.md) | confluentinc/agent-skills | 1 |  |
 | [gh:contains-studio/agents](gh/contains-studio/agents.md) | contains-studio/agents | 1 | 12425 |
 | [gh:coursera/skills](gh/coursera/skills.md) | coursera/skills | 1 |  |
 | [gh:crestalnetwork/intentkit](gh/crestalnetwork/intentkit.md) | IntentKit | 1 | 6511 |
-| [gh:crewaiinc/crewai](gh/crewaiinc/crewai.md) | CrewAI | 1 | 61556 |
+| [gh:crewaiinc/crewai](gh/crewaiinc/crewai.md) | CrewAI | 1 | 61558 |
 | [gh:crowdsecurity/crowdsec-skill](gh/crowdsecurity/crowdsec-skill.md) | crowdsecurity/crowdsec-skill | 1 |  |
 | [gh:crowdstrike/agentworks-skills](gh/crowdstrike/agentworks-skills.md) | crowdstrike/agentworks-skills | 1 |  |
 | [gh:crowdstrike/foundry-skills](gh/crowdstrike/foundry-skills.md) | crowdstrike/foundry-skills | 1 |  |
 | [gh:crowdstrike/fusion-skills](gh/crowdstrike/fusion-skills.md) | crowdstrike/fusion-skills | 1 |  |
+| [gh:curviate/curviate-plugin](gh/curviate/curviate-plugin.md) | curviate/curviate-plugin | 1 |  |
+| [gh:cygnux-labs/tracekit](gh/cygnux-labs/tracekit.md) | cygnux-labs/tracekit | 1 |  |
 | [gh:daloopa/plugin](gh/daloopa/plugin.md) | daloopa/plugin | 1 |  |
+| [gh:danielkremen818/ultracost](gh/danielkremen818/ultracost.md) | danielkremen818/ultracost | 1 |  |
 | [gh:dash0hq/dash0-agent-plugin](gh/dash0hq/dash0-agent-plugin.md) | dash0hq/dash0-agent-plugin | 1 |  |
 | [gh:databricks/databricks-agent-skills](gh/databricks/databricks-agent-skills.md) | databricks/databricks-agent-skills | 1 | 426 |
 | [gh:datadog-labs/claude-code-plugin](gh/datadog-labs/claude-code-plugin.md) | datadog-labs/claude-code-plugin | 1 |  |
@@ -177,43 +285,58 @@
 | [gh:datarobot-oss/datarobot-agent-skills](gh/datarobot-oss/datarobot-agent-skills.md) | datarobot-oss/datarobot-agent-skills | 1 |  |
 | [gh:davidkaya/github-copilot-usage-insights](gh/davidkaya/github-copilot-usage-insights.md) | davidkaya/github-copilot-usage-insights | 1 |  |
 | [gh:dbalas/preview-lab](gh/dbalas/preview-lab.md) | dbalas/preview-lab | 1 |  |
+| [gh:deadinternetstudios/100x-engineer-skill](gh/deadinternetstudios/100x-engineer-skill.md) | deadinternetstudios/100x-engineer-skill | 1 |  |
+| [gh:dealport-hq/dealport](gh/dealport-hq/dealport.md) | dealport-hq/dealport | 1 |  |
 | [gh:denis-a-evdokimov/ai-team-orchestration](gh/denis-a-evdokimov/ai-team-orchestration.md) | denis-a-evdokimov/ai-team-orchestration | 1 |  |
 | [gh:digital-process-tools/claude-remember](gh/digital-process-tools/claude-remember.md) | digital-process-tools/claude-remember | 1 |  |
+| [gh:dk-labs-dev/flightpath](gh/dk-labs-dev/flightpath.md) | dk-labs-dev/flightpath | 1 |  |
 | [gh:docspring/skills](gh/docspring/skills.md) | docspring/skills | 1 |  |
+| [gh:doctormozg/claude-pipelines](gh/doctormozg/claude-pipelines.md) | doctormozg/claude-pipelines | 1 |  |
 | [gh:dominodatalab/domino-claude-plugin](gh/dominodatalab/domino-claude-plugin.md) | dominodatalab/domino-claude-plugin | 1 |  |
+| [gh:dontpayfull/ainotate](gh/dontpayfull/ainotate.md) | dontpayfull/ainotate | 1 |  |
 | [gh:dooly6276/claude-bulkhead](gh/dooly6276/claude-bulkhead.md) | dooly6276/claude-bulkhead | 1 |  |
+| [gh:doronp/nogpu-mcp](gh/doronp/nogpu-mcp.md) | doronp/nogpu-mcp | 1 |  |
 | [gh:dotnet/modernize-dotnet](gh/dotnet/modernize-dotnet.md) | dotnet/modernize-dotnet | 1 |  |
 | [gh:dropbox/dropbox-ai-plugins](gh/dropbox/dropbox-ai-plugins.md) | dropbox/dropbox-ai-plugins | 1 |  |
 | [gh:duckdb/duckdb-skills](gh/duckdb/duckdb-skills.md) | duckdb/duckdb-skills | 1 |  |
 | [gh:duendesoftware/duende-skills](gh/duendesoftware/duende-skills.md) | duendesoftware/duende-skills | 1 |  |
 | [gh:dynatrace/dynatrace-for-ai](gh/dynatrace/dynatrace-for-ai.md) | dynatrace/dynatrace-for-ai | 1 |  |
 | [gh:e2e-inc/e2e](gh/e2e-inc/e2e.md) | e2e-inc/e2e | 1 |  |
-| [gh:eigent-ai/eigent](gh/eigent-ai/eigent.md) | Eigent | 1 | 15968 |
-| [gh:elastic/agent-skills](gh/elastic/agent-skills.md) | elastic/agent-skills | 1 | 615 |
+| [gh:edtrackai/claude-code-guardrails-lite](gh/edtrackai/claude-code-guardrails-lite.md) | edtrackai/claude-code-guardrails-lite | 1 |  |
+| [gh:eduair94/cambio-uruguay](gh/eduair94/cambio-uruguay.md) | eduair94/cambio-uruguay | 1 |  |
+| [gh:eduair94/checkleakedcc](gh/eduair94/checkleakedcc.md) | eduair94/checkleakedcc | 1 |  |
+| [gh:eduair94/whatsapp-mcp-server](gh/eduair94/whatsapp-mcp-server.md) | eduair94/whatsapp-mcp-server | 1 |  |
+| [gh:eleven-estudio/claude-pinboard](gh/eleven-estudio/claude-pinboard.md) | eleven-estudio/claude-pinboard | 1 |  |
 | [gh:eminbudak/easybrandkit](gh/eminbudak/easybrandkit.md) | eminbudak/easybrandkit | 1 |  |
 | [gh:eminbudak/launch-film](gh/eminbudak/launch-film.md) | eminbudak/launch-film | 1 |  |
 | [gh:endorlabs/ai-plugins](gh/endorlabs/ai-plugins.md) | endorlabs/ai-plugins | 1 | 10 |
+| [gh:eneskeremaydin/seniormode](gh/eneskeremaydin/seniormode.md) | eneskeremaydin/seniormode | 1 |  |
+| [gh:entropy-data/dataproduct-builder-dbt](gh/entropy-data/dataproduct-builder-dbt.md) | entropy-data/dataproduct-builder-dbt | 1 |  |
 | [gh:epam/timebase-agent-plugins](gh/epam/timebase-agent-plugins.md) | epam/timebase-agent-plugins | 1 |  |
 | [gh:epicgames/unreal-engine-skills-for-claude-code-plugin](gh/epicgames/unreal-engine-skills-for-claude-code-plugin.md) | epicgames/unreal-engine-skills-for-claude-code-pl… | 1 | 2100 |
-| [gh:eugeniughelbur/obsidian-second-brain](gh/eugeniughelbur/obsidian-second-brain.md) | obsidian-second-brain | 1 | 5575 |
+| [gh:evalship-hq/tinyeval](gh/evalship-hq/tinyeval.md) | evalship-hq/tinyeval | 1 |  |
 | [gh:exa-labs/exa-mcp-server](gh/exa-labs/exa-mcp-server.md) | exa-labs/exa-mcp-server | 1 |  |
+| [gh:exmergo/dex](gh/exmergo/dex.md) | exmergo/dex | 1 |  |
 | [gh:explor3universe/searchplus](gh/explor3universe/searchplus.md) | explor3universe/searchplus | 1 |  |
 | [gh:explorium-ai/vibeprospecting-plugin](gh/explorium-ai/vibeprospecting-plugin.md) | explorium-ai/vibeprospecting-plugin | 1 |  |
 | [gh:expo/skills](gh/expo/skills.md) | expo/skills | 1 | 4302 |
-| [gh:eyaltoledano/claude-task-master](gh/eyaltoledano/claude-task-master.md) | Taskmaster AI | 1 | 28597 |
+| [gh:eyal-gor/cerver-claude-plugin](gh/eyal-gor/cerver-claude-plugin.md) | eyal-gor/cerver-claude-plugin | 1 |  |
 | [gh:fainir/frugal](gh/fainir/frugal.md) | fainir/frugal | 1 |  |
 | [gh:fastly/fastly-agent-toolkit](gh/fastly/fastly-agent-toolkit.md) | fastly/fastly-agent-toolkit | 1 |  |
 | [gh:fastrepl/anarlog](gh/fastrepl/anarlog.md) | fastrepl/anarlog | 1 |  |
+| [gh:fetchproof/skill](gh/fetchproof/skill.md) | fetchproof/skill | 1 |  |
 | [gh:figma/mcp-server-guide](gh/figma/mcp-server-guide.md) | figma/mcp-server-guide | 1 |  |
 | [gh:firecrawl/firecrawl-claude-plugin](gh/firecrawl/firecrawl-claude-plugin.md) | firecrawl/firecrawl-claude-plugin | 1 |  |
 | [gh:fom-dev/company-in-a-box](gh/fom-dev/company-in-a-box.md) | Company in a Box (AI Company OS) | 1 | 47 |
 | [gh:forcedotcom/informatica-claude-plugins](gh/forcedotcom/informatica-claude-plugins.md) | forcedotcom/informatica-claude-plugins | 1 |  |
 | [gh:foundationagents/metagpt](gh/foundationagents/metagpt.md) | MetaGPT | 1 | 71578 |
 | [gh:foundationagents/openmanus](gh/foundationagents/openmanus.md) | OpenManus | 1 | 59087 |
+| [gh:founden-bot/almighty-3d-mcp](gh/founden-bot/almighty-3d-mcp.md) | founden-bot/almighty-3d-mcp | 1 |  |
+| [gh:frumu-ai/tandem-codex-plugin](gh/frumu-ai/tandem-codex-plugin.md) | frumu-ai/tandem-codex-plugin | 1 |  |
 | [gh:fullstorydev/fullstory-skills](gh/fullstorydev/fullstory-skills.md) | fullstorydev/fullstory-skills | 1 |  |
 | [gh:garrytan/gstack](gh/garrytan/gstack.md) | garrytan/gstack | 1 | 142638 |
-| [gh:gastownhall/gastown](gh/gastownhall/gastown.md) | Gas Town | 1 | 19009 |
 | [gh:gc-ai-inc/gc-ai-claude-plugin](gh/gc-ai-inc/gc-ai-claude-plugin.md) | gc-ai-inc/gc-ai-claude-plugin | 1 |  |
+| [gh:geiserx/cc-aws-keepalive](gh/geiserx/cc-aws-keepalive.md) | geiserx/cc-aws-keepalive | 1 |  |
 | [gh:gemini-cli-extensions/alloydb](gh/gemini-cli-extensions/alloydb.md) | gemini-cli-extensions/alloydb | 1 |  |
 | [gh:gemini-cli-extensions/alloydb-omni](gh/gemini-cli-extensions/alloydb-omni.md) | gemini-cli-extensions/alloydb-omni | 1 |  |
 | [gh:gemini-cli-extensions/cloud-sql-mysql](gh/gemini-cli-extensions/cloud-sql-mysql.md) | gemini-cli-extensions/cloud-sql-mysql | 1 |  |
@@ -226,12 +349,17 @@
 | [gh:gemini-cli-extensions/looker](gh/gemini-cli-extensions/looker.md) | gemini-cli-extensions/looker | 1 |  |
 | [gh:gemini-cli-extensions/oracledb](gh/gemini-cli-extensions/oracledb.md) | gemini-cli-extensions/oracledb | 1 |  |
 | [gh:gemini-cli-extensions/spanner](gh/gemini-cli-extensions/spanner.md) | gemini-cli-extensions/spanner | 1 |  |
+| [gh:genaya-app/genaya-claude-plugins](gh/genaya-app/genaya-claude-plugins.md) | genaya-app/genaya-claude-plugins | 1 |  |
+| [gh:getpapi/papi](gh/getpapi/papi.md) | getpapi/papi | 1 |  |
+| [gh:getpharon/pharon](gh/getpharon/pharon.md) | getpharon/pharon | 1 |  |
 | [gh:getsentry/cli](gh/getsentry/cli.md) | getsentry/cli | 1 |  |
 | [gh:getsentry/plugin-claude](gh/getsentry/plugin-claude.md) | getsentry/plugin-claude | 1 |  |
+| [gh:getsupertab/claude-marketplace](gh/getsupertab/claude-marketplace.md) | getsupertab/claude-marketplace | 1 |  |
 | [gh:gitkraken/claude-plugin](gh/gitkraken/claude-plugin.md) | gitkraken/claude-plugin | 1 |  |
 | [gh:gitroomhq/postiz-agent](gh/gitroomhq/postiz-agent.md) | gitroomhq/postiz-agent | 1 |  |
-| [gh:google/adk-python](gh/google/adk-python.md) | Agent Development Kit (ADK) | 1 | 22565 |
-| [gh:google/elephant-goldfish-model](gh/google/elephant-goldfish-model.md) | Elephant-Goldfish Model (EGM) | 1 | 25362 |
+| [gh:glitchwerks/claude-github-tools](gh/glitchwerks/claude-github-tools.md) | glitchwerks/claude-github-tools | 1 |  |
+| [gh:glitchwerks/claude-prospector](gh/glitchwerks/claude-prospector.md) | glitchwerks/claude-prospector | 1 |  |
+| [gh:glitchwerks/claude-wayfinder](gh/glitchwerks/claude-wayfinder.md) | glitchwerks/claude-wayfinder | 1 |  |
 | [gh:googlechrome/modern-web-guidance](gh/googlechrome/modern-web-guidance.md) | googlechrome/modern-web-guidance | 1 | 29281 |
 | [gh:googlecloudplatform/alloydb-omni-plugin](gh/googlecloudplatform/alloydb-omni-plugin.md) | GoogleCloudPlatform/alloydb-omni-plugin | 1 | 4 |
 | [gh:googlecloudplatform/alloydb-plugin](gh/googlecloudplatform/alloydb-plugin.md) | GoogleCloudPlatform/alloydb-plugin | 1 | 25 |
@@ -250,8 +378,8 @@
 | [gh:googlecloudplatform/spanner-plugin](gh/googlecloudplatform/spanner-plugin.md) | googlecloudplatform/spanner-plugin | 1 |  |
 | [gh:gopigment/ai-plugins](gh/gopigment/ai-plugins.md) | gopigment/ai-plugins | 1 |  |
 | [gh:goshippo/ai](gh/goshippo/ai.md) | goshippo/ai | 1 |  |
-| [gh:gotalab/cc-sdd](gh/gotalab/cc-sdd.md) | cc-sdd | 1 | 3793 |
 | [gh:govtribe/claude-plugin](gh/govtribe/claude-plugin.md) | govtribe/claude-plugin | 1 |  |
+| [gh:grapefruit0205/click](gh/grapefruit0205/click.md) | grapefruit0205/click | 1 |  |
 | [gh:grasp-ai/grasp-mcp-plugin](gh/grasp-ai/grasp-mcp-plugin.md) | grasp-ai/grasp-mcp-plugin | 1 |  |
 | [gh:greptileai/skills](gh/greptileai/skills.md) | greptileai/skills | 1 |  |
 | [gh:growthbook/skills](gh/growthbook/skills.md) | growthbook/skills | 1 |  |
@@ -259,50 +387,88 @@
 | [gh:gsemet/copilot-goal-skill](gh/gsemet/copilot-goal-skill.md) | gsemet/copilot-goal-skill | 1 |  |
 | [gh:gtmagents/gtm-agents](gh/gtmagents/gtm-agents.md) | gtmagents/gtm-agents | 1 | 466 |
 | [gh:hacks4snacks/tmforge](gh/hacks4snacks/tmforge.md) | hacks4snacks/tmforge | 1 |  |
+| [gh:hanshs474/movoa-mcp](gh/hanshs474/movoa-mcp.md) | hanshs474/movoa-mcp | 1 |  |
+| [gh:hayat-nextoriainfotech/social-media-skills](gh/hayat-nextoriainfotech/social-media-skills.md) | hayat-nextoriainfotech/social-media-skills | 1 |  |
+| [gh:hayk985/prompt-cache-tracker](gh/hayk985/prompt-cache-tracker.md) | hayk985/prompt-cache-tracker | 1 |  |
+| [gh:hboon/linkbunny-exchange-claude](gh/hboon/linkbunny-exchange-claude.md) | hboon/linkbunny-exchange-claude | 1 |  |
+| [gh:heilcheng/awesome-agent-skills](gh/heilcheng/awesome-agent-skills.md) | heilcheng/awesome-agent-skills | 1 | 6468 |
+| [gh:hermoso-ai/hermoso](gh/hermoso-ai/hermoso.md) | hermoso-ai/hermoso | 1 |  |
 | [gh:heygen-com/hyperframes](gh/heygen-com/hyperframes.md) | heygen-com/hyperframes | 1 | 96373 |
 | [gh:hlibsuslov/telegram-bot-ui](gh/hlibsuslov/telegram-bot-ui.md) | hlibsuslov/telegram-bot-ui | 1 |  |
+| [gh:hmarzban/nextcost](gh/hmarzban/nextcost.md) | hmarzban/nextcost | 1 |  |
 | [gh:honeycombio/agent-skill](gh/honeycombio/agent-skill.md) | honeycombio/agent-skill | 1 |  |
 | [gh:hostinger/claude-plugin](gh/hostinger/claude-plugin.md) | hostinger/claude-plugin | 1 |  |
 | [gh:hubspot/hubspot-mcp-plugins](gh/hubspot/hubspot-mcp-plugins.md) | hubspot/hubspot-mcp-plugins | 1 |  |
 | [gh:huggingface/skills](gh/huggingface/skills.md) | huggingface/skills | 1 | 11475 |
-| [gh:humanlayer/humanlayer](gh/humanlayer/humanlayer.md) | HumanLayer | 1 | 13006 |
 | [gh:hunter-io/claude-plugin](gh/hunter-io/claude-plugin.md) | hunter-io/claude-plugin | 1 |  |
 | [gh:incident-io/skills](gh/incident-io/skills.md) | incident-io/skills | 1 |  |
+| [gh:insta-fusion/bettercallgpt](gh/insta-fusion/bettercallgpt.md) | insta-fusion/bettercallgpt | 1 |  |
+| [gh:instant-expert/skills](gh/instant-expert/skills.md) | instant-expert/skills | 1 |  |
 | [gh:intercom/claude-plugin-external](gh/intercom/claude-plugin-external.md) | intercom/claude-plugin-external | 1 |  |
 | [gh:intuit/quickbooks-claude-plugin](gh/intuit/quickbooks-claude-plugin.md) | intuit/quickbooks-claude-plugin | 1 |  |
+| [gh:jack-reson8/post-skill](gh/jack-reson8/post-skill.md) | jack-reson8/post-skill | 1 |  |
+| [gh:jack-reson8/pro-launch](gh/jack-reson8/pro-launch.md) | jack-reson8/pro-launch | 1 |  |
+| [gh:jack-reson8/pro-motion](gh/jack-reson8/pro-motion.md) | jack-reson8/pro-motion | 1 |  |
+| [gh:jack-reson8/renhua](gh/jack-reson8/renhua.md) | jack-reson8/renhua | 1 |  |
+| [gh:jack-reson8/skill-skill](gh/jack-reson8/skill-skill.md) | jack-reson8/skill-skill | 1 |  |
+| [gh:jasoncolapietro/suede-creator-skills](gh/jasoncolapietro/suede-creator-skills.md) | jasoncolapietro/suede-creator-skills | 1 |  |
+| [gh:jaypokale/chisle](gh/jaypokale/chisle.md) | jaypokale/chisle | 1 |  |
 | [gh:jdneo/copilot-chat-map](gh/jdneo/copilot-chat-map.md) | jdneo/copilot-chat-map | 1 |  |
 | [gh:jdubois/boot-ui](gh/jdubois/boot-ui.md) | jdubois/boot-ui | 1 |  |
+| [gh:jeremy665/theseoagent-mcp](gh/jeremy665/theseoagent-mcp.md) | jeremy665/theseoagent-mcp | 1 |  |
 | [gh:jetbrains/teamcity-cli](gh/jetbrains/teamcity-cli.md) | jetbrains/teamcity-cli | 1 |  |
 | [gh:jfrog/claude-plugin](gh/jfrog/claude-plugin.md) | jfrog/claude-plugin | 1 |  |
 | [gh:jnmetacode/agency-agents-zh](gh/jnmetacode/agency-agents-zh.md) | jnMetaCode/agency-agents-zh | 1 | 22557 |
+| [gh:joexk1/wudland-plugins](gh/joexk1/wudland-plugins.md) | joexk1/wudland-plugins | 1 |  |
 | [gh:johnpapa/ai-ready](gh/johnpapa/ai-ready.md) | johnpapa/ai-ready | 1 |  |
 | [gh:jongio/skills](gh/jongio/skills.md) | jongio/skills | 1 |  |
+| [gh:jonimmswordpressdev/claude-dashboard](gh/jonimmswordpressdev/claude-dashboard.md) | jonimmswordpressdev/claude-dashboard | 1 |  |
 | [gh:juliamuiruri4/brainmaxxing](gh/juliamuiruri4/brainmaxxing.md) | juliamuiruri4/brainmaxxing | 1 |  |
+| [gh:kadajett/cockney](gh/kadajett/cockney.md) | kadajett/cockney | 1 |  |
+| [gh:katta041/asitis-agent-tools](gh/katta041/asitis-agent-tools.md) | katta041/asitis-agent-tools | 1 |  |
 | [gh:kensho-technologies/spglobal-agent-skills](gh/kensho-technologies/spglobal-agent-skills.md) | kensho-technologies/spglobal-agent-skills | 1 |  |
+| [gh:kitedotnew/kite-agent-plugins](gh/kitedotnew/kite-agent-plugins.md) | kitedotnew/kite-agent-plugins | 1 |  |
+| [gh:klingai-tech/claude-plugin](gh/klingai-tech/claude-plugin.md) | klingai-tech/claude-plugin | 1 |  |
+| [gh:klingai-tech/claude-plugin-cn](gh/klingai-tech/claude-plugin-cn.md) | klingai-tech/claude-plugin-cn | 1 |  |
+| [gh:klopyy/active-memory](gh/klopyy/active-memory.md) | klopyy/active-memory | 1 |  |
+| [gh:kochetkov-ma/brewpage-publish-plugins](gh/kochetkov-ma/brewpage-publish-plugins.md) | kochetkov-ma/brewpage-publish-plugins | 1 |  |
 | [gh:kody-hq/kody](gh/kody-hq/kody.md) | kody-hq/kody | 1 |  |
 | [gh:kortix-ai/companyos](gh/kortix-ai/companyos.md) | kortix-ai/CompanyOS | 1 | 20864 |
-| [gh:kyegomez/swarms](gh/kyegomez/swarms.md) | Swarms | 1 | 7423 |
+| [gh:kruhlikau/subagent-tuner](gh/kruhlikau/subagent-tuner.md) | kruhlikau/subagent-tuner | 1 |  |
+| [gh:kuudoai/skills](gh/kuudoai/skills.md) | kuudoai/skills | 1 |  |
 | [gh:l3mpire/lemlist-plugin](gh/l3mpire/lemlist-plugin.md) | l3mpire/lemlist-plugin | 1 |  |
-| [gh:langchain-ai/langgraph](gh/langchain-ai/langgraph.md) | LangGraph | 1 | 45899 |
+| [gh:langchain-ai/langgraph](gh/langchain-ai/langgraph.md) | LangGraph | 1 | 45905 |
 | [gh:langfuse/claude-observability-plugin](gh/langfuse/claude-observability-plugin.md) | langfuse/claude-observability-plugin | 1 |  |
 | [gh:langfuse/skills](gh/langfuse/skills.md) | langfuse/skills | 1 |  |
 | [gh:leadfeeder/leadfeeder-mcp-plugin](gh/leadfeeder/leadfeeder-mcp-plugin.md) | leadfeeder/leadfeeder-mcp-plugin | 1 |  |
 | [gh:legalzoom/claude-plugins](gh/legalzoom/claude-plugins.md) | legalzoom/claude-plugins | 1 |  |
+| [gh:lexio-rent-git/lexio-api-skill](gh/lexio-rent-git/lexio-api-skill.md) | lexio-rent-git/lexio-api-skill | 1 |  |
 | [gh:linq-lab/linq-alpha-plugin](gh/linq-lab/linq-alpha-plugin.md) | linq-lab/linq-alpha-plugin | 1 |  |
 | [gh:littlebearapps/outlook-assistant](gh/littlebearapps/outlook-assistant.md) | littlebearapps/outlook-assistant | 1 |  |
+| [gh:logbrewco/skills](gh/logbrewco/skills.md) | logbrewco/skills | 1 |  |
 | [gh:logrocket/logrocket-claude-plugin](gh/logrocket/logrocket-claude-plugin.md) | logrocket/logrocket-claude-plugin | 1 |  |
+| [gh:loootai/looot-plugin](gh/loootai/looot-plugin.md) | loootai/looot-plugin | 1 |  |
 | [gh:lovablelabs/mcp](gh/lovablelabs/mcp.md) | lovablelabs/mcp | 1 |  |
 | [gh:lseg-api-samples/lseg-claude-plugin](gh/lseg-api-samples/lseg-claude-plugin.md) | lseg-api-samples/lseg-claude-plugin | 1 |  |
+| [gh:lsshym/wingman.ai](gh/lsshym/wingman.ai.md) | lsshym/wingman.ai | 1 |  |
+| [gh:lulu-the-narwhal/agent-city](gh/lulu-the-narwhal/agent-city.md) | lulu-the-narwhal/agent-city | 1 |  |
 | [gh:lusha-oss/lusha-mcp-plugin](gh/lusha-oss/lusha-mcp-plugin.md) | lusha-oss/lusha-mcp-plugin | 1 |  |
+| [gh:machgtm/lead-finder](gh/machgtm/lead-finder.md) | machgtm/lead-finder | 1 |  |
+| [gh:majny/sectionsight](gh/majny/sectionsight.md) | majny/sectionsight | 1 |  |
 | [gh:major7apps/pensyve](gh/major7apps/pensyve.md) | major7apps/pensyve | 1 |  |
 | [gh:makenotion/claude-code-notion-plugin](gh/makenotion/claude-code-notion-plugin.md) | makenotion/claude-code-notion-plugin | 1 |  |
+| [gh:manalens/game-marketing-skills](gh/manalens/game-marketing-skills.md) | manalens/game-marketing-skills | 1 |  |
 | [gh:mapbox/mapbox-agent-skills](gh/mapbox/mapbox-agent-skills.md) | mapbox/mapbox-agent-skills | 1 |  |
 | [gh:mastercard/developers-agent-toolkit](gh/mastercard/developers-agent-toolkit.md) | mastercard/developers-agent-toolkit | 1 |  |
+| [gh:mattbusel/treeproof](gh/mattbusel/treeproof.md) | mattbusel/treeproof | 1 |  |
 | [gh:mattpocock/skills](gh/mattpocock/skills.md) | mattpocock/skills | 1 | 340753 |
 | [gh:mavenbio/maven-bio-plugin](gh/mavenbio/maven-bio-plugin.md) | mavenbio/maven-bio-plugin | 1 |  |
-| [gh:mdiri-ai/soduwork](gh/mdiri-ai/soduwork.md) | SoduWork | 1 | 10160 |
+| [gh:mbanderas/costguard](gh/mbanderas/costguard.md) | mbanderas/costguard | 1 |  |
+| [gh:mbanderas/maestro](gh/mbanderas/maestro.md) | mbanderas/maestro | 1 |  |
 | [gh:mercadopago/mercadopago-claude-marketplace](gh/mercadopago/mercadopago-claude-marketplace.md) | mercadopago/mercadopago-claude-marketplace | 1 |  |
 | [gh:mergifyio/mergify-cli](gh/mergifyio/mergify-cli.md) | mergifyio/mergify-cli | 1 |  |
+| [gh:mertkayacs/reevesagents-skill](gh/mertkayacs/reevesagents-skill.md) | mertkayacs/reevesagents-skill | 1 |  |
+| [gh:mertkayacs/ultramod](gh/mertkayacs/ultramod.md) | mertkayacs/ultramod | 1 |  |
 | [gh:microsoft/azure-sql-database-container](gh/microsoft/azure-sql-database-container.md) | microsoft/azure-sql-database-container | 1 |  |
 | [gh:microsoft/build-cli](gh/microsoft/build-cli.md) | microsoft/build-cli | 1 |  |
 | [gh:microsoft/dataverse-skills](gh/microsoft/dataverse-skills.md) | microsoft/dataverse-skills | 1 |  |
@@ -322,52 +488,84 @@
 | [gh:microsoftdocs/mcp](gh/microsoftdocs/mcp.md) | microsoftdocs/mcp | 1 |  |
 | [gh:microsoftgraph/dev-skills](gh/microsoftgraph/dev-skills.md) | microsoftgraph/dev-skills | 1 |  |
 | [gh:mintlify/mintlify-claude-plugin](gh/mintlify/mintlify-claude-plugin.md) | mintlify/mintlify-claude-plugin | 1 |  |
+| [gh:mira-ai-tools/mira-skill](gh/mira-ai-tools/mira-skill.md) | mira-ai-tools/mira-skill | 1 |  |
 | [gh:miroapp/miro-ai](gh/miroapp/miro-ai.md) | miroapp/miro-ai | 1 |  |
+| [gh:mjb-it/checklist](gh/mjb-it/checklist.md) | mjb-it/checklist | 1 |  |
 | [gh:mlflow/skills](gh/mlflow/skills.md) | mlflow/skills | 1 |  |
 | [gh:mobbin/skills](gh/mobbin/skills.md) | mobbin/skills | 1 |  |
 | [gh:modelcontextprotocol/ext-apps](gh/modelcontextprotocol/ext-apps.md) | modelcontextprotocol/ext-apps | 1 |  |
+| [gh:mohamedalani/mimikflow-mcp](gh/mohamedalani/mimikflow-mcp.md) | mohamedalani/mimikflow-mcp | 1 |  |
 | [gh:mondaycom/mcp](gh/mondaycom/mcp.md) | mondaycom/mcp | 1 |  |
 | [gh:mondaycom/monday-claude-cowork-plugin](gh/mondaycom/monday-claude-cowork-plugin.md) | mondaycom/monday-claude-cowork-plugin | 1 |  |
 | [gh:motherduckdb/agent-skills](gh/motherduckdb/agent-skills.md) | motherduckdb/agent-skills | 1 |  |
-| [gh:nateherkai/ais-os](gh/nateherkai/ais-os.md) | AIS-OS | 1 | 1971 |
+| [gh:mrmirhan/claude-buddy-chat](gh/mrmirhan/claude-buddy-chat.md) | mrmirhan/claude-buddy-chat | 1 |  |
+| [gh:mubboo-ai/mubboo-flights-mcp](gh/mubboo-ai/mubboo-flights-mcp.md) | mubboo-ai/mubboo-flights-mcp | 1 |  |
+| [gh:mvanhorn/last30days-skill](gh/mvanhorn/last30days-skill.md) | mvanhorn/last30days-skill | 1 | 81175 |
+| [gh:n-uf/claude-machine-transfer](gh/n-uf/claude-machine-transfer.md) | n-uf/claude-machine-transfer | 1 |  |
 | [gh:neondatabase/agent-skills](gh/neondatabase/agent-skills.md) | neondatabase/agent-skills | 1 |  |
 | [gh:netlify/context-and-tools](gh/netlify/context-and-tools.md) | netlify/context-and-tools | 1 |  |
 | [gh:newrelic-partners/github-copilot-plugin](gh/newrelic-partners/github-copilot-plugin.md) | newrelic-partners/github-copilot-plugin | 1 |  |
 | [gh:newrelic/claude-code-plugin](gh/newrelic/claude-code-plugin.md) | newrelic/claude-code-plugin | 1 |  |
+| [gh:nicolai-bernsen/backlogd](gh/nicolai-bernsen/backlogd.md) | nicolai-bernsen/backlogd | 1 |  |
 | [gh:nimbleway/agent-skills](gh/nimbleway/agent-skills.md) | nimbleway/agent-skills | 1 |  |
+| [gh:nimply/skills](gh/nimply/skills.md) | nimply/skills | 1 |  |
 | [gh:nitmi/blea](gh/nitmi/blea.md) | nitmi/blea | 1 |  |
 | [gh:nitrosend/copilot](gh/nitrosend/copilot.md) | nitrosend/copilot | 1 |  |
+| [gh:nninkovic95/clawd-band](gh/nninkovic95/clawd-band.md) | nninkovic95/clawd-band | 1 |  |
+| [gh:noambrand/ai-time-estimator](gh/noambrand/ai-time-estimator.md) | noambrand/ai-time-estimator | 1 |  |
+| [gh:nodegenie/awesome-agent-skills](gh/nodegenie/awesome-agent-skills.md) | nodegenie/awesome-agent-skills | 1 |  |
 | [gh:noibu/ai-plugin](gh/noibu/ai-plugin.md) | noibu/ai-plugin | 1 |  |
 | [gh:nomhiro/copilot-session-jam](gh/nomhiro/copilot-session-jam.md) | nomhiro/copilot-session-jam | 1 |  |
-| [gh:nousresearch/hermes-agent](gh/nousresearch/hermes-agent.md) | Hermes Agent | 1 | 268622 |
+| [gh:nowork-studio/notfair-plugin](gh/nowork-studio/notfair-plugin.md) | nowork-studio/notfair-plugin | 1 |  |
+| [gh:nuromirzak/nibbl](gh/nuromirzak/nibbl.md) | nuromirzak/nibbl | 1 |  |
 | [gh:nvidia/skills](gh/nvidia/skills.md) | nvidia/skills | 1 | 4357 |
 | [gh:nvsecurity/nightvision-skills](gh/nvsecurity/nightvision-skills.md) | nvsecurity/nightvision-skills | 1 |  |
+| [gh:obra/claude-session-driver](gh/obra/claude-session-driver.md) | obra/claude-session-driver | 1 |  |
+| [gh:obra/double-shot-latte](gh/obra/double-shot-latte.md) | obra/double-shot-latte | 1 |  |
+| [gh:obra/episodic-memory](gh/obra/episodic-memory.md) | obra/episodic-memory | 1 |  |
+| [gh:obra/private-journal-mcp](gh/obra/private-journal-mcp.md) | obra/private-journal-mcp | 1 |  |
 | [gh:obra/superpowers](gh/obra/superpowers.md) | obra/superpowers | 1 | 333470 |
+| [gh:obra/superpowers-chrome](gh/obra/superpowers-chrome.md) | obra/superpowers-chrome | 1 |  |
+| [gh:obra/superpowers-developing-for-claude-code](gh/obra/superpowers-developing-for-claude-code.md) | obra/superpowers-developing-for-claude-code | 1 |  |
+| [gh:obra/superpowers-lab](gh/obra/superpowers-lab.md) | obra/superpowers-lab | 1 |  |
+| [gh:obra/the-elements-of-style](gh/obra/the-elements-of-style.md) | obra/the-elements-of-style | 1 |  |
+| [gh:oldyade/animated-sketch-diagram](gh/oldyade/animated-sketch-diagram.md) | oldyade/animated-sketch-diagram | 1 |  |
 | [gh:oliver-zehentleitner/keep-the-why](gh/oliver-zehentleitner/keep-the-why.md) | oliver-zehentleitner/keep-the-why | 1 |  |
-| [gh:omnigent-ai/omnigent](gh/omnigent-ai/omnigent.md) | Omnigent | 1 | 11692 |
-| [gh:openai/openai-agents-python](gh/openai/openai-agents-python.md) | OpenAI Agents SDK | 1 | 31061 |
-| [gh:openbmb/chatdev](gh/openbmb/chatdev.md) | ChatDev 2.0 (DevAll) | 1 | 34929 |
-| [gh:openhands/openhands](gh/openhands/openhands.md) | OpenHands Agent Canvas | 1 | 94974 |
 | [gh:opentech-dev/tesseract-claude-plugin](gh/opentech-dev/tesseract-claude-plugin.md) | opentech-dev/tesseract-claude-plugin | 1 |  |
-| [gh:orchestratorinc/agent-orchestrator](gh/orchestratorinc/agent-orchestrator.md) | Orchestrator.inc agent-orchestrator | 1 | 15506 |
+| [gh:orensegal/visibility](gh/orensegal/visibility.md) | orensegal/visibility | 1 |  |
 | [gh:ory/lumen](gh/ory/lumen.md) | ory/lumen | 1 |  |
+| [gh:ouonet/praxis](gh/ouonet/praxis.md) | ouonet/praxis | 1 |  |
 | [gh:oxsecurity/megalinter](gh/oxsecurity/megalinter.md) | oxsecurity/megalinter | 1 |  |
 | [gh:pagerduty/claude-code-plugins](gh/pagerduty/claude-code-plugins.md) | pagerduty/claude-code-plugins | 1 |  |
 | [gh:paperclipai/paperclip](gh/paperclipai/paperclip.md) | paperclipai/paperclip | 1 | 119808 |
 | [gh:paypal/ai-toolkit](gh/paypal/ai-toolkit.md) | paypal/ai-toolkit | 1 |  |
+| [gh:petz00711/fair-value-calculator-mcp](gh/petz00711/fair-value-calculator-mcp.md) | petz00711/fair-value-calculator-mcp | 1 |  |
 | [gh:pinecone-io/pinecone-claude-code-plugin](gh/pinecone-io/pinecone-claude-code-plugin.md) | pinecone-io/pinecone-claude-code-plugin | 1 |  |
 | [gh:pixeltable/pixeltable-skill](gh/pixeltable/pixeltable-skill.md) | pixeltable/pixeltable-skill | 1 |  |
 | [gh:planetscale/claude-plugin](gh/planetscale/claude-plugin.md) | planetscale/claude-plugin | 1 |  |
+| [gh:popnow-ai/popnow-skills](gh/popnow-ai/popnow-skills.md) | popnow-ai/popnow-skills | 1 |  |
 | [gh:posthog/ai-plugin](gh/posthog/ai-plugin.md) | posthog/ai-plugin | 1 |  |
+| [gh:prateeks367/voicemoat-skills](gh/prateeks367/voicemoat-skills.md) | prateeks367/voicemoat-skills | 1 |  |
 | [gh:preset-io/agent-skills](gh/preset-io/agent-skills.md) | preset-io/agent-skills | 1 |  |
 | [gh:prisma/claude-plugin](gh/prisma/claude-plugin.md) | prisma/claude-plugin | 1 |  |
 | [gh:proffesor-for-testing/agentic-qe](gh/proffesor-for-testing/agentic-qe.md) | proffesor-for-testing/agentic-qe | 1 |  |
-| [gh:proinsight-io/crewmeld](gh/proinsight-io/crewmeld.md) | CrewMeld | 1 | 1186 |
+| [gh:proinsight-io/crewmeld](gh/proinsight-io/crewmeld.md) | CrewMeld | 1 | 1188 |
 | [gh:pskoett/pmx-canvas](gh/pskoett/pmx-canvas.md) | pskoett/pmx-canvas | 1 |  |
+| [gh:publishfun/agent-kit](gh/publishfun/agent-kit.md) | publishfun/agent-kit | 1 |  |
 | [gh:qdrant/skills](gh/qdrant/skills.md) | qdrant/skills | 1 |  |
+| [gh:qrdxinc/qrdx](gh/qrdxinc/qrdx.md) | qrdxinc/qrdx | 1 |  |
 | [gh:quarkusio/quarkus-agent-mcp](gh/quarkusio/quarkus-agent-mcp.md) | quarkusio/quarkus-agent-mcp | 1 |  |
+| [gh:questionpunk/research-skills](gh/questionpunk/research-skills.md) | questionpunk/research-skills | 1 |  |
+| [gh:rabbitdesigns22/claude-skills](gh/rabbitdesigns22/claude-skills.md) | rabbitdesigns22/claude-skills | 1 |  |
+| [gh:radioheavy/meanwhile](gh/radioheavy/meanwhile.md) | radioheavy/meanwhile | 1 |  |
 | [gh:radius-project/ai-extensions](gh/radius-project/ai-extensions.md) | radius-project/ai-extensions | 1 |  |
+| [gh:radres/callmemcp](gh/radres/callmemcp.md) | radres/callmemcp | 1 |  |
 | [gh:railwayapp/railway-skills](gh/railwayapp/railway-skills.md) | railwayapp/railway-skills | 1 |  |
+| [gh:raimondasl/isitdone](gh/raimondasl/isitdone.md) | raimondasl/isitdone | 1 |  |
+| [gh:rdoyle99/book-a-sponsor-plugin](gh/rdoyle99/book-a-sponsor-plugin.md) | rdoyle99/book-a-sponsor-plugin | 1 |  |
+| [gh:rdoyle99/communitymentions-plugin](gh/rdoyle99/communitymentions-plugin.md) | rdoyle99/communitymentions-plugin | 1 |  |
+| [gh:rdoyle99/conferencedb-plugin](gh/rdoyle99/conferencedb-plugin.md) | rdoyle99/conferencedb-plugin | 1 |  |
+| [gh:rdoyle99/event-sponsorship-skills](gh/rdoyle99/event-sponsorship-skills.md) | rdoyle99/event-sponsorship-skills | 1 |  |
 | [gh:redis/agent-skills](gh/redis/agent-skills.md) | redis/agent-skills | 1 |  |
 | [gh:redth/mobile-canvas-ghcp](gh/redth/mobile-canvas-ghcp.md) | redth/mobile-canvas-ghcp | 1 |  |
 | [gh:remotion-dev/cursor-plugin](gh/remotion-dev/cursor-plugin.md) | remotion-dev/cursor-plugin | 1 |  |
@@ -375,13 +573,18 @@
 | [gh:resend/resend-skills](gh/resend/resend-skills.md) | resend/resend-skills | 1 |  |
 | [gh:revenuecat/rc-claude-code-plugin](gh/revenuecat/rc-claude-code-plugin.md) | revenuecat/rc-claude-code-plugin | 1 |  |
 | [gh:rhiever/evident-charts](gh/rhiever/evident-charts.md) | rhiever/evident-charts | 1 |  |
+| [gh:ridelink0/claude-code-usage-limits](gh/ridelink0/claude-code-usage-limits.md) | ridelink0/claude-code-usage-limits | 1 |  |
+| [gh:ridelink0/claude-computer-use](gh/ridelink0/claude-computer-use.md) | ridelink0/claude-computer-use | 1 |  |
 | [gh:rilldata/agent-skills](gh/rilldata/agent-skills.md) | rilldata/agent-skills | 1 |  |
+| [gh:robinfaraj/postel-mcp](gh/robinfaraj/postel-mcp.md) | robinfaraj/postel-mcp | 1 |  |
 | [gh:rootly-ai-labs/rootly-claude-plugin](gh/rootly-ai-labs/rootly-claude-plugin.md) | rootly-ai-labs/rootly-claude-plugin | 1 |  |
+| [gh:rshankras/swiftship](gh/rshankras/swiftship.md) | rshankras/swiftship | 1 |  |
 | [gh:runceel/markdstage](gh/runceel/markdstage.md) | runceel/markdstage | 1 |  |
-| [gh:runesleo/quietharness](gh/runesleo/quietharness.md) | QuietHarness | 1 | 716 |
+| [gh:runlater-app/runlater-plugin](gh/runlater-app/runlater-plugin.md) | runlater-app/runlater-plugin | 1 |  |
 | [gh:runwayml/skills](gh/runwayml/skills.md) | runwayml/skills | 1 |  |
 | [gh:ruvnet/agentdb](gh/ruvnet/agentdb.md) | ruvnet/agentdb | 1 |  |
 | [gh:ruvnet/agentic-flow](gh/ruvnet/agentic-flow.md) | ruvnet/agentic-flow | 1 |  |
+| [gh:saeedahmadicp/ti-edgeai-skills](gh/saeedahmadicp/ti-edgeai-skills.md) | saeedahmadicp/ti-edgeai-skills | 1 |  |
 | [gh:sagargupta16/orrery](gh/sagargupta16/orrery.md) | sagargupta16/orrery | 1 |  |
 | [gh:sanity-io/agent-toolkit](gh/sanity-io/agent-toolkit.md) | sanity-io/agent-toolkit | 1 |  |
 | [gh:sap-samples/hana-cli-claude-plugin](gh/sap-samples/hana-cli-claude-plugin.md) | sap-samples/hana-cli-claude-plugin | 1 |  |
@@ -389,23 +592,33 @@
 | [gh:sap/open-ux-tools](gh/sap/open-ux-tools.md) | sap/open-ux-tools | 1 |  |
 | [gh:sap/ui-theme-designer-plugins-for-coding-agents](gh/sap/ui-theme-designer-plugins-for-coding-agents.md) | sap/ui-theme-designer-plugins-for-coding-agents | 1 |  |
 | [gh:scandit/skills](gh/scandit/skills.md) | scandit/skills | 1 |  |
+| [gh:scanmalware/scanmalware-plugin](gh/scanmalware/scanmalware-plugin.md) | scanmalware/scanmalware-plugin | 1 |  |
 | [gh:searchfit/searchfit-seo](gh/searchfit/searchfit-seo.md) | searchfit/searchfit-seo | 1 |  |
 | [gh:semgrep/mcp-marketplace](gh/semgrep/mcp-marketplace.md) | semgrep/mcp-marketplace | 1 |  |
+| [gh:sendbird/sendbird-client-plugin](gh/sendbird/sendbird-client-plugin.md) | sendbird/sendbird-client-plugin | 1 |  |
 | [gh:sentry01/agentcouncil](gh/sentry01/agentcouncil.md) | sentry01/agentcouncil | 1 |  |
 | [gh:sentry01/jira-workbench](gh/sentry01/jira-workbench.md) | sentry01/jira-workbench | 1 |  |
 | [gh:servicenow/sdk](gh/servicenow/sdk.md) | servicenow/sdk | 1 |  |
+| [gh:shimo4228/akc-cycle](gh/shimo4228/akc-cycle.md) | shimo4228/akc-cycle | 1 |  |
+| [gh:shimo4228/harness-scope](gh/shimo4228/harness-scope.md) | shimo4228/harness-scope | 1 |  |
+| [gh:shimo4228/herdr-toolkit](gh/shimo4228/herdr-toolkit.md) | shimo4228/herdr-toolkit | 1 |  |
 | [gh:ship24/ship24-ai-plugin](gh/ship24/ship24-ai-plugin.md) | ship24/ship24-ai-plugin | 1 |  |
+| [gh:shivanshmehendiratta/groundsocial-skills](gh/shivanshmehendiratta/groundsocial-skills.md) | shivanshmehendiratta/groundsocial-skills | 1 |  |
 | [gh:shopify/shopify-ai-toolkit](gh/shopify/shopify-ai-toolkit.md) | shopify/shopify-ai-toolkit | 1 |  |
-| [gh:significant-gravitas/autogpt](gh/significant-gravitas/autogpt.md) | AutoGPT Platform | 1 | 188301 |
+| [gh:shteynu/ngx-json-render](gh/shteynu/ngx-json-render.md) | shteynu/ngx-json-render | 1 |  |
+| [gh:shteynu/render-policy](gh/shteynu/render-policy.md) | shteynu/render-policy | 1 |  |
 | [gh:signoz/agent-skills](gh/signoz/agent-skills.md) | signoz/agent-skills | 1 |  |
+| [gh:skulitom/anode](gh/skulitom/anode.md) | skulitom/anode | 1 |  |
+| [gh:skulitom/pixelbolt-plugin](gh/skulitom/pixelbolt-plugin.md) | skulitom/pixelbolt-plugin | 1 |  |
 | [gh:slackapi/slack-mcp-plugin](gh/slackapi/slack-mcp-plugin.md) | slackapi/slack-mcp-plugin | 1 |  |
-| [gh:smtg-ai/claude-squad](gh/smtg-ai/claude-squad.md) | Claude Squad | 1 | 8932 |
-| [gh:snarktank/ralph](gh/snarktank/ralph.md) | Ralph | 1 | 22412 |
+| [gh:smtg-ai/claude-squad](gh/smtg-ai/claude-squad.md) | Claude Squad | 1 | 8934 |
 | [gh:snowflake-labs/snowflake-ai-kit](gh/snowflake-labs/snowflake-ai-kit.md) | snowflake-labs/snowflake-ai-kit | 1 |  |
+| [gh:softinator-techlabs/feedbacks-plugins](gh/softinator-techlabs/feedbacks-plugins.md) | softinator-techlabs/feedbacks-plugins | 1 |  |
 | [gh:sonarsource/sonarqube-agent-plugins](gh/sonarsource/sonarqube-agent-plugins.md) | sonarsource/sonarqube-agent-plugins | 1 |  |
 | [gh:sonatype/sonatype-guide-claude-plugin](gh/sonatype/sonatype-guide-claude-plugin.md) | sonatype/sonatype-guide-claude-plugin | 1 |  |
 | [gh:sourcegraph-community/sourcegraph-claudecode-plugin](gh/sourcegraph-community/sourcegraph-claudecode-plugin.md) | sourcegraph-community/sourcegraph-claudecode-plug… | 1 |  |
 | [gh:spacefast/plugins](gh/spacefast/plugins.md) | spacefast/plugins | 1 |  |
+| [gh:speedhumanizer/humanizer-skill](gh/speedhumanizer/humanizer-skill.md) | speedhumanizer/humanizer-skill | 1 |  |
 | [gh:spotify/ads-claude-plugin](gh/spotify/ads-claude-plugin.md) | spotify/ads-claude-plugin | 1 |  |
 | [gh:spotify/confidence-ai-plugins](gh/spotify/confidence-ai-plugins.md) | spotify/confidence-ai-plugins | 1 |  |
 | [gh:spotify/save-to-spotify](gh/spotify/save-to-spotify.md) | spotify/save-to-spotify | 1 |  |
@@ -413,40 +626,76 @@
 | [gh:sumologic/sumologic-ai-plugins](gh/sumologic/sumologic-ai-plugins.md) | sumologic/sumologic-ai-plugins | 1 |  |
 | [gh:sumup/sumup-skills](gh/sumup/sumup-skills.md) | sumup/sumup-skills | 1 |  |
 | [gh:supabase-community/supabase-plugin](gh/supabase-community/supabase-plugin.md) | supabase-community/supabase-plugin | 1 |  |
-| [gh:superclaude-org/superclaude_framework](gh/superclaude-org/superclaude_framework.md) | SuperClaude Framework | 1 | 23984 |
 | [gh:superdesigndev/superdesign-skill](gh/superdesigndev/superdesign-skill.md) | superdesigndev/superdesign-skill | 1 |  |
+| [gh:symbioza/claude-plugin](gh/symbioza/claude-plugin.md) | symbioza/claude-plugin | 1 |  |
 | [gh:synthflowai/anthropicplugin](gh/synthflowai/anthropicplugin.md) | synthflowai/anthropicplugin | 1 |  |
+| [gh:tanbirramim/show-receipts](gh/tanbirramim/show-receipts.md) | tanbirramim/show-receipts | 1 |  |
 | [gh:taosdata/agent-skills](gh/taosdata/agent-skills.md) | taosdata/agent-skills | 1 |  |
+| [gh:taplioofficial/taplio-linkedin-plugin](gh/taplioofficial/taplio-linkedin-plugin.md) | taplioofficial/taplio-linkedin-plugin | 1 |  |
+| [gh:target1m/golviva-mcp](gh/target1m/golviva-mcp.md) | target1m/golviva-mcp | 1 |  |
+| [gh:target1m/ravenpost-mcp](gh/target1m/ravenpost-mcp.md) | target1m/ravenpost-mcp | 1 |  |
+| [gh:target1m/traderspy-mcp](gh/target1m/traderspy-mcp.md) | target1m/traderspy-mcp | 1 |  |
+| [gh:tariksucu/converter-studio](gh/tariksucu/converter-studio.md) | tariksucu/converter-studio | 1 |  |
 | [gh:tavily-ai/skills](gh/tavily-ai/skills.md) | tavily-ai/skills | 1 |  |
 | [gh:techwolf-ai/ai-first-toolkit](gh/techwolf-ai/ai-first-toolkit.md) | techwolf-ai/ai-first-toolkit | 1 |  |
+| [gh:testoptim-ai/testoptim-mcp](gh/testoptim-ai/testoptim-mcp.md) | testoptim-ai/testoptim-mcp | 1 |  |
+| [gh:thebestco/bestprice-mcp](gh/thebestco/bestprice-mcp.md) | thebestco/bestprice-mcp | 1 |  |
 | [gh:theqtcompanyrnd/agent-skills](gh/theqtcompanyrnd/agent-skills.md) | theqtcompanyrnd/agent-skills | 1 |  |
+| [gh:thiagoxikota/figma-maxxing](gh/thiagoxikota/figma-maxxing.md) | thiagoxikota/figma-maxxing | 1 |  |
+| [gh:this-hw/hiway-kit](gh/this-hw/hiway-kit.md) | this-hw/hiway-kit | 1 |  |
+| [gh:timevelyer/skill-combo-bench](gh/timevelyer/skill-combo-bench.md) | timevelyer/skill-combo-bench | 1 |  |
 | [gh:tinyfish-io/tinyfish-web-agent-integrations](gh/tinyfish-io/tinyfish-web-agent-integrations.md) | tinyfish-io/tinyfish-web-agent-integrations | 1 |  |
 | [gh:togethercomputer/skills](gh/togethercomputer/skills.md) | togethercomputer/skills | 1 |  |
+| [gh:tombaldwin/nattermatic](gh/tombaldwin/nattermatic.md) | tombaldwin/nattermatic | 1 |  |
+| [gh:tomoyaf/convika-mcp](gh/tomoyaf/convika-mcp.md) | tomoyaf/convika-mcp | 1 |  |
+| [gh:tomoyaf/slidenaut-mcp](gh/tomoyaf/slidenaut-mcp.md) | tomoyaf/slidenaut-mcp | 1 |  |
+| [gh:tomoyaf/tiktok-slideshow-skill](gh/tomoyaf/tiktok-slideshow-skill.md) | tomoyaf/tiktok-slideshow-skill | 1 |  |
+| [gh:tomtastisch/codex-orchestrator](gh/tomtastisch/codex-orchestrator.md) | tomtastisch/codex-orchestrator | 1 |  |
+| [gh:tonmoy007/forge-plugins](gh/tonmoy007/forge-plugins.md) | tonmoy007/forge-plugins | 1 |  |
+| [gh:tonone-ai/tonone](gh/tonone-ai/tonone.md) | tonone-ai/tonone | 1 |  |
+| [gh:toolbox-pod/toolbox-pod-mcp](gh/toolbox-pod/toolbox-pod-mcp.md) | toolbox-pod/toolbox-pod-mcp | 1 |  |
 | [gh:tooljet/tooljet-mcp](gh/tooljet/tooljet-mcp.md) | tooljet/tooljet-mcp | 1 |  |
+| [gh:tuantqse90/chordsi](gh/tuantqse90/chordsi.md) | tuantqse90/chordsi | 1 |  |
+| [gh:tuantqse90/moltnode-mcp](gh/tuantqse90/moltnode-mcp.md) | tuantqse90/moltnode-mcp | 1 |  |
 | [gh:twilio/ai](gh/twilio/ai.md) | twilio/ai | 1 |  |
 | [gh:unity-technologies/unity-agent-plugin](gh/unity-technologies/unity-agent-plugin.md) | unity-technologies/unity-agent-plugin | 1 |  |
 | [gh:unstructured-io/unstructured-foundation-marketplace](gh/unstructured-io/unstructured-foundation-marketplace.md) | unstructured-io/unstructured-foundation-marketpla… | 1 |  |
+| [gh:usedeepmark/watch-for-me](gh/usedeepmark/watch-for-me.md) | usedeepmark/watch-for-me | 1 |  |
+| [gh:useorpheus/orpheus-statusline](gh/useorpheus/orpheus-statusline.md) | useorpheus/orpheus-statusline | 1 |  |
+| [gh:utsavbalar1231/kernel-development-skills](gh/utsavbalar1231/kernel-development-skills.md) | utsavbalar1231/kernel-development-skills | 1 |  |
 | [gh:val-town/plugins](gh/val-town/plugins.md) | val-town/plugins | 1 |  |
 | [gh:vanguard-oss/vanguard-advisor-tools](gh/vanguard-oss/vanguard-advisor-tools.md) | vanguard-oss/vanguard-advisor-tools | 1 |  |
 | [gh:vantainc/vanta-mcp-plugin](gh/vantainc/vanta-mcp-plugin.md) | vantainc/vanta-mcp-plugin | 1 | 6 |
 | [gh:vercel/vercel-plugin](gh/vercel/vercel-plugin.md) | vercel/vercel-plugin | 1 |  |
+| [gh:vibesenpai/vibesenpai](gh/vibesenpai/vibesenpai.md) | vibesenpai/vibesenpai | 1 |  |
 | [gh:villagesql/villagesql-skills](gh/villagesql/villagesql-skills.md) | villagesql/villagesql-skills | 1 |  |
+| [gh:vladimirtambovtsev/appstruct-social-cursor-plugin](gh/vladimirtambovtsev/appstruct-social-cursor-plugin.md) | vladimirtambovtsev/appstruct-social-cursor-plugin | 1 |  |
+| [gh:vladislavkorzh/trayui](gh/vladislavkorzh/trayui.md) | vladislavkorzh/trayui | 1 |  |
 | [gh:voxel51/fiftyone-skills](gh/voxel51/fiftyone-skills.md) | voxel51/fiftyone-skills | 1 |  |
-| [gh:vrsen/agency-swarm](gh/vrsen/agency-swarm.md) | Agency Swarm | 1 | 4648 |
 | [gh:vshulcz/deja-vu](gh/vshulcz/deja-vu.md) | vshulcz/deja-vu | 1 |  |
-| [gh:wanshuiyin/auto-claude-code-research-in-sleep](gh/wanshuiyin/auto-claude-code-research-in-sleep.md) | wanshuiyin/Auto-claude-code-research-in-sleep | 1 | 20482 |
+| [gh:waterdolphinkiller/slimepulse](gh/waterdolphinkiller/slimepulse.md) | waterdolphinkiller/slimepulse | 1 |  |
+| [gh:whereisdw/lidnight-claude-plugin](gh/whereisdw/lidnight-claude-plugin.md) | whereisdw/lidnight-claude-plugin | 1 |  |
 | [gh:windsor-ai/claude-windsor-ai-plugin](gh/windsor-ai/claude-windsor-ai-plugin.md) | windsor-ai/claude-windsor-ai-plugin | 1 |  |
 | [gh:wingspanhq/mcp-claude-plugin](gh/wingspanhq/mcp-claude-plugin.md) | wingspanhq/mcp-claude-plugin | 1 |  |
+| [gh:wiroai/wiro-plugin](gh/wiroai/wiro-plugin.md) | wiroai/wiro-plugin | 1 |  |
 | [gh:wix/skills](gh/wix/skills.md) | wix/skills | 1 |  |
 | [gh:wjgoarxiv/agentvfx](gh/wjgoarxiv/agentvfx.md) | wjgoarxiv/agentvfx | 1 |  |
 | [gh:wonderwhy-er/desktopcommandermcp](gh/wonderwhy-er/desktopcommandermcp.md) | wonderwhy-er/desktopcommandermcp | 1 | 10540 |
 | [gh:workos/skills](gh/workos/skills.md) | workos/skills | 1 |  |
 | [gh:wraith-proxy/wraith-skills](gh/wraith-proxy/wraith-skills.md) | wraith-proxy/wraith-skills | 1 |  |
-| [gh:xbtlin/ai-berkshire](gh/xbtlin/ai-berkshire.md) | AI Berkshire | 1 | 17371 |
 | [gh:youdotcom-oss/agent-skills](gh/youdotcom-oss/agent-skills.md) | youdotcom-oss/agent-skills | 1 |  |
+| [gh:ysskrishna/ai-agent-skills](gh/ysskrishna/ai-agent-skills.md) | ysskrishna/ai-agent-skills | 1 |  |
+| [gh:ysskrishna/claude-code-subagents-for-cursor](gh/ysskrishna/claude-code-subagents-for-cursor.md) | ysskrishna/claude-code-subagents-for-cursor | 1 |  |
+| [gh:yw0nam/any-subagent](gh/yw0nam/any-subagent.md) | yw0nam/any-subagent | 1 |  |
+| [gh:yylo-dev/yylo-skills](gh/yylo-dev/yylo-skills.md) | yylo-dev/yylo-skills | 1 |  |
 | [gh:z1fex/agency-in-a-box](gh/z1fex/agency-in-a-box.md) | AI Agency in a Box | 1 | 35 |
 | [gh:zapier/zapier-mcp](gh/zapier/zapier-mcp.md) | zapier/zapier-mcp | 1 |  |
-| [gh:zeenie-ai/opencompany](gh/zeenie-ai/opencompany.md) | OpenCompany | 1 | 1125 |
+| [gh:zeptap/mcp](gh/zeptap/mcp.md) | zeptap/mcp | 1 |  |
+| [gh:zeynepaslierhann/promptlike-plugin](gh/zeynepaslierhann/promptlike-plugin.md) | zeynepaslierhann/promptlike-plugin | 1 |  |
+| [gh:zhanggangyi1224/legwise](gh/zhanggangyi1224/legwise.md) | zhanggangyi1224/legwise | 1 |  |
+| [gh:zhuyansen/backlink-guard](gh/zhuyansen/backlink-guard.md) | zhuyansen/backlink-guard | 1 |  |
+| [gh:zhuyansen/new-term-radar](gh/zhuyansen/new-term-radar.md) | zhuyansen/new-term-radar | 1 |  |
+| [gh:zhuyansen/site-traffic-teardown](gh/zhuyansen/site-traffic-teardown.md) | zhuyansen/site-traffic-teardown | 1 |  |
 | [gh:zilliztech/zilliz-plugin](gh/zilliztech/zilliz-plugin.md) | zilliztech/zilliz-plugin | 1 |  |
 | [gh:zocks-communications/zocks-agent-plugins](gh/zocks-communications/zocks-agent-plugins.md) | zocks-communications/zocks-agent-plugins | 1 |  |
 | [gh:zoom/zoom-plugin](gh/zoom/zoom-plugin.md) | zoom/zoom-plugin | 1 |  |

@@ -1,0 +1,16 @@
+id: gh:adkit/ads-mcp
+name: adkit/ads-mcp
+url: https://github.com/adkit/ads-mcp
+type: collection
+description: 'Repository of plugin adkit listed in gh:davepoon/buildwithclaude. Run and report on ad campaigns
+  from Claude Code: Meta, Google, TikTok, Reddit, LinkedIn, X, Microsoft and Pinterest Ads through AdKit''s
+  hosted MCP server, which can also search competitor ads and generate ad images. Four skills cover setup,
+  reading performance, launching campaigns and researching competitor ads. Every change is sav…'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered:
+  on: 2026-12-06
+  via: gh:davepoon/buildwithclaude; gh:piebald-ai/awesome-gemini-cli; gh:piebald-ai/awesome-gemini-cli-extensions
+harvest_hint: git clone; listed as a plugin in a marketplace.json

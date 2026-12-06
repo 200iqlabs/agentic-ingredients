@@ -1,0 +1,14 @@
+id: gh:genaya-app/genaya-claude-plugins
+name: genaya-app/genaya-claude-plugins
+url: https://github.com/genaya-app/genaya-claude-plugins
+type: collection
+description: 'Repository of plugin genaya listed in gh:davepoon/buildwithclaude. Ask Genaya about your
+  own service business from Claude Code: today''s schedule, who owes you, revenue, calls, clients and
+  your team, answered from your Genaya records through the hosted Genaya MCP server (https://api.genaya.com/mcp,
+  OAuth sign-in). Skills cover the daily briefing, schedule, open invoices, money, calls, clients and…'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

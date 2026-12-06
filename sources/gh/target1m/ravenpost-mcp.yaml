@@ -1,0 +1,14 @@
+id: gh:target1m/ravenpost-mcp
+name: target1m/ravenpost-mcp
+url: https://github.com/target1m/ravenpost-mcp
+type: collection
+description: Repository of plugin ravenpost listed in gh:davepoon/buildwithclaude. Ravenpost — draft,
+  preview, schedule and publish social media posts to Instagram, TikTok, X, LinkedIn, Threads, Bluesky,
+  YouTube, Pinterest and Telegram from Claude, and read followers and engagement. Every post is previewed
+  first; a schedule is made only after you say yes to the accounts, caption and time, and a publish waits…
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

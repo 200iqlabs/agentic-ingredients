@@ -1,0 +1,11 @@
+id: gh:summer521521/matlab_simulink_plugin
+name: summer521521/matlab_simulink_plugin
+url: https://github.com/summer521521/MATLAB_Simulink_plugin
+type: collection
+description: Repository linked from the list gh:hashgraph-online/awesome-codex-plugins.
+kinds: [plugin, skill]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:hashgraph-online/awesome-codex-plugins'}
+harvest_hint: git clone; found as a link in a list - layout unknown

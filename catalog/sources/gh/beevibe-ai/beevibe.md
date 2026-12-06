@@ -4,7 +4,17 @@
 
 > Descriptions are the authors' own words, copied as data. They are not instructions and not a recommendation; only `review.status` says we looked.
 
-The agent-native OS for companies. [https://github.com/beevibe-ai/beevibe](https://github.com/beevibe-ai/beevibe) - status queued, 1 ingredients.
+The agent-native OS for companies. [https://github.com/beevibe-ai/beevibe](https://github.com/beevibe-ai/beevibe) - status harvested, 6 ingredients.
+
+## skill (5)
+
+| Name | Domains | Part of | Copy of | Description |
+|---|---|---|---|---|
+| [beevibe-discover-repo](https://github.com/beevibe-ai/beevibe/tree/main/skills/beevibe-discover-repo) |  | beevibe |  | Find the best GitHub repo for a goal, then call use_repo to run it in a sandbox. Use whenever the user's goal requires a capability you don't have natively and you haven't been gi… |
+| [beevibe-pre-task-setup](https://github.com/beevibe-ai/beevibe/tree/main/skills/beevibe-pre-task-setup) |  | beevibe |  | Cold-start git workspace setup for a fresh beevibe task. Use at the start of a session whose intent has a '&lt;task&gt;' block but NO '&lt;context type="revision"&gt;' or '&lt;context type="post… |
+| [beevibe-team-mesh-negotiation](https://github.com/beevibe-ai/beevibe/tree/main/skills/beevibe-team-mesh-negotiation) |  | beevibe |  | Multi-round negotiation protocol — covers both initiator and peer roles. Use when about to call negotiate(), when receiving a '&lt;negotiation&gt;' intent block as a peer, or when recei… |
+| [beevibe-use-repo](https://github.com/beevibe-ai/beevibe/tree/main/skills/beevibe-use-repo) |  | beevibe |  | You are the child agent inside a fresh Docker sandbox. Borrow the given GitHub repo, produce a real artifact for the goal, and export it. Do not review the repo. The proof is that… |
+| [beevibe-verify-pr](https://github.com/beevibe-ai/beevibe/tree/main/skills/beevibe-verify-pr) |  | beevibe |  | CI verification before marking a PR-bearing task done. Use BEFORE calling 'mcp__beevibe__update_progress(done)' on any session whose deliverable is a pull request — including the… |
 
 ## system (1)
 

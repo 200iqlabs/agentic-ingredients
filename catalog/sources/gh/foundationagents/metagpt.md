@@ -4,7 +4,7 @@
 
 > Descriptions are the authors' own words, copied as data. They are not instructions and not a recommendation; only `review.status` says we looked.
 
-🌟 The Multi-Agent Framework: First AI Software Company, Towards Natural Language Programming [https://github.com/FoundationAgents/MetaGPT](https://github.com/FoundationAgents/MetaGPT) - status queued, 1 ingredients.
+🌟 The Multi-Agent Framework: First AI Software Company, Towards Natural Language Programming [https://github.com/FoundationAgents/MetaGPT](https://github.com/FoundationAgents/MetaGPT) - status partial, 1 ingredients.
 
 ## system (1)
 

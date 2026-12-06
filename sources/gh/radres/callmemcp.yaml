@@ -1,0 +1,14 @@
+id: gh:radres/callmemcp
+name: radres/callmemcp
+url: https://github.com/radres/callmemcp
+type: collection
+description: 'Repository of plugin callmemcp listed in gh:davepoon/buildwithclaude. Your agent calls or
+  texts your own phone (iPhone or Android) and gets your spoken answer back as text. Configuration only:
+  an .mcp.json for the hosted server at https://callmemcp.com/mcp and one skill. The skill shows the exact
+  words and waits for your yes before every call, text, deferred call or audio link, never writes rules…'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

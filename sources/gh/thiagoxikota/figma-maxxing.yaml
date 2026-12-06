@@ -1,0 +1,15 @@
+id: gh:thiagoxikota/figma-maxxing
+name: thiagoxikota/figma-maxxing
+url: https://github.com/thiagoxikota/figma-maxxing
+type: collection
+description: 'Repository of plugin figma-maxxing listed in gh:davepoon/buildwithclaude. Agent skills for
+  real Figma files: Plugin API gotchas, checks before and after every write, comments to verified fixes,
+  handoff gate.'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered:
+  on: 2026-12-06
+  via: gh:davepoon/buildwithclaude; gh:hashgraph-online/awesome-codex-plugins; gh:piebald-ai/awesome-gemini-cli
+harvest_hint: git clone; listed as a plugin in a marketplace.json

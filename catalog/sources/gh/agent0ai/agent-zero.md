@@ -4,10 +4,46 @@
 
 > Descriptions are the authors' own words, copied as data. They are not instructions and not a recommendation; only `review.status` says we looked.
 
-Agent Zero AI framework [https://github.com/agent0ai/agent-zero](https://github.com/agent0ai/agent-zero) - status queued, 1 ingredients.
+Agent Zero AI framework [https://github.com/agent0ai/agent-zero](https://github.com/agent0ai/agent-zero) - status harvested, 27 ingredients.
+
+## skill (25)
+
+| Name | Domains | Part of | Copy of | Description |
+|---|---|---|---|---|
+| [a0-create-agent](https://github.com/agent0ai/agent-zero/tree/main/skills/a0-create-agent) |  | Agent Zero |  | Create Agent Zero profiles with agent.yaml, prompt overrides, tools and extensions. |
+| [a0-create-plugin](https://github.com/agent0ai/agent-zero/tree/main/skills/a0-create-plugin) |  | Agent Zero |  | Build, improve, review or publish Agent Zero plugins; local or community, with focused references. |
+| [a0-development](https://github.com/agent0ai/agent-zero/tree/main/skills/a0-development) |  | Agent Zero |  | Develop or operate Agent Zero: projects, chats, tasks, framework, tools and API/WebUI. |
+| [a0-manage-plugin](https://github.com/agent0ai/agent-zero/tree/main/skills/a0-manage-plugin) |  | Agent Zero |  | Find useful Plugin Index matches; inspect, scan, install, update and manage Agent Zero plugins. |
+| [browser-automation](https://github.com/agent0ai/agent-zero/tree/main/plugins/_browser/skills/browser-automation) |  | Agent Zero |  | Control web pages: tabs, clicks, forms, downloads, screenshots; host or Docker browser. |
+| [browser-extension-control](https://github.com/agent0ai/agent-zero/tree/main/plugins/_browser/skills/browser-extension-control) |  | Agent Zero |  | Build, edit, install or audit Chrome Web Store extensions in Agent Zero Browser. |
+| [browser-form-workflows](https://github.com/agent0ai/agent-zero/tree/main/plugins/_browser/skills/browser-form-workflows) |  | Agent Zero |  | Fill and submit web forms: uploads, selects, validation and contenteditable fields. |
+| [build-skill](https://github.com/agent0ai/agent-zero/tree/main/skills/build-skill) |  | Agent Zero |  | Create, rename, move, audit, test or refine Agent Zero skills and reusable workflows. |
+| [calc-spreadsheets](https://github.com/agent0ai/agent-zero/tree/main/plugins/_office/skills/calc-spreadsheets) |  | Agent Zero |  | Create, open or edit Calc spreadsheets: ODS default; XLSX for Excel compatibility. |
+| [commands-create-slash-command](https://github.com/agent0ai/agent-zero/tree/main/plugins/_commands/skills/commands-create-slash-command) |  | Agent Zero |  | Create or edit reusable Agent Zero /commands with YAML and text/Python templates. |
+| [document-query](https://github.com/agent0ai/agent-zero/tree/main/plugins/_document_query/skills/document-query) |  | Agent Zero |  | Read, extract or compare PDFs, Office files, URLs and large text; OCR when vision fails. |
+| [host-code-execution](https://github.com/agent0ai/agent-zero/tree/main/plugins/_a0_connector/skills/host-code-execution) |  | Agent Zero |  | Guide safe use of code_execution_remote for shell-backed execution on the connected A0 CLI host. Use when the user asks for their computer, local terminal, CLI host, remote shell,… |
+| [host-computer-use](https://github.com/agent0ai/agent-zero/tree/main/plugins/_a0_connector/skills/host-computer-use) |  | Agent Zero |  | Beta desktop control through the connected A0 CLI host. Use for the user's host/local computer screenshots, screen inspection, menus, native app UI, OS-level clicking, scrolling,… |
+| [host-computer-use-linux](https://github.com/agent0ai/agent-zero/tree/main/plugins/_a0_connector/skills/host-computer-use-linux) |  | Agent Zero |  | Host Linux guidance for 'computer_use_remote' when results report Linux, Wayland, X11, or AT-SPI features. Covers verified focus, AT-SPI targeting, XWayland app limitations, remot… |
+| [host-computer-use-macos](https://github.com/agent0ai/agent-zero/tree/main/plugins/_a0_connector/skills/host-computer-use-macos) |  | Agent Zero |  | Backend-specific macOS guidance for 'computer_use_remote'. Load when a tool result reports backend_family/backend_id 'macos' or Accessibility-tree features. Covers AX structural t… |
+| [host-computer-use-windows](https://github.com/agent0ai/agent-zero/tree/main/plugins/_a0_connector/skills/host-computer-use-windows) |  | Agent Zero |  | Backend-specific Windows guidance for 'computer_use_remote'. Load when a tool result reports backend_family/backend_id 'windows' or Windows UI Automation features. Covers UIA stru… |
+| [host-file-editing](https://github.com/agent0ai/agent-zero/tree/main/plugins/_a0_connector/skills/host-file-editing) |  | Agent Zero |  | Guide safe use of text_editor_remote for reading, writing, and patching files on the connected A0 CLI host. Use when the user asks to inspect or edit files on their computer, loca… |
+| [impress-presentations](https://github.com/agent0ai/agent-zero/tree/main/plugins/_office/skills/impress-presentations) |  | Agent Zero |  | Create, open or edit slides: ODP default; PPTX for PowerPoint compatibility. |
+| [linux-desktop](https://github.com/agent0ai/agent-zero/tree/main/plugins/_desktop/skills/linux-desktop) |  | Agent Zero |  | Control Agent Zero's Docker/Xpra desktop and GUI apps; not the user's host computer. |
+| [markdown-documents](https://github.com/agent0ai/agent-zero/tree/main/plugins/_office/skills/markdown-documents) |  | Agent Zero |  | Write or edit Markdown notes, reports and plain text; default for non-Office writing. |
+| [office-artifacts](https://github.com/agent0ai/agent-zero/tree/main/plugins/_office/skills/office-artifacts) |  | Agent Zero |  | Manage Office files, formats and versions; use Writer, Calc or Impress for content. |
+| [orchestrator](https://github.com/agent0ai/agent-zero/tree/main/plugins/_orchestrator/skills/orchestrator) |  | Agent Zero |  | Delegate to external coding CLIs: A0 headless, Codex, Claude Code and others. |
+| [scheduled-tasks](https://github.com/agent0ai/agent-zero/tree/main/skills/scheduled-tasks) |  | Agent Zero |  | Create, edit, run or audit scheduled, planned and adhoc tasks; cron, timezones and reminders. |
+| [setup-a0-cli](https://github.com/agent0ai/agent-zero/tree/main/skills/setup-a0-cli) |  | Agent Zero |  | Install, connect or troubleshoot A0 CLI host access, local files and remote tools. |
+| [writer-documents](https://github.com/agent0ai/agent-zero/tree/main/plugins/_office/skills/writer-documents) |  | Agent Zero |  | Create, open or edit Writer documents: ODT default; DOCX for Word compatibility. |
 
 ## system (1)
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
 | [Agent Zero](https://github.com/agent0ai/agent-zero) | agent-building, personal-productivity |  |  | Open-source agent with its own Linux workspace (terminal, browser, desktop apps) that researches, codes and writes documents, with subordinate agents. Use it as a sandboxed genera… |
+
+## template (1)
+
+| Name | Domains | Part of | Copy of | Description |
+|---|---|---|---|---|
+| [agent](https://github.com/agent0ai/agent-zero/blob/main/prompts/agent.protocol.projects.instructions.md) |  | Agent Zero |  | - the following instructions come from the active project and must be followed when working in it |

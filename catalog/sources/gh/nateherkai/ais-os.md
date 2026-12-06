@@ -4,7 +4,18 @@
 
 > Descriptions are the authors' own words, copied as data. They are not instructions and not a recommendation; only `review.status` says we looked.
 
-AI Operating System starter kit for Claude Code and Codex. Five skills: /onboard, /audit, /link, /level-up, and /3d-brain. Includes the Three Ms framework. [https://github.com/nateherkai/AIS-OS](https://github.com/nateherkai/AIS-OS) - status queued, 1 ingredients.
+AI Operating System starter kit for Claude Code and Codex. Five skills: /onboard, /audit, /link, /level-up, and /3d-brain. Includes the Three Ms framework. [https://github.com/nateherkai/AIS-OS](https://github.com/nateherkai/AIS-OS) - status harvested, 7 ingredients.
+
+## skill (6)
+
+| Name | Domains | Part of | Copy of | Description |
+|---|---|---|---|---|
+| [3d-brain](https://github.com/nateherkai/AIS-OS/tree/main/.agents/skills/3d-brain) |  | AIS-OS |  | Use when someone asks to build a 3D brain, visualize their AIOS or second brain, turn their knowledge into an interactive graph, or run /3d-brain or /3D brain. |
+| [audit](https://github.com/nateherkai/AIS-OS/tree/main/.agents/skills/audit) |  | AIS-OS |  | Use when someone asks to audit their AIOS, score the Four Cs, find stale paths or unlinked projects, compare AGENTS.md and CLAUDE.md, check Claude/Codex skill compatibility, or as… |
+| [grill-me](https://github.com/nateherkai/AIS-OS/tree/main/.agents/skills/grill-me) |  | AIS-OS |  | Interview the user relentlessly about a plan, design, or topic, checkpointing every answer to a brainstorm file so nothing is lost. Use when the user wants to stress-test a plan,… |
+| [level-up](https://github.com/nateherkai/AIS-OS/tree/main/.agents/skills/level-up) |  | AIS-OS |  | Use when someone asks to level up their AIOS, close an audit gap, find what to automate next, or improve one workflow. Walks the 3Ms from choosing the constraint to shipping one u… |
+| [link](https://github.com/nateherkai/AIS-OS/tree/main/.agents/skills/link) |  | AIS-OS |  | Use when someone asks to link a project, file, folder, or important context into AGENTS.md or their AIOS routing, or says "link this into my AIOS" or "add this to my routing". |
+| [onboard](https://github.com/nateherkai/AIS-OS/tree/main/.agents/skills/onboard) |  | AIS-OS |  | Use on Day 1 of an AIS-OS install, when someone says "set me up", "onboard me", "let's get started", "fill in my AIOS", or has just cloned the kit. Combined wizard — runs the 7-qu… |
 
 ## system (1)
 

@@ -1,0 +1,11 @@
+id: gh:timchosen/freeaitokens
+name: timchosen/freeaitokens
+url: https://github.com/timchosen/freeaitokens
+type: collection
+description: Repository linked from the list gh:piebald-ai/awesome-gemini-cli.
+kinds: [plugin, command, mcp-server]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:piebald-ai/awesome-gemini-cli'}
+harvest_hint: git clone; found as a link in a list - layout unknown

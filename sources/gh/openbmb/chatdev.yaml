@@ -3,14 +3,22 @@ name: ChatDev 2.0 (DevAll)
 url: https://github.com/OpenBMB/ChatDev
 type: project
 description: 'ChatDev 2.0: Dev All through LLM-powered Multi-Agent Collaboration'
-kinds: [system]
+kinds: [skill, system]
 platforms: [generic]
 access: free
 popularity: {stars: 34929, as_of: 2026-12-06}
 license: Apache-2.0
-status: queued
+status: harvested
 status_note: ''
 priority: normal
 discovered: {on: 2026-12-06, via: known}
 harvest_hint: git clone (shallow); whole-repository ingredient written by ingredient import
+scans:
+- on: 2026-12-06
+  method: git-clone
+  coverage: full
+  found: 3
+  ref: 464a681
+  by: registry.py harvest
+  note: 3 skill, 2 translated files skipped
 notes: last push 2026-11-06

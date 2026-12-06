@@ -1,0 +1,14 @@
+id: gh:machgtm/lead-finder
+name: machgtm/lead-finder
+url: https://github.com/MachGTM/lead-finder
+type: collection
+description: Repository of plugin lead-finder listed in gh:davepoon/buildwithclaude. Finds B2B companies
+  that fit your ideal customer and show a buying signal now, with a source link and an exact quote for
+  every claim. Anything it can't check stays "unknown" instead of being guessed. A deterministic, standard-library
+  Python script does the scoring, and hiring is checked on 7 public job-board APIs (Greenhouse,…
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

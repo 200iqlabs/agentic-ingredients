@@ -1,0 +1,17 @@
+id: gh:wiroai/wiro-plugin
+name: wiroai/wiro-plugin
+url: https://github.com/wiroai/Wiro-Plugin
+type: collection
+description: 'Repository of plugin wiro-ai listed in gh:davepoon/buildwithclaude. Run 1,000+ generative
+  AI models on Wiro AI from Claude Code: images and image edits, video, speech, music, transcripts, 3D
+  and LLMs, plus model workflows and hosted AI agents. Adds the hosted Wiro MCP server (https://mcp.wiro.ai/v1;
+  it opens the Wiro sign-in page in your browser on first connect, no API key to copy), 11 slash com…'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered:
+  on: 2026-12-06
+  via: gh:davepoon/buildwithclaude; gh:hashgraph-online/awesome-codex-plugins; gh:piebald-ai/awesome-gemini-cli;
+    gh:piebald-ai/awesome-gemini-cli-extensions
+harvest_hint: git clone; listed as a plugin in a marketplace.json

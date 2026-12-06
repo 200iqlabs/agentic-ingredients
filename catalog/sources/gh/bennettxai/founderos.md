@@ -4,7 +4,7 @@
 
 > Descriptions are the authors' own words, copied as data. They are not instructions and not a recommendation; only `review.status` says we looked.
 
-An open-source, single-operator business command center: run a one-person operated company as AI-assisted departments (comms, funnel, social, finances, agents, and a knowledge graph) from one live dashboard. [https://github.com/Bennettxai/FounderOS](https://github.com/Bennettxai/FounderOS) - status queued, 1 ingredients.
+An open-source, single-operator business command center: run a one-person operated company as AI-assisted departments (comms, funnel, social, finances, agents, and a knowledge graph) from one live dashboard. [https://github.com/Bennettxai/FounderOS](https://github.com/Bennettxai/FounderOS) - status partial, 1 ingredients.
 
 ## system (1)
 

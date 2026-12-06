@@ -1,0 +1,15 @@
+id: gh:eduair94/checkleakedcc
+name: eduair94/checkleakedcc
+url: https://github.com/eduair94/CheckLeakedCC
+type: collection
+description: 'Repository of plugin checkleaked listed in gh:davepoon/buildwithclaude. Check whether an
+  email, username, domain, phone, password or hash appears in data breaches, and run OSINT lookups (IP,
+  WHOIS, Gmail, stealer logs) through the CheckLeaked.cc API. Email and password exposure checks are free
+  and k-anonymous: only a hash prefix leaves your machine. Other lookups need a CHECKLEAKED_API_KEY and
+  se…'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

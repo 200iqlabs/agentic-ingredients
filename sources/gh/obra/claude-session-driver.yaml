@@ -1,0 +1,12 @@
+id: gh:obra/claude-session-driver
+name: obra/claude-session-driver
+url: https://github.com/obra/claude-session-driver
+type: collection
+description: Repository of plugin claude-session-driver listed in gh:obra/superpowers-marketplace. Launch,
+  control, and monitor other Claude Code sessions as workers via tmux
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:obra/superpowers-marketplace'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

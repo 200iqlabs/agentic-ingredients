@@ -1,0 +1,14 @@
+id: gh:mattbusel/treeproof
+name: mattbusel/treeproof
+url: https://github.com/Mattbusel/treeproof
+type: collection
+description: 'Repository of plugin treeproof listed in gh:davepoon/buildwithclaude. Stop and TaskCompleted
+  hooks: after Claude edits code, it cannot end the turn until a passing test run exists for the exact
+  git tree on disk. Tests run through `treeproof run -- <cmd>`, which writes a signed in-toto test-result
+  receipt for that tree; a later edit, a failing run, a 0-test run or a filtered subset leaves the gate…'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

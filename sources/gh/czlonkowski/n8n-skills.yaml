@@ -3,15 +3,23 @@ name: czlonkowski/n8n-skills
 url: https://github.com/czlonkowski/n8n-skills
 type: collection
 description: Skill set for building n8n workflows with Claude Code.
-kinds: [skill, plugin]
+kinds: [hook, plugin, skill]
 platforms: [claude-code, n8n]
 access: free
 size: ~15 SKILL.md, ~2 plugin manifests (2026-12-06)
 popularity: {stars: 6763, as_of: 2026-12-06}
 license: MIT
-status: queued
+status: harvested
 status_note: ''
 priority: normal
 discovered: {on: 2026-12-06, via: 'gh:voltagent/awesome-agent-skills'}
 harvest_hint: skills/n8n-*/SKILL.md
+scans:
+- on: 2026-12-06
+  method: git-clone
+  coverage: full
+  found: 18
+  ref: ecdeca6
+  by: registry.py harvest
+  note: 1 hook, 2 plugin, 15 skill
 notes: last push 2026-11-18

@@ -1,0 +1,13 @@
+id: gh:eneskeremaydin/seniormode
+name: eneskeremaydin/seniormode
+url: https://github.com/EnesKeremAYDIN/SeniorMode
+type: collection
+description: Repository of plugin seniormode listed in gh:davepoon/buildwithclaude. Make and verify engineering
+  decisions for coding agents across new projects and existing codebases, with practical guides for architecture,
+  correctness, reliability and product behavior.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

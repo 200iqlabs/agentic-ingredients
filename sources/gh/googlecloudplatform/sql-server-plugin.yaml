@@ -1,0 +1,11 @@
+id: gh:googlecloudplatform/sql-server-plugin
+name: googlecloudplatform/sql-server-plugin
+url: https://github.com/GoogleCloudPlatform/sql-server-plugin
+type: collection
+description: Repository linked from the list gh:piebald-ai/awesome-gemini-cli-extensions.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:piebald-ai/awesome-gemini-cli-extensions'}
+harvest_hint: git clone; found as a link in a list - layout unknown

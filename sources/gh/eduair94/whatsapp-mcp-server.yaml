@@ -1,0 +1,14 @@
+id: gh:eduair94/whatsapp-mcp-server
+name: eduair94/whatsapp-mcp-server
+url: https://github.com/eduair94/whatsapp-mcp-server
+type: collection
+description: Repository of plugin whatsapp-data listed in gh:davepoon/buildwithclaude. Check whether phone
+  numbers are on WhatsApp, read their public profile and business profile, clean phone lists in bulk,
+  search a database of WhatsApp business records by country, category or map radius, and add carrier,
+  Telegram, web and data-breach enrichment through the WhatsApp Data API (whatsapp.checkleaked.cc). Service…
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

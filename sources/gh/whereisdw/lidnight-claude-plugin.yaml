@@ -1,0 +1,14 @@
+id: gh:whereisdw/lidnight-claude-plugin
+name: whereisdw/lidnight-claude-plugin
+url: https://github.com/whereisdw/lidnight-claude-plugin
+type: collection
+description: Repository of plugin lidnight listed in gh:davepoon/buildwithclaude. Keeps a MacBook awake
+  (lid closed, even on battery) while Claude Code works, then lets it sleep when it's done. Three commands
+  (/lidnight:awake, /lidnight:status, /lidnight:sleep) and a keep-awake skill that drive the Lidnight
+  menu bar app through its CLI or lidnight:// URL. Without the app it only prints caffeinate/pmset guidan…
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

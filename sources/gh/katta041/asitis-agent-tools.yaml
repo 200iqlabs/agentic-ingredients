@@ -1,0 +1,18 @@
+id: gh:katta041/asitis-agent-tools
+name: katta041/asitis-agent-tools
+url: https://github.com/Katta041/asitis-agent-tools
+type: collection
+description: 'Repository of plugin asitis listed in gh:davepoon/buildwithclaude. Read-only linter for
+  CLAUDE.md, AGENTS.md, SKILL.md, Cursor rules and memory files. Shows what each agent loads at launch,
+  about how many tokens that costs, and where hidden text sits: HTML and [//]: # comments, zero-width
+  and bidi characters. Commands /asitis:md-lint, /asitis:md-loads, /asitis:md-budget and /asitis:md-fix,
+  a skil…'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered:
+  on: 2026-12-06
+  via: gh:davepoon/buildwithclaude; gh:hashgraph-online/awesome-codex-plugins; gh:piebald-ai/awesome-gemini-cli;
+    gh:piebald-ai/awesome-gemini-cli-extensions
+harvest_hint: git clone; listed as a plugin in a marketplace.json

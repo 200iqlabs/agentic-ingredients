@@ -14,7 +14,7 @@ status_note: ''
 priority: high
 discovered:
   on: 2026-12-06
-  via: search:github '--topic subagents --sort stars --limit 50'; gh:voltagent/awesome-agent-skills
+  via: search:github '--topic subagents --sort stars --limit 50'; gh:voltagent/awesome-agent-skills; gh:roggeohta/awesome-codex-cli
 harvest_hint: categories/NN-<category>/*.toml - Codex agent definitions in TOML, not Markdown
 scans:
 - on: 2026-12-06

@@ -1,0 +1,11 @@
+id: gh:tninja/ai-code-interface.el
+name: tninja/ai-code-interface.el
+url: https://github.com/tninja/ai-code-interface.el
+type: collection
+description: Repository linked from the list gh:roggeohta/awesome-codex-cli.
+kinds: [skill, agent, plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:roggeohta/awesome-codex-cli'}
+harvest_hint: git clone; found as a link in a list - layout unknown

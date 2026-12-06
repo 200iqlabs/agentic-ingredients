@@ -15,7 +15,7 @@ status_note: ''
 priority: high
 discovered:
   on: 2026-12-06
-  via: known; web:claudemarketplaces.com; gh:hesreallyhim/awesome-claude-code
+  via: known; web:claudemarketplaces.com; gh:hesreallyhim/awesome-claude-code; gh:quemsah/awesome-claude-plugins
 harvest_hint: git clone (shallow); whole-repository ingredient written by ingredient import
 leads_to: ['gh:proffesor-for-testing/agentic-qe', 'gh:ruvnet/agentdb', 'gh:ruvnet/agentic-flow']
 scans:

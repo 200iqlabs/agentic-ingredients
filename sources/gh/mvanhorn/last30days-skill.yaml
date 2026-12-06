@@ -14,6 +14,8 @@ status_note: ''
 priority: normal
 discovered:
   on: 2026-12-06
-  via: search:github '--topic agent-skills --sort stars --limit 50'; web:geminicli.com/extensions; gh:voltagent/awesome-agent-skills
+  via: search:github '--topic agent-skills --sort stars --limit 50'; web:geminicli.com/extensions; gh:voltagent/awesome-agent-skills;
+    gh:davepoon/buildwithclaude; gh:heilcheng/awesome-agent-skills; gh:piebald-ai/awesome-gemini-cli;
+    gh:quemsah/awesome-claude-plugins
 harvest_hint: skills/last30days/SKILL.md
 notes: single-skill repository; last push 2026-12-06

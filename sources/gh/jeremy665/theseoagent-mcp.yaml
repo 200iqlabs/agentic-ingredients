@@ -1,0 +1,14 @@
+id: gh:jeremy665/theseoagent-mcp
+name: jeremy665/theseoagent-mcp
+url: https://github.com/jeremy665/theseoagent-mcp
+type: collection
+description: 'Repository of plugin theseoagent-seo-audit listed in gh:davepoon/buildwithclaude. Technical
+  SEO and AI Search (AEO) site audit workflow for Claude Code: crawlability, robots.txt, sitemaps, llms.txt,
+  canonicals, structured data, and Core Web Vitals. Works standalone with no account required, and optionally
+  pairs with theseoagent-mcp.'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

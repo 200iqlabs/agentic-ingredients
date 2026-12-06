@@ -11,5 +11,6 @@ license: Apache-2.0
 status: discovered
 status_note: ''
 priority: normal
-discovered: {on: 2026-12-06, via: 'web:skills.sh'}
+discovered: {on: 2026-12-06, via: 'web:skills.sh; gh:quemsah/awesome-claude-plugins'}
+harvest_hint: git clone; found as a link in a list - layout unknown
 notes: last push 2026-12-06T07:55:17Z

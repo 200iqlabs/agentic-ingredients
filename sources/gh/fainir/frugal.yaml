@@ -11,5 +11,8 @@ kinds: [plugin]
 access: free
 status: discovered
 status_note: ''
-discovered: {on: 2026-12-06, via: 'gh:github/awesome-copilot'}
+discovered:
+  on: 2026-12-06
+  via: gh:github/awesome-copilot; gh:hashgraph-online/awesome-codex-plugins; gh:piebald-ai/awesome-gemini-cli;
+    gh:piebald-ai/awesome-gemini-cli-extensions
 harvest_hint: git clone; listed as a plugin in a marketplace.json

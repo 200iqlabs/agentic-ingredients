@@ -1,0 +1,14 @@
+id: gh:ces107/agent-forge
+name: ces107/agent-forge
+url: https://github.com/Ces107/agent-forge
+type: collection
+description: 'Repository of plugin done-gate listed in gh:davepoon/buildwithclaude. Stop/PostToolUse hook:
+  after a code edit, Claude Code cannot end its turn until a recognised test command has run and passed
+  after the last change. Piped, masked or failing runs do not count; after two reminders it lets the turn
+  end with a warning. A repo''s .proof-of-done.json can only add checks; waivers live in the user''s ~/.…'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

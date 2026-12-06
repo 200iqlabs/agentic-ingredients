@@ -1,0 +1,14 @@
+id: gh:glitchwerks/claude-wayfinder
+name: glitchwerks/claude-wayfinder
+url: https://github.com/glitchwerks/claude-wayfinder
+type: collection
+description: Repository of plugin claude-wayfinder listed in gh:davepoon/buildwithclaude. Helps Claude
+  make deterministic, auditable choices about which agent and skills to use for a given task — replacing
+  prose-scanning agent/skill selection with a typed scoring kernel that returns one of seven typed decisions
+  with confidence, rationale, and alternatives.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

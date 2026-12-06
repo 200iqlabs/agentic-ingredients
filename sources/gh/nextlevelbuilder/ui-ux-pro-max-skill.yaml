@@ -14,6 +14,7 @@ status_note: ''
 priority: normal
 discovered:
   on: 2026-12-06
-  via: search:github '--topic claude-code --sort stars --limit 50'; web:claudemarketplaces.com; gh:voltagent/awesome-agent-skills
+  via: search:github '--topic claude-code --sort stars --limit 50'; web:claudemarketplaces.com; gh:voltagent/awesome-agent-skills;
+    gh:quemsah/awesome-claude-plugins
 harvest_hint: .claude/skills/, cli/assets
 notes: single-skill repository; last push 2026-12-06

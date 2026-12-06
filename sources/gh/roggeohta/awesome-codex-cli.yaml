@@ -3,22 +3,81 @@ name: RoggeOhta/awesome-codex-cli
 url: https://github.com/RoggeOhta/awesome-codex-cli
 type: awesome-list
 description: Curated list of 150+ Codex CLI tools, skills, subagents and plugins.
-kinds: [skill, agent, plugin]
+kinds: [agent, plugin, skill]
 platforms: [codex]
 access: free
 size: 8 files, no recognised ingredient files (README list) (2026-12-06)
 popularity: {stars: 598, as_of: 2026-12-06}
 license: CC0-1.0
-status: queued
+status: mined
 status_note: ''
 priority: normal
 discovered: {on: 2026-12-06, via: 'search:github ''--topic subagents --sort stars --limit 50'''}
 harvest_hint: README.md
-leads_to: ['gh:affaan-m/ecc', 'gh:aiskillstore/marketplace', 'gh:alirezarezvani/claude-skills', 'gh:callstackincubator/agent-skills',
-  'gh:composio-community/awesome-codex-skills', 'gh:deanpeters/product-manager-skills', 'gh:dpearson2699/swift-ios-skills',
-  'gh:everyinc/compound-engineering-plugin', 'gh:fcakyon/claude-codex-settings', 'gh:hashgraph-online/awesome-codex-plugins',
-  'gh:heilcheng/awesome-agent-skills', 'gh:jimliu/baoyu-skills', 'gh:ljagiello/ctf-skills', 'gh:mukul975/anthropic-cybersecurity-skills',
-  'gh:mxyhi/ok-skills', 'gh:openai/skills', 'gh:prat011/awesome-llm-skills', 'gh:sickn33/agentic-awesome-skills',
-  'gh:skillmatic-ai/awesome-agent-skills', 'gh:voltagent/awesome-agent-skills', 'gh:voltagent/awesome-codex-subagents',
-  'gh:wanshuiyin/auto-claude-code-research-in-sleep']
+leads_to: ['gh:2ue/ccman', 'gh:aannoo/hcom', 'gh:abhishekgahlot2/codex-claude-bridge', 'gh:adashuai5/quota-autopilot',
+  'gh:affaan-m/ecc', 'gh:agency-ai-solutions/openai-codex-mcp', 'gh:agent-sh/agentsys', 'gh:agentsmd/agents.md',
+  'gh:agentsmesh/agentsmesh', 'gh:aiskillstore/marketplace', 'gh:aklofas/kicad-happy', 'gh:aldefy/compose-skill',
+  'gh:alexanderclapp/clirank-mcp-server', 'gh:alexin09/cc-subagent-codex', 'gh:alirezarezvani/claude-skills',
+  'gh:athola/skrills', 'gh:atticus98/codex-turbo', 'gh:badlogic/pi-skills', 'gh:bashar94/codex-cli-account-switcher',
+  'gh:bddiudiu/cpa-codex-auth-sweep-cliproxy', 'gh:ben-vargas/ai-sdk-provider-codex-cli', 'gh:bennfocus/codex-cli.el',
+  'gh:betterup/codex-cli-subagents', 'gh:bhanunamikaze/agentic-seo-skill', 'gh:burakdede/aisw', 'gh:caliber-ai-org/ai-setup',
+  'gh:callstackincubator/agent-skills', 'gh:cathrynlavery/codex-skill', 'gh:catlog22/maestro-flow', 'gh:ccusage/ccusage',
+  'gh:cexll/codex-mcp-server', 'gh:chenhg5/cc-connect', 'gh:ching-kuo/claude-codex', 'gh:chuvadenovembro/script-to-use-codex-cli-on-remote-server-without-visual-environment',
+  'gh:cnlimiter/codex-manager', 'gh:cocoanetics/codexmonitor', 'gh:codermagefox/claudecode-codex-subagents',
+  'gh:codexstar69/bug-hunter', 'gh:codingmoh/open-codex', 'gh:composio-community/awesome-codex-skills',
+  'gh:cpp1022/concise', 'gh:danielrosehill/agents.md-templates', 'gh:dargonlee/skill-switch', 'gh:deadwavewave/opencove',
+  'gh:deanpeters/product-manager-skills', 'gh:deepbluedynamics/gnosis-container', 'gh:deepmyst/mysti',
+  'gh:dekelelz/let-them-talk', 'gh:demoadminjie/codex-wechat', 'gh:deusdata/codebase-memory-mcp', 'gh:dicklesworthstone/coding_agent_session_search',
+  'gh:digipulse-engineering/gaai-framework', 'gh:dimillian/codexmonitor', 'gh:dimillian/codexskillmanager',
+  'gh:dimillian/skills', 'gh:dliedke/claudecodeextension', 'gh:dou-jiang/codex-console', 'gh:dpearson2699/swift-ios-skills',
+  'gh:dsifry/metaswarm', 'gh:duanyytop/agents-radar', 'gh:ducksss/codex-profiles', 'gh:egonex-ai/understand-anything',
+  'gh:emanuele-web04/remodex', 'gh:es617/claude-replay', 'gh:everyinc/compound-engineering-plugin', 'gh:fahd09/watchtower',
+  'gh:farion1231/cc-switch', 'gh:fcakyon/claude-codex-settings', 'gh:feiskyer/codex-settings', 'gh:folke/sidekick.nvim',
+  'gh:frankieli123/grok-skill', 'gh:fyzafh/mcp-codex-dev', 'gh:gitmaxd/deepagents-cli-codex-skill', 'gh:gmh5225/awesome-skills',
+  'gh:gotalab/cc-sdd', 'gh:gravtice/ohmyzsh-ai-cli-plugins', 'gh:graykode/abtop', 'gh:greensheep01201/claw-empire',
+  'gh:greensheep01201/claw-kanban', 'gh:haleclipse/codex-jetbrains', 'gh:hashgraph-online/awesome-codex-plugins',
+  'gh:headcrab/telecodex', 'gh:heilcheng/awesome-agent-skills', 'gh:hiztam/codex-history-viewer', 'gh:huggingface/upskill',
+  'gh:icebear0828/codex-proxy', 'gh:ilysenko/codex-desktop-linux', 'gh:ischca/awesome-agents-md', 'gh:itscooleric/clide',
+  'gh:jcputney/agent-peer-review', 'gh:jimliu/baoyu-skills', 'gh:jiweiyeah/skills-manager', 'gh:jlcodes99/cockpit-tools',
+  'gh:johnseth97/codex.nvim', 'gh:joseferben/hands-please', 'gh:josstei/maestro-orchestrate', 'gh:junhoyeo/tokscale',
+  'gh:just-every/code', 'gh:k9i-0/ccpocket', 'gh:karad/seiro-mcp', 'gh:karanjot786/agent-skills-cli',
+  'gh:kbwo/ccmanager', 'gh:kunal12203/graperoot', 'gh:lampese/codex-switcher', 'gh:lbb00/ai-rules-sync',
+  'gh:legendaryvibecoder/gigabrain', 'gh:leo-lilinxiao/codex-autoresearch', 'gh:leonard013/bigbrain',
+  'gh:leonardsellem/codex-specialized-subagents', 'gh:leoyang183/sync-agents-settings', 'gh:libops/cli-sandbox',
+  'gh:lich0821/ccnexus', 'gh:liewcf/codex-notify-macos', 'gh:ljagiello/ctf-skills', 'gh:loongphy/codex-auth',
+  'gh:lorytek/pulsemeter', 'gh:lsm1103/session-dashboard', 'gh:lzjever/air-gapped', 'gh:lzy-ricardo/aidevhub',
+  'gh:mackding/codexclaw', 'gh:maksimzayats/acodex', 'gh:manitofigh/codex-share', 'gh:master-cai/research-paper-writing-skills',
+  'gh:mco-org/mco', 'gh:mengnantech/splitmux', 'gh:michaelversus/buildraiapp', 'gh:milanglacier/yarepl.nvim',
+  'gh:milisp/codexia', 'gh:milisp/mcp-linker', 'gh:minilv/coding-agent-memory', 'gh:mixpeek/amux', 'gh:mr-tomahawk/codex-cli-mcp-tool',
+  'gh:mrphrazer/agentic-malware-analysis', 'gh:mrvladd-d/memobank', 'gh:mukul975/anthropic-cybersecurity-skills',
+  'gh:mxyhi/ok-skills', 'gh:nexu-io/nexu', 'gh:nicepkg/ai-workflow', 'gh:nihildigit/waybar-ai-usage',
+  'gh:nkmr-jp/prompt-line', 'gh:numman-ali/opencode-openai-codex-auth', 'gh:obra/external-subagents',
+  'gh:oil-oil/codex', 'gh:onewesong/codex-viz', 'gh:onurkanbakirci/awesome-codex-automations', 'gh:op7418/claude-to-im-skill',
+  'gh:openai/codex', 'gh:openai/codex-action', 'gh:openai/codex-plugin-cc', 'gh:openai/codex-universal',
+  'gh:openai/skills', 'gh:owner/repo', 'gh:pchalasani/claude-code-tools', 'gh:peonping/peon-ping', 'gh:pleaseprompto/ductor',
+  'gh:pleaseprompto/notebooklm-mcp', 'gh:prat011/awesome-llm-skills', 'gh:proflead/codex-skills-library',
+  'gh:qtzx06/yolodex', 'gh:qxcnm/codex-manager', 'gh:rbraga01/a-team', 'gh:re-cinq/shift-log', 'gh:regenrek/codex-1up',
+  'gh:romacredit/codex-provider-switcher', 'gh:router-for-me/cliproxyapi', 'gh:runkids/skillshare', 'gh:rxdt/loopgate_harness',
+  'gh:ryfinez/codex-session-patcher', 'gh:sadjow/codex-cli-nix', 'gh:salparadi-labs/brain', 'gh:sandbaseai/cli',
+  'gh:seemseam/claude_codex_bridge', 'gh:sehoon787/my-codex', 'gh:shanraisshan/codex-cli-best-practice',
+  'gh:shanraisshan/codex-cli-hooks', 'gh:shelpuk-ai-technology-consulting/kindly-web-search-mcp-server',
+  'gh:shinpr/sub-agents-skills', 'gh:shpigford/chops', 'gh:shunmeicho/cc-clip', 'gh:sickn33/agentic-awesome-skills',
+  'gh:simota/agent-skills', 'gh:skillmatic-ai/awesome-agent-skills', 'gh:skyworkai/skywork-skills', 'gh:slopus/happy',
+  'gh:smallmain/vscode-unify-chat-provider', 'gh:standardagents/dmux', 'gh:steipete/codexbar', 'gh:tancoai/tangke-skillhub',
+  'gh:teabranch/open-responses-server', 'gh:the-open-engine/zeroshot', 'gh:the-vibe-company/companion',
+  'gh:tninja/ai-code-interface.el', 'gh:tom-doerr/codex.fish', 'gh:tom-doerr/zsh_codex', 'gh:tuannvm/codex-mcp-server',
+  'gh:twostraws/swiftui-agent-skill', 'gh:ufomiao/zcf', 'gh:untrivial-ai/agent-orchestrator', 'gh:vanthienha199/agent-cost-mcp',
+  'gh:vcz-gray/loophaus', 'gh:voidful/academic-skills', 'gh:voltagent/awesome-agent-skills', 'gh:voltagent/awesome-codex-subagents',
+  'gh:waltstephen/argusbot', 'gh:wanshuiyin/auto-claude-code-research-in-sleep', 'gh:waskosky/agent-cli-farm',
+  'gh:white0dew/xiaohongshuskills', 'gh:wildcard-official/deepcontext-mcp', 'gh:xenodium/agent-shell',
+  'gh:xiaolai/codex-octopus', 'gh:xintaofei/codeg', 'gh:xmm/codex-bmad-skills', 'gh:yazcaleb/rses', 'gh:yeachan-heo/oh-my-codex',
+  'gh:yoavf/ai-sessions-mcp', 'gh:zhu1090093659/codeconductor']
+scans:
+- on: 2026-12-06
+  method: git-clone
+  coverage: full
+  found: 0
+  ref: bd5d0fd
+  by: registry.py harvest
+  note: 216 leads to other repositories
 notes: last push 2026-09-06

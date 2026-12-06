@@ -13,7 +13,7 @@ license: Apache-2.0
 status: harvested
 status_note: ''
 priority: high
-discovered: {on: 2026-12-06, via: known}
+discovered: {on: 2026-12-06, via: 'known; gh:quemsah/awesome-claude-plugins'}
 harvest_hint: <role>/skills/*/SKILL.md and partner-built/<plugin>/; two marketplace.json files
 leads_to: ['gh:accoil/product-tracking-skills', 'gh:activecampaign/activecampaign-plugin', 'gh:adobe/skills',
   'gh:airtable/skills', 'gh:airwallex/airwallex-marketplace', 'gh:amekala/adspirer-mcp-plugin', 'gh:amzn/selling-partner-agentic-toolkit',

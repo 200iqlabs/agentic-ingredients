@@ -11,5 +11,8 @@ license: MIT
 status: discovered
 status_note: ''
 priority: normal
-discovered: {on: 2026-12-06, via: 'web:geminicli.com/extensions'}
+discovered:
+  on: 2026-12-06
+  via: web:geminicli.com/extensions; gh:quemsah/awesome-claude-plugins
+harvest_hint: git clone; found as a link in a list - layout unknown
 notes: last push 2026-12-05T21:48:05Z

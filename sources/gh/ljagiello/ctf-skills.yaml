@@ -14,6 +14,6 @@ status_note: ''
 priority: normal
 discovered:
   on: 2026-12-06
-  via: search:github '--topic claude-code-skills --sort stars --limit 50'
+  via: search:github '--topic claude-code-skills --sort stars --limit 50'; gh:roggeohta/awesome-codex-cli
 harvest_hint: ctf-*/SKILL.md at root; .opencode/agents/
 notes: last push 2026-12-05

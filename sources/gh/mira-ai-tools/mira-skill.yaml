@@ -1,0 +1,14 @@
+id: gh:mira-ai-tools/mira-skill
+name: mira-ai-tools/mira-skill
+url: https://github.com/Mira-AI-Tools/mira-skill
+type: collection
+description: 'Repository of plugin mira listed in gh:davepoon/buildwithclaude. Video transcript for TikTok,
+  Instagram Reels and YouTube: lets Claude watch Instagram, TikTok, YouTube, Pinterest, X and Facebook
+  videos and read web pages: voiceover transcript, on-screen text, caption, and a structured extract of
+  places, recipes, products and notes. The Extract + Video plan also downloads the original video. Read-…'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

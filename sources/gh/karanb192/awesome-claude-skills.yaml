@@ -14,7 +14,7 @@ status_note: ''
 priority: normal
 discovered:
   on: 2026-12-06
-  via: search:github 'skills claude in:name --sort stars --limit 50'
+  via: search:github 'skills claude in:name --sort stars --limit 50'; gh:heilcheng/awesome-agent-skills
 harvest_hint: README.md
 leads_to: ['gh:anthropics/skills', 'gh:coreyhaines31/marketingskills', 'gh:hesreallyhim/awesome-claude-code',
   'gh:jeffallan/claude-skills', 'gh:obra/superpowers', 'gh:othmanadi/planning-with-files', 'gh:wondelai/skills']

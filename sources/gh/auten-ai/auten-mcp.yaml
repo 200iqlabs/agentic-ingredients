@@ -1,0 +1,14 @@
+id: gh:auten-ai/auten-mcp
+name: auten-ai/auten-mcp
+url: https://github.com/auten-ai/auten-mcp
+type: collection
+description: 'Repository of plugin auten listed in gh:davepoon/buildwithclaude. Computer use for Claude
+  Code: click, type and read the screen on your Mac, Windows or Linux computer and your Android phone
+  over USB (beta), even in apps with no API. Reads the accessibility tree, types saved passwords locally,
+  and asks before anything irreversible. Free plan 30 minutes of runtime a month.'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

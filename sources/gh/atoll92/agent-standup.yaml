@@ -1,0 +1,14 @@
+id: gh:atoll92/agent-standup
+name: atoll92/agent-standup
+url: https://github.com/Atoll92/agent-standup
+type: collection
+description: 'Repository of plugin agent-standup, agent-standup-band listed in gh:davepoon/buildwithclaude.
+  Watch every Claude Code, Codex, Mistral Vibe and Cowork session on this computer, sub-agents included,
+  as a live animated team call: who is working, stuck on a long command, waiting on another agent, or
+  waiting for you, with tokens per agent. Two skills: /agent-standup:open starts the local app (`npx -y…'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

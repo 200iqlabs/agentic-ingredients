@@ -1,0 +1,14 @@
+id: gh:zhanggangyi1224/legwise
+name: zhanggangyi1224/legwise
+url: https://github.com/zhanggangyi1224/legwise
+type: collection
+description: 'Repository of plugin legwise listed in gh:davepoon/buildwithclaude. Plan, check and repair
+  multi-day road trips: multiple-choice intake, real road distances, a deterministic checker for sunset,
+  fuel range, opening hours and bookings, overnight and visit-order optimisation, and a fixed-format PDF,
+  HTML or Markdown report. Its scripts send only place names and coordinates to the public OpenStreetMa…'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

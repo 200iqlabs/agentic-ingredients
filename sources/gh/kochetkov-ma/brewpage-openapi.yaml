@@ -1,0 +1,13 @@
+id: gh:kochetkov-ma/brewpage-openapi
+name: kochetkov-ma/brewpage-openapi
+url: https://github.com/kochetkov-ma/brewpage-openapi
+type: collection
+description: Repository linked from the list gh:piebald-ai/awesome-gemini-cli.
+kinds: [plugin, command, mcp-server]
+access: free
+status: discovered
+status_note: ''
+discovered:
+  on: 2026-12-06
+  via: gh:piebald-ai/awesome-gemini-cli; gh:piebald-ai/awesome-gemini-cli-extensions
+harvest_hint: git clone; found as a link in a list - layout unknown

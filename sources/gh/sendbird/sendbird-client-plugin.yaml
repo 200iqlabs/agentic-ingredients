@@ -1,0 +1,14 @@
+id: gh:sendbird/sendbird-client-plugin
+name: sendbird/sendbird-client-plugin
+url: https://github.com/sendbird/sendbird-client-plugin
+type: collection
+description: Repository of plugin sendbird-client listed in gh:davepoon/buildwithclaude. 18 skills and
+  4 agents that add Sendbird Chat (including authentication and sessions), UIKit, and Calls to iOS, Android,
+  React, and React Native apps, writing code from Sendbird documentation and the SDK installed in the
+  project. It runs local shell scripts as hooks; see "What runs on your machine" in the README.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

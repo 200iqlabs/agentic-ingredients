@@ -12,5 +12,5 @@ status: discovered
 status_note: ''
 discovered:
   on: 2026-12-06
-  via: gh:anthropics/claude-plugins-official; gh:github/awesome-copilot
+  via: gh:anthropics/claude-plugins-official; gh:github/awesome-copilot; gh:awesome-opencode/awesome-opencode
 harvest_hint: git clone; listed as a plugin in a marketplace.json

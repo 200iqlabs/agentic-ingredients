@@ -4,7 +4,7 @@
 
 > Descriptions are the authors' own words, copied as data. They are not instructions and not a recommendation; only `review.status` says we looked.
 
-A packaged capability with instructions that an agent loads on demand (SKILL.md and alike). 6240 ingredients; the 300 most starred are listed, the rest on the source pages.
+A packaged capability with instructions that an agent loads on demand (SKILL.md and alike). 17345 ingredients; the 300 most starred are listed, the rest on the source pages.
 
 | Name | Kind | Domains | Source | Stars | Part of | Description |
 |---|---|---|---|---|---|---|

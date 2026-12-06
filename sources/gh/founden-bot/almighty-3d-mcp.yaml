@@ -1,0 +1,14 @@
+id: gh:founden-bot/almighty-3d-mcp
+name: founden-bot/almighty-3d-mcp
+url: https://github.com/founden-bot/almighty-3d-mcp
+type: collection
+description: 'Repository of plugin almighty-3d listed in gh:davepoon/buildwithclaude. Almighty 3D asset
+  pipeline plugin: keyless remote Streamable HTTP MCP server (https://almighty.you/api/mcp) and Agent
+  Skill for 3D game asset workflows (GLB, Draco GLB, Mixamo FBX, USDZ, VRM, STL), verified Godot 4 / Unity
+  / Unreal Engine 5 / Blender 4.2+ / Three.js / Babylon.js import snippets, 25+ local zero-upload browser…'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

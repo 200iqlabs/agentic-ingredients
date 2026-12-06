@@ -1,0 +1,14 @@
+id: gh:insta-fusion/bettercallgpt
+name: insta-fusion/bettercallgpt
+url: https://github.com/insta-fusion/bettercallgpt
+type: collection
+description: 'Repository of plugin bettercallgpt listed in gh:davepoon/buildwithclaude. Put this Claude
+  Code session on a full-duplex voice call (Azure GPT Realtime or GPT-Live, macOS): talk while it codes,
+  interrupt anytime, hear results read back. Voice never approves permission prompts; they stay on the
+  keyboard.'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

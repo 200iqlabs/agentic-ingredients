@@ -1,0 +1,14 @@
+id: gh:mertkayacs/reevesagents-skill
+name: mertkayacs/reevesagents-skill
+url: https://github.com/mertkayacs/reevesagents-skill
+type: collection
+description: Repository of plugin reevesagents listed in gh:davepoon/buildwithclaude. Lets Claude Code
+  start other AI coding CLIs (Claude Code, Codex, Kimi, Qwen, OpenCode) in their own tmux windows, send
+  them prompts, read their output and stop them, through the reevesagents MCP server. Ships one skill
+  and the MCP config; needs the reevesagents npm package and tmux.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

@@ -1,0 +1,13 @@
+id: gh:obra/the-elements-of-style
+name: obra/the-elements-of-style
+url: https://github.com/obra/the-elements-of-style
+type: collection
+description: Repository of plugin elements-of-style listed in gh:obra/superpowers-marketplace. Writing
+  guidance based on William Strunk Jr.'s The Elements of Style (1918) - foundational rules for clear,
+  concise, grammatically correct writing
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:obra/superpowers-marketplace'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

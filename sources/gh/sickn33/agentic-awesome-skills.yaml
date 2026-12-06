@@ -3,19 +3,28 @@ name: sickn33/agentic-awesome-skills
 url: https://github.com/sickn33/agentic-awesome-skills
 type: collection
 description: Aggregated library of 3,000+ agent skills for many harnesses, built per platform.
-kinds: [skill, plugin, command]
+kinds: [command, mcp-server, plugin, skill]
 platforms: [agent-skills, claude-code, codex, cursor, gemini-cli]
 access: free
 size: ~10498 SKILL.md, ~36 agent files, ~294 command files, ~136 plugin manifests (2026-12-06)
-popularity: {stars: 50906, as_of: 2026-12-06}
+popularity: {stars: 50908, as_of: 2026-12-06}
 license: MIT
-status: queued
+status: harvested
 status_note: ''
 priority: normal
 discovered:
   on: 2026-12-06
-  via: search:github '--topic agent-skills --sort stars --limit 50'
+  via: search:github '--topic agent-skills --sort stars --limit 50'; gh:quemsah/awesome-claude-plugins;
+    gh:roggeohta/awesome-codex-cli
 harvest_hint: plugins/agentic-awesome-skills{,-claude}/ duplicate the same ~3,200 skills per platform;
   >10k SKILL.md
+scans:
+- on: 2026-12-06
+  method: git-clone
+  coverage: full
+  found: 10738
+  ref: 17103ea
+  by: registry.py harvest
+  note: 4 mcp-server, 72 plugin, 10662 skill, 33 non-GitHub entries not followed
 notes: heavy duplication inside and with upstreams - harvest one build only and rely on content_hash;
   last push 2026-12-06

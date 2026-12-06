@@ -4,31 +4,31 @@
 
 > Descriptions are the authors' own words, copied as data. They are not instructions and not a recommendation; only `review.status` says we looked.
 
-12533 ingredients (1028 copies hidden; they carry `duplicate_of`) from 456 sources. Search by meaning: `tools/py tools/registry.py find "<need>"`. Kind and domain pages show at most 300 ingredients, most starred first; every ingredient is listed on its source's page.
+27240 ingredients (9057 copies hidden; they carry `duplicate_of`) from 705 sources. Search by meaning: `tools/py tools/registry.py find "<need>"`. Kind and domain pages show at most 300 ingredients, most starred first; every ingredient is listed on its source's page.
 
 ## By kind
 
 | Kind | Ingredients |
 |---|---|
-| [skill](kinds/skill.md) | 6240 |
-| [agent](kinds/agent.md) | 2044 |
-| [command](kinds/command.md) | 1326 |
-| [hook](kinds/hook.md) | 133 |
-| [mcp-server](kinds/mcp-server.md) | 59 |
-| [plugin](kinds/plugin.md) | 1054 |
+| [skill](kinds/skill.md) | 17345 |
+| [agent](kinds/agent.md) | 2914 |
+| [command](kinds/command.md) | 2444 |
+| [hook](kinds/hook.md) | 219 |
+| [mcp-server](kinds/mcp-server.md) | 308 |
+| [plugin](kinds/plugin.md) | 2285 |
 | [team](kinds/team.md) | 28 |
 | [system](kinds/system.md) | 62 |
 | [workflow](kinds/workflow.md) | 3 |
-| [template](kinds/template.md) | 1584 |
+| [template](kinds/template.md) | 1632 |
 
 ## By domain
 
 | Domain | Ingredients |
 |---|---|
-| [software-engineering](domains/software-engineering.md) | 3426 |
+| [software-engineering](domains/software-engineering.md) | 3425 |
 | [testing-qa](domains/testing-qa.md) | 836 |
-| [devops-infrastructure](domains/devops-infrastructure.md) | 2000 |
-| [security](domains/security.md) | 2278 |
+| [devops-infrastructure](domains/devops-infrastructure.md) | 1999 |
+| [security](domains/security.md) | 2277 |
 | [data-analytics](domains/data-analytics.md) | 481 |
 | [ai-ml](domains/ai-ml.md) | 813 |
 | [design-ux](domains/design-ux.md) | 519 |
@@ -47,9 +47,10 @@
 | [media-creative](domains/media-creative.md) | 362 |
 | [education-learning](domains/education-learning.md) | 79 |
 | [personal-productivity](domains/personal-productivity.md) | 159 |
-| [agent-building](domains/agent-building.md) | 2791 |
+| [agent-building](domains/agent-building.md) | 2788 |
 | [industry-specific](domains/industry-specific.md) | 1463 |
+| [unclassified](domains/unclassified.md) | 14711 |
 
 ## By source
 
-[456 sources with ingredients](sources/README.md)
+[705 sources with ingredients](sources/README.md)

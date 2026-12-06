@@ -1,0 +1,13 @@
+id: gh:hanshs474/movoa-mcp
+name: hanshs474/movoa-mcp
+url: https://github.com/hanshs474/movoa-mcp
+type: collection
+description: 'Repository of plugin movoa listed in gh:davepoon/buildwithclaude. MCP server and video generation
+  skill for movoa.ai: generate short video clips with synchronized audio from text prompts or photos using
+  your MOVOA_API_KEY.'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

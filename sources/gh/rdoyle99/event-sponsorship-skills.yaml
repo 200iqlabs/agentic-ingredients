@@ -1,0 +1,14 @@
+id: gh:rdoyle99/event-sponsorship-skills
+name: rdoyle99/event-sponsorship-skills
+url: https://github.com/rdoyle99/event-sponsorship-skills
+type: collection
+description: 'Repository of plugin event-sponsorship-skills listed in gh:davepoon/buildwithclaude. Skills
+  for event and conference sponsorship work on live data: sponsorship context, find sponsors for an event,
+  price packages, draft a prospectus, draft sponsor outreach, vet a trade show, budget a booth, track
+  where competitors exhibit, build an events calendar. Adds 9 skills and the hosted ConferenceDB MCP ser…'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

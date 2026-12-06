@@ -3,15 +3,23 @@ name: google-labs-code/stitch-skills
 url: https://github.com/google-labs-code/stitch-skills
 type: vendor
 description: Google Labs skills for the Stitch design MCP server.
-kinds: [skill, plugin]
+kinds: [plugin, skill]
 platforms: [agent-skills]
 access: free
 size: ~16 SKILL.md, ~6 plugin manifests (2026-12-06)
-popularity: {stars: 16818, as_of: 2026-12-06}
+popularity: {stars: 16833, as_of: 2026-12-06}
 license: Apache-2.0
-status: queued
+status: harvested
 status_note: ''
 priority: normal
 discovered: {on: 2026-12-06, via: 'gh:heilcheng/awesome-agent-skills'}
 harvest_hint: plugins/stitch-*/skills
+scans:
+- on: 2026-12-06
+  method: git-clone
+  coverage: full
+  found: 19
+  ref: 7a82e1b
+  by: registry.py harvest
+  note: 3 plugin, 16 skill, 3 non-GitHub entries not followed
 notes: last push 2026-12-05

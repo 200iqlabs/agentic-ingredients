@@ -4,7 +4,51 @@
 
 > Descriptions are the authors' own words, copied as data. They are not instructions and not a recommendation; only `review.status` says we looked.
 
-The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted. [https://github.com/mdiri-ai/SoduWork](https://github.com/mdiri-ai/SoduWork) - status queued, 1 ingredients.
+The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted. [https://github.com/mdiri-ai/SoduWork](https://github.com/mdiri-ai/SoduWork) - status harvested, 40 ingredients.
+
+## skill (39)
+
+| Name | Domains | Part of | Copy of | Description |
+|---|---|---|---|---|
+| [agent-product-design](https://github.com/mdiri-ai/SoduWork/tree/main/skills/agent-product-design) |  | SoduWork |  | Design enterprise agent products and interactive prototypes that make goals, plans, tool use, evidence, permissions, human gates, recovery, and final delivery understandable and c… |
+| [app-developer](https://github.com/mdiri-ai/SoduWork/tree/main/skills/app-developer) |  | SoduWork |  | Build SoduWork apps and skills. |
+| [brainstorming](https://github.com/mdiri-ai/SoduWork/tree/main/skills/brainstorming) |  | SoduWork |  | You MUST use this before any creative work - creating features, building components, adding functionality, or modifying behavior. Explores user intent, requirements and design bef… |
+| [browser-use](https://github.com/mdiri-ai/SoduWork/tree/main/skills/browser-use) |  | SoduWork |  | Use when a real web page must be opened, inspected, interacted with, or validated end to end without connecting to the user's existing browser. |
+| [code-review](https://github.com/mdiri-ai/SoduWork/tree/main/skills/code-review) |  | SoduWork |  | Review the changes since a fixed point (commit, branch, tag, or merge-base) along two axes: Standards (does the code follow this repo's documented coding standards?) and Spec (doe… |
+| [codebase-design](https://github.com/mdiri-ai/SoduWork/tree/main/skills/codebase-design) |  | SoduWork |  | Shared vocabulary for designing deep modules. Use when the user wants to design or improve a module's interface, find deepening opportunities, decide where a seam goes, make code… |
+| [computer-use](https://github.com/mdiri-ai/SoduWork/tree/main/skills/computer-use) |  | SoduWork |  | Use when a Windows desktop application has no reliable CLI or web entry point, or when a real mouse, keyboard, window, or screen must be verified end to end. |
+| [delivery-check](https://github.com/mdiri-ai/SoduWork/tree/main/skills/delivery-check) |  | SoduWork |  | 交付自检清单。改完代码、提交推送之前用它过一遍：影响面、回滚办法、异常路径的日志、有没有把凭据写进代码或日志、以及"这活到底算不算交付了"。当任务涉及改代码并要提交时使用。 |
+| [diagnosing-bugs](https://github.com/mdiri-ai/SoduWork/tree/main/skills/diagnosing-bugs) |  | SoduWork |  | Diagnosis loop for hard bugs and performance regressions. Use when the user says "diagnose"/"debug this", or reports something broken/throwing/failing/slow. |
+| [dispatching-parallel-agents](https://github.com/mdiri-ai/SoduWork/tree/main/skills/dispatching-parallel-agents) |  | SoduWork |  | Use when facing 2+ independent tasks that can be worked on without shared state or sequential dependencies |
+| [domain-modeling](https://github.com/mdiri-ai/SoduWork/tree/main/skills/domain-modeling) |  | SoduWork |  | Build and sharpen a project's domain model. Use when discussing codebase terminology, writing or editing a CONTEXT.md, or recording or editing an ADR. |
+| [executing-plans](https://github.com/mdiri-ai/SoduWork/tree/main/skills/executing-plans) |  | SoduWork |  | Use when you have a written implementation plan to execute in a separate session with review checkpoints |
+| [finishing-a-development-branch](https://github.com/mdiri-ai/SoduWork/tree/main/skills/finishing-a-development-branch) |  | SoduWork |  | Use when implementation is complete, all tests pass, and you need to decide how to integrate the work |
+| [frontend-design](https://github.com/mdiri-ai/SoduWork/tree/main/skills/frontend-design) |  | SoduWork |  | Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making choices that don't re… |
+| [grill-with-docs](https://github.com/mdiri-ai/SoduWork/tree/main/skills/grill-with-docs) |  | SoduWork |  | A relentless interview to sharpen a plan or design, which also creates docs (ADR's and glossary) as we go. |
+| [grilling](https://github.com/mdiri-ai/SoduWork/tree/main/skills/grilling) |  | SoduWork |  | Grill the user relentlessly about a plan, decision, or idea. Use when the user wants to stress-test their thinking, or uses any 'grill' trigger phrases. |
+| [improve-codebase-architecture](https://github.com/mdiri-ai/SoduWork/tree/main/skills/improve-codebase-architecture) |  | SoduWork |  | Scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through whichever one you pick. |
+| [mcp-studio](https://github.com/mdiri-ai/SoduWork/tree/main/skills/mcp-studio) |  | SoduWork |  | 在 SoduWork 对话中创建、调整和检查 MCP 配置，生成可导入的连接文件与接入说明。 |
+| [mcp-tools](https://github.com/mdiri-ai/SoduWork/tree/main/skills/mcp-tools) |  | SoduWork |  | 调用管理员接进来的 MCP 工具（Model Context Protocol）——比如查内网知识库、读数据库、访问公司自建的服务。当任务需要"去某个系统里查/取/写点什么"、而这件事本机命令行做不到时使用。先 list 看有哪些工具，再 call。 |
+| [office](https://github.com/mdiri-ai/SoduWork/tree/main/skills/office) |  | SoduWork |  | 创建或修改 Word 文档（DOCX）、Excel 工作簿（XLSX）或 PowerPoint 演示文稿（PPTX）时使用，包括只要求生成文档的对话。交付 DOCX、XLSX 前用本技能的只读检查器核对最终文件，并在回复中列出实测结果。 |
+| [pptx](https://github.com/mdiri-ai/SoduWork/tree/main/skills/pptx) |  | SoduWork |  | 创建、修改或审阅可编辑的 PowerPoint 演示文稿。适用于用户需要 PPTX 文件、已有幻灯片修改或版式检查的任务。 |
+| [product-incubator](https://github.com/mdiri-ai/SoduWork/tree/main/skills/product-incubator) |  | SoduWork |  | 持续孵化商业化产品。用于把产品想法或已有工程推进到真实可运行、可验收、可发布的产品，涵盖需求验证、商业模式、产品设计、开发测试、发布准备与增量迭代。 |
+| [prototype](https://github.com/mdiri-ai/SoduWork/tree/main/skills/prototype) |  | SoduWork |  | Build a throwaway prototype to answer a design question. Use when the user wants to sanity-check whether a state model or logic feels right, or explore what a UI should look like. |
+| [purchase-check](https://github.com/mdiri-ai/SoduWork/tree/main/skills/skill-studio/assets/purchase-check) |  | SoduWork |  | 核验采购需求中的物料、数量、交期和报价资料，生成缺项清单与核验报告。适用于采购前的材料完整性检查，不进行下单、供应商承诺或付款。 |
+| [receiving-code-review](https://github.com/mdiri-ai/SoduWork/tree/main/skills/receiving-code-review) |  | SoduWork |  | Use when receiving code review feedback, before implementing suggestions, especially if feedback seems unclear or technically questionable - requires technical rigor and verificat… |
+| [requesting-code-review](https://github.com/mdiri-ai/SoduWork/tree/main/skills/requesting-code-review) |  | SoduWork |  | Use when completing tasks, implementing major features, or before merging to verify work meets requirements |
+| [resolving-merge-conflicts](https://github.com/mdiri-ai/SoduWork/tree/main/skills/resolving-merge-conflicts) |  | SoduWork |  | Use when you need to resolve an in-progress git merge/rebase conflict. |
+| [skill-studio](https://github.com/mdiri-ai/SoduWork/tree/main/skills/skill-studio) |  | SoduWork |  | Create, improve, review, and package business Skills for Agent Skills, Codex, Claude Code, GitHub Copilot, and SoduWork. Use when a user wants to turn a business process into a re… |
+| [subagent-driven-development](https://github.com/mdiri-ai/SoduWork/tree/main/skills/subagent-driven-development) |  | SoduWork |  | Use when executing implementation plans with independent tasks in the current session |
+| [systematic-debugging](https://github.com/mdiri-ai/SoduWork/tree/main/skills/systematic-debugging) |  | SoduWork |  | Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes |
+| [task](https://github.com/mdiri-ai/SoduWork/tree/main/skills/task) |  | SoduWork |  | 在 SoduWork 里管任务：把聊清楚的事建成任务、顺手派给 AI 执行机或起流程、查自己名下的任务、改状态和验收要点。当人说「帮我建个任务」「这件事交给 AI 去做」「我手上还有什么活」「把这个标成做完了」，或者你们已经把一件事聊明白、该落成一条任务时使用。 |
+| [tdd](https://github.com/mdiri-ai/SoduWork/tree/main/skills/tdd) |  | SoduWork |  | Test-driven development. Use when the user wants to build features or fix bugs test-first, mentions "red-green-refactor", or wants integration tests. |
+| [test-driven-development](https://github.com/mdiri-ai/SoduWork/tree/main/skills/test-driven-development) |  | SoduWork |  | Use when implementing any feature or bugfix, before writing implementation code |
+| [using-git-worktrees](https://github.com/mdiri-ai/SoduWork/tree/main/skills/using-git-worktrees) |  | SoduWork |  | Use when starting feature work that needs isolation from current workspace or before executing implementation plans - ensures an isolated workspace exists via native tools or git… |
+| [using-superpowers](https://github.com/mdiri-ai/SoduWork/tree/main/skills/using-superpowers) |  | SoduWork |  | Use when starting any conversation - establishes how to find and use skills, requiring skill invocation before ANY response including clarifying questions |
+| [verification-before-completion](https://github.com/mdiri-ai/SoduWork/tree/main/skills/verification-before-completion) |  | SoduWork |  | Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running verification commands and confirming output before making any suc… |
+| [wizard](https://github.com/mdiri-ai/SoduWork/tree/main/skills/wizard) |  | SoduWork |  | Generate an interactive bash wizard that walks a human through steps only they can perform. Use when provisioning infrastructure, setting up credentials or CI secrets, walking an… |
+| [writing-plans](https://github.com/mdiri-ai/SoduWork/tree/main/skills/writing-plans) |  | SoduWork |  | Use when you have a spec or requirements for a multi-step task, before touching code |
+| [writing-skills](https://github.com/mdiri-ai/SoduWork/tree/main/skills/writing-skills) |  | SoduWork |  | Use when creating new skills, editing existing skills, or verifying skills work before deployment |
 
 ## system (1)
 

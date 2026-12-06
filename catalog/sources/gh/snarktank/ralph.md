@@ -4,7 +4,14 @@
 
 > Descriptions are the authors' own words, copied as data. They are not instructions and not a recommendation; only `review.status` says we looked.
 
-Ralph is an autonomous AI agent loop that runs repeatedly until all PRD items are complete. [https://github.com/snarktank/ralph](https://github.com/snarktank/ralph) - status queued, 1 ingredients.
+Ralph is an autonomous AI agent loop that runs repeatedly until all PRD items are complete. [https://github.com/snarktank/ralph](https://github.com/snarktank/ralph) - status harvested, 3 ingredients.
+
+## skill (2)
+
+| Name | Domains | Part of | Copy of | Description |
+|---|---|---|---|---|
+| [prd](https://github.com/snarktank/ralph/tree/main/skills/prd) |  | Ralph |  | Generate a Product Requirements Document (PRD) for a new feature. Use when planning a feature, starting a new project, or when asked to create a PRD. Triggers on: create a prd, wr… |
+| [ralph](https://github.com/snarktank/ralph/tree/main/skills/ralph) |  | Ralph |  | Convert PRDs to prd.json format for the Ralph autonomous agent system. Use when you have an existing PRD and need to convert it to Ralph's JSON format. Triggers on: convert this p… |
 
 ## workflow (1)
 

@@ -1,0 +1,14 @@
+id: gh:appstructai/appstruct-docs-claude-plugin
+name: appstructai/appstruct-docs-claude-plugin
+url: https://github.com/AppStructAI/appstruct-docs-claude-plugin
+type: collection
+description: Repository of plugin appstruct-docs listed in gh:davepoon/buildwithclaude. Connect Claude
+  Code to owned AppStruct Docs meeting notes and draft a source-grounded brief in the conversation. Includes
+  a manually invoked workflow and HTTP MCP config. Requires an AppStruct account, applicable Docs access
+  and a Docs read key. The bundled workflow does not create or edit documents.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

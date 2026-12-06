@@ -4,10 +4,16 @@
 
 > Descriptions are the authors' own words, copied as data. They are not instructions and not a recommendation; only `review.status` says we looked.
 
-Reliable Multi-Agent Orchestration Framework [https://github.com/VRSEN/agency-swarm](https://github.com/VRSEN/agency-swarm) - status queued, 1 ingredients.
+Reliable Multi-Agent Orchestration Framework [https://github.com/VRSEN/agency-swarm](https://github.com/VRSEN/agency-swarm) - status harvested, 2 ingredients.
 
 ## system (1)
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
 | [Agency Swarm](https://github.com/VRSEN/agency-swarm) | agent-building |  |  | Framework on the OpenAI Agents SDK for building an 'agency' of agents with defined roles and communication flows. Use it to code a business agency of collaborating agents. |
+
+## template (1)
+
+| Name | Domains | Part of | Copy of | Description |
+|---|---|---|---|---|
+| [writing-docs](https://github.com/VRSEN/agency-swarm/blob/main/.cursor/rules/writing-docs.mdc) |  | Agency Swarm |  | When writing or improving documentation for Agency Swarm, your primary goal is clarity for the target reader: show the information they need to complete the task, with enough cont… |

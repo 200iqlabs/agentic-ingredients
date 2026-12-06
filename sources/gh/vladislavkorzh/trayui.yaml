@@ -1,0 +1,14 @@
+id: gh:vladislavkorzh/trayui
+name: vladislavkorzh/trayui
+url: https://github.com/VladislavKorzh/trayui
+type: collection
+description: 'Repository of plugin trayui listed in gh:davepoon/buildwithclaude. Build and fix web pages
+  and app screens with Tray UI, an MIT-licensed design system in plain HTML and CSS: 108 components, 64
+  blocks (whole screens), 118 icons and 10 themes, and the typed React components in trayui-react. The
+  skill gives the agent the rules, every page of the docs as Markdown, and a bundled Node checker (scripts/…'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

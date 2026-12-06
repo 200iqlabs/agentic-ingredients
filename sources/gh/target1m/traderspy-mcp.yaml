@@ -1,0 +1,15 @@
+id: gh:target1m/traderspy-mcp
+name: target1m/traderspy-mcp
+url: https://github.com/target1m/traderspy-mcp
+type: collection
+description: Repository of plugin traderspy-mcp listed in gh:davepoon/buildwithclaude. TraderSpy — Read-only
+  smart money tracking, AI trading signals, and elite trader leaderboard for crypto futures. Track whale
+  positions across Binance, Hyperliquid, Bybit, and OKX. No order or withdrawal tools.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered:
+  on: 2026-12-06
+  via: gh:davepoon/buildwithclaude; gh:piebald-ai/awesome-gemini-cli-extensions
+harvest_hint: git clone; listed as a plugin in a marketplace.json

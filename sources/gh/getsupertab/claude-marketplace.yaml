@@ -1,0 +1,14 @@
+id: gh:getsupertab/claude-marketplace
+name: getsupertab/claude-marketplace
+url: https://github.com/getsupertab/claude-marketplace
+type: collection
+description: 'Repository of plugin tokentab listed in gh:davepoon/buildwithclaude. See what Claude Code
+  is spending while you work: every API call priced from the first prompt, a live cost pane, and budget
+  limits that warn or stop. No setup, no account, nothing sent over the network. A Claude Code mod; needs
+  Claude Code 2.1.304 or later.'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

@@ -14,7 +14,7 @@ status_note: ''
 priority: low
 discovered:
   on: 2026-12-06
-  via: search:github 'awesome agent skills --sort stars --limit 50'
+  via: search:github 'awesome agent skills --sort stars --limit 50'; gh:roggeohta/awesome-codex-cli
 harvest_hint: README.md
 leads_to: ['gh:anthropics/skills', 'gh:google/skills', 'gh:huggingface/skills', 'gh:microsoft/skills',
   'gh:muratcankoylan/agent-skills-for-context-engineering', 'gh:openai/skills', 'gh:orchestra-research/ai-research-skills',

@@ -1,0 +1,14 @@
+id: gh:rabbitdesigns22/claude-skills
+name: rabbitdesigns22/claude-skills
+url: https://github.com/RabbitDesigns22/claude-skills
+type: collection
+description: 'Repository of plugin rabbit-skills listed in gh:davepoon/buildwithclaude. 30 agent skills
+  from a small agency that runs 20+ Claude Code sessions in parallel for real clients: get it right the
+  first time, change without breaking, run many sessions without chaos, pick the right model per chat,
+  and sell on WhatsApp and Meta Ads.'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

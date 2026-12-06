@@ -1,0 +1,14 @@
+id: gh:hmarzban/nextcost
+name: hmarzban/nextcost
+url: https://github.com/HMarzban/nextcost
+type: collection
+description: 'Repository of plugin nextcost listed in gh:davepoon/buildwithclaude. A band above the prompt
+  that prices the next message before it is sent: a countdown to the prompt cache going cold and what
+  re-warming it will cost, plus session cost, context fill and the 5-hour and weekly limits. A Claude
+  Code mod; it never calls a model or sends data.'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

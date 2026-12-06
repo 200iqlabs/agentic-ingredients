@@ -12,7 +12,9 @@ license: unknown
 status: skipped
 status_note: copies of anthropics/skills
 priority: low
-discovered: {on: 2026-12-06, via: 'search:github ''awesome claude code --sort stars --limit 50'''}
+discovered:
+  on: 2026-12-06
+  via: search:github 'awesome claude code --sort stars --limit 50'; gh:roggeohta/awesome-codex-cli
 harvest_hint: <skill>/SKILL.md copies
 leads_to: ['gh:anthropics/skills', 'gh:lackeyjb/playwright-skill', 'gh:mhattingpete/claude-skills-marketplace',
   'gh:obra/superpowers']

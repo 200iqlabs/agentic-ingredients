@@ -1,0 +1,14 @@
+id: gh:saeedahmadicp/ti-edgeai-skills
+name: saeedahmadicp/ti-edgeai-skills
+url: https://github.com/saeedahmadicp/ti-edgeai-skills
+type: collection
+description: 'Repository of plugin ti-edgeai-skills listed in gh:davepoon/buildwithclaude. Train, compile,
+  deploy and profile neural networks on Texas Instruments Edge AI processors (C7x/MMA with TIDL: TDA4VM,
+  AM68A, AM69A, AM67A, AM62A). Five skills cover TIDL compilation and int8 calibration in Docker, host-vs-board
+  output checks, edgeai-gst-apps configs and per-layer profiling. Asks before any board-state c…'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

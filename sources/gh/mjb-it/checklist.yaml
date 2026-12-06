@@ -1,0 +1,15 @@
+id: gh:mjb-it/checklist
+name: mjb-it/checklist
+url: https://github.com/mjb-it/checklist
+type: collection
+description: 'Repository of plugin checklist listed in gh:davepoon/buildwithclaude. A per-session checklist
+  pane beside the chat: each item has a number, a title, an optional one-line detail, and a status of
+  open, done, or dropped. /checklist adds, edits, moves, and marks items; a click on a row toggles it;
+  and a checklist tool lets Claude add items and tick them off as it finishes them. Every session keeps
+  it…'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

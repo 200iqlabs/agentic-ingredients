@@ -1,0 +1,13 @@
+id: gh:robinfaraj/postel-mcp
+name: robinfaraj/postel-mcp
+url: https://github.com/robinfaraj/postel-mcp
+type: collection
+description: Repository of plugin postel listed in gh:davepoon/buildwithclaude. Find what's going viral
+  in your niche, write your version in your own voice, and schedule it to X, LinkedIn, Bluesky, Mastodon,
+  YouTube and TikTok through your Postel account. A remote MCP server (OAuth) plus a writing skill.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

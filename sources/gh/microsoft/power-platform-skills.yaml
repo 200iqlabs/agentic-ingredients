@@ -3,17 +3,25 @@ name: microsoft/power-platform-skills
 url: https://github.com/microsoft/power-platform-skills
 type: vendor
 description: Microsoft's plugin marketplace for Power Platform (Power Pages, canvas apps, mobile).
-kinds: [skill, agent, plugin, hook]
+kinds: [agent, hook, mcp-server, plugin, skill, template]
 platforms: [copilot, claude-code, agent-skills]
 access: free
 size: ~135 SKILL.md, ~28 agent files, ~22 plugin manifests (2026-12-06)
-popularity: {stars: 1212, as_of: 2026-12-06}
+popularity: {stars: 1213, as_of: 2026-12-06}
 license: MIT
-status: queued
+status: harvested
 status_note: ''
 priority: normal
 discovered:
   on: 2026-12-06
   via: search:github '--topic claude-code-skills --sort stars --limit 50'
 harvest_hint: plugins/<product>/skills/*/SKILL.md
+scans:
+- on: 2026-12-06
+  method: git-clone
+  coverage: full
+  found: 189
+  ref: 0ba28bb
+  by: registry.py harvest
+  note: 28 agent, 9 hook, 6 mcp-server, 10 plugin, 135 skill, 1 template, 2 non-GitHub entries not followed
 notes: last push 2026-12-06

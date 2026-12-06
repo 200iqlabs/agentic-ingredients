@@ -14,7 +14,7 @@ status_note: git submodules are not harvested (cloned without them)
 priority: high
 discovered:
   on: 2026-12-06
-  via: search:github '--topic skills --sort stars --limit 50'; gh:voltagent/awesome-agent-skills
+  via: search:github '--topic skills --sort stars --limit 50'; gh:voltagent/awesome-agent-skills; gh:quemsah/awesome-claude-plugins
 harvest_hint: skills/<product>/<skill>/SKILL.md; gemini-extension.json
 leads_to: ['gh:googlecloudplatform/alloydb-omni-plugin', 'gh:googlecloudplatform/alloydb-plugin', 'gh:googlecloudplatform/bigquery-data-analytics-plugin',
   'gh:googlecloudplatform/cloud-bigtable-ecosystem', 'gh:googlecloudplatform/cloud-sql-mysql-plugin',

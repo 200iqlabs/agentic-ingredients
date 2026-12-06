@@ -1,0 +1,15 @@
+id: gh:choiyounggi/linkly
+name: choiyounggi/linkly
+url: https://github.com/choiyounggi/linkly
+type: collection
+description: Repository of plugin lnpl, lnpl-mcp listed in gh:davepoon/buildwithclaude. Authoring and
+  verification for LNPL, the language of the linkly LLM-native platform (declare entities, services and
+  workflows; the compiler lowers them to a semantic IR that runs on an interpreter or compiles through
+  MLIR to a native binary). LNPL's verb vocabulary is closed and absent from model training data, so a
+  plausi…
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

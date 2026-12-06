@@ -3,14 +3,14 @@ name: NeoLabHQ/context-engineering-kit
 url: https://github.com/NeoLabHQ/context-engineering-kit
 type: collection
 description: Context-engineering skills, agents and plugins (~200 skills incl. Antigravity copies).
-kinds: [skill, agent, plugin]
+kinds: [agent, command, hook, plugin, skill]
 platforms: [claude-code]
 access: free
 size: ~204 SKILL.md, ~63 agent files, ~1 command files, ~15 plugin manifests, 1 gemini-extension.json
   (2026-12-06)
 popularity: {stars: 1874, as_of: 2026-12-06}
 license: GPL-3.0
-status: queued
+status: harvested
 status_note: ''
 priority: normal
 discovered:
@@ -18,4 +18,12 @@ discovered:
   via: search:github 'skills marketplace --sort stars --limit 50'; gh:hesreallyhim/awesome-claude-code;
     gh:voltagent/awesome-agent-skills
 harvest_hint: plugins/<plugin>/, antigravity/skills (copies)
+scans:
+- on: 2026-12-06
+  method: git-clone
+  coverage: full
+  found: 284
+  ref: 23e2428
+  by: registry.py harvest
+  note: 63 agent, 1 command, 1 hook, 15 plugin, 204 skill
 notes: last push 2026-08-26

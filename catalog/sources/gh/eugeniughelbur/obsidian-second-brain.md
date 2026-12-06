@@ -4,7 +4,73 @@
 
 > Descriptions are the authors' own words, copied as data. They are not instructions and not a recommendation; only `review.status` says we looked.
 
-Persistent memory for Claude Code, Codex and 6 other AI agents, stored as plain markdown in your Obsidian vault. New: Crew, one shared logbook so Claude Code, Codex, Cursor and Grok Bot know what each other did. 48 commands: semantic search, self-rewriting notes, key-less research, scheduled agents. [https://github.com/eugeniughelbur/obsidian-second-brain](https://github.com/eugeniughelbur/obsidian-second-brain) - status queued, 1 ingredients.
+Persistent memory for Claude Code, Codex and 6 other AI agents, stored as plain markdown in your Obsidian vault. New: Crew, one shared logbook so Claude Code, Codex, Cursor and Grok Bot know what each other did. 48 commands: semantic search, self-rewriting notes, key-less research, scheduled agents. [https://github.com/eugeniughelbur/obsidian-second-brain](https://github.com/eugeniughelbur/obsidian-second-brain) - status harvested, 52 ingredients.
+
+## skill (1)
+
+| Name | Domains | Part of | Copy of | Description |
+|---|---|---|---|---|
+| [obsidian-second-brain](https://github.com/eugeniughelbur/obsidian-second-brain/blob/main/SKILL.md) |  | obsidian-second-brain |  | Operate any Obsidian vault as a living, self-rewriting second brain (an evolution of Karpathy's LLM Wiki pattern: sources rewrite existing pages, contradictions reconcile automati… |
+
+## command (49)
+
+| Name | Domains | Part of | Copy of | Description |
+|---|---|---|---|---|
+| [create-command](https://github.com/eugeniughelbur/obsidian-second-brain/blob/main/commands/create-command.md) |  | obsidian-second-brain |  | Create a new obsidian-second-brain command via interview - zero markdown editing required |
+| [crew](https://github.com/eugeniughelbur/obsidian-second-brain/blob/main/commands/crew.md) |  | obsidian-second-brain |  | Share a plain-folder logbook across Claude Code, Codex, Cursor, and Grok Bot |
+| [idea-discovery](https://github.com/eugeniughelbur/obsidian-second-brain/blob/main/commands/idea-discovery.md) |  | obsidian-second-brain |  | Surface 3-5 next-direction candidates by reading ungraduated ideas, open project questions, and orphan research notes - what is worth working on next |
+| [notebooklm](https://github.com/eugeniughelbur/obsidian-second-brain/blob/main/commands/notebooklm.md) |  | obsidian-second-brain |  | Vault-first source-grounded research via Gemini File Search. One command, no browser. The grounded parallel to /research-deep (which is open-web via Perplexity). |
+| [obsidian-architect](https://github.com/eugeniughelbur/obsidian-second-brain/blob/main/commands/obsidian-architect.md) |  | obsidian-second-brain |  | Scan a codebase and write a maintained set of architecture notes into the vault - overview, per-module notes, key decisions. Re-run to refresh without clobbering your edits |
+| [obsidian-board](https://github.com/eugeniughelbur/obsidian-second-brain/blob/main/commands/obsidian-board.md) |  | obsidian-second-brain |  | Show or update a kanban board - flags overdue items, updates from conversation |
+| [obsidian-board-hygiene](https://github.com/eugeniughelbur/obsidian-second-brain/blob/main/commands/obsidian-board-hygiene.md) |  | obsidian-second-brain |  | Bulk-triage a kanban board - surface stale items and archive, reschedule, or mark them done in one pass |
+| [obsidian-brainstorm](https://github.com/eugeniughelbur/obsidian-second-brain/blob/main/commands/obsidian-brainstorm.md) |  | obsidian-second-brain |  | Multi-turn Socratic brainstorm - one question per turn until the idea converges, then a design note with named alternatives and one recommendation |
+| [obsidian-calendar](https://github.com/eugeniughelbur/obsidian-second-brain/blob/main/commands/obsidian-calendar.md) |  | obsidian-second-brain |  | One calendar command with four modes - agenda (read a snapshot), reconcile (vault vs calendar gaps), meeting (event to note), schedule (task to event) |
+| [obsidian-capture](https://github.com/eugeniughelbur/obsidian-second-brain/blob/main/commands/obsidian-capture.md) |  | obsidian-second-brain |  | Quick idea capture - zero friction, saves to your ideas folder and mentions in daily note |
+| [obsidian-catchup](https://github.com/eugeniughelbur/obsidian-second-brain/blob/main/commands/obsidian-catchup.md) |  | obsidian-second-brain |  | Review and process everything captured on the go from the Telegram journal bot - voice, text, images, PDFs, links - waiting in the catchup queue. You pull it when you are back at… |
+| [obsidian-challenge](https://github.com/eugeniughelbur/obsidian-second-brain/blob/main/commands/obsidian-challenge.md) |  | obsidian-second-brain |  | Red-team your current idea against your own vault history - finds contradictions, past failures, and flawed assumptions |
+| [obsidian-checkin](https://github.com/eugeniughelbur/obsidian-second-brain/blob/main/commands/obsidian-checkin.md) |  | obsidian-second-brain |  | Ask the owner whether old people and project notes still hold - shows what each note says and when it was last checked, re-asks until answered, saves the news |
+| [obsidian-connect](https://github.com/eugeniughelbur/obsidian-second-brain/blob/main/commands/obsidian-connect.md) |  | obsidian-second-brain |  | Bridge two unrelated domains using your vault's link graph - forces creative friction to spark new ideas |
+| [obsidian-daily](https://github.com/eugeniughelbur/obsidian-second-brain/blob/main/commands/obsidian-daily.md) |  | obsidian-second-brain |  | Create or update today's daily note - pulls calendar events, overdue tasks, and conversation context |
+| [obsidian-decide](https://github.com/eugeniughelbur/obsidian-second-brain/blob/main/commands/obsidian-decide.md) |  | obsidian-second-brain |  | Record decisions - lightweight by default (logged to project notes), or a full ADR record with --formal |
+| [obsidian-distill](https://github.com/eugeniughelbur/obsidian-second-brain/blob/main/commands/obsidian-distill.md) |  | obsidian-second-brain |  | Condense a long note or source into key claims, each tagged with provenance back to the exact source block it came from |
+| [obsidian-emerge](https://github.com/eugeniughelbur/obsidian-second-brain/blob/main/commands/obsidian-emerge.md) |  | obsidian-second-brain |  | Surface unnamed patterns from your recent notes - recurring themes, hidden connections, and conclusions you haven't explicitly stated |
+| [obsidian-export](https://github.com/eugeniughelbur/obsidian-second-brain/blob/main/commands/obsidian-export.md) |  | obsidian-second-brain |  | Export a clean structured snapshot of the vault that any agent or tool can consume - flat JSON, markdown index, or an OKF (Open Knowledge Format) bundle |
+| [obsidian-find](https://github.com/eugeniughelbur/obsidian-second-brain/blob/main/commands/obsidian-find.md) |  | obsidian-second-brain |  | Smart vault search - returns results with context, not just filenames |
+| [obsidian-graduate](https://github.com/eugeniughelbur/obsidian-second-brain/blob/main/commands/obsidian-graduate.md) |  | obsidian-second-brain |  | Promote an idea fragment into a full project spec with tasks, board entries, and structure |
+| [obsidian-health](https://github.com/eugeniughelbur/obsidian-second-brain/blob/main/commands/obsidian-health.md) |  | obsidian-second-brain |  | Run a vault health check - grouped by severity, detects contradictions, concept gaps, stale claims, and structural issues |
+| [obsidian-ingest](https://github.com/eugeniughelbur/obsidian-second-brain/blob/main/commands/obsidian-ingest.md) |  | obsidian-second-brain |  | Ingest a source or a resumable folder batch into the vault - update entities, consolidate concepts, and resolve contradictions. |
+| [obsidian-init](https://github.com/eugeniughelbur/obsidian-second-brain/blob/main/commands/obsidian-init.md) |  | obsidian-second-brain |  | Scan your vault and generate a _CLAUDE.md operating manual, index.md catalog, and log.md pointer |
+| [obsidian-learn](https://github.com/eugeniughelbur/obsidian-second-brain/blob/main/commands/obsidian-learn.md) |  | obsidian-second-brain |  | Review vault learnings, prune stale ones, surface active patterns - the vault's lessons compound or expire |
+| [obsidian-log](https://github.com/eugeniughelbur/obsidian-second-brain/blob/main/commands/obsidian-log.md) |  | obsidian-second-brain |  | Log this work or dev session to the vault - infers project from context |
+| [obsidian-merge](https://github.com/eugeniughelbur/obsidian-second-brain/blob/main/commands/obsidian-merge.md) |  | obsidian-second-brain |  | Merge two near-duplicate notes found by /obsidian-health into one - dry run by default, redirects the retired note rather than deleting it |
+| [obsidian-panel](https://github.com/eugeniughelbur/obsidian-second-brain/blob/main/commands/obsidian-panel.md) |  | obsidian-second-brain |  | Convene a panel of distinct perspectives on a decision - one independent verdict per lens, then a synthesis. A multi-persona complement to /obsidian-challenge |
+| [obsidian-person](https://github.com/eugeniughelbur/obsidian-second-brain/blob/main/commands/obsidian-person.md) |  | obsidian-second-brain |  | Create or update a person note from conversation context |
+| [obsidian-project](https://github.com/eugeniughelbur/obsidian-second-brain/blob/main/commands/obsidian-project.md) |  | obsidian-second-brain |  | Create or update a project note - adds to board and daily note automatically |
+| [obsidian-projects](https://github.com/eugeniughelbur/obsidian-second-brain/blob/main/commands/obsidian-projects.md) |  | obsidian-second-brain |  | Live project status from git + local docs - infers all context from vault notes, no config required |
+| [obsidian-recap](https://github.com/eugeniughelbur/obsidian-second-brain/blob/main/commands/obsidian-recap.md) |  | obsidian-second-brain |  | Summarize a time period from the vault - today, week, or month |
+| [obsidian-reconcile](https://github.com/eugeniughelbur/obsidian-second-brain/blob/main/commands/obsidian-reconcile.md) |  | obsidian-second-brain |  | Find and resolve contradictions in the vault - the vault maintains its own truth |
+| [obsidian-recurring](https://github.com/eugeniughelbur/obsidian-second-brain/blob/main/commands/obsidian-recurring.md) |  | obsidian-second-brain |  | Track a recurring obligation (payment, filing, ops) with a cadence and a computed next-due date |
+| [obsidian-reindex](https://github.com/eugeniughelbur/obsidian-second-brain/blob/main/commands/obsidian-reindex.md) |  | obsidian-second-brain |  | Refresh the vault's semantic search index and report coverage before and after |
+| [obsidian-retrieval-eval](https://github.com/eugeniughelbur/obsidian-second-brain/blob/main/commands/obsidian-retrieval-eval.md) |  | obsidian-second-brain |  | Measure how well vault search finds the right note for a natural-language question - recall@k and MRR, with the concrete failures |
+| [obsidian-review](https://github.com/eugeniughelbur/obsidian-second-brain/blob/main/commands/obsidian-review.md) |  | obsidian-second-brain |  | Generate a structured weekly or monthly review note from vault history |
+| [obsidian-save](https://github.com/eugeniughelbur/obsidian-second-brain/blob/main/commands/obsidian-save.md) |  | obsidian-second-brain |  | Save everything worth keeping from this conversation to the vault |
+| [obsidian-synthesize](https://github.com/eugeniughelbur/obsidian-second-brain/blob/main/commands/obsidian-synthesize.md) |  | obsidian-second-brain |  | Automatic synthesis - scans the vault for unnamed patterns and writes synthesis pages without being asked |
+| [obsidian-task](https://github.com/eugeniughelbur/obsidian-second-brain/blob/main/commands/obsidian-task.md) |  | obsidian-second-brain |  | Add a task to the right kanban board with inferred priority and due date |
+| [obsidian-visualize](https://github.com/eugeniughelbur/obsidian-second-brain/blob/main/commands/obsidian-visualize.md) |  | obsidian-second-brain |  | Generate a visual canvas map of your vault - see the shape of your second brain and how knowledge connects |
+| [obsidian-world](https://github.com/eugeniughelbur/obsidian-second-brain/blob/main/commands/obsidian-world.md) |  | obsidian-second-brain |  | Load your identity, values, priorities, and current state in one shot - with progressive context levels to avoid burning tokens |
+| [podcast](https://github.com/eugeniughelbur/obsidian-second-brain/blob/main/commands/podcast.md) |  | obsidian-second-brain |  | Extract metadata, transcript, and summary from a podcast episode, saved as an AI-first note in the vault |
+| [research](https://github.com/eugeniughelbur/obsidian-second-brain/blob/main/commands/research.md) |  | obsidian-second-brain |  | Web research with citations - Perplexity's Agent API when an API key is set, free key-less sources (Wikipedia, HackerNews, arXiv, Reddit, and more) otherwise. Deep dossier with su… |
+| [research-deep](https://github.com/eugeniughelbur/obsidian-second-brain/blob/main/commands/research-deep.md) |  | obsidian-second-brain |  | Vault-first deep research - scans the vault, fills gaps (Perplexity + Grok when keyed, free key-less sources otherwise), synthesizes a delta, then propagates updates across people… |
+| [vault-deep-synthesis](https://github.com/eugeniughelbur/obsidian-second-brain/blob/main/commands/vault-deep-synthesis.md) |  | obsidian-second-brain |  | Deep cross-reference of everything the vault knows about one topic - agreements, contradictions, stale claims, and coverage gaps. Pure vault, no network |
+| [x-pulse](https://github.com/eugeniughelbur/obsidian-second-brain/blob/main/commands/x-pulse.md) |  | obsidian-second-brain |  | Scan X for what's trending in a topic - themes, voices, hooks, and post ideas powered by Grok x_search |
+| [x-read](https://github.com/eugeniughelbur/obsidian-second-brain/blob/main/commands/x-read.md) |  | obsidian-second-brain |  | Deep-read an X (Twitter) post via Grok x_search - verbatim post, thread, TL;DR, claims, reply sentiment, voices to watch |
+| [youtube](https://github.com/eugeniughelbur/obsidian-second-brain/blob/main/commands/youtube.md) |  | obsidian-second-brain |  | Extract transcript, metadata, and top comments from a YouTube video - summarized via Gemini (free tier) or Grok and saved to vault. Add --visual to also read the video's frames (s… |
+
+## hook (1)
+
+| Name | Domains | Part of | Copy of | Description |
+|---|---|---|---|---|
+| [repository hooks](https://github.com/eugeniughelbur/obsidian-second-brain/blob/main/hooks/hooks.json) |  | obsidian-second-brain |  | Hooks on: PostCompact, PostToolUse, SessionEnd, SessionStart, Stop. |
 
 ## system (1)
 

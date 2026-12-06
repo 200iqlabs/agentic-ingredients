@@ -1,0 +1,13 @@
+id: gh:kruhlikau/subagent-tuner
+name: kruhlikau/subagent-tuner
+url: https://github.com/Kruhlikau/subagent-tuner
+type: collection
+description: 'Repository of plugin subagent-tuner listed in gh:davepoon/buildwithclaude. Claude Code mod
+  that lets you choose the model and reasoning effort of every subagent: ask before it starts, take a
+  recommendation by task kind, or let a saved default replace what the agent requested.'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

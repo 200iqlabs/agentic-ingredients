@@ -1,0 +1,14 @@
+id: gh:nodegenie/awesome-agent-skills
+name: nodegenie/awesome-agent-skills
+url: https://github.com/nodegenie/awesome-agent-skills
+type: collection
+description: Repository of plugin usethisskill listed in gh:davepoon/buildwithclaude. Find agent skills
+  for a task, read side-by-side proofs of what they change, and safety-check any skill (even straight
+  from a GitHub link) before installing. Adds the find-proven-skill skill and the hosted Use This Skill
+  MCP server; no sign-in, no API key.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

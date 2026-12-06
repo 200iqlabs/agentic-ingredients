@@ -4,14 +4,22 @@ url: https://github.com/buildermethods/agent-os
 type: project
 description: Agent OS is a system for injecting your codebase standards and writing better specs for spec-driven
   development.
-kinds: [system]
+kinds: [command, system]
 platforms: [claude-code, cursor, generic]
 access: free
 popularity: {stars: 5676, as_of: 2026-12-06}
 license: MIT
-status: queued
+status: harvested
 status_note: ''
 priority: normal
 discovered: {on: 2026-12-06, via: known}
 harvest_hint: git clone (shallow); whole-repository ingredient written by ingredient import
+scans:
+- on: 2026-12-06
+  method: git-clone
+  coverage: full
+  found: 5
+  ref: e892e61
+  by: registry.py harvest
+  note: 5 command
 notes: last push 2026-10-07

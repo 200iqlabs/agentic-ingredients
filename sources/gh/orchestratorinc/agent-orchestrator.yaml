@@ -4,14 +4,22 @@ url: https://github.com/OrchestratorInc/agent-orchestrator
 type: project
 description: Plan, run and supervise fleets of agents from task to merged PR. Desktop (macOS, Windows,
   Linux) + iPhone & Android apps.  Supports Claude Code, Codex & 35+ coding agents.
-kinds: [system]
+kinds: [skill, system]
 platforms: [claude-code, codex, generic]
 access: free
-popularity: {stars: 15506, as_of: 2026-12-06}
+popularity: {stars: 15508, as_of: 2026-12-06}
 license: Apache-2.0
-status: queued
-status_note: ''
+status: partial
+status_note: git submodules are not harvested (cloned without them)
 priority: normal
 discovered: {on: 2026-12-06, via: 'search:github ''--topic=multi-agent --stars=>3000'''}
 harvest_hint: git clone (shallow); whole-repository ingredient written by ingredient import
+scans:
+- on: 2026-12-06
+  method: git-clone
+  coverage: sample
+  found: 29
+  ref: 7cdc152
+  by: registry.py harvest
+  note: 29 skill, 50 translated files skipped, 3 per-tool copies merged into their originals
 notes: last push 2026-12-06

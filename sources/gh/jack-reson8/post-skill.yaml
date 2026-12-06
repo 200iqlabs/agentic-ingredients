@@ -1,0 +1,15 @@
+id: gh:jack-reson8/post-skill
+name: jack-reson8/post-skill
+url: https://github.com/jack-reson8/post-skill
+type: collection
+description: 'Repository of plugin post listed in gh:davepoon/buildwithclaude. Share-image sets for Xiaohongshu
+  and X that look native: App Store poster layout, real screenshots, faithful app-UI mocks, charts instead
+  of tables, covers and a series layer for building in public, rendered from HTML templates to PNG.'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered:
+  on: 2026-12-06
+  via: gh:davepoon/buildwithclaude; gh:hashgraph-online/awesome-codex-plugins
+harvest_hint: git clone; listed as a plugin in a marketplace.json

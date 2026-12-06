@@ -1,0 +1,13 @@
+id: gh:annenkovlabs/dopamine-talk
+name: annenkovlabs/dopamine-talk
+url: https://github.com/AnnenkovLabs/dopamine-talk
+type: collection
+description: Repository of plugin dopamine-talk listed in gh:hashgraph-online/awesome-codex-plugins.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered:
+  on: 2026-12-06
+  via: gh:hashgraph-online/awesome-codex-plugins; gh:piebald-ai/awesome-gemini-cli
+harvest_hint: git clone; listed as a plugin in a marketplace.json

@@ -1,0 +1,16 @@
+id: gh:allxsmith/bestax-skills
+name: allxsmith/bestax-skills
+url: https://github.com/allxsmith/bestax-skills
+type: collection
+description: Repository of plugin bestax listed in gh:davepoon/buildwithclaude. Build with Bestax, React
+  components for Bulma v1. Seven Agent Skills for forms, layouts, theming, icons, custom components, CSS
+  size and migration from Bulma classes or older React Bulma libraries, plus the bestax-mcp server, which
+  answers questions about components, props, examples and CSS variables from a bundled index. Local st…
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered:
+  on: 2026-12-06
+  via: gh:davepoon/buildwithclaude; gh:piebald-ai/awesome-gemini-cli-extensions
+harvest_hint: git clone; listed as a plugin in a marketplace.json

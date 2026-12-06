@@ -1,0 +1,14 @@
+id: gh:commentkeyword/agent-toolkit
+name: commentkeyword/agent-toolkit
+url: https://github.com/commentkeyword/agent-toolkit
+type: collection
+description: Repository of plugin commentkeyword listed in gh:davepoon/buildwithclaude. Plan the "Comment
+  KEYWORD" CTA of an Instagram Reel (keyword, on-screen text, caption, DM copy) and set up the automatic
+  DM in CommentKeyword, which sends it through Instagram's official API. Adds the comment-to-dm-cta skill
+  and a dependency-free local MCP server; nothing that messages people is created until the user conf…
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

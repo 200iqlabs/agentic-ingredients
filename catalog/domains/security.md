@@ -4,7 +4,7 @@
 
 > Descriptions are the authors' own words, copied as data. They are not instructions and not a recommendation; only `review.status` says we looked.
 
-Application and infrastructure security - vulnerabilities, threat modelling, secrets, audits and compliance controls for code. 2278 ingredients; the 300 most starred are listed, the rest on the source pages.
+Application and infrastructure security - vulnerabilities, threat modelling, secrets, audits and compliance controls for code. 2277 ingredients; the 300 most starred are listed, the rest on the source pages.
 
 | Name | Kind | Domains | Source | Stars | Part of | Description |
 |---|---|---|---|---|---|---|

@@ -1,0 +1,14 @@
+id: gh:kitedotnew/kite-agent-plugins
+name: kitedotnew/kite-agent-plugins
+url: https://github.com/kitedotnew/kite-agent-plugins
+type: collection
+description: 'Repository of plugin kite listed in gh:davepoon/buildwithclaude. Design in Kite (kite.new),
+  a canvas your agents and your team share: Claude creates real, editable frames, text, components and
+  auto layout for app screens, user flows, landing pages and design systems in a file the team edits live.
+  Connects Kite''s hosted MCP server (https://kite.new/api/mcp, OAuth sign-in) plus the Kite design skil…'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

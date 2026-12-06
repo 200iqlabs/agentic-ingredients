@@ -1,0 +1,14 @@
+id: gh:ridelink0/claude-code-usage-limits
+name: ridelink0/claude-code-usage-limits
+url: https://github.com/ridelink0/claude-code-usage-limits
+type: collection
+description: Repository of plugin usage-limits listed in gh:davepoon/buildwithclaude. Reads how much of
+  your 5-hour and weekly Claude Code limit is left, converts it into turns of headroom rather than a percentage,
+  and plans the work to fit inside it. Detects plan tier, splits spend by model and project, and adds
+  a status line.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

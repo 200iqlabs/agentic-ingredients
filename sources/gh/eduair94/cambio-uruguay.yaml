@@ -1,0 +1,15 @@
+id: gh:eduair94/cambio-uruguay
+name: eduair94/cambio-uruguay
+url: https://github.com/eduair94/cambio-uruguay
+type: collection
+description: 'Repository of plugin cambio-uruguay listed in gh:davepoon/buildwithclaude. Uruguay money
+  and prices for Claude: live buy/sell rates of 45 casas de cambio and banks with the best place to buy
+  or sell (boards frozen for weeks are never named best), conversions and history; rentals with fair-rent
+  estimates and barrio comparisons; used cars with model prices and seller-declared risks; product and
+  off…'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

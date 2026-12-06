@@ -1,0 +1,14 @@
+id: gh:rdoyle99/communitymentions-plugin
+name: rdoyle99/communitymentions-plugin
+url: https://github.com/rdoyle99/communitymentions-plugin
+type: collection
+description: 'Repository of plugin communitymentions listed in gh:davepoon/buildwithclaude. Which subreddits
+  AI answers cite: describe a product or niche and it returns the subreddits where it fits, with how often
+  AI answers (OpenAI models, Perplexity, Gemini) cited each one and its member count; ask about one subreddit
+  and it returns its citations by engine, the kinds of questions those answers were about, an…'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

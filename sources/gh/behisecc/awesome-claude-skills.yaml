@@ -9,16 +9,80 @@ access: free
 size: 3 files, no recognised ingredient files (README list) (2026-12-06)
 popularity: {stars: 10534, as_of: 2026-12-06}
 license: unknown
-status: queued
+status: mined
 status_note: ''
 priority: normal
 discovered:
   on: 2026-12-06
   via: search:github 'skills claude in:name --sort stars --limit 50'
 harvest_hint: README.md
-leads_to: ['gh:anthropics/skills', 'gh:borghei/claude-skills', 'gh:cbrock84/headcount', 'gh:composiohq/awesome-claude-skills',
-  'gh:coreyhaines31/marketingskills', 'gh:deanpeters/product-manager-skills', 'gh:gooseworks-ai/goose-skills',
-  'gh:hashicorp/agent-skills', 'gh:jeffallan/claude-skills', 'gh:laolaoshiren/claude-code-skills-zh',
-  'gh:mhattingpete/claude-skills-marketplace', 'gh:mohitagw15856/pm-claude-skills', 'gh:obra/superpowers',
-  'gh:sergebulaev/linkedin-skills', 'gh:trailofbits/skills', 'gh:wondelai/skills', 'gh:ykdojo/claude-code-tips']
+leads_to: ['gh:0xarchiveio/0xarchive-quant', 'gh:0xs4n4tg/kinetograph', 'gh:0xs4n4tg/papercut-explainer',
+  'gh:1nickpappas/move-code-quality-skill', 'gh:8144225309/superscalar-mcp', 'gh:9929y/genai-mesh-gradient',
+  'gh:abe238/claude-video-plus', 'gh:abubakrchan/product-launch-motion', 'gh:activeloopai/hivemind', 'gh:adiny/moodtrip-hotel-search',
+  'gh:adriannoes/awesome-agentic-ai', 'gh:agamm/claude-code-owasp', 'gh:agent-cards/skill', 'gh:agent37-platform/agent37-skills-collection',
+  'gh:agentbay-ai/agentbay-skills', 'gh:agentrhq/webcmd', 'gh:agentward-ai/agentward', 'gh:agiwhitelist/auteur',
+  'gh:ajnart/self-host', 'gh:alexgreensh/anidoodle', 'gh:alextitonis/fly.ai', 'gh:alexyc9381/court-skill',
+  'gh:alisa0808/vibe-creating-skill', 'gh:alisa0808/vox-director', 'gh:almogbaku/debug-skill', 'gh:alterlab-ieu/alterlab-academic-skills',
+  'gh:alterlab-ieu/alterlab-fc-skills', 'gh:alterlab-ieu/alterlab_gameforge', 'gh:anthropics/skills',
+  'gh:apify/awesome-skills', 'gh:archcore-ai/archcore', 'gh:arcmira/mcp', 'gh:ashutos1997/claude-design-auditor-skill',
+  'gh:assafkip/claudemy', 'gh:astro-han/karpathy-llm-wiki', 'gh:ateymoori/oh-my-android', 'gh:athevon/genjutsu',
+  'gh:atlascloudai/awesome-seedance-2.5-prompts-skills', 'gh:avelikiy/great_cto', 'gh:avifenesh/agnix',
+  'gh:backnotprop/plannotator', 'gh:behisecc/vibesec-skill', 'gh:bitwize-music-studio/claude-ai-music-skills',
+  'gh:blackwell-systems/agent-lsp', 'gh:bluzername/claude-code-terminal-title', 'gh:borghei/claude-skills',
+  'gh:bria-ai/bria-skill', 'gh:cap-go/capgo-skills', 'gh:cbrock84/headcount', 'gh:chainaware/behavioral-prediction-mcp',
+  'gh:changwenc/understanding-ladder', 'gh:coffeefuelbump/csv-data-summarizer-claude-skill', 'gh:cognyai/claude-code-marketing-skills',
+  'gh:coinpaprika/skills', 'gh:composiohq/awesome-claude-skills', 'gh:conorbronsdon/avoid-ai-writing',
+  'gh:continuum-ai-corp/orcareplay', 'gh:coreyhaines31/marketingskills', 'gh:cosmoblk/email-marketing-bible',
+  'gh:csthink/dashmotion', 'gh:danjdewhurst/story-skills', 'gh:daxaur/openpaw', 'gh:deanpeters/product-manager-skills',
+  'gh:deapi-ai/claude-code-skills', 'gh:digidai/product-manager-skills', 'gh:digitalsamba/claude-code-video-toolkit',
+  'gh:eduardo-sl/go-agent-skills', 'gh:elithril/blender-kiln', 'gh:emaynard/claude-family-history-research-skill',
+  'gh:emblemcompany/agent-skills', 'gh:ericyoung-183/alpha-insights', 'gh:framix-team/skill-email-html-mjml',
+  'gh:galleonlabs/hypergrok-trading-desk', 'gh:geekjourneyx/md2wechat-skill', 'gh:glacierphonk/naming',
+  'gh:glitternetwork/pinme', 'gh:gooseworks-ai/goose-skills', 'gh:guia-matthieu/clawfu-skills', 'gh:gviiisen/repo-context-ledger',
+  'gh:hashicorp/agent-skills', 'gh:heshamfs/materials-simulation-skills', 'gh:hqhq1025/skill-optimizer',
+  'gh:huangchihhungleo/claude-real-video', 'gh:huifer/claude-ally-health', 'gh:human-avatar/skills-for-humanity',
+  'gh:humanpen/humanpen-skill', 'gh:iart-ai/motion-skills', 'gh:ilang-ai/imprint', 'gh:imbue-ai/blueprint',
+  'gh:infrasity-labs/dev-gtm-claude-skills', 'gh:inhouseseo/superseo-skills', 'gh:ivan-magda/claude-code-plugin-template',
+  'gh:jacob-g-park/polaris-datainsight-doc-extract', 'gh:jahro-console/unity-agent-skills', 'gh:jangtrinh/design-os-3d-blender',
+  'gh:janyork/llm-wiki-cli', 'gh:jasoncolapietro/suede-creator-skills', 'gh:jaypokale/chisle', 'gh:jeffallan/claude-skills',
+  'gh:jnmetacode/ai-shortfilm-prompts', 'gh:jnmetacode/shellward', 'gh:johell1ns/browser-search', 'gh:jonathimer/devmarketing-skills',
+  'gh:jthack/ffuf_claude_skill', 'gh:juliusbrussee/blueprint', 'gh:junshi-research/research-junshi', 'gh:junsw/feature-track',
+  'gh:k-dense-ai/claude-scientific-skills', 'gh:kalarislabs/research-agent-skills', 'gh:karanb192/itr-wala',
+  'gh:kerberosclaw/kc_ai_skills', 'gh:kklimuk/docx-cli', 'gh:krexa-xyz/skills', 'gh:krodak/clickup-cli',
+  'gh:kyy-logs/code-review-skill', 'gh:laolaoshiren/claude-code-skills-zh', 'gh:leularia/aria-icons',
+  'gh:linked-api/linkedin-skills', 'gh:ljx-chase/research-field-onboarding', 'gh:lucasbabur/jp-essay',
+  'gh:luchasarie/bro-skill', 'gh:luoyuctl/agenttrace', 'gh:mailtrap/mailtrap-skills', 'gh:manavmishra/zeroslop',
+  'gh:mattjoyce/kanban-skill', 'gh:metcalfsolutions/satori', 'gh:mhattingpete/claude-skills-marketplace',
+  'gh:michalparkola/tapestry-skills', 'gh:mohitagw15856/pm-claude-skills', 'gh:morluto/rea', 'gh:necmttn/ax',
+  'gh:noizai/skills', 'gh:nowork-studio/notfair', 'gh:nowork-studio/toprank', 'gh:obra/superpowers', 'gh:octav-labs/octav-api-skill',
+  'gh:olgasafonova/skillcheck-free', 'gh:omkamal/pypict-claude-skill', 'gh:orkas-ai/orkas-videostudio',
+  'gh:pjt222/agent-almanac', 'gh:plasma-ai/wiki', 'gh:polaroteam/moltdj-skill', 'gh:praneybehl/llm-wiki-plugin',
+  'gh:product-on-purpose/pm-skills', 'gh:qdrant/skills', 'gh:qiuner/birdview', 'gh:raphaelchristi/harness-evolver',
+  'gh:rebelytics/one-skill-to-rule-them-all', 'gh:riothegreat-ai/agentfund-mcp', 'gh:rrrrrredy/research-toolkit',
+  'gh:ryanbbrown/revealjs-skill', 'gh:salespeak-ai/buyer-eval-skill', 'gh:sanjay3290/ai-skills', 'gh:santifer/career-ops',
+  'gh:screenpipe/screenpipe', 'gh:seifbenayed/claude-code-sdk', 'gh:sergebulaev/linkedin-skills', 'gh:serhiikorniienko/bullshit-detector',
+  'gh:serpro69/claude-toolbox', 'gh:shenysun/skills-manager', 'gh:shepsci/kaggle-skill', 'gh:shmlkv/dna-claude-analysis',
+  'gh:smerchek/claude-epub-skill', 'gh:smixs/creative-director-skill', 'gh:sneg55/agent-starter', 'gh:socai-io/jev-social',
+  'gh:sonilo-ai/skills', 'gh:spartan-stratos/spartan-ai-toolkit', 'gh:square-zero-labs/video-prompting-skill',
+  'gh:superdesigndev/superdesign-skill', 'gh:swarmclawai/swarmclaw', 'gh:swarmclawai/swarmvault', 'gh:swaylq/master-skill',
+  'gh:swiftner/factory-floor', 'gh:takechanman1228/claude-ecom', 'gh:takechanman1228/claude-persona',
+  'gh:talkstream/ru-text', 'gh:tanweai/pua', 'gh:tasteray/skills', 'gh:testdino-hq/playwright-skill',
+  'gh:texasbedouin/vibe-check', 'gh:theqmaks/crowdcast', 'gh:tjqscott/dory', 'gh:tlgrcli/tlgr', 'gh:tomasz-tomczyk/crit',
+  'gh:tomgranot/hubspot-admin-skills', 'gh:trailofbits/skills', 'gh:tubeagentkit/youtube-transcript-skills',
+  'gh:tuo-lei/vibe-replay', 'gh:uizze/uizze', 'gh:unbrowse-ai/unbrowse', 'gh:upload-post/upload-post-skill',
+  'gh:vaibhavarora14/job-application-agent', 'gh:valian/linear-cli-skill', 'gh:vidanov/aws-architecture-diagram-skill',
+  'gh:video-db/skills', 'gh:vladimir-human/humanizer-ru', 'gh:vonarmen-wq/forward-deployed-selling', 'gh:voygr-tech/placecall',
+  'gh:wannabehero/charles-proxy-extract-skill', 'gh:wondelai/skills', 'gh:wrsmith108/linear-claude-skill',
+  'gh:wrsmith108/varlock-claude-skill', 'gh:xianyu110/ecommerce-image-skills', 'gh:xianyu110/ecommerce-video-skills',
+  'gh:xiehuan123/dsh-deepread', 'gh:xquik-dev/tweetclaw', 'gh:xquik-dev/x-twitter-scraper', 'gh:ykdojo/claude-code-tips',
+  'gh:ykdojo/gh-star-history', 'gh:ykdojo/paper-search', 'gh:zagmoai/public-google-drive', 'gh:zekainie/universal-examprep-skill',
+  'gh:zeropointrepo/youtube-skills', 'gh:zhuyansen/backlink-guard', 'gh:zhuyansen/new-term-radar', 'gh:zxkane/aws-skills']
+scans:
+- on: 2026-12-06
+  method: git-clone
+  coverage: full
+  found: 0
+  ref: adf9901
+  by: registry.py harvest
+  note: 217 leads to other repositories
 notes: last push 2026-11-02

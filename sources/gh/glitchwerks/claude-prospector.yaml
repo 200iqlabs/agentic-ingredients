@@ -1,0 +1,14 @@
+id: gh:glitchwerks/claude-prospector
+name: glitchwerks/claude-prospector
+url: https://github.com/glitchwerks/claude-prospector
+type: collection
+description: Repository of plugin claude-prospector listed in gh:davepoon/buildwithclaude. Claude Code
+  efficiency and hygiene toolkit. Surfaces token spend across the 5h / 7d / Sonnet-7d billing windows
+  with per-model / per-agent / per-skill attribution, and audits your effective Claude Code configuration
+  (custom + plugin agents and skills) for overlap and conflicts. Ships an interactive dashboard, a conversa…
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

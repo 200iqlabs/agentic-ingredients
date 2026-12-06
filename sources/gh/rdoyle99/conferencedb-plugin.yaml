@@ -1,0 +1,14 @@
+id: gh:rdoyle99/conferencedb-plugin
+name: rdoyle99/conferencedb-plugin
+url: https://github.com/rdoyle99/conferencedb-plugin
+type: collection
+description: 'Repository of plugin conferencedb listed in gh:davepoon/buildwithclaude. Read-only conference
+  and trade show data: which companies sponsor and exhibit at an event, the conferences a company sponsors
+  or exhibits at, event dates and places, and the sponsorship packages organizers publish. Adds the conferencedb
+  skill and the hosted ConferenceDB MCP server (https://conferencedatabase.com/api/mcp); no…'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

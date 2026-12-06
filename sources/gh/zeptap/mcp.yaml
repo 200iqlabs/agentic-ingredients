@@ -1,0 +1,14 @@
+id: gh:zeptap/mcp
+name: zeptap/mcp
+url: https://github.com/Zeptap/mcp
+type: collection
+description: Repository of plugin zeptap listed in gh:davepoon/buildwithclaude. Operate a real iPhone
+  from Claude Code through a local MCP server in the Zeptap Mac app. Claude sees the screen over USB and
+  taps and types over Bluetooth, with nothing installed on the phone. Tools include screenshot, find_text,
+  tap, tap_text, type_text, open_app and unlock. The Mac app is closed source and paid (macOS 14+), with…
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

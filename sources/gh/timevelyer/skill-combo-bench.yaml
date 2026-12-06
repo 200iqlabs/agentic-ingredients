@@ -1,0 +1,15 @@
+id: gh:timevelyer/skill-combo-bench
+name: timevelyer/skill-combo-bench
+url: https://github.com/Timevelyer/skill-combo-bench
+type: collection
+description: 'Repository of plugin skill-combo-bench listed in gh:davepoon/buildwithclaude. Offline-first,
+  auditable benchmark for how skill combinations change agent behaviour: RC/TI/SS/CE/CPS/RS metrics, a
+  deterministic mock loop, and evidence-producing adapter verification for Codex, Claude Code, OpenCode,
+  DeepSeek Harness and Zcode. It is a full Python harness, installed as an external plugin pinned to a
+  c…'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

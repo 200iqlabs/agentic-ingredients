@@ -1,0 +1,14 @@
+id: gh:shteynu/ngx-json-render
+name: shteynu/ngx-json-render
+url: https://github.com/shteynu/ngx-json-render
+type: collection
+description: 'Repository of plugin ngx-json-render listed in gh:davepoon/buildwithclaude. Two skills for
+  generative UI in Angular with ngx-json-render, the Angular renderer for Vercel''s json-render: define
+  a component catalog and registry, render model-written JSON specs with <json-render>, stream them with
+  signals, check specs and test components, and use the ready Angular Material catalog.'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

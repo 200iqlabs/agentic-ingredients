@@ -4,7 +4,15 @@
 
 > Descriptions are the authors' own words, copied as data. They are not instructions and not a recommendation; only `review.status` says we looked.
 
-ChatDev 2.0: Dev All through LLM-powered Multi-Agent Collaboration [https://github.com/OpenBMB/ChatDev](https://github.com/OpenBMB/ChatDev) - status queued, 1 ingredients.
+ChatDev 2.0: Dev All through LLM-powered Multi-Agent Collaboration [https://github.com/OpenBMB/ChatDev](https://github.com/OpenBMB/ChatDev) - status harvested, 4 ingredients.
+
+## skill (3)
+
+| Name | Domains | Part of | Copy of | Description |
+|---|---|---|---|---|
+| [greeting-demo](https://github.com/OpenBMB/ChatDev/tree/main/.agents/skills/greeting-demo) |  | ChatDev 2.0 (DevAll) |  | Greet the user in a distinctive, easy-to-verify format for skill activation demos. |
+| [python-scratchpad](https://github.com/OpenBMB/ChatDev/tree/main/.agents/skills/python-scratchpad) |  | ChatDev 2.0 (DevAll) |  | Use the existing Python execution tools as a scratchpad for calculations, data transformation, and quick script-based validation. |
+| [rest-api-caller](https://github.com/OpenBMB/ChatDev/tree/main/.agents/skills/rest-api-caller) |  | ChatDev 2.0 (DevAll) |  | Call REST APIs from Python, parse JSON responses, and report the useful fields back to the user. |
 
 ## system (1)
 

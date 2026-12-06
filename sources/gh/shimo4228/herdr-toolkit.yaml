@@ -1,0 +1,14 @@
+id: gh:shimo4228/herdr-toolkit
+name: shimo4228/herdr-toolkit
+url: https://github.com/shimo4228/herdr-toolkit
+type: collection
+description: Repository of plugin herdr-toolkit listed in gh:davepoon/buildwithclaude. One skill for running
+  Claude Code on Herdr, the terminal agent multiplexer. spawn-session starts a named, detached Claude
+  Code Remote Control session for any project directory in its own Herdr pane, so it appears in the Claude
+  mobile app, and confirms on the pane screen that each prompt landed.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

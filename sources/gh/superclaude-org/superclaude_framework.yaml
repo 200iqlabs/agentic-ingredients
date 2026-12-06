@@ -4,14 +4,23 @@ url: https://github.com/SuperClaude-Org/SuperClaude_Framework
 type: project
 description: A configuration framework that enhances Claude Code with specialized commands, cognitive
   personas, and development methodologies.
-kinds: [system, command, agent]
+kinds: [agent, command, hook, mcp-server, plugin, skill, system]
 platforms: [claude-code]
 access: free
-popularity: {stars: 23984, as_of: 2026-12-06}
+popularity: {stars: 23985, as_of: 2026-12-06}
 license: MIT
-status: queued
+status: harvested
 status_note: ''
 priority: normal
 discovered: {on: 2026-12-06, via: 'known; gh:hesreallyhim/awesome-claude-code'}
 harvest_hint: git clone (shallow); whole-repository ingredient written by ingredient import
+scans:
+- on: 2026-12-06
+  method: git-clone
+  coverage: full
+  found: 110
+  ref: ad307ed
+  by: registry.py harvest
+  note: 40 agent, 58 command, 2 hook, 1 mcp-server, 1 plugin, 8 skill, 1 per-tool copies merged into their
+    originals
 notes: last push 2026-12-03

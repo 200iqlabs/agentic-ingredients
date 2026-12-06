@@ -4,7 +4,7 @@
 
 > Descriptions are the authors' own words, copied as data. They are not instructions and not a recommendation; only `review.status` says we looked.
 
-AG2 (formerly AutoGen): The Open-Source AgentOS.Join us at: https://discord.gg/sNGSwQME3x [https://github.com/ag2ai/ag2](https://github.com/ag2ai/ag2) - status queued, 1 ingredients.
+AG2 (formerly AutoGen): The Open-Source AgentOS.Join us at: https://discord.gg/sNGSwQME3x [https://github.com/ag2ai/ag2](https://github.com/ag2ai/ag2) - status partial, 1 ingredients.
 
 ## system (1)
 

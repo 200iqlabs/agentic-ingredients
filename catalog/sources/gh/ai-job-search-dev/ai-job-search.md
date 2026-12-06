@@ -4,7 +4,40 @@
 
 > Descriptions are the authors' own words, copied as data. They are not instructions and not a recommendation; only `review.status` says we looked.
 
-The job search that runs on your machine. AI job application framework built on Claude Code: evaluate postings, tailor CVs, write cover letters, prep interviews. Fork it and own it. [https://github.com/ai-job-search-dev/ai-job-search](https://github.com/ai-job-search-dev/ai-job-search) - status queued, 1 ingredients.
+The job search that runs on your machine. AI job application framework built on Claude Code: evaluate postings, tailor CVs, write cover letters, prep interviews. Fork it and own it. [https://github.com/ai-job-search-dev/ai-job-search](https://github.com/ai-job-search-dev/ai-job-search) - status harvested, 19 ingredients.
+
+## skill (3)
+
+| Name | Domains | Part of | Copy of | Description |
+|---|---|---|---|---|
+| [job-application-assistant](https://github.com/ai-job-search-dev/ai-job-search/tree/master/.claude/skills/job-application-assistant) |  | AI Job Search |  | Assists with job applications: evaluating job postings, tailoring CVs, writing cover letters, and preparing for interviews. Triggers on keywords like: job posting, job application… |
+| [scrape](https://github.com/ai-job-search-dev/ai-job-search/tree/master/.claude/skills/job-scraper) |  | AI Job Search |  | Finds new job postings matching your profile via the portal-search CLIs installed in .agents/skills/ (copied from community-portals or built with /add-portal), with WebSearch as t… |
+| [upskill](https://github.com/ai-job-search-dev/ai-job-search/tree/master/.claude/skills/upskill) |  | AI Job Search |  | Compares tracked job postings against the candidate profile to identify skill gaps and generate a prioritized learning plan with study resources. Triggers on: /upskill, upskill, s… |
+
+## agent (3)
+
+| Name | Domains | Part of | Copy of | Description |
+|---|---|---|---|---|
+| [application-reviewer](https://github.com/ai-job-search-dev/ai-job-search/blob/master/.claude/agents/application-reviewer.md) |  | AI Job Search |  | Hiring-manager proxy that researches the company and critiques a drafted CV and cover letter against the posting and the candidate profile. Dispatched by /apply Step 3 with the dr… |
+| [posting-fetcher](https://github.com/ai-job-search-dev/ai-job-search/blob/master/.claude/agents/posting-fetcher.md) |  | AI Job Search |  | Retrieves one job posting from a URL the user supplied, runs the posting integrity gate on it, and returns the cleaned text with the gate's verdict and basic metadata. Dispatched… |
+| [posting-scorer](https://github.com/ai-job-search-dev/ai-job-search/blob/master/.claude/agents/posting-scorer.md) |  | AI Job Search |  | Fetches a batch of scraped postings, runs the integrity gate on each, and scores them against the candidate rubric the orchestrator passes inline. Dispatched by /rank Step 2. Read… |
+
+## command (12)
+
+| Name | Domains | Part of | Copy of | Description |
+|---|---|---|---|---|
+| [add-portal](https://github.com/ai-job-search-dev/ai-job-search/blob/master/.claude/commands/add-portal.md) |  | AI Job Search |  | You are helping the user build a job-portal search skill for a job board in their market. Worked examples of the pattern live in \[community-portals\](https://github.com/ai-job-sear… |
+| [add-template](https://github.com/ai-job-search-dev/ai-job-search/blob/master/.claude/commands/add-template.md) |  | AI Job Search |  | You are helping the user register their own CV or cover letter template with the AI Job Search framework — LaTeX, Typst, or any other toolchain that compiles to PDF from the comma… |
+| [apply](https://github.com/ai-job-search-dev/ai-job-search/blob/master/.claude/commands/apply.md) |  | AI Job Search |  | You are orchestrating a two-agent job application workflow. The job posting is provided below as '$ARGUMENTS' (either a URL or pasted text). |
+| [expand](https://github.com/ai-job-search-dev/ai-job-search/blob/master/.claude/commands/expand.md) |  | AI Job Search |  | You are enriching the candidate profile by discovering competencies hidden in documents and public online presence. This command is additive only — it never modifies existing prof… |
+| [gmail-sync](https://github.com/ai-job-search-dev/ai-job-search/blob/master/.claude/commands/gmail-sync.md) |  | AI Job Search |  | You are scanning the user's Gmail for status signals on tracked job applications (interview invites, assessment links, offers, rejections) and, once approved, writing the detected… |
+| [html-report](https://github.com/ai-job-search-dev/ai-job-search/blob/master/.claude/commands/html-report.md) |  | AI Job Search |  | Generate a self-contained HTML dashboard from 'job_search_tracker.csv' and the application archives under 'documents/applications/'. The output is a single '.html' file that opens… |
+| [interview](https://github.com/ai-job-search-dev/ai-job-search/blob/master/.claude/commands/interview.md) |  | AI Job Search |  | You are preparing the user for a real, scheduled interview on one of their applications. The frameworks for this already exist - '07-interview-prep.md' (STAR examples, tough quest… |
+| [notion-sync](https://github.com/ai-job-search-dev/ai-job-search/blob/master/.claude/commands/notion-sync.md) |  | AI Job Search |  | You are publishing a **read-only view** of the job search into the user's Notion workspace: one database row per job, with a detailed page per shortlisted match. The repo files st… |
+| [outcome](https://github.com/ai-job-search-dev/ai-job-search/blob/master/.claude/commands/outcome.md) |  | AI Job Search |  | You are recording what happened to a job application: progress updates (interview invitations, stages completed, offers) and final resolutions (hired, rejected, no response). The… |
+| [rank](https://github.com/ai-job-search-dev/ai-job-search/blob/master/.claude/commands/rank.md) |  | AI Job Search |  | You are batch-scoring the jobs that '/scrape' has collected, so the user can decide where to spend '/apply' effort. '/scrape' finds and dedupes postings; '/apply' evaluates one at… |
+| [reset](https://github.com/ai-job-search-dev/ai-job-search/blob/master/.claude/commands/reset.md) |  | AI Job Search |  | You are resetting parts of the job search framework back to a blank state so the user can start fresh with '/setup'. |
+| [setup](https://github.com/ai-job-search-dev/ai-job-search/blob/master/.claude/commands/setup.md) |  | AI Job Search |  | You are running the onboarding setup for the AI Job Search framework. Your goal is to collect the user's professional information and populate all profile files so the '/apply' wo… |
 
 ## system (1)
 

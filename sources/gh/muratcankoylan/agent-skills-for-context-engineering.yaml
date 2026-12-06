@@ -12,7 +12,9 @@ license: MIT
 status: harvested
 status_note: ''
 priority: high
-discovered: {on: 2026-12-06, via: 'gh:voltagent/awesome-agent-skills'}
+discovered:
+  on: 2026-12-06
+  via: gh:voltagent/awesome-agent-skills; gh:heilcheng/awesome-agent-skills
 harvest_hint: SKILL.md in topic folders; examples/
 scans:
 - on: 2026-12-06

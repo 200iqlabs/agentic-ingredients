@@ -14,7 +14,7 @@ status_note: ''
 priority: normal
 discovered:
   on: 2026-12-06
-  via: search:github '--topic agent-skills --sort stars --limit 50'
+  via: search:github '--topic agent-skills --sort stars --limit 50'; gh:heilcheng/awesome-agent-skills
 harvest_hint: README.md + categories/*.md; links point mostly to clawhub.ai, not GitHub
 leads_to: ['gh:voltagent/awesome-codex-subagents']
 notes: platform OpenClaw is outside the platforms vocabulary; links go to the ClawHub registry (aggregator

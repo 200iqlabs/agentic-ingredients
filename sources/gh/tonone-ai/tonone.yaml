@@ -1,0 +1,15 @@
+id: gh:tonone-ai/tonone
+name: tonone-ai/tonone
+url: https://github.com/tonone-ai/tonone
+type: collection
+description: 'Repository of plugin tonone listed in gh:davepoon/buildwithclaude. Open-source team of 140
+  specialist agents and 573 skills across 15 teams: engineering, product, revenue, marketing, finance,
+  people, operations, support, legal, design, data science, security operations, developer experience,
+  infrastructure, and AI operations. An engineering lead agent (Apex) scopes work into depth tiers with
+  toke…'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

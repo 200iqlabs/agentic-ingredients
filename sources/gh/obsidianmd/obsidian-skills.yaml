@@ -14,7 +14,7 @@ status_note: ''
 priority: high
 discovered:
   on: 2026-12-06
-  via: search:github '--topic claude-skills --sort stars --limit 50'
+  via: search:github '--topic claude-skills --sort stars --limit 50'; gh:quemsah/awesome-claude-plugins
 harvest_hint: plugins/obsidian/skills/*/SKILL.md
 scans:
 - on: 2026-12-06

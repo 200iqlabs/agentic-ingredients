@@ -12,7 +12,9 @@ license: unknown
 status: harvested
 status_note: ''
 priority: high
-discovered: {on: 2026-12-06, via: known}
+discovered:
+  on: 2026-12-06
+  via: known; gh:heilcheng/awesome-agent-skills; gh:roggeohta/awesome-codex-cli
 harvest_hint: skills/.curated/*/SKILL.md, skills/.system/*/SKILL.md, skills/.experimental - hidden dot-folders
 scans:
 - on: 2026-12-06

@@ -1,0 +1,14 @@
+id: gh:christian-oudard/claude-usage
+name: christian-oudard/claude-usage
+url: https://github.com/christian-oudard/claude-usage
+type: collection
+description: 'Repository of plugin claude-usage listed in gh:davepoon/buildwithclaude. Lets Claude check
+  its own claude.ai plan quota: percent used of the session and weekly limits (including per-model weekly
+  limits), when each resets, and where usage is on pace to be at reset. One skill and a short Python script
+  that reads Claude Code''s stored login token and calls the same usage endpoint as /usage. Claude Co…'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

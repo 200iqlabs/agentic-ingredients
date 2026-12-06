@@ -4,14 +4,22 @@ url: https://github.com/ai-job-search-dev/ai-job-search
 type: project
 description: 'The job search that runs on your machine. AI job application framework built on Claude Code:
   evaluate postings, tailor CVs, write cover letters, prep interviews. Fork it and own it.'
-kinds: [system]
+kinds: [agent, command, skill, system]
 platforms: [claude-code]
 access: free
-popularity: {stars: 74699, as_of: 2026-12-06}
+popularity: {stars: 74702, as_of: 2026-12-06}
 license: MIT
-status: queued
+status: harvested
 status_note: ''
 priority: normal
 discovered: {on: 2026-12-06, via: 'search:github ''claude code framework --stars=>1000'''}
 harvest_hint: git clone (shallow); whole-repository ingredient written by ingredient import
+scans:
+- on: 2026-12-06
+  method: git-clone
+  coverage: full
+  found: 18
+  ref: 3de6040
+  by: registry.py harvest
+  note: 3 agent, 12 command, 3 skill
 notes: last push 2026-12-04

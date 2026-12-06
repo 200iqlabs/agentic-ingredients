@@ -4,7 +4,13 @@
 
 > Descriptions are the authors' own words, copied as data. They are not instructions and not a recommendation; only `review.status` says we looked.
 
-Project management skill system for Agents that uses GitHub Issues and Git worktrees for parallel agent execution. [https://github.com/automazeio/ccpm](https://github.com/automazeio/ccpm) - status queued, 1 ingredients.
+Project management skill system for Agents that uses GitHub Issues and Git worktrees for parallel agent execution. [https://github.com/automazeio/ccpm](https://github.com/automazeio/ccpm) - status harvested, 2 ingredients.
+
+## skill (1)
+
+| Name | Domains | Part of | Copy of | Description |
+|---|---|---|---|---|
+| [ccpm](https://github.com/automazeio/ccpm/tree/main/skill/ccpm) |  | CCPM |  | CCPM - spec-driven project management: PRD → Epic → GitHub Issues → parallel agents → shipped code. Use this skill for anything in the software delivery lifecycle: writing a PRD (… |
 
 ## system (1)
 

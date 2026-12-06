@@ -1,0 +1,13 @@
+id: gh:chrisvoncsefalvay/claude-d3js-skill
+name: chrisvoncsefalvay/claude-d3js-skill
+url: https://github.com/chrisvoncsefalvay/claude-d3js-skill
+type: collection
+description: Repository linked from the list gh:heilcheng/awesome-agent-skills.
+kinds: [skill]
+access: free
+status: discovered
+status_note: ''
+discovered:
+  on: 2026-12-06
+  via: gh:heilcheng/awesome-agent-skills; gh:travisvn/awesome-claude-skills
+harvest_hint: git clone; found as a link in a list - layout unknown

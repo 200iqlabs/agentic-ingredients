@@ -1,0 +1,16 @@
+id: gh:petz00711/fair-value-calculator-mcp
+name: petz00711/fair-value-calculator-mcp
+url: https://github.com/petz00711/fair-value-calculator-mcp
+type: collection
+description: 'Repository of plugin fair-value-calculator listed in gh:davepoon/buildwithclaude. Stock
+  valuation for Claude: fair value per share, valuation verdict, quality score, uptrend and the three
+  buy rules for 40,000+ listed stocks, plus side-by-side comparison, a screener and the signed-in watchlist.
+  Adds the fair-value-calculator skill and the hosted Fair Value Calculator MCP server (https://www.fairva…'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered:
+  on: 2026-12-06
+  via: gh:davepoon/buildwithclaude; gh:hashgraph-online/awesome-codex-plugins; gh:piebald-ai/awesome-gemini-cli-extensions
+harvest_hint: git clone; listed as a plugin in a marketplace.json

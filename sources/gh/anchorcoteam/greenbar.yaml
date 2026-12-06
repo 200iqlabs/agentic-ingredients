@@ -1,0 +1,15 @@
+id: gh:anchorcoteam/greenbar
+name: anchorcoteam/greenbar
+url: https://github.com/anchorcoteam/greenbar
+type: collection
+description: Repository of plugin greenbar listed in gh:davepoon/buildwithclaude. Stop hook that runs
+  the checks you list in .claude/done-gate.json (tests, type-check, lint) each time Claude Code tries
+  to end a turn, and blocks the stop while any fail; it skips the run when the turn changed no files and
+  lets Claude stop after three failed attempts in a row. A PreToolUse guard blocks reading .env and key
+  files…
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

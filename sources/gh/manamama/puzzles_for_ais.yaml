@@ -1,0 +1,11 @@
+id: gh:manamama/puzzles_for_ais
+name: manamama/puzzles_for_ais
+url: https://github.com/Manamama/Puzzles_for_AIs
+type: collection
+description: Repository linked from the list gh:piebald-ai/awesome-gemini-cli.
+kinds: [plugin, command, mcp-server]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:piebald-ai/awesome-gemini-cli'}
+harvest_hint: git clone; found as a link in a list - layout unknown

@@ -1,0 +1,14 @@
+id: gh:ridelink0/claude-computer-use
+name: ridelink0/claude-computer-use
+url: https://github.com/ridelink0/claude-computer-use
+type: collection
+description: Repository of plugin computer-use listed in gh:davepoon/buildwithclaude. Codex-style computer
+  use for Claude Code. Drives Windows and macOS apps through the accessibility tree instead of screenshots,
+  so it targets exactly, survives display scaling, and costs about 20x fewer tokens. It can also work
+  on the same desktop while you keep working, telling your input apart from its own.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

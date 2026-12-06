@@ -3,15 +3,78 @@ name: davepoon/buildwithclaude
 url: https://github.com/davepoon/buildwithclaude
 type: collection
 description: Hub of Claude skills, agents, commands, hooks and plugins with a website.
-kinds: [skill, agent, command, hook, plugin]
+kinds: [agent, command, hook, mcp-server, plugin, skill]
 platforms: [claude-code]
 access: free
 size: ~471 SKILL.md, ~343 agent files, ~426 command files, ~149 plugin manifests (2026-12-06)
 popularity: {stars: 3834, as_of: 2026-12-06}
 license: MIT
-status: queued
+status: harvested
 status_note: ''
 priority: normal
 discovered: {on: 2026-12-06, via: 'search:github ''--topic subagents --sort stars --limit 50'''}
 harvest_hint: plugins/all-{skills,agents,commands}/, many copied from upstream
+leads_to: ['gh:19pine-ai/pine-mcp-server', 'gh:854labs/account-executive-jobs', 'gh:adkit/ads-mcp', 'gh:agentkitco/agentkit-dev-skills',
+  'gh:aistudio12/socialmediascraper-skills', 'gh:allxsmith/bestax-skills', 'gh:aloim/phaneslightplugin',
+  'gh:anchorcoteam/greenbar', 'gh:angelon000/sonnaru-mcp', 'gh:annavetech/kumi', 'gh:apmleokeo-gif/apmzoom-mcp',
+  'gh:appstructai/appstruct-docs-claude-plugin', 'gh:archcore-ai/archcore', 'gh:arcticfox2029/chamnan',
+  'gh:asyntai/mcp-bridge', 'gh:atoll92/agent-standup', 'gh:auten-ai/auten-mcp', 'gh:avinashgaurav/pm-os',
+  'gh:aymu-dev/motion-website-skill', 'gh:balance0014/claude-code-claim-check', 'gh:balance0014/claude-code-when-to-clear',
+  'gh:bartdudzic/keepmacawake', 'gh:brajendrak00068/agentic-ai-video-production', 'gh:brianhuang813/clawd-actor',
+  'gh:carrick-tools/carrick', 'gh:ces107/agent-forge', 'gh:chanmeng666/archlang', 'gh:choiyounggi/dev-loop',
+  'gh:choiyounggi/groundwork', 'gh:choiyounggi/linkly', 'gh:chrisryugj/kordoc', 'gh:chrisryugj/korean-law-mcp',
+  'gh:christian-oudard/claude-usage', 'gh:clagoss/claude-code-para-disenadores', 'gh:click6067-ship-it/token-tv',
+  'gh:clivejefferies/mobile-debug-tools', 'gh:commentkeyword/agent-toolkit', 'gh:conceited-software/features-skills',
+  'gh:crakseo/crakseo-mcp-plugins', 'gh:curviate/curviate-plugin', 'gh:cygnux-labs/tracekit', 'gh:danielkremen818/ultracost',
+  'gh:deadinternetstudios/100x-engineer-skill', 'gh:dealport-hq/dealport', 'gh:dk-labs-dev/flightpath',
+  'gh:doctormozg/claude-pipelines', 'gh:dontpayfull/ainotate', 'gh:dooly6276/claude-bulkhead', 'gh:doronp/nogpu-mcp',
+  'gh:edtrackai/claude-code-guardrails-lite', 'gh:eduair94/cambio-uruguay', 'gh:eduair94/checkleakedcc',
+  'gh:eduair94/whatsapp-mcp-server', 'gh:eleven-estudio/claude-pinboard', 'gh:eneskeremaydin/seniormode',
+  'gh:evalship-hq/tinyeval', 'gh:exmergo/dex', 'gh:eyal-gor/cerver-claude-plugin', 'gh:founden-bot/almighty-3d-mcp',
+  'gh:geiserx/cc-aws-keepalive', 'gh:genaya-app/genaya-claude-plugins', 'gh:getpapi/papi', 'gh:getpharon/pharon',
+  'gh:getsupertab/claude-marketplace', 'gh:glitchwerks/claude-github-tools', 'gh:glitchwerks/claude-prospector',
+  'gh:glitchwerks/claude-wayfinder', 'gh:hanshs474/movoa-mcp', 'gh:hayat-nextoriainfotech/social-media-skills',
+  'gh:hayk985/prompt-cache-tracker', 'gh:hboon/linkbunny-exchange-claude', 'gh:hermoso-ai/hermoso', 'gh:hmarzban/nextcost',
+  'gh:hraness/product-skills', 'gh:inhotel-io/govisit-toolkit', 'gh:insta-fusion/bettercallgpt', 'gh:instant-expert/skills',
+  'gh:jack-reson8/post-skill', 'gh:jack-reson8/pro-launch', 'gh:jack-reson8/pro-motion', 'gh:jack-reson8/renhua',
+  'gh:jack-reson8/skill-skill', 'gh:jasoncolapietro/suede-creator-skills', 'gh:jaypokale/chisle', 'gh:jeremy665/theseoagent-mcp',
+  'gh:joexk1/wudland-plugins', 'gh:jonimmswordpressdev/claude-dashboard', 'gh:kadajett/cockney', 'gh:katta041/asitis-agent-tools',
+  'gh:kitedotnew/kite-agent-plugins', 'gh:klingai-tech/claude-plugin', 'gh:klingai-tech/claude-plugin-cn',
+  'gh:klopyy/active-memory', 'gh:kochetkov-ma/brewpage-publish-plugins', 'gh:kruhlikau/subagent-tuner',
+  'gh:kuudoai/skills', 'gh:lexio-rent-git/lexio-api-skill', 'gh:logbrewco/skills', 'gh:loootai/looot-plugin',
+  'gh:lulu-the-narwhal/agent-city', 'gh:machgtm/lead-finder', 'gh:majny/sectionsight', 'gh:manalens/game-marketing-skills',
+  'gh:mattbusel/treeproof', 'gh:mertkayacs/reevesagents-skill', 'gh:mertkayacs/ultramod', 'gh:mira-ai-tools/mira-skill',
+  'gh:mjb-it/checklist', 'gh:mohamedalani/mimikflow-mcp', 'gh:mrmirhan/claude-buddy-chat', 'gh:mubboo-ai/mubboo-flights-mcp',
+  'gh:mvanhorn/last30days-skill', 'gh:n-uf/claude-machine-transfer', 'gh:nicolai-bernsen/backlogd', 'gh:nimply/skills',
+  'gh:nninkovic95/clawd-band', 'gh:noambrand/ai-time-estimator', 'gh:nodegenie/awesome-agent-skills',
+  'gh:nowork-studio/notfair-plugin', 'gh:nuromirzak/nibbl', 'gh:oldyade/animated-sketch-diagram', 'gh:orensegal/visibility',
+  'gh:petz00711/fair-value-calculator-mcp', 'gh:popnow-ai/popnow-skills', 'gh:prateeks367/voicemoat-skills',
+  'gh:publishfun/agent-kit', 'gh:qrdxinc/qrdx', 'gh:questionpunk/research-skills', 'gh:rabbitdesigns22/claude-skills',
+  'gh:radioheavy/meanwhile', 'gh:radres/callmemcp', 'gh:raimondasl/isitdone', 'gh:rdoyle99/book-a-sponsor-plugin',
+  'gh:rdoyle99/communitymentions-plugin', 'gh:rdoyle99/conferencedb-plugin', 'gh:rdoyle99/event-sponsorship-skills',
+  'gh:ridelink0/claude-code-usage-limits', 'gh:ridelink0/claude-computer-use', 'gh:robinfaraj/postel-mcp',
+  'gh:runlater-app/runlater-plugin', 'gh:saeedahmadicp/ti-edgeai-skills', 'gh:scanmalware/scanmalware-plugin',
+  'gh:sendbird/sendbird-client-plugin', 'gh:shimo4228/akc-cycle', 'gh:shimo4228/harness-scope', 'gh:shimo4228/herdr-toolkit',
+  'gh:shivanshmehendiratta/groundsocial-skills', 'gh:shteynu/ngx-json-render', 'gh:shteynu/render-policy',
+  'gh:skulitom/anode', 'gh:skulitom/pixelbolt-plugin', 'gh:softinator-techlabs/feedbacks-plugins', 'gh:speedhumanizer/humanizer-skill',
+  'gh:symbioza/claude-plugin', 'gh:tanbirramim/show-receipts', 'gh:taplioofficial/taplio-linkedin-plugin',
+  'gh:target1m/golviva-mcp', 'gh:target1m/ravenpost-mcp', 'gh:target1m/traderspy-mcp', 'gh:testoptim-ai/testoptim-mcp',
+  'gh:thebestco/bestprice-mcp', 'gh:thiagoxikota/figma-maxxing', 'gh:this-hw/hiway-kit', 'gh:timevelyer/skill-combo-bench',
+  'gh:tombaldwin/nattermatic', 'gh:tomoyaf/convika-mcp', 'gh:tomoyaf/slidenaut-mcp', 'gh:tomoyaf/tiktok-slideshow-skill',
+  'gh:tomtastisch/codex-orchestrator', 'gh:tonmoy007/forge-plugins', 'gh:tonone-ai/tonone', 'gh:toolbox-pod/toolbox-pod-mcp',
+  'gh:tuantqse90/chordsi', 'gh:tuantqse90/moltnode-mcp', 'gh:usedeepmark/watch-for-me', 'gh:useorpheus/orpheus-statusline',
+  'gh:utsavbalar1231/kernel-development-skills', 'gh:uxkin/agent', 'gh:vibesenpai/vibesenpai', 'gh:vladimirtambovtsev/appstruct-social-cursor-plugin',
+  'gh:vladislavkorzh/trayui', 'gh:vshulcz/deja-vu', 'gh:waterdolphinkiller/slimepulse', 'gh:whereisdw/lidnight-claude-plugin',
+  'gh:wiroai/wiro-plugin', 'gh:ysskrishna/ai-agent-skills', 'gh:ysskrishna/claude-code-subagents-for-cursor',
+  'gh:yw0nam/any-subagent', 'gh:yylo-dev/yylo-skills', 'gh:zeptap/mcp', 'gh:zeynepaslierhann/promptlike-plugin',
+  'gh:zhanggangyi1224/legwise', 'gh:zhuyansen/backlink-guard', 'gh:zhuyansen/new-term-radar', 'gh:zhuyansen/site-traffic-teardown']
+scans:
+- on: 2026-12-06
+  method: git-clone
+  coverage: full
+  found: 1408
+  ref: 471b4ac
+  by: registry.py harvest
+  note: 343 agent, 426 command, 7 hook, 12 mcp-server, 149 plugin, 471 skill, 195 leads to other repositories,
+    1 non-GitHub entries not followed
 notes: last push 2026-12-05

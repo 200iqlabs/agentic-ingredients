@@ -1,0 +1,16 @@
+id: gh:this-hw/hiway-kit
+name: this-hw/hiway-kit
+url: https://github.com/This-HW/hiway-kit
+type: collection
+description: 'Repository of plugin hiway-kit listed in gh:davepoon/buildwithclaude. Discipline kit for
+  coding agents: plan files with executable done-criteria, an automated develop-and-validate pipeline,
+  adversarial code review with a security scan, and a completion gate that judges "done" by command output.
+  15 skills, 15 subagents and 5 Python hooks (session-start rule injection, sensitive-path guard, ruff/pr…'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered:
+  on: 2026-12-06
+  via: gh:davepoon/buildwithclaude; gh:hashgraph-online/awesome-codex-plugins
+harvest_hint: git clone; listed as a plugin in a marketplace.json

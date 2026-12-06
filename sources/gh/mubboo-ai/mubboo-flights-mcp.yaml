@@ -1,0 +1,13 @@
+id: gh:mubboo-ai/mubboo-flights-mcp
+name: mubboo-ai/mubboo-flights-mcp
+url: https://github.com/Mubboo-Ai/mubboo-flights-mcp
+type: collection
+description: Repository of plugin mubboo-flights listed in gh:davepoon/buildwithclaude. Prepare flight
+  comparisons with airport lookup, validated trip inputs and ready-to-open search links. Free hosted MCP;
+  no API key, live fares or bookings. MIT connection plugin; private hosted backend.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

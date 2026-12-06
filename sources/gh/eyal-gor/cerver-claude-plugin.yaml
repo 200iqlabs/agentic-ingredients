@@ -1,0 +1,15 @@
+id: gh:eyal-gor/cerver-claude-plugin
+name: eyal-gor/cerver-claude-plugin
+url: https://github.com/eyal-gor/cerver-claude-plugin
+type: collection
+description: 'Repository of plugin cerver listed in gh:davepoon/buildwithclaude. Run work on your own
+  computers from Claude Code: your Macs and Linux boxes as one pool, plus cloud computers (E2B, Vercel)
+  on demand. A remote MCP server with Sign in with Cerver (OAuth, no key to paste) and the cerver-pool
+  skill: check what is free, start a computer, run commands or hand a task to Claude Code or Codex, and
+  stop w…'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

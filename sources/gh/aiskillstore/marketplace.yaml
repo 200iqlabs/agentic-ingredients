@@ -15,6 +15,6 @@ status_note: copies of upstream skills; use as a lead list only
 priority: low
 discovered:
   on: 2026-12-06
-  via: search:github '--topic codex-skills --sort stars --limit 50'
+  via: search:github '--topic codex-skills --sort stars --limit 50'; gh:roggeohta/awesome-codex-cli
 harvest_hint: skills/<owner>/...; tree truncated (>= 6,400 SKILL.md)
 notes: copies of upstream skills; use as a lead list only; last push 2026-12-06

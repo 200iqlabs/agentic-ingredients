@@ -1,0 +1,16 @@
+id: gh:jack-reson8/renhua
+name: jack-reson8/renhua
+url: https://github.com/jack-reson8/renhua
+type: collection
+description: 'Repository of plugin renhua listed in gh:davepoon/buildwithclaude. Chinese writing in a
+  real person''s voice for Xiaohongshu, X, diaries and product copy: removes AI tells (emoji lists, slogans,
+  不是而是 contrasts, stock closing questions), writes results first with one earned punchline, with a viral
+  Xiaohongshu title library and optional humor patterns.'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered:
+  on: 2026-12-06
+  via: gh:davepoon/buildwithclaude; gh:hashgraph-online/awesome-codex-plugins
+harvest_hint: git clone; listed as a plugin in a marketplace.json

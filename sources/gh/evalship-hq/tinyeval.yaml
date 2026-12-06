@@ -1,0 +1,13 @@
+id: gh:evalship-hq/tinyeval
+name: evalship-hq/tinyeval
+url: https://github.com/evalship-hq/tinyeval
+type: collection
+description: Repository of plugin tinyeval listed in gh:davepoon/buildwithclaude. Checks prompt, model
+  and LLM call changes on real inputs before and after, and keeps those checks as test cases in the repo.
+  One bash file, any language.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

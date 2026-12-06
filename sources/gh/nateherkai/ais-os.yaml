@@ -4,14 +4,22 @@ url: https://github.com/nateherkai/AIS-OS
 type: project
 description: 'AI Operating System starter kit for Claude Code and Codex. Five skills: /onboard, /audit,
   /link, /level-up, and /3d-brain. Includes the Three Ms framework.'
-kinds: [system]
+kinds: [skill, system]
 platforms: [claude-code, codex]
 access: free
 popularity: {stars: 1971, as_of: 2026-12-06}
 license: unknown
-status: queued
+status: harvested
 status_note: ''
 priority: normal
 discovered: {on: 2026-12-06, via: 'search:github ''claude code framework --stars=>1000'''}
 harvest_hint: git clone (shallow); whole-repository ingredient written by ingredient import
+scans:
+- on: 2026-12-06
+  method: git-clone
+  coverage: full
+  found: 6
+  ref: ce9cb93
+  by: registry.py harvest
+  note: 6 skill, 6 per-tool copies merged into their originals
 notes: GitHub reports NOASSERTION (custom license text); last push 2026-09-07

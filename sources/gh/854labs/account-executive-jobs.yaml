@@ -1,0 +1,14 @@
+id: gh:854labs/account-executive-jobs
+name: 854labs/account-executive-jobs
+url: https://github.com/854Labs/account-executive-jobs
+type: collection
+description: Repository of plugin account-executive-jobs listed in gh:davepoon/buildwithclaude. Connects
+  Claude to AccountExecutiveJobs.com through its hosted OAuth MCP server. Job seekers search account executive
+  and sales jobs and apply after an exact preview and confirmation; employers draft, publish and manage
+  their own job posts and review applicants. Includes a founder skill for planning a first sales h…
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

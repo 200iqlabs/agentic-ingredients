@@ -14,6 +14,6 @@ priority: normal
 discovered:
   on: 2026-12-06
   via: gh:anthropics/claude-plugins-official; web:geminicli.com/extensions; gh:anthropics/knowledge-work-plugins;
-    gh:github/awesome-copilot
+    gh:github/awesome-copilot; gh:quemsah/awesome-claude-plugins
 harvest_hint: git clone; listed as a plugin in a marketplace.json
 notes: last push 2026-12-02T19:52:33Z

@@ -1,0 +1,14 @@
+id: gh:orensegal/visibility
+name: orensegal/visibility
+url: https://github.com/OrenSegal/visibility
+type: collection
+description: Repository of plugin visibility listed in gh:davepoon/buildwithclaude. Plan and run listings
+  for a project on marketplaces and directories, from a catalog of 98 platforms and paying channels. plan
+  scans for listable assets and ranks where the project fits; register walks one platform; build makes
+  the one missing asset; monetize ranks the channels that pay. README text, docs, landing pages and sub…
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

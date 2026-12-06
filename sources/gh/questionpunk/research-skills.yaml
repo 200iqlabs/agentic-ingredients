@@ -1,0 +1,14 @@
+id: gh:questionpunk/research-skills
+name: questionpunk/research-skills
+url: https://github.com/questionpunk/research-skills
+type: collection
+description: 'Repository of plugin research-skills listed in gh:davepoon/buildwithclaude. 22 skills for
+  survey and research methods: check a questionnaire for bias, size a sample, write a screener, design
+  and score MaxDiff and conjoint, run Van Westendorp and Gabor-Granger pricing, score NPS, CSAT/CES, PMF,
+  Likert, Kano and SUS, build crosstabs, weight a sample, clean a survey export, code open-ended answers,…'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

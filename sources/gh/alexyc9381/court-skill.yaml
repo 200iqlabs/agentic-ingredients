@@ -1,0 +1,11 @@
+id: gh:alexyc9381/court-skill
+name: alexyc9381/court-skill
+url: https://github.com/alexyc9381/court-skill
+type: collection
+description: Repository linked from the list gh:behisecc/awesome-claude-skills.
+kinds: [skill]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:behisecc/awesome-claude-skills'}
+harvest_hint: git clone; found as a link in a list - layout unknown

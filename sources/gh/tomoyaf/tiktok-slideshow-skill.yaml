@@ -1,0 +1,13 @@
+id: gh:tomoyaf/tiktok-slideshow-skill
+name: tomoyaf/tiktok-slideshow-skill
+url: https://github.com/tomoyaf/tiktok-slideshow-skill
+type: collection
+description: 'Repository of plugin tiktok-slideshows listed in gh:davepoon/buildwithclaude. Plan TikTok
+  and Instagram slideshows that bring users to your app: hook shapes, eight slide-by-slide recipes and
+  picture rules from a study of 131 slideshows that grew. Works by itself; no account or server needed.'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

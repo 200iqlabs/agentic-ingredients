@@ -4,7 +4,20 @@
 
 > Descriptions are the authors' own words, copied as data. They are not instructions and not a recommendation; only `review.status` says we looked.
 
-🙌 OpenHands: AI-Driven Development [https://github.com/OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) - status queued, 1 ingredients.
+🙌 OpenHands: AI-Driven Development [https://github.com/OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) - status harvested, 9 ingredients.
+
+## skill (8)
+
+| Name | Domains | Part of | Copy of | Description |
+|---|---|---|---|---|
+| [desktop-electron](https://github.com/OpenHands/OpenHands/tree/main/.agents/skills/desktop-electron) |  | OpenHands Agent Canvas |  | This skill should be used when the user asks to "change the desktop app", "package Electron", "build a universal macOS app", "bundle Node or uv", "fix Electron startup", or change… |
+| [e2e-testing](https://github.com/OpenHands/OpenHands/tree/main/.agents/skills/e2e-testing) |  | OpenHands Agent Canvas |  | This skill should be used when the user asks to "add an E2E test", "run live E2E", "run mock-LLM tests", "debug Playwright CI", "test the Docker image", or changes tests/e2e, Play… |
+| [frontend-api-contracts](https://github.com/OpenHands/OpenHands/tree/main/.agents/skills/frontend-api-contracts) |  | OpenHands Agent Canvas |  | This skill should be used when the user asks to "add an API call", "change a backend", "update settings persistence", "change conversation events", "fix backend auth", "add Agent… |
+| [frontend-development](https://github.com/OpenHands/OpenHands/tree/main/.agents/skills/frontend-development) |  | OpenHands Agent Canvas |  | This skill should be used when the user asks to "add UI copy", "add a translation", "optimize the frontend bundle", "change onboarding", "change conversation UI", "add a query key… |
+| [local-stack-runtime](https://github.com/OpenHands/OpenHands/tree/main/.agents/skills/local-stack-runtime) |  | OpenHands Agent Canvas |  | This skill should be used when the user asks to "change the dev stack", "add a runtime service", "change the launcher", "update Docker", "bump Agent Server", "change ingress routi… |
+| [pr-design-doc](https://github.com/OpenHands/OpenHands/tree/main/.agents/skills/pr-design-doc) |  | OpenHands Agent Canvas |  | For a non-trivial pull request, write a self-contained HTML design doc under the temporary '.pr/' directory and link a visibility-appropriate preview in the PR description, so mai… |
+| [telemetry-analytics](https://github.com/OpenHands/OpenHands/tree/main/.agents/skills/telemetry-analytics) |  | OpenHands Agent Canvas |  | This skill should be used when the user asks to "add tracking", "add a PostHog event", "change telemetry consent", "instrument onboarding", "debug analytics", or changes telemetry… |
+| [verify-openhands](https://github.com/OpenHands/OpenHands/tree/main/.agents/skills/verify-openhands) |  | OpenHands Agent Canvas |  | This skill should be used to "verify OpenHands features", "test the Canvas UI like a user", "drive Agent Canvas", "check a UI change in the real app", "create or update the featur… |
 
 ## system (1)
 

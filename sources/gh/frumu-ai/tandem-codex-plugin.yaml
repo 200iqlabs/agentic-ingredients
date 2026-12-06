@@ -1,0 +1,11 @@
+id: gh:frumu-ai/tandem-codex-plugin
+name: frumu-ai/tandem-codex-plugin
+url: https://github.com/frumu-ai/tandem-codex-plugin
+type: collection
+description: Repository of plugin tandem-codex-plugin listed in gh:hashgraph-online/awesome-codex-plugins.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:hashgraph-online/awesome-codex-plugins'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

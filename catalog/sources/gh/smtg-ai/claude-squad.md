@@ -4,7 +4,7 @@
 
 > Descriptions are the authors' own words, copied as data. They are not instructions and not a recommendation; only `review.status` says we looked.
 
-Manage multiple AI terminal agents like Claude Code, Codex, OpenCode, and Amp. [https://github.com/smtg-ai/claude-squad](https://github.com/smtg-ai/claude-squad) - status queued, 1 ingredients.
+Manage multiple AI terminal agents like Claude Code, Codex, OpenCode, and Amp. [https://github.com/smtg-ai/claude-squad](https://github.com/smtg-ai/claude-squad) - status partial, 1 ingredients.
 
 ## system (1)
 

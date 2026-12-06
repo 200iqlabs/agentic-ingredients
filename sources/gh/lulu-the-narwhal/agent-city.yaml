@@ -1,0 +1,14 @@
+id: gh:lulu-the-narwhal/agent-city
+name: lulu-the-narwhal/agent-city
+url: https://github.com/Lulu-The-Narwhal/agent-city
+type: collection
+description: 'Repository of plugin agent-city listed in gh:davepoon/buildwithclaude. Watch your Claude
+  Code sessions as gangs in Agent City, a local 3D open-world city. Watch-only: one Node hook forwards
+  each session event to the Agent City daemon on 127.0.0.1 and skips the event when the daemon is not
+  running. It never blocks or steers Claude and shows no cost data. Start the city with npx agent-city-ai@0.1.3.'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

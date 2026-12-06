@@ -1,0 +1,12 @@
+id: gh:beevibe-ai/architecture-deep-research
+name: beevibe-ai/architecture-deep-research
+url: https://github.com/beevibe-ai/architecture-deep-research
+type: collection
+description: Repository of plugin adr listed in gh:beevibe-ai/beevibe. Architecture Deep Research - scan
+  a repo, draft a PRD, run live deep research, and get a cited handoff for system-design decisions.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:beevibe-ai/beevibe'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

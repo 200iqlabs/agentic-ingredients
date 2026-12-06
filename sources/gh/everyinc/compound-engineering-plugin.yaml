@@ -13,7 +13,9 @@ license: MIT
 status: harvested
 status_note: ''
 priority: high
-discovered: {on: 2026-12-06, via: 'gh:hesreallyhim/awesome-claude-code'}
+discovered:
+  on: 2026-12-06
+  via: gh:hesreallyhim/awesome-claude-code; gh:quemsah/awesome-claude-plugins; gh:roggeohta/awesome-codex-cli
 harvest_hint: plugins/compound-engineering/{agents,skills,commands}; tests/fixtures hold sample skills
   (exclude)
 scans:

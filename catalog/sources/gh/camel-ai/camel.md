@@ -4,7 +4,23 @@
 
 > Descriptions are the authors' own words, copied as data. They are not instructions and not a recommendation; only `review.status` says we looked.
 
-🐫 CAMEL: The first and the best multi-agent framework. Finding the Scaling Law of Agents. https://www.camel-ai.org [https://github.com/camel-ai/camel](https://github.com/camel-ai/camel) - status queued, 1 ingredients.
+🐫 CAMEL: The first and the best multi-agent framework. Finding the Scaling Law of Agents. https://www.camel-ai.org [https://github.com/camel-ai/camel](https://github.com/camel-ai/camel) - status harvested, 7 ingredients.
+
+## skill (5)
+
+| Name | Domains | Part of | Copy of | Description |
+|---|---|---|---|---|
+| [code-reviewer](https://github.com/camel-ai/camel/tree/master/examples/toolkits/skill_toolkit_example/.camel/skills/code-reviewer) |  | CAMEL |  | Review code for quality, bugs, and improvements. Use when user wants code review or quality assessment. |
+| [data-analyzer](https://github.com/camel-ai/camel/tree/master/examples/toolkits/skill_toolkit_example/.camel/skills/data-analyzer) |  | CAMEL |  | Analyze datasets and extract insights. Use when user needs to understand data patterns, statistics, or trends. |
+| [docs-incremental-update](https://github.com/camel-ai/camel/tree/master/.camel/skills/docs-incremental-update) |  | CAMEL |  | Incrementally update Mintlify documentation (.mdx) from Python source changes only. Use when: (1) Python files referenced in doc_code_map frontmatter have changed, (2) a PR touche… |
+| [report-writer](https://github.com/camel-ai/camel/tree/master/examples/toolkits/skill_toolkit_example/.camel/skills/report-writer) |  | CAMEL |  | Generate professional reports from analysis results. Use when user needs to create formatted documents summarizing findings. |
+| [skill-creator](https://github.com/camel-ai/camel/tree/master/.camel/skills/skill-creator) |  | CAMEL |  | Create or update focused, CAMEL-compatible agent skills with only the instructions and resources their workflows need. Use when designing, scaffolding, validating, testing, or pac… |
+
+## agent (1)
+
+| Name | Domains | Part of | Copy of | Description |
+|---|---|---|---|---|
+| [camel](https://github.com/camel-ai/camel/blob/master/docs/reference/camel.toolkits.hybrid_browser_toolkit.agent.md) |  | CAMEL |  | High-level orchestration: snapshot ↔ LLM ↔ action executor. |
 
 ## system (1)
 

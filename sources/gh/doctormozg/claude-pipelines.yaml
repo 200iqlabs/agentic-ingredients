@@ -1,0 +1,14 @@
+id: gh:doctormozg/claude-pipelines
+name: doctormozg/claude-pipelines
+url: https://github.com/DoctorMozg/claude-pipelines
+type: collection
+description: 'Repository of plugin mz-memory listed in gh:davepoon/buildwithclaude. Cross-session project
+  memory kept in .mz/memory/MEMORY.md: hooks inject pinned notes and recent work at session start, after
+  /clear and after compaction, add the entries that match each prompt, and log finished tasks at session
+  end. Also collects lessons from your corrections and promotes recurring ones into project rules. Back…'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

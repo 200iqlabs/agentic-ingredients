@@ -1,0 +1,14 @@
+id: gh:popnow-ai/popnow-skills
+name: popnow-ai/popnow-skills
+url: https://github.com/popnow-ai/popnow-skills
+type: collection
+description: 'Repository of plugin popnow listed in gh:davepoon/buildwithclaude. Generate AI images, videos,
+  music and speech from Claude Code through the PopNow API: Nano Banana, GPT Image, Seedream, FLUX, Kling,
+  Seedance, MiniMax and Suno behind one key, plus workflow skills for launch films, explainer videos,
+  social covers, landing pages and brand kits. Every paid run is quoted in USD and waits for an expli…'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

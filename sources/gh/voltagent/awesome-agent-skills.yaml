@@ -13,7 +13,9 @@ license: MIT
 status: mined
 status_note: ''
 priority: high
-discovered: {on: 2026-12-06, via: known}
+discovered:
+  on: 2026-12-06
+  via: known; gh:heilcheng/awesome-agent-skills; gh:roggeohta/awesome-codex-cli
 harvest_hint: README.md only; links to vendor skill repos
 leads_to: ['gh:0design/unslop-skill', 'gh:777genius/agent-notifications', 'gh:9929y/mesh-gradient-generation',
   'gh:aaron-he-zhu/aaron-marketing-skills', 'gh:abdiraimov-otabek/dashboard-design-skill', 'gh:aboudjem/humanizer-skill',

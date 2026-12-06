@@ -14,6 +14,7 @@ status_note: ''
 priority: normal
 discovered:
   on: 2026-12-06
-  via: gh:composiohq/awesome-claude-skills; gh:voltagent/awesome-agent-skills
+  via: gh:composiohq/awesome-claude-skills; gh:voltagent/awesome-agent-skills; gh:heilcheng/awesome-agent-skills;
+    gh:travisvn/awesome-claude-skills
 harvest_hint: skills/playwright-skill/SKILL.md
 notes: single-skill repository; last push 2026-12-01

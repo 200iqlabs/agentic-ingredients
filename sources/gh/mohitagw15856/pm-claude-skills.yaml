@@ -16,6 +16,6 @@ status_note: ''
 priority: normal
 discovered:
   on: 2026-12-06
-  via: search:github 'skills claude in:name --sort stars --limit 50'
+  via: search:github 'skills claude in:name --sort stars --limit 50'; gh:behisecc/awesome-claude-skills
 harvest_hint: plugins/*, skills-i18n/<lang>/ (translated copies), 1,400 .mdc builds; >3,000 SKILL.md
 notes: harvest one canonical tree only; last push 2026-12-05

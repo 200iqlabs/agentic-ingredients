@@ -1,0 +1,14 @@
+id: gh:hboon/linkbunny-exchange-claude
+name: hboon/linkbunny-exchange-claude
+url: https://github.com/hboon/linkbunny-exchange-claude
+type: collection
+description: Repository of plugin linkbunny-exchange listed in gh:davepoon/buildwithclaude. Contextual
+  nofollow link exchanges for sites you control. Bundles LinkBunny's hosted Exchange MCP server (browser
+  OAuth sign-in, no API token) and a skill that walks Claude through site status, site registration and
+  one link request at a time. You approve every placement before it goes live.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

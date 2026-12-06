@@ -16,7 +16,7 @@ status_note: ''
 priority: high
 discovered:
   on: 2026-12-06
-  via: known; search:github '--topic=multi-agent --stars=>3000'; web:geminicli.com/extensions
+  via: known; search:github '--topic=multi-agent --stars=>3000'; web:geminicli.com/extensions; gh:quemsah/awesome-claude-plugins
 harvest_hint: git clone; plugins/*/ with agents, skills, commands; .claude-plugin/marketplace.json
 leads_to: ['gh:major7apps/pensyve', 'gh:vshulcz/deja-vu']
 scans:

@@ -4,7 +4,7 @@
 
 > Descriptions are the authors' own words, copied as data. They are not instructions and not a recommendation; only `review.status` says we looked.
 
-🏛️ 三省六部制 · OpenClaw Multi-Agent Orchestration System — 9 specialized AI agents with real-time dashboard, model config, and full audit trails [https://github.com/cft0808/edict](https://github.com/cft0808/edict) - status queued, 1 ingredients.
+🏛️ 三省六部制 · OpenClaw Multi-Agent Orchestration System — 9 specialized AI agents with real-time dashboard, model config, and full audit trails [https://github.com/cft0808/edict](https://github.com/cft0808/edict) - status partial, 1 ingredients.
 
 ## system (1)
 

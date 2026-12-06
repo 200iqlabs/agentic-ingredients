@@ -1,0 +1,13 @@
+id: gh:brianhuang813/clawd-actor
+name: brianhuang813/clawd-actor
+url: https://github.com/BrianHuang813/clawd-actor
+type: collection
+description: 'Repository of plugin clawd-actor listed in gh:davepoon/buildwithclaude. While Claude works,
+  Clawd (Claude Code''s mascot) acts out the spinner''s -ing word and the running tool on a little stage
+  above the prompt: 26 animated scenes, wandering the band, changing scene every 30 seconds on long turns.'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

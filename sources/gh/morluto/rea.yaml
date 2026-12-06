@@ -13,6 +13,7 @@ status_note: ''
 priority: normal
 discovered:
   on: 2026-12-06
-  via: web:claudemarketplaces.com; gh:voltagent/awesome-agent-skills
+  via: web:claudemarketplaces.com; gh:voltagent/awesome-agent-skills; gh:behisecc/awesome-claude-skills;
+    gh:quemsah/awesome-claude-plugins
 harvest_hint: git clone; found as a link in a list - layout unknown
 notes: last push 2026-12-06T08:12:39Z

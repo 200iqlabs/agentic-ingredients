@@ -1,0 +1,17 @@
+id: gh:brajendrak00068/agentic-ai-video-production
+name: brajendrak00068/agentic-ai-video-production
+url: https://github.com/brajendrak00068/agentic-ai-video-production
+type: collection
+description: 'Repository of plugin levea-video-editor listed in gh:davepoon/buildwithclaude. Connect Claude
+  Code to the hosted Levea AI video editor (https://api.livecore.ai/api/v1/misc/mcp) for viral clips,
+  200+ animated caption templates, 9:16 vertical reframing, B-roll, motion graphics, audio cleanup, and
+  cloud MP4 exports. Configuration only: an .mcp.json for the OAuth 2.1 Streamable HTTP server and one
+  wo…'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered:
+  on: 2026-12-06
+  via: gh:davepoon/buildwithclaude; gh:piebald-ai/awesome-gemini-cli-extensions
+harvest_hint: git clone; listed as a plugin in a marketplace.json

@@ -1,0 +1,11 @@
+id: gh:moresl/cchub
+name: moresl/cchub
+url: https://github.com/Moresl/cchub
+type: collection
+description: Repository linked from the list gh:composio-community/awesome-claude-plugins.
+kinds: [plugin, skill, agent, command]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:composio-community/awesome-claude-plugins'}
+harvest_hint: git clone; found as a link in a list - layout unknown

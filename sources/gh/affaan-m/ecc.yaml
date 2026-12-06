@@ -16,7 +16,8 @@ status_note: ''
 priority: high
 discovered:
   on: 2026-12-06
-  via: known; search:github '--topic=claude-code --stars=>2000'; web:claudemarketplaces.com; gh:hesreallyhim/awesome-claude-code
+  via: known; search:github '--topic=claude-code --stars=>2000'; web:claudemarketplaces.com; gh:hesreallyhim/awesome-claude-code;
+    gh:quemsah/awesome-claude-plugins; gh:roggeohta/awesome-codex-cli
 harvest_hint: skills/, agents/, commands/, hooks/, rules/ at root; docs/<lang>/ hold translated copies
   of skills (exclude docs/)
 harvest_rules:

@@ -3,16 +3,78 @@ name: awesome-opencode/awesome-opencode
 url: https://github.com/awesome-opencode/awesome-opencode
 type: awesome-list
 description: Curated list of OpenCode plugins, themes, agents and projects.
-kinds: [plugin, agent, template]
+kinds: [agent, plugin, template]
 platforms: [opencode]
 access: free
 size: 240 files, no recognised ingredient files (README list) (2026-12-06)
 popularity: {stars: 11214, as_of: 2026-12-06}
 license: CC0-1.0
-status: queued
+status: mined
 status_note: ''
 priority: normal
 discovered: {on: 2026-12-06, via: 'search:github ''awesome opencode --sort stars --limit 50'''}
 harvest_hint: README.md generated from data/*.yaml - read data/
-leads_to: ['gh:obra/superpowers', 'gh:voltagent/awesome-claude-code-subagents']
+leads_to: ['gh:0xranx/golembot', 'gh:777genius/agent-notifications', 'gh:777genius/agent-teams-ai', 'gh:aannoo/hcom',
+  'gh:aerovato/operator-memory', 'gh:agostinilabsrl/opencode-telemetry', 'gh:ahosker/267f375a65378bcb9a867fd9a195db1e',
+  'gh:aihaipeng/opencode-dir-tree-tui', 'gh:aihaipeng/opencode-skills-tui', 'gh:ajnart/self-host', 'gh:alvarosanchez/ocp',
+  'gh:alvinunreal/oh-my-opencode-slim', 'gh:amestsantim/opencode-github-release', 'gh:andrejtonev/opencode-short-term-memory',
+  'gh:angristan/opencode-wakatime', 'gh:anomalyco/opencode', 'gh:anomalyco/opencode-sdk-go', 'gh:anomalyco/opencode-sdk-js',
+  'gh:anomalyco/opencode-sdk-python', 'gh:anthonyhaussman/opencode-agy-auth', 'gh:antonbabenko/deliberation',
+  'gh:ar27111994/agent-harness', 'gh:arbazkhan971/godmode', 'gh:arnavpisces/opencode-sidebar', 'gh:arttttt/opencode-pr-signature',
+  'gh:awss1i/assay', 'gh:aytzey/showagent', 'gh:backnotprop/plannotator', 'gh:bergside/typeui', 'gh:bevel-software/hexis',
+  'gh:bloopai/vibe-kanban', 'gh:boxpositron/envsitter-guard', 'gh:btriapitsyn/openchamber', 'gh:bulutmuf/opencode-failover',
+  'gh:carrasquelalex1/hipocampo', 'gh:cassette-editor/oh-my-cassette', 'gh:cjpais/handy', 'gh:cnicolov/opencode-plugin-simple-memory',
+  'gh:code-yeongyu/oh-my-opencode', 'gh:company/codegpt', 'gh:contextstream/mcp-server', 'gh:continuum-ai-corp/orcareplay',
+  'gh:cortexkit/opencode-magic-context', 'gh:darrenhinde/opencode-agents', 'gh:devtheops/opencode-plugin-otel',
+  'gh:different-ai/openwork', 'gh:dodopayments/dodo-agent-plugin', 'gh:dspv/caprock', 'gh:dvnghiem/flowdeck',
+  'gh:dzianisv/opencode-mobile', 'gh:dzmitrys-dev/supamem', 'gh:eldorado-ling/opencode-handoff-p2p', 'gh:ephraimduncan/opencode-cursor',
+  'gh:evanzhang008/open-walnut', 'gh:evermeer/codingagentorchestration', 'gh:fatihtoprakk/opencode-light-themes',
+  'gh:fission-ai/openspec', 'gh:fkom13/opencode-pollinations-plugin', 'gh:forloop-cc/forloop-opencode-plugin-planner',
+  'gh:gintasz/neuralyzer', 'gh:goldziher/basemind', 'gh:grinev/opencode-telegram-bot', 'gh:hamidi-dev/opentab',
+  'gh:happier-dev/happier', 'gh:heymrun/heym', 'gh:hffmnnj/opencode-goopspec', 'gh:holtwick/bx-mac', 'gh:hueyexe/opencode-ensemble',
+  'gh:ihildy/opencode-synced', 'gh:intelligent-internet/opencode-a2a', 'gh:intentic/intentic', 'gh:internet-court/internet-court-skill',
+  'gh:iofficeai/aionui', 'gh:ivy-interactive/ivy-tendril', 'gh:janyork/llm-wiki-cli', 'gh:jatoran/swe-mux',
+  'gh:jaypokale/chisle', 'gh:jazzyalex/agent-sessions', 'gh:jcarlosrodicio/opencode-agent-orchestration-kit',
+  'gh:jenslys/opencode-gemini-auth', 'gh:jiahuired/redcode', 'gh:johannesjo/parallel-code', 'gh:joshuadavidthomas/opencode-agent-memory',
+  'gh:joshuadavidthomas/opencode-agent-skills', 'gh:joshuadavidthomas/opencode-beads', 'gh:joshuadavidthomas/opencode-handoff',
+  'gh:josxa/opencode-snippets', 'gh:jredeker/opencode-morph-fast-apply', 'gh:juanmanueldaza/nerv', 'gh:junghoonghae/opencode-kilo-auth',
+  'gh:junhoyeo/tokscale', 'gh:kdcokenny/ocx', 'gh:kenryu42/claude-code-safety-net', 'gh:khalilgharbaoui/opencode-claude-code-plugin',
+  'gh:kochc/opencode-llm-proxy', 'gh:kranz-org/kranz', 'gh:kuitos/opencode-claude-memory', 'gh:kunickiaj/codemem',
+  'gh:lannuttia/opencode-ntfy.sh', 'gh:leohenon/opencode-vim', 'gh:leolaurindo/opencode-profile-router',
+  'gh:looptroop-ai/looptroop', 'gh:looted/kibi', 'gh:lucagazzola/forgeo', 'gh:luchasarie/bro-skill', 'gh:luoyuctl/agenttrace',
+  'gh:madarco/agentbox', 'gh:marcodiniz/ag-local-bridge', 'gh:marcusquinn/aidevops', 'gh:marcusrbrown/systematic',
+  'gh:mark1708/opencode-agents-sidebar', 'gh:mark1708/opencode-usage-monitor', 'gh:maximhq/bifrost', 'gh:maxritter/qualitylayer',
+  'gh:mbenhard/unship', 'gh:mem0ai/mem0', 'gh:micsm/boffin', 'gh:mirrowel/llm-api-key-proxy', 'gh:mmynsted/opencode-toon-config-plugin',
+  'gh:mrdoe/opencoderag', 'gh:mte90/opencode-auto-resume', 'gh:mubaidr/gem-team', 'gh:nano-step/eval-harness',
+  'gh:ndom91/open-plan-annotator', 'gh:necmttn/ax', 'gh:neuralnomadsai/codenomad', 'gh:nextprob/nextprob',
+  'gh:nickvandyke/opencode.nvim', 'gh:nigel-dev/opencode-mission-control', 'gh:njbrake/agent-of-empires',
+  'gh:nmdra/opencode-cache-stats', 'gh:noefabris/opencode-antigravity-auth', 'gh:ntoporcov/openclient',
+  'gh:obra/superpowers', 'gh:ohad6k/ditto', 'gh:orkas-ai/orkas', 'gh:owner/repo', 'gh:owner/repo-name',
+  'gh:partment/opencode-openai-compact', 'gh:persiyanov/herdr-reviewr', 'gh:plastic-labs/opencode-honcho',
+  'gh:psinetron/opencode-visualiser', 'gh:qrafty-ai/opencode-kanban', 'gh:qualixar/superlocalmemory',
+  'gh:qwenaudio/qwen-audio-agent', 'gh:radres/call-me', 'gh:raisbecka/opencode-subagent-output', 'gh:rashidrazak/opencode-cmd-provider',
+  'gh:razzant/claudexor', 'gh:rehydra-ai/rehydra-sdk', 'gh:remorses/kimaki', 'gh:rikinshah787/dotpals',
+  'gh:robhunter/agentdeals', 'gh:rolecraft-sh/rolecraft', 'gh:router-for-me/cliproxyapi', 'gh:runapi-ai/mcp',
+  'gh:samvallad33/vestige', 'gh:sandbaseai/cli', 'gh:seznam/jailoc', 'gh:shihyuho/opencode-command-inject',
+  'gh:shlomob/ocmonitor-share', 'gh:sindresorhus/awesome', 'gh:sirallap/agentglass', 'gh:skyfiredao/qmenpowers',
+  'gh:slkiser/opencode-quota', 'gh:smartfrog/opencode-froggy', 'gh:socai-io/jev-social', 'gh:sonarsource/sonarqube-agent-plugins',
+  'gh:sorenisanerd/gotty', 'gh:squirrelscan/squirrelscan', 'gh:stacklok/brood-box', 'gh:steveyegge/beads',
+  'gh:sun-praise/opencode-review', 'gh:sunchaokun/ppt-design-skill', 'gh:tapetide-hq/nse-bse-indian-stock-market-data-mcp',
+  'gh:tarquinen/opencode-dynamic-context-pruning', 'gh:telemetry-dev/telemetry', 'gh:th0rgal/openagent',
+  'gh:theblazehen/p4oc', 'gh:thruwire/foreman', 'gh:tickernelz/opencode-mem', 'gh:tim-hilde/opencode-update-notifier',
+  'gh:tlinhart/opencode-system-prompt-logger', 'gh:tomasz-tomczyk/crit', 'gh:trycaspian/caspian-sdk',
+  'gh:uizze/uizze', 'gh:useorgx/orgx-opencode-plugin', 'gh:user-attachments/assets', 'gh:user/my-extension',
+  'gh:user/repo', 'gh:verseles/codewalk', 'gh:vincenthardouin/opencode-snip', 'gh:vivekchand/clawmetry',
+  'gh:voltagent/awesome-claude-code-subagents', 'gh:vshulcz/deja-vu', 'gh:vtemian/micode', 'gh:vtemian/octto',
+  'gh:xenitv1/lemma', 'gh:xquik-dev/x-twitter-scraper', 'gh:yoanwai/agent-manager', 'gh:your-username/awesome-opencode',
+  'gh:yuhp/opencode-models-discovery', 'gh:yuji-hatakeyama/opencode-gpt-imagegen', 'gh:yuseferi/opencode-litellm',
+  'gh:yuuichieguchi/calyx', 'gh:zanzythebar/brhp', 'gh:zaxbysauce/opencode-swarm', 'gh:znlgis/my-opencode-deepseek-config']
+scans:
+- on: 2026-12-06
+  method: git-clone
+  coverage: full
+  found: 0
+  ref: c125252
+  by: registry.py harvest
+  note: 208 leads to other repositories
 notes: last push 2026-11-13

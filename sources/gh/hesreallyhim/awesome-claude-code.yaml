@@ -13,7 +13,7 @@ license: unknown
 status: mined
 status_note: ''
 priority: high
-discovered: {on: 2026-12-06, via: known}
+discovered: {on: 2026-12-06, via: 'known; gh:heilcheng/awesome-agent-skills'}
 harvest_hint: README.md (+ THE_RESOURCES_TABLE.csv); ~245 GitHub links
 leads_to: ['gh:0-ai-ug/cate', 'gh:1160054/claude-code-zsh-completion', 'gh:1rgs/claude-code-proxy', 'gh:777genius/claude-code-source-code',
   'gh:aannoo/claude-hook-comms', 'gh:activeloopai/hivemind', 'gh:affaan-m/ecc', 'gh:affaan-m/everything-claude-code',

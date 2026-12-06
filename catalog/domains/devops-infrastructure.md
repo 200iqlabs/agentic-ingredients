@@ -4,7 +4,7 @@
 
 > Descriptions are the authors' own words, copied as data. They are not instructions and not a recommendation; only `review.status` says we looked.
 
-Deploying and running software - CI/CD, cloud, containers, infrastructure as code, monitoring and incident response. 2000 ingredients; the 300 most starred are listed, the rest on the source pages.
+Deploying and running software - CI/CD, cloud, containers, infrastructure as code, monitoring and incident response. 1999 ingredients; the 300 most starred are listed, the rest on the source pages.
 
 | Name | Kind | Domains | Source | Stars | Part of | Description |
 |---|---|---|---|---|---|---|

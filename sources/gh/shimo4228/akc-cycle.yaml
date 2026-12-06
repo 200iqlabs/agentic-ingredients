@@ -1,0 +1,14 @@
+id: gh:shimo4228/akc-cycle
+name: shimo4228/akc-cycle
+url: https://github.com/shimo4228/akc-cycle
+type: collection
+description: 'Repository of plugin akc-cycle listed in gh:davepoon/buildwithclaude. Audit and upkeep skills
+  that keep the rules and skills in a Claude Code setup from piling up and going stale. Ask "audit my
+  skills" and skill-stocktake proposes keep, merge or retire for each skill with a reason; the audit skills
+  change a file only after you confirm it. Skills only: no hooks, no MCP servers, no settings. Some s…'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

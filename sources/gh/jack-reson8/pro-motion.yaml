@@ -1,0 +1,16 @@
+id: gh:jack-reson8/pro-motion
+name: jack-reson8/pro-motion
+url: https://github.com/jack-reson8/pro-motion
+type: collection
+description: 'Repository of plugin pro-motion listed in gh:davepoon/buildwithclaude. Audio-first motion-graphics
+  launch, brand and TVC films rendered in code (canvas to MP4) and cut to the music: music plan and generator
+  prompts, beat analysis from the spectrogram, reference contact sheets, three style frames before building,
+  a protagonist-driven shot map, a deterministic motion library, parallel rendering and…'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered:
+  on: 2026-12-06
+  via: gh:davepoon/buildwithclaude; gh:hashgraph-online/awesome-codex-plugins
+harvest_hint: git clone; listed as a plugin in a marketplace.json

@@ -4,7 +4,7 @@
 
 > Descriptions are the authors' own words, copied as data. They are not instructions and not a recommendation; only `review.status` says we looked.
 
-Open source AI company OS. 38 roles, 6 templates, 4-layer memory. Your AI company remembers everything — locally. npx clawcompany [https://github.com/Claw-Company/clawcompany](https://github.com/Claw-Company/clawcompany) - status queued, 1 ingredients.
+Open source AI company OS. 38 roles, 6 templates, 4-layer memory. Your AI company remembers everything — locally. npx clawcompany [https://github.com/Claw-Company/clawcompany](https://github.com/Claw-Company/clawcompany) - status partial, 1 ingredients.
 
 ## system (1)
 

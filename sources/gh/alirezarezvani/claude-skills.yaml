@@ -13,7 +13,10 @@ license: MIT
 status: harvested
 status_note: ''
 priority: high
-discovered: {on: 2026-12-06, via: 'known; search:github ''subagents claude code --stars=>500'''}
+discovered:
+  on: 2026-12-06
+  via: known; search:github 'subagents claude code --stars=>500'; gh:hashgraph-online/awesome-codex-plugins;
+    gh:quemsah/awesome-claude-plugins; gh:roggeohta/awesome-codex-cli
 harvest_hint: <domain>-skill/skills/*/SKILL.md, <domain>/agents/; .gemini/skills/ holds converted copies
   (exclude)
 harvest_rules:

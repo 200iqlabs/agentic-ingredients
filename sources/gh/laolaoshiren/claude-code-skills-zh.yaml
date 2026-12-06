@@ -15,7 +15,8 @@ status_note: ''
 priority: normal
 discovered:
   on: 2026-12-06
-  via: search:github '--topic claude-code-skills --sort stars --limit 50'; gh:voltagent/awesome-agent-skills
+  via: search:github '--topic claude-code-skills --sort stars --limit 50'; gh:voltagent/awesome-agent-skills;
+    gh:behisecc/awesome-claude-skills; gh:heilcheng/awesome-agent-skills
 harvest_hint: README.md + skills/
 leads_to: ['gh:addyosmani/agent-skills', 'gh:affaan-m/ecc', 'gh:agricidaniel/claude-seo', 'gh:aiskillstore/marketplace',
   'gh:alirezarezvani/claude-skills', 'gh:anthropics/claude-plugins-official', 'gh:anthropics/skills',

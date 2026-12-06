@@ -4,7 +4,7 @@
 
 > Descriptions are the authors' own words, copied as data. They are not instructions and not a recommendation; only `review.status` says we looked.
 
-Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks. [https://github.com/crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) - status queued, 1 ingredients.
+Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks. [https://github.com/crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) - status partial, 1 ingredients.
 
 ## system (1)
 

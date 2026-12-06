@@ -1,0 +1,13 @@
+id: gh:skulitom/anode
+name: skulitom/anode
+url: https://github.com/skulitom/Anode
+type: collection
+description: 'Repository of plugin anode listed in gh:davepoon/buildwithclaude. A hidden background Windows
+  desktop for agents: GUI automation, UI Automation, screenshots and app testing without taking over your
+  mouse.'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

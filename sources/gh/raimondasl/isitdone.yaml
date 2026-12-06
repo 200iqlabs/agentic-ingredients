@@ -1,0 +1,14 @@
+id: gh:raimondasl/isitdone
+name: raimondasl/isitdone
+url: https://github.com/raimondasl/isitdone
+type: collection
+description: Repository of plugin isitdone listed in gh:davepoon/buildwithclaude. Don't let Claude say
+  "done" until the tests actually pass. A Stop hook runs the repository's real test, typecheck and lint
+  commands and blocks the turn until they pass; a PostToolUse hook warns when an edit weakened a test;
+  a skill teaches Claude to verify before claiming completion. No LLM calls, no network.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

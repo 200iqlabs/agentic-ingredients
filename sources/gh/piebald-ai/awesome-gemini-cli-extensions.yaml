@@ -9,12 +9,69 @@ access: free
 size: 9 files, no recognised ingredient files (README list) (2026-12-06)
 popularity: {stars: 152, as_of: 2026-12-06}
 license: CC0-1.0
-status: queued
+status: mined
 status_note: ''
 priority: normal
 discovered:
   on: 2026-12-06
-  via: search:github 'gemini cli extensions --sort stars --limit 50'
+  via: search:github 'gemini cli extensions --sort stars --limit 50'; gh:piebald-ai/awesome-gemini-cli
 harvest_hint: README.md
-leads_to: ['gh:piebald-ai/awesome-gemini-cli']
+leads_to: ['gh:8bsite/8b-agent-plugin', 'gh:addisonhoff/sendsets', 'gh:adkit/ads-mcp', 'gh:agentage/find-mcp',
+  'gh:allxsmith/bestax-skills', 'gh:andreycretsu/cueston-mcp', 'gh:angelon000/sonnaru-mcp', 'gh:armoriq/armorgemini',
+  'gh:ascit31/darkmoon-mcp-server', 'gh:azmartone67/dchub-mcp-server', 'gh:bankbridge-money/bankbridge-plugin',
+  'gh:bannerandbooth/bannerandbooth', 'gh:bartdudzic/keepmacawake', 'gh:benchfleet/benchfleet-mcp', 'gh:bevel-software/hexis',
+  'gh:blockvectra/mcp', 'gh:brajendrak00068/agentic-ai-video-production', 'gh:bulkpublish/bulkpublish-ai-toolkit',
+  'gh:candorsystems/candor-finance', 'gh:cerredz/vidbyte-memory', 'gh:chanmeng666/archlang', 'gh:clensh/variantgate-agent',
+  'gh:clickhouse/loom', 'gh:clipugc/clipugc-cli', 'gh:cohesivity-org/cohesivity-plugin', 'gh:colibird-ai/local-mcp-releases',
+  'gh:creviolabs/crevio-mcp', 'gh:cryptoproject-art/clips-bio-mcp', 'gh:daniel3303/stock-market-mcp-server',
+  'gh:darkworldcoder/market-mirror', 'gh:databuddy-analytics/skills', 'gh:dontpayfull/ainotate', 'gh:dooly6276/claude-bulkhead',
+  'gh:f-o-x11/deed-page-skill', 'gh:fainir/frugal', 'gh:fainir/plainer-code', 'gh:fainir/recall', 'gh:feder-cr/aihawk',
+  'gh:feder-cr/jobs_applier_ai_agent', 'gh:flreey/sfxmint-mcp', 'gh:foklepoint/court-rules-mcp', 'gh:gemini-cli-extensions/alloydb-observability',
+  'gh:gemini-cli-extensions/cloud-sql-mysql-observability', 'gh:gemini-cli-extensions/cloud-sql-postgresql-observability',
+  'gh:gemini-cli-extensions/cloud-sql-sqlserver-observability', 'gh:geminigeorge22/publicrecords-skills',
+  'gh:getosmo/osmo-ai-plugins', 'gh:getrunheed/runheed-plugin', 'gh:gettaskhold/taskhold-plugin', 'gh:global-database/mcp-server',
+  'gh:google-gemini/gemini-cli', 'gh:googlecloudplatform/alloydb-plugin', 'gh:googlecloudplatform/bigquery-conversational-analytics-plugin',
+  'gh:googlecloudplatform/bigquery-data-analytics-plugin', 'gh:googlecloudplatform/cloud-sql-mysql-plugin',
+  'gh:googlecloudplatform/cloud-sql-postgresql-plugin', 'gh:googlecloudplatform/cloud-sql-sqlserver-plugin',
+  'gh:googlecloudplatform/firestore-native-plugin', 'gh:googlecloudplatform/knowledge-catalog-plugin',
+  'gh:googlecloudplatform/looker-plugin', 'gh:googlecloudplatform/mcp-toolbox-plugin', 'gh:googlecloudplatform/mysql-plugin',
+  'gh:googlecloudplatform/postgres-plugin', 'gh:googlecloudplatform/spanner-plugin', 'gh:googlecloudplatform/sql-server-plugin',
+  'gh:harborrank/harborrank-skills', 'gh:hermes-labs-ai/fidelis', 'gh:hermes-labs-ai/lintlang', 'gh:hermes-labs-ai/little-canary',
+  'gh:hermoso-ai/hermoso', 'gh:heygen-com/hyperframes', 'gh:hyhmrright/brooks-lint', 'gh:i2v-ai/i2v-mcp',
+  'gh:ichikuruma22-star/agent-hub', 'gh:ivanmurzak/godot-mcp', 'gh:ivanmurzak/unity-mcp', 'gh:ivanmurzak/unreal-mcp',
+  'gh:jaypokale/chisle', 'gh:jgsystemsconsulting/jgs-magic-sysmlv1-mcp', 'gh:jjdelorme/plan-commands',
+  'gh:jobspipe/mcp', 'gh:johnisanerd/alphaosint-jobs-mcp', 'gh:josstei/maestro-orchestrate', 'gh:katta041/asitis-agent-tools',
+  'gh:kgaidev/kgai-gemini', 'gh:kinlab-ai/kin-plugin', 'gh:klingai-tech/claude-plugin', 'gh:klingai-tech/claude-plugin-cn',
+  'gh:kochetkov-ma/brewpage-openapi', 'gh:krutytskyi/kissmypost-gemini', 'gh:kubec/abuzzhive.com', 'gh:kuudoai/skills',
+  'gh:linkmcp-io/linkmcp', 'gh:loootai/looot-mcp', 'gh:lunarwerx/connections-gemini-extension', 'gh:lusha-oss/lusha-mcp-plugin',
+  'gh:marcello-pichini/ai-science-tracker', 'gh:metarun/metarun-skills', 'gh:mikhailsagalaev/openradar',
+  'gh:minds-ai-co/minds-mcp', 'gh:mnemoverse/gemini-extension', 'gh:mobbin/skills', 'gh:modelsalt/model-salt',
+  'gh:mohamedabdallah-14/unslop', 'gh:mohammadhijjawi97/since-cutoff', 'gh:moneytool/aegis-devops', 'gh:moonetix/revenue-skills',
+  'gh:mountainheads-private-limited/osmo-ai-plugins', 'gh:moxclaw/fork-skill', 'gh:negm17111995/mcp-server',
+  'gh:nowork-studio/notfair-plugin', 'gh:onplana/onplana-mcp-server', 'gh:paperandbeyond23-gif/restosignals-mcp',
+  'gh:petz00711/fair-value-calculator-mcp', 'gh:piebald-ai/awesome-gemini-cli', 'gh:prattle-dev/prattle-plugin',
+  'gh:publora-team/gemini-cli-publora', 'gh:pushary/gemini-cli-extension', 'gh:qrdxinc/qrdx', 'gh:qrxcodes/qrx-mcp',
+  'gh:quinnod345/ponder', 'gh:quotemem/quotemem', 'gh:radres/call-me', 'gh:reputemap-com/mcp', 'gh:requie/endostack',
+  'gh:rockdesk-io/rockdesk-skill', 'gh:runapi-ai/mcp', 'gh:ryannsj/notworking', 'gh:sagargupta16/orrery',
+  'gh:salemalem/npmscan-mcp-plugin', 'gh:scanmalware/scanmalware-plugin', 'gh:seleems/grokbotwiki-gemini-extension',
+  'gh:sequenzy/mcp', 'gh:sfxmint/sfxmint-mcp', 'gh:shivanshmehendiratta/groundsocial-mcp', 'gh:sky-access/skyaccess-mcp',
+  'gh:spaicely/agent-plugins', 'gh:sprites-ai/ads-mcp-servers', 'gh:supercorp-ai/supercov', 'gh:suresofttechnologies/covera-plugin',
+  'gh:suresofttechnologies/dvera-plugin', 'gh:suresofttechnologies/statica-plugin', 'gh:swapwallet/swapwallet-mcp',
+  'gh:synthenova/infiknit-mcp', 'gh:tapetide-hq/nse-bse-indian-stock-market-data-mcp', 'gh:taplioofficial/taplio-linkedin-plugin',
+  'gh:target1m/cubrik-mcp', 'gh:target1m/golviva-mcp', 'gh:target1m/traderspy-mcp', 'gh:tariksucu/converter-studio',
+  'gh:termalinapp/termalin-plugin', 'gh:terminaltax/terminal-tax-mcp-server', 'gh:thebestco/bestprice-mcp',
+  'gh:thoreinstein/gemini-obsidian', 'gh:toolbox-pod/toolbox-pod-mcp', 'gh:tuantqse90/moltnode-mcp', 'gh:tubeagentkit/youtube-mcp',
+  'gh:uiverify/uiverify', 'gh:ultrafastmov/ultrafast', 'gh:vortx-ai/emem', 'gh:voygr-tech/placecall',
+  'gh:vshulcz/deja-vu', 'gh:warmerlyapp/gemini-extension', 'gh:wavegrain/wavegrain-mcp', 'gh:whitebite/dejavu-gates',
+  'gh:winsley-jeune/harborrank-skills', 'gh:wiroai/wiro-plugin', 'gh:xquik-dev/x-twitter-scraper', 'gh:yamato-main/gemini-discord',
+  'gh:ysffnll/moryuna-ai', 'gh:yylo-dev/yylo', 'gh:zambodotdev/zambo-mcp', 'gh:zerobounce/zerobounce-mcp',
+  'gh:zordonintelligence/nowe-firmy-mcp', 'gh:zovo-one/mcp-leave']
+scans:
+- on: 2026-12-06
+  method: git-clone
+  coverage: full
+  found: 0
+  ref: 66404af
+  by: registry.py harvest
+  note: 175 leads to other repositories
 notes: last push 2026-12-05

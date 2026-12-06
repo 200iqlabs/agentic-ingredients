@@ -1,0 +1,14 @@
+id: gh:nninkovic95/clawd-band
+name: nninkovic95/clawd-band
+url: https://github.com/nninkovic95/clawd-band
+type: collection
+description: 'Repository of plugin clawd-band listed in gh:davepoon/buildwithclaude. A band above the
+  prompt: an animated Clawd sprite, five-hour and weekly usage bars with a countdown to each window''s
+  reset, and a context-window bar with a countdown until the prompt cache goes cold. A Claude Code mod;
+  the sprite needs kitty''s graphics protocol.'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

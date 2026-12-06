@@ -1,0 +1,16 @@
+id: gh:jack-reson8/skill-skill
+name: jack-reson8/skill-skill
+url: https://github.com/jack-reson8/skill-skill
+type: collection
+description: 'Repository of plugin skill-skill listed in gh:davepoon/buildwithclaude. Write, upgrade or
+  audit Claude skills so they change what gets generated: distil rules from real corrections, turn them
+  into required artifacts, gates and scripts, and lint any skill folder with a 0-100 health score (name,
+  trigger clause, orphan and dangling files, oversized body).'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered:
+  on: 2026-12-06
+  via: gh:davepoon/buildwithclaude; gh:hashgraph-online/awesome-codex-plugins
+harvest_hint: git clone; listed as a plugin in a marketplace.json

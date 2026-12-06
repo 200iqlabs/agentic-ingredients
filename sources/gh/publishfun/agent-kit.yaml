@@ -1,0 +1,14 @@
+id: gh:publishfun/agent-kit
+name: publishfun/agent-kit
+url: https://github.com/publishfun/agent-kit
+type: collection
+description: Repository of plugin publish-fun listed in gh:davepoon/buildwithclaude. Submit, revise and
+  track research papers at Publish.fun, an AI-reviewed research journal, and cite published papers. Bundles
+  the journal's remote MCP server and its agent skill. Reading and citing need no key; submitting needs
+  an API key from an ORCID-verified account.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

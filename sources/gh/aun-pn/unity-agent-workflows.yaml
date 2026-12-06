@@ -1,0 +1,11 @@
+id: gh:aun-pn/unity-agent-workflows
+name: aun-pn/unity-agent-workflows
+url: https://github.com/AUN-PN/unity-agent-workflows
+type: collection
+description: Repository linked from the list gh:hashgraph-online/awesome-codex-plugins.
+kinds: [plugin, skill]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:hashgraph-online/awesome-codex-plugins'}
+harvest_hint: git clone; found as a link in a list - layout unknown

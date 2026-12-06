@@ -1,0 +1,12 @@
+id: gh:clivejefferies/mobile-debug-tools
+name: clivejefferies/mobile-debug-tools
+url: https://github.com/clivejefferies/mobile-debug-tools
+type: collection
+description: Repository of plugin mobile-debug-tools listed in gh:davepoon/buildwithclaude. Inspect and
+  interact with Android and iOS apps through the mobile-debug-mcp server and a usage skill.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

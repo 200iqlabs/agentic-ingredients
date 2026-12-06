@@ -1,0 +1,14 @@
+id: gh:n-uf/claude-machine-transfer
+name: n-uf/claude-machine-transfer
+url: https://github.com/n-uf/claude-machine-transfer
+type: collection
+description: Repository of plugin machine-transfer listed in gh:davepoon/buildwithclaude. Move a multi-session
+  Claude Code workspace to another Mac by fresh restarts, one sidebar section at a time. Each lead session
+  writes a handoff note and a branch ledger and pushes its work; a successor on the new Mac checks every
+  branch head against the ledger, then restarts its child sessions. Includes bash scripts for s…
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

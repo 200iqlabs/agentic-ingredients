@@ -1,0 +1,11 @@
+id: gh:citrolabs/ego-lite
+name: citrolabs/ego-lite
+url: https://github.com/citrolabs/ego-lite
+type: collection
+description: Repository linked from the list gh:quemsah/awesome-claude-plugins.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:quemsah/awesome-claude-plugins'}
+harvest_hint: git clone; found as a link in a list - layout unknown

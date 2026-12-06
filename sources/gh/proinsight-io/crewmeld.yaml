@@ -9,11 +9,19 @@ description: CrewMeld — Enterprise AI Digital Workforce Platform. Manage AI em
 kinds: [system]
 platforms: [generic]
 access: free
-popularity: {stars: 1186, as_of: 2026-12-06}
+popularity: {stars: 1188, as_of: 2026-12-06}
 license: unknown
-status: queued
-status_note: ''
+status: partial
+status_note: no ingredient layout recognised by the harvester
 priority: low
 discovered: {on: 2026-12-06, via: 'search:github ''ai employees --stars=>300'''}
 harvest_hint: git clone (shallow); whole-repository ingredient written by ingredient import
+scans:
+- on: 2026-12-06
+  method: git-clone
+  coverage: full
+  found: 0
+  ref: b91e020
+  by: registry.py harvest
+  note: 21 translated files skipped
 notes: GitHub reports NOASSERTION (custom license text); last push 2026-08-28

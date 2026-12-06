@@ -1,0 +1,11 @@
+id: gh:agiflow/ai-plugin
+name: agiflow/ai-plugin
+url: https://github.com/AgiFlow/ai-plugin
+type: collection
+description: Repository of plugin agiflow listed in gh:hashgraph-online/awesome-codex-plugins.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:hashgraph-online/awesome-codex-plugins'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

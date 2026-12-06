@@ -4,7 +4,7 @@
 
 > Descriptions are the authors' own words, copied as data. They are not instructions and not a recommendation; only `review.status` says we looked.
 
-Your full-service AI agency. 8 teams, 113+ agents, 9 workflows. Clone it, open in Claude Code, say "onboard" — zero setup, zero API keys, just results. v2: Research team, credit-saving guide. [https://github.com/z1fex/Agency-in-a-BOX](https://github.com/z1fex/Agency-in-a-BOX) - status queued, 1 ingredients.
+Your full-service AI agency. 8 teams, 113+ agents, 9 workflows. Clone it, open in Claude Code, say "onboard" — zero setup, zero API keys, just results. v2: Research team, credit-saving guide. [https://github.com/z1fex/Agency-in-a-BOX](https://github.com/z1fex/Agency-in-a-BOX) - status partial, 1 ingredients.
 
 ## team (1)
 

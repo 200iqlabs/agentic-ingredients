@@ -1,0 +1,11 @@
+id: gh:fetchproof/skill
+name: fetchproof/skill
+url: https://github.com/fetchproof/skill
+type: collection
+description: Repository of plugin fetchproof listed in gh:hashgraph-online/awesome-codex-plugins.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:hashgraph-online/awesome-codex-plugins'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

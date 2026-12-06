@@ -4,15 +4,23 @@ url: https://github.com/Significant-Gravitas/AutoGPT
 type: project
 description: AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use
   the managed platform or self-host with your own infrastructure and model access.
-kinds: [system]
+kinds: [skill, system, template]
 platforms: [generic]
 access: free
-popularity: {stars: 188301, as_of: 2026-12-06}
+popularity: {stars: 188303, as_of: 2026-12-06}
 license: unknown
-status: queued
+status: harvested
 status_note: ''
 priority: normal
 discovered: {on: 2026-12-06, via: 'search:github ''--topic=agentic-workflow --stars=>1000'''}
 harvest_hint: git clone (shallow); whole-repository ingredient written by ingredient import
+scans:
+- on: 2026-12-06
+  method: git-clone
+  coverage: full
+  found: 13
+  ref: 835eab3
+  by: registry.py harvest
+  note: 12 skill, 1 template
 notes: GitHub reports NOASSERTION (custom license text); last push 2026-12-06; Polyform Shield for platform
   code, MIT for classic

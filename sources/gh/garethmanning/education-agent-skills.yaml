@@ -7,5 +7,7 @@ kinds: [skill]
 access: free
 status: discovered
 status_note: ''
-discovered: {on: 2026-12-06, via: 'gh:voltagent/awesome-agent-skills'}
+discovered:
+  on: 2026-12-06
+  via: gh:voltagent/awesome-agent-skills; gh:hashgraph-online/awesome-codex-plugins
 harvest_hint: git clone; found as a link in a list - layout unknown

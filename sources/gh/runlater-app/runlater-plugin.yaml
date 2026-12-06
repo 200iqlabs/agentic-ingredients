@@ -1,0 +1,16 @@
+id: gh:runlater-app/runlater-plugin
+name: runlater-app/runlater-plugin
+url: https://github.com/runlater-app/runlater-plugin
+type: collection
+description: 'Repository of plugin runlater listed in gh:davepoon/buildwithclaude. Schedule HTTP requests
+  from Claude Code: call any public URL once at an exact time or on a cron schedule, with retries and
+  a log of every run. A skill that previews each schedule (method, URL, when in plain words, next 3 run
+  times, time zone) and waits for a yes before creating it, plus the hosted RunLater MCP server (10 tools,…'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered:
+  on: 2026-12-06
+  via: gh:davepoon/buildwithclaude; gh:hashgraph-online/awesome-codex-plugins
+harvest_hint: git clone; listed as a plugin in a marketplace.json

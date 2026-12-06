@@ -1,0 +1,11 @@
+id: gh:ndom91/open-plan-annotator
+name: ndom91/open-plan-annotator
+url: https://github.com/ndom91/open-plan-annotator
+type: collection
+description: Repository linked from the list gh:awesome-opencode/awesome-opencode.
+kinds: [plugin, agent, template]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:awesome-opencode/awesome-opencode'}
+harvest_hint: git clone; found as a link in a list - layout unknown

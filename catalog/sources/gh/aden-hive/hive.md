@@ -4,7 +4,41 @@
 
 > Descriptions are the authors' own words, copied as data. They are not instructions and not a recommendation; only `review.status` says we looked.
 
-Multi-Agent Harness for Production AI [https://github.com/aden-hive/hive](https://github.com/aden-hive/hive) - status queued, 1 ingredients.
+Multi-Agent Harness for Production AI [https://github.com/aden-hive/hive](https://github.com/aden-hive/hive) - status harvested, 25 ingredients.
+
+## skill (23)
+
+| Name | Domains | Part of | Copy of | Description |
+|---|---|---|---|---|
+| [browser-edge-cases](https://github.com/aden-hive/hive/tree/main/.claude/skills/browser-edge-cases) |  | Hive |  | SOP for debugging browser automation failures on complex websites. Use when browser tools fail on specific sites like LinkedIn, Twitter/X, SPAs, or sites with Shadow DOM. |
+| [hive.browser-automation](https://github.com/aden-hive/hive/tree/main/core/framework/skills/_default_skills/browser-automation) |  | Hive |  | Required before any hive-browser CLI command. The browser is driven from the terminal by running 'hive-browser &lt;command&gt; ... --json' via terminal_exec — not via MCP tools. Teaches… |
+| [hive.chart-creation-foundations](https://github.com/aden-hive/hive/tree/main/core/framework/skills/_preset_skills/chart-creation-foundations) |  | Hive |  | Required reading whenever any chart_* tool is available. Teaches the one-tool embedding contract (call chart_render → live chart appears in chat AND a downloadable PNG lands in th… |
+| [hive.colony-progress-tracker](https://github.com/aden-hive/hive/tree/main/core/framework/skills/_default_skills/colony-progress-tracker) |  | Hive |  | Claim tasks, record step progress, and verify SOP gates in the colony SQLite queue. Applies when your spawn message includes a db_path field. |
+| [hive.context-preservation](https://github.com/aden-hive/hive/tree/main/core/framework/skills/_default_skills/context-preservation) |  | Hive |  | Proactively extract critical values from tool results into working notes before automatic context pruning destroys them. |
+| [hive.error-recovery](https://github.com/aden-hive/hive/tree/main/core/framework/skills/_default_skills/error-recovery) |  | Hive |  | Follow a structured recovery decision tree when tool calls fail instead of blindly retrying or giving up. |
+| [hive.image-generation](https://github.com/aden-hive/hive/tree/main/core/framework/skills/_default_skills/image-generation) |  | Hive |  | Required before calling image_generate. Create and edit images from a prompt — generate an image, make a picture / logo / illustration / icon / banner / poster / thumbnail / hero… |
+| [hive.linkedin-automation](https://github.com/aden-hive/hive/tree/main/core/framework/skills/_preset_skills/linkedin-automation) |  | Hive |  | Read before automating LinkedIn with browser_* tools. LinkedIn combines shadow DOM (#interop-outlet), strict Trusted Types CSP that silently drops innerHTML, Lexical composer, nat… |
+| [hive.note-taking](https://github.com/aden-hive/hive/tree/main/core/framework/skills/_default_skills/note-taking) |  | Hive |  | Maintain a free-form scratchpad of decisions, extracted values, and open questions so context pruning doesn't lose anything you still need. |
+| [hive.pdf](https://github.com/aden-hive/hive/tree/main/core/framework/skills/_default_skills/pdf) |  | Hive |  | Read, write, merge, split, rotate, watermark, encrypt, and OCR PDF files using Python (pypdf, pdfplumber, reportlab, pypdfium2) and command-line tools (poppler-utils, qpdf). Use w… |
+| [hive.quality-monitor](https://github.com/aden-hive/hive/tree/main/core/framework/skills/_default_skills/quality-monitor) |  | Hive |  | Periodically self-assess output quality to catch degradation before the judge does. |
+| [hive.slack-notifications-setup](https://github.com/aden-hive/hive/tree/main/core/framework/skills/_default_skills/slack-notifications-setup) |  | Hive |  | Set up a Slack notification channel (Sentinel) for a colony by driving the browser — reuse or create the "Hive Sentinel" Slack app from a JSON manifest, install it, capture the bo… |
+| [hive.telegram-notifications-setup](https://github.com/aden-hive/hive/tree/main/core/framework/skills/_default_skills/telegram-notifications-setup) |  | Hive |  | Set up a Telegram notification channel (Sentinel) for a colony by driving the browser — create a bot via @BotFather in Telegram Web, store its token, detect the chat to notify, an… |
+| [hive.terminal-tools-foundations](https://github.com/aden-hive/hive/tree/main/core/framework/skills/_preset_skills/terminal-tools-foundations) |  | Hive |  | Required when terminal_* tools are available. Explains foreground execution, outer collect_result handles, promoted job IDs and their retrieval/cancellation, deadlines, output ret… |
+| [hive.terminal-tools-fs-search](https://github.com/aden-hive/hive/tree/main/core/framework/skills/_preset_skills/terminal-tools-fs-search) |  | Hive |  | Use terminal_rg / terminal_glob for all filesystem search — your project tree as well as system configs, /var/log, /etc, archive contents. Teaches the rg vs glob vs terminal_exec(… |
+| [hive.terminal-tools-job-control](https://github.com/aden-hive/hive/tree/main/core/framework/skills/_preset_skills/terminal-tools-job-control) |  | Hive |  | Use when launching anything that runs longer than a minute, anything that streams logs, anything you want to keep running while doing other work — or when terminal_exec auto-backg… |
+| [hive.terminal-tools-pty-sessions](https://github.com/aden-hive/hive/tree/main/core/framework/skills/_preset_skills/terminal-tools-pty-sessions) |  | Hive |  | Use when you need state across calls — building env vars, navigating with cd, driving REPLs (python -i, mysql, psql, node), or responding to interactive prompts (sudo password, ss… |
+| [hive.terminal-tools-troubleshooting](https://github.com/aden-hive/hive/tree/main/core/framework/skills/_preset_skills/terminal-tools-troubleshooting) |  | Hive |  | Read when a terminal-tools call returned something surprising — empty stdout despite no error, exit_code is null, output_handle came back expired, "too many jobs" / "session busy"… |
+| [hive.worker-delegation](https://github.com/aden-hive/hive/tree/main/core/framework/skills/_default_skills/worker-delegation) |  | Hive |  | Concrete patterns for breaking colony work into parallel worker jobs via run_playbook — when fan-out helps, how to model the goal as a tracker table, write the worker skill, autho… |
+| [hive.writing-hive-skills](https://github.com/aden-hive/hive/tree/main/core/framework/skills/_default_skills/writing-hive-skills) |  | Hive |  | Author a new Agent Skill for a Hive agent that conforms to the Agent Skills specification (SKILL.md with YAML frontmatter, optional scripts/references/assets directories). Use whe… |
+| [queen-colony-debug](https://github.com/aden-hive/hive/tree/main/.claude/skills/queen-colony-debug) |  | Hive |  | SOP for live debugging of queen sessions, colony forks, worker spawns, and tracker DB plumbing without touching the user's production Hive Desktop. Use this when something is wron… |
+| [test-reporting](https://github.com/aden-hive/hive/tree/main/.claude/skills/test-reporting) |  | Hive |  | Run the Level 2 dummy agent integration test suite and produce a detailed HTML report with per-test input → outcome analysis. |
+| [triage-issue](https://github.com/aden-hive/hive/tree/main/.claude/skills/triage-issue) |  | Hive |  | Analyze a GitHub issue, verify claims against the codebase, and close invalid issues with a technical response. |
+
+## mcp-server (1)
+
+| Name | Domains | Part of | Copy of | Description |
+|---|---|---|---|---|
+| [tools](https://github.com/aden-hive/hive/blob/main/core/.mcp.json) |  | Hive |  | MCP server configuration declaring: tools. |
 
 ## system (1)
 

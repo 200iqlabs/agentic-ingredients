@@ -15,7 +15,8 @@ priority: high
 discovered:
   on: 2026-12-06
   via: search:github '--topic claude-skills --sort stars --limit 50'; search:github 'claude code framework
-    --stars=>1000'; web:skills.sh; gh:voltagent/awesome-agent-skills
+    --stars=>1000'; web:skills.sh; gh:voltagent/awesome-agent-skills; gh:behisecc/awesome-claude-skills;
+    gh:heilcheng/awesome-agent-skills; gh:quemsah/awesome-claude-plugins
 harvest_hint: skills/*/SKILL.md
 scans:
 - on: 2026-12-06

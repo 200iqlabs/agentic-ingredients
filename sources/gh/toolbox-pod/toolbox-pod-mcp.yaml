@@ -1,0 +1,17 @@
+id: gh:toolbox-pod/toolbox-pod-mcp
+name: toolbox-pod/toolbox-pod-mcp
+url: https://github.com/Toolbox-POD/toolbox-pod-mcp
+type: collection
+description: Repository of plugin toolbox-pod listed in gh:davepoon/buildwithclaude. Design custom tees
+  and hoodies, see mockups, and order prints made and shipped from Utah, through Toolbox POD's hosted
+  MCP server (https://mcp.toolboxpod.com/mcp, OAuth sign-in; sign in or sign up to Toolbox POD on first
+  connect, no API key). Its toolbox-pod skill has Claude show the items, the recipient and the total and
+  wai…
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered:
+  on: 2026-12-06
+  via: gh:davepoon/buildwithclaude; gh:piebald-ai/awesome-gemini-cli-extensions
+harvest_hint: git clone; listed as a plugin in a marketplace.json

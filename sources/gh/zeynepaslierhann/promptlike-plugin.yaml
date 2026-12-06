@@ -1,0 +1,14 @@
+id: gh:zeynepaslierhann/promptlike-plugin
+name: zeynepaslierhann/promptlike-plugin
+url: https://github.com/zeynepaslierhann/promptlike-plugin
+type: collection
+description: 'Repository of plugin promptlike listed in gh:davepoon/buildwithclaude. Your versioned prompt
+  library inside Claude Code: fetch, fill and save prompts from your PromptLikeEngineer account, run them
+  from the / menu, and get a local hint when a saved prompt fits what you ask. It can save prompts, add
+  new versions and move prompts between repos and folders; there is no delete tool. Needs a PromptLike…'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

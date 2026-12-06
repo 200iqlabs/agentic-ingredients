@@ -4,7 +4,7 @@
 
 > Descriptions are the authors' own words, copied as data. They are not instructions and not a recommendation; only `review.status` says we looked.
 
-🦉 OWL: Optimized Workforce Learning for General Multi-Agent Assistance in Real-World Task Automation [https://github.com/camel-ai/owl](https://github.com/camel-ai/owl) - status queued, 1 ingredients.
+🦉 OWL: Optimized Workforce Learning for General Multi-Agent Assistance in Real-World Task Automation [https://github.com/camel-ai/owl](https://github.com/camel-ai/owl) - status partial, 1 ingredients.
 
 ## system (1)
 

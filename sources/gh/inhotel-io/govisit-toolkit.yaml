@@ -1,0 +1,12 @@
+id: gh:inhotel-io/govisit-toolkit
+name: inhotel-io/govisit-toolkit
+url: https://github.com/inhotel-io/govisit-toolkit
+type: collection
+description: Repository of plugin govisit, govisit-travel-planner, govisit-destination listed in gh:davepoon/buildwithclaude.
+  Read published GoVisit travel information with all available toolkit skills.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

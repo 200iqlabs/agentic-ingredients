@@ -1,0 +1,14 @@
+id: gh:lexio-rent-git/lexio-api-skill
+name: lexio-rent-git/lexio-api-skill
+url: https://github.com/lexio-rent-git/lexio-api-skill
+type: collection
+description: 'Repository of plugin lexio-api listed in gh:davepoon/buildwithclaude. Build integrations
+  with the Lexio Rent API v1, the REST API of the Lexio vehicle rental management software: availability
+  and prices, quotes, rentals, pick-up and return, payments, customers, fleet and event sync. One skill
+  with the API conventions (wall-clock dates, idempotency keys, cursor pagination, rate limits) and safety…'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

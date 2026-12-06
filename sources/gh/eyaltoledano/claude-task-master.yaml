@@ -4,14 +4,25 @@ url: https://github.com/eyaltoledano/claude-task-master
 type: project
 description: An AI-powered task-management system you can drop into Cursor, Lovable, Windsurf, Roo, and
   others.
-kinds: [system, command, mcp-server]
+kinds: [agent, command, mcp-server, plugin, system, template]
 platforms: [claude-code, cursor, windsurf, generic]
 access: free
 popularity: {stars: 28597, as_of: 2026-12-06}
 license: unknown
-status: queued
+status: harvested
 status_note: ''
 priority: normal
-discovered: {on: 2026-12-06, via: 'known; gh:hesreallyhim/awesome-claude-code'}
+discovered:
+  on: 2026-12-06
+  via: known; gh:hesreallyhim/awesome-claude-code; gh:quemsah/awesome-claude-plugins
 harvest_hint: git clone (shallow); whole-repository ingredient written by ingredient import
+scans:
+- on: 2026-12-06
+  method: git-clone
+  coverage: full
+  found: 80
+  ref: c0c98d3
+  by: registry.py harvest
+  note: 3 agent, 50 command, 1 mcp-server, 1 plugin, 25 template, 7 per-tool copies merged into their
+    originals
 notes: GitHub reports NOASSERTION (custom license text); last push 2026-12-02

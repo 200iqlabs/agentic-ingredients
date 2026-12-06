@@ -3,17 +3,25 @@ name: managedcode/dotnet-skills
 url: https://github.com/managedcode/dotnet-skills
 type: collection
 description: Large .NET-focused skill collection with agents and Copilot files.
-kinds: [skill, agent, plugin, template]
+kinds: [agent, plugin, skill, template]
 platforms: [agent-skills, claude-code, copilot]
 access: free
 size: ~323 SKILL.md, ~85 agent files, ~52 plugin manifests, ~5 Cursor .mdc rules (2026-12-06)
 popularity: {stars: 530, as_of: 2026-12-06}
 license: MIT
-status: queued
+status: harvested
 status_note: ''
 priority: normal
 discovered:
   on: 2026-12-06
   via: search:github 'agents collection claude --sort stars --limit 50'
 harvest_hint: catalog/<area>/; external-sources/upstreams/ holds vendored upstream copies (exclude)
+scans:
+- on: 2026-12-06
+  method: git-clone
+  coverage: full
+  found: 383
+  ref: 066b68a
+  by: registry.py harvest
+  note: 42 agent, 18 plugin, 317 skill, 6 template, 6 per-tool copies merged into their originals
 notes: last push 2026-12-06

@@ -3,14 +3,22 @@ name: Agno / AgentOS
 url: https://github.com/agno-agi/agno
 type: project
 description: The self-managing agent platform
-kinds: [system]
+kinds: [skill, system, template]
 platforms: [claude-agent-sdk, generic]
 access: free
-popularity: {stars: 43404, as_of: 2026-12-06}
+popularity: {stars: 43405, as_of: 2026-12-06}
 license: Apache-2.0
-status: queued
+status: harvested
 status_note: ''
 priority: low
 discovered: {on: 2026-12-06, via: known}
 harvest_hint: git clone (shallow); whole-repository ingredient written by ingredient import
+scans:
+- on: 2026-12-06
+  method: git-clone
+  coverage: full
+  found: 8
+  ref: 1999ff7
+  by: registry.py harvest
+  note: 7 skill, 1 template
 notes: last push 2026-12-06

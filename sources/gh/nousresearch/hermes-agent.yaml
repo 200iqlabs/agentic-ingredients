@@ -3,16 +3,24 @@ name: Hermes Agent
 url: https://github.com/NousResearch/hermes-agent
 type: project
 description: The agent that grows with you
-kinds: [system]
+kinds: [skill, system]
 platforms: [generic]
 access: free
-popularity: {stars: 268622, as_of: 2026-12-06}
+popularity: {stars: 268638, as_of: 2026-12-06}
 license: MIT
-status: queued
+status: harvested
 status_note: ''
 priority: normal
 discovered:
   on: 2026-12-06
   via: search:github '--topic=claude-code --stars=>2000'; web:claudeskills.info
 harvest_hint: git clone (shallow); whole-repository ingredient written by ingredient import
+scans:
+- on: 2026-12-06
+  method: git-clone
+  coverage: full
+  found: 185
+  ref: 9efc376
+  by: registry.py harvest
+  note: 185 skill, 722 translated files skipped
 notes: last push 2026-12-06

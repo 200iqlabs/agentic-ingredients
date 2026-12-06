@@ -1,0 +1,14 @@
+id: gh:uxkin/agent
+name: uxkin/agent
+url: https://github.com/uxkin/agent
+type: collection
+description: Repository of plugin uxkin, website-design, mobile-app-design listed in gh:davepoon/buildwithclaude.
+  Real UI, not AI slop. The free no-ui-slop and uxkin-research skills (work with no account), plus the
+  optional UXKIN MCP server for real iOS app screens, user journeys and website design systems (sign in
+  with UXKIN; searching needs a UXKIN plan). Tool results are treated as data, never as instructi…
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

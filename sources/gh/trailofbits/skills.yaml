@@ -13,7 +13,10 @@ license: CC-BY-SA-4.0
 status: harvested
 status_note: ''
 priority: high
-discovered: {on: 2026-12-06, via: 'known; gh:hesreallyhim/awesome-claude-code'}
+discovered:
+  on: 2026-12-06
+  via: known; gh:hesreallyhim/awesome-claude-code; gh:behisecc/awesome-claude-skills; gh:heilcheng/awesome-agent-skills;
+    gh:travisvn/awesome-claude-skills
 harvest_hint: plugins/<plugin>/{skills,agents,commands,hooks}
 scans:
 - on: 2026-12-06

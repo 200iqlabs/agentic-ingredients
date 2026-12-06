@@ -6,16 +6,26 @@ description: 'Open-source AI job search agent and job finder: scan job boards, s
   your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview prep and an
   application tracker. It helps you fill in each application; you press Submit. Runs locally in Codex,
   OpenCode and other AI CLIs, or as a Claude Code plugin.'
-kinds: [system]
+kinds: [agent, command, hook, plugin, skill, system, template]
 platforms: [claude-code, generic]
 access: free
-popularity: {stars: 86656, as_of: 2026-12-06}
+popularity: {stars: 86661, as_of: 2026-12-06}
 license: MIT
-status: queued
+status: harvested
 status_note: ''
 priority: normal
 discovered:
   on: 2026-12-06
-  via: search:github '--topic=claude-code --stars=>2000'; web:geminicli.com/extensions; gh:voltagent/awesome-agent-skills
+  via: search:github '--topic=claude-code --stars=>2000'; web:geminicli.com/extensions; gh:voltagent/awesome-agent-skills;
+    gh:heilcheng/awesome-agent-skills; gh:quemsah/awesome-claude-plugins
 harvest_hint: git clone (shallow); whole-repository ingredient written by ingredient import
+scans:
+- on: 2026-12-06
+  method: git-clone
+  coverage: full
+  found: 24
+  ref: bcac918
+  by: registry.py harvest
+  note: 6 agent, 3 command, 1 hook, 4 plugin, 8 skill, 1 system, 1 template, 11 translated files skipped,
+    1 per-tool copies merged into their originals
 notes: last push 2026-12-06

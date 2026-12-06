@@ -1,0 +1,12 @@
+id: gh:19pine-ai/pine-mcp-server
+name: 19pine-ai/pine-mcp-server
+url: https://github.com/19PINE-AI/pine-mcp-server
+type: collection
+description: Repository of plugin pine listed in gh:davepoon/buildwithclaude. Connect Claude to Pine AI
+  to handle real-world tasks and follow up on progress and results.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

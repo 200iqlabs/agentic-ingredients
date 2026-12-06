@@ -1,0 +1,17 @@
+id: gh:bartdudzic/keepmacawake
+name: bartdudzic/keepmacawake
+url: https://github.com/bartdudzic/keepmacawake
+type: collection
+description: 'Repository of plugin keep-mac-awake listed in gh:davepoon/buildwithclaude. Keep a MacBook
+  with Apple silicon awake with the lid closed while long agent tasks run. Adds the keepmacawake skill
+  and a read-only session-start hook: the agent starts a timed session of the Keep Mac Awake app before
+  long work, stops it after, and tells you when the app needs something from you (AC power or a purchase).
+  N…'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered:
+  on: 2026-12-06
+  via: gh:davepoon/buildwithclaude; gh:hashgraph-online/awesome-codex-plugins; gh:piebald-ai/awesome-gemini-cli-extensions
+harvest_hint: git clone; listed as a plugin in a marketplace.json

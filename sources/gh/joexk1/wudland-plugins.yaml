@@ -1,0 +1,13 @@
+id: gh:joexk1/wudland-plugins
+name: joexk1/wudland-plugins
+url: https://github.com/joexk1/wudland-plugins
+type: collection
+description: 'Repository of plugin wudland listed in gh:davepoon/buildwithclaude. Shows Claude Code sessions
+  as villagers in the Wudland iPhone app: working, waiting, done or failed. Updates are encrypted end
+  to end over an ntfy relay; no account. The iPhone app is coming to the App Store.'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

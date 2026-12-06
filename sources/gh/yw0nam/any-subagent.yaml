@@ -1,0 +1,14 @@
+id: gh:yw0nam/any-subagent
+name: yw0nam/any-subagent
+url: https://github.com/yw0nam/any-subagent
+type: collection
+description: Repository of plugin any-subagent listed in gh:davepoon/buildwithclaude. Runs other coding-agent
+  CLIs (Codex, opencode, Pi, Antigravity, another Claude Code) as background subagents through one agent-send
+  command. Each delegated conversation has a name, so a follow-up resumes the same backend session with
+  its context. Roles map to backends in user config, and each agent logs its spec and notes to…
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

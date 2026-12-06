@@ -3,17 +3,26 @@ name: dpearson2699/swift-ios-skills
 url: https://github.com/dpearson2699/swift-ios-skills
 type: collection
 description: ~85 skills for iOS 26+, Swift 6 and Apple frameworks.
-kinds: [skill]
+kinds: [mcp-server, plugin, skill]
 platforms: [agent-skills]
 access: free
 size: ~86 SKILL.md, ~1 plugin manifests (2026-12-06)
 popularity: {stars: 1345, as_of: 2026-12-06}
 license: unknown
-status: queued
+status: harvested
 status_note: ''
 priority: normal
 discovered:
   on: 2026-12-06
-  via: search:github '--topic codex-skills --sort stars --limit 50'
+  via: search:github '--topic codex-skills --sort stars --limit 50'; gh:heilcheng/awesome-agent-skills;
+    gh:roggeohta/awesome-codex-cli
 harvest_hint: skills/*/SKILL.md
+scans:
+- on: 2026-12-06
+  method: git-clone
+  coverage: full
+  found: 99
+  ref: 8d90fd1
+  by: registry.py harvest
+  note: 1 mcp-server, 12 plugin, 86 skill
 notes: license file present but not recognised by GitHub (NOASSERTION); last push 2026-07-31

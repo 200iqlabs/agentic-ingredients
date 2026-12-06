@@ -9,11 +9,23 @@ access: free
 size: 3 files, no recognised ingredient files (README list) (2026-12-06)
 popularity: {stars: 16018, as_of: 2026-12-06}
 license: unknown
-status: queued
+status: mined
 status_note: ''
 priority: normal
 discovered: {on: 2026-12-06, via: known}
 harvest_hint: README.md only
-leads_to: ['gh:anthropics/skills', 'gh:expo/skills', 'gh:gsd-build/get-shit-done', 'gh:lackeyjb/playwright-skill',
-  'gh:obra/superpowers', 'gh:trailofbits/skills', 'gh:zarazhangrui/frontend-slides']
+leads_to: ['gh:alonw0/web-asset-generator', 'gh:anthropics/claude-agent-sdk-python', 'gh:anthropics/claude-cookbooks',
+  'gh:anthropics/skills', 'gh:asklokesh/claudeskill-loki-mode', 'gh:chrisvoncsefalvay/claude-d3js-skill',
+  'gh:conorluddy/ios-simulator-skill', 'gh:expo/skills', 'gh:gsd-build/get-shit-done', 'gh:jthack/ffuf_claude_skill',
+  'gh:k-dense-ai/claude-scientific-skills', 'gh:lackeyjb/playwright-skill', 'gh:obra/superpowers', 'gh:obra/superpowers-lab',
+  'gh:obra/superpowers-skills', 'gh:sindresorhus/awesome', 'gh:trailofbits/skills', 'gh:username/pdf-analyzer',
+  'gh:yusufkaraaslan/skill_seekers', 'gh:zarazhangrui/frontend-slides']
+scans:
+- on: 2026-12-06
+  method: git-clone
+  coverage: full
+  found: 0
+  ref: 1da55aa
+  by: registry.py harvest
+  note: 20 leads to other repositories
 notes: last push 2026-04-28

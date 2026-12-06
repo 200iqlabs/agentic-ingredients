@@ -1,0 +1,14 @@
+id: gh:tomoyaf/slidenaut-mcp
+name: tomoyaf/slidenaut-mcp
+url: https://github.com/tomoyaf/slidenaut-mcp
+type: collection
+description: Repository of plugin slidenaut listed in gh:davepoon/buildwithclaude. Make TikTok and Instagram
+  slideshows for your app, post or schedule them, and read each post's views and saves. Connects the official
+  Slidenaut MCP server (https://slidenaut.com/mcp, OAuth 2.1, 26 tools). A Slidenaut account is required
+  (formerly HookSlides).
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

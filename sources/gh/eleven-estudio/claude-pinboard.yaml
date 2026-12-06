@@ -1,0 +1,15 @@
+id: gh:eleven-estudio/claude-pinboard
+name: eleven-estudio/claude-pinboard
+url: https://github.com/Eleven-Estudio/claude-pinboard
+type: collection
+description: 'Repository of plugin pinboard listed in gh:davepoon/buildwithclaude. Keep the replies, notes
+  and checklists you still need in a side pane next to the chat, so they don''t scroll away while you
+  keep working: pin Claude''s last reply with /pin, hover a reply and click pin, or ask Claude to pin
+  something. Task lines become checkboxes you tick in the pane, and pins fold into cards. Jump from a
+  pin back…'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

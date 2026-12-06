@@ -1,0 +1,17 @@
+id: gh:tuantqse90/chordsi
+name: tuantqse90/chordsi
+url: https://github.com/tuantqse90/chordsi
+type: collection
+description: 'Repository of plugin chordsi listed in gh:davepoon/buildwithclaude. ChordSI by Chord: 46
+  skills for crypto and market data, each a SKILL.md and a Python 3 standard library script that calls
+  the Chord API (api.getchord.xyz), or a public keyless RPC for the RPC skill. Trade skills (swap, tokenized
+  stocks, Solana swap, cross-chain move, send) show the amount, route, fee and minimum received, wait
+  fo…'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered:
+  on: 2026-12-06
+  via: gh:davepoon/buildwithclaude; gh:hashgraph-online/awesome-codex-plugins
+harvest_hint: git clone; listed as a plugin in a marketplace.json

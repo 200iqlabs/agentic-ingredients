@@ -1,0 +1,14 @@
+id: gh:crakseo/crakseo-mcp-plugins
+name: crakseo/crakseo-mcp-plugins
+url: https://github.com/CrakSEO/crakseo-mcp-plugins
+type: collection
+description: 'Repository of plugin google-search-console-by-crakseo, seo-tools-by-crakseo listed in gh:davepoon/buildwithclaude.
+  Free Google Search Console MCP with Bing Webmaster Tools. Connects the hosted CrakSEO Search Console
+  server over OAuth and adds a skill: your own sites'' search queries, clicks, impressions, CTR and average
+  position, URL inspection, sitemaps, and Bing traffic and crawl issues. Every t…'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

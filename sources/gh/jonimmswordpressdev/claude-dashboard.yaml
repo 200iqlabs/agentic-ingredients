@@ -1,0 +1,13 @@
+id: gh:jonimmswordpressdev/claude-dashboard
+name: jonimmswordpressdev/claude-dashboard
+url: https://github.com/JonImmsWordpressDev/claude-dashboard
+type: collection
+description: 'Repository of plugin mission-control listed in gh:davepoon/buildwithclaude. Open Claude
+  Mission Control, a local read-only dashboard for every Claude Code session: who is waiting on you, cost
+  per session and commit, and a usage-limit forecast. Adds a statusline.'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

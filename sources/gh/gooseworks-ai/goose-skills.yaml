@@ -12,6 +12,8 @@ license: MIT
 status: discovered
 status_note: ''
 priority: normal
-discovered: {on: 2026-12-06, via: 'gh:voltagent/awesome-agent-skills'}
+discovered:
+  on: 2026-12-06
+  via: gh:voltagent/awesome-agent-skills; gh:behisecc/awesome-claude-skills; gh:heilcheng/awesome-agent-skills
 harvest_hint: skills/<area>/*/SKILL.md
 notes: last push 2026-11-28

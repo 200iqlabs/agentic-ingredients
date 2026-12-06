@@ -1,0 +1,14 @@
+id: gh:utsavbalar1231/kernel-development-skills
+name: utsavbalar1231/kernel-development-skills
+url: https://github.com/UtsavBalar1231/kernel-development-skills
+type: collection
+description: 'Repository of plugin kernel-development-skills listed in gh:davepoon/buildwithclaude. Kernel
+  Field Guide: Linux kernel development the way experienced kernel engineers work: driver code and teardown
+  order, devicetree bindings and DTS, Kconfig, debugging by symptom, KUnit and kselftest, patch review
+  and submission, regressions and bot reports, and stable, LTS, and vendor kernel trees.'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

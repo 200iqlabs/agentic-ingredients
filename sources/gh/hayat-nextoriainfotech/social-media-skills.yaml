@@ -1,0 +1,15 @@
+id: gh:hayat-nextoriainfotech/social-media-skills
+name: hayat-nextoriainfotech/social-media-skills
+url: https://github.com/hayat-nextoriainfotech/social-media-skills
+type: collection
+description: Repository of plugin personaxpand-social-media-skills listed in gh:davepoon/buildwithclaude.
+  Draft replies to social media comments and DMs in your own voice, sort your inbox, design auto-reply
+  rules, and write, plan and report on posts. Works on pasted text with no account. Flags complaints,
+  never invents facts and never denies being AI. The optional PersonaXpand connector (remote MCP, OAuth)
+  re…
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

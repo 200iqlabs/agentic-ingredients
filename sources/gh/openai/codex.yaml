@@ -11,5 +11,6 @@ license: Apache-2.0
 status: discovered
 status_note: ''
 priority: normal
-discovered: {on: 2026-12-06, via: 'web:claudeskills.info'}
+discovered: {on: 2026-12-06, via: 'web:claudeskills.info; gh:roggeohta/awesome-codex-cli'}
+harvest_hint: git clone; found as a link in a list - layout unknown
 notes: last push 2026-12-06T07:46:26Z

@@ -10,4 +10,4 @@ Repository of plugin deja-vu listed in gh:wshobson/agents. Local session memory 
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [deja-vu](https://github.com/vshulcz/deja-vu/tree/HEAD/claude-plugin) | agent-building |  |  | Local session memory for coding agents: indexes existing session transcripts on disk across 43 coding agents into a local BM25 store with MCP recall, hooks, skill, and /deja comma… |
+| [deja-vu](https://github.com/vshulcz/deja-vu/tree/HEAD/claude-plugin) |  |  |  | deja-vu memory for Claude Code: your own past sessions, from every coding agent on the machine, recalled before you ask. Indexes the session files 44 agents (Claude Code, Codex, C… |

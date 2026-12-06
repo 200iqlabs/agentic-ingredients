@@ -12,7 +12,9 @@ license: Apache-2.0
 status: harvested
 status_note: ''
 priority: high
-discovered: {on: 2026-12-06, via: 'known (start list: ''Anthropic financial services plugins'')'}
+discovered:
+  on: 2026-12-06
+  via: 'known (start list: ''Anthropic financial services plugins''); gh:quemsah/awesome-claude-plugins'
 harvest_hint: git clone; plugins under plugins/agent-plugins, plugins/vertical-plugins, plugins/partner-built
 scans:
 - on: 2026-12-06

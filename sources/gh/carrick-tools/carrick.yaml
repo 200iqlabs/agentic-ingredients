@@ -1,0 +1,15 @@
+id: gh:carrick-tools/carrick
+name: carrick-tools/carrick
+url: https://github.com/carrick-tools/carrick
+type: collection
+description: Repository of plugin carrick listed in gh:davepoon/buildwithclaude. Claude Code plugin for
+  Carrick, which indexes TypeScript codebases across service and repository boundaries. After each edit
+  it adds the file's routes, calls, and cross-service type mismatches to the session, and it registers
+  Carrick's language server. It pairs with the Carrick MCP server, which lets agents search functions
+  by in…
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

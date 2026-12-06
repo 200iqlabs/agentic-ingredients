@@ -1,0 +1,11 @@
+id: gh:username/pdf-analyzer
+name: username/pdf-analyzer
+url: https://github.com/username/pdf-analyzer
+type: collection
+description: Repository linked from the list gh:travisvn/awesome-claude-skills.
+kinds: [skill]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:travisvn/awesome-claude-skills'}
+harvest_hint: git clone; found as a link in a list - layout unknown

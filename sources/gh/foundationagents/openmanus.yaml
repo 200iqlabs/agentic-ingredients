@@ -8,9 +8,17 @@ platforms: [generic]
 access: free
 popularity: {stars: 59087, as_of: 2026-12-06}
 license: MIT
-status: queued
-status_note: ''
+status: partial
+status_note: no ingredient layout recognised by the harvester
 priority: low
 discovered: {on: 2026-12-06, via: known}
 harvest_hint: git clone (shallow); whole-repository ingredient written by ingredient import
+scans:
+- on: 2026-12-06
+  method: git-clone
+  coverage: full
+  found: 0
+  ref: 3309bf4
+  by: registry.py harvest
+  note: ''
 notes: last push 2026-11-02

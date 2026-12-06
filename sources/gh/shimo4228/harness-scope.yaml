@@ -1,0 +1,15 @@
+id: gh:shimo4228/harness-scope
+name: shimo4228/harness-scope
+url: https://github.com/shimo4228/harness-scope
+type: collection
+description: 'Repository of plugin harness-scope listed in gh:davepoon/buildwithclaude. A Claude Code
+  mod that turns global skills, agents, instruction files (CLAUDE.md and rules) and tools on or off per
+  repo through named profiles. A repo picks a profile with a one-line .claude/harness-scope.json; repos
+  without the file are unchanged. It only reads: no file writes, network requests, child processes or
+  model c…'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

@@ -9,11 +9,19 @@ access: free
 size: ~8 SKILL.md, ~33 plugin manifests (2026-12-06)
 popularity: {stars: 593, as_of: 2026-12-06}
 license: MIT
-status: queued
+status: harvested
 status_note: ''
 priority: normal
 discovered:
   on: 2026-12-06
   via: search:github '--topic claude-code-hooks --sort stars --limit 50'
 harvest_hint: plugins/<hook>/hooks/hooks.json
+scans:
+- on: 2026-12-06
+  method: git-clone
+  coverage: full
+  found: 52
+  ref: 5acc9e4
+  by: registry.py harvest
+  note: 22 hook, 22 plugin, 8 skill
 notes: last push 2026-12-01

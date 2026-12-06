@@ -1,0 +1,14 @@
+id: gh:clagoss/claude-code-para-disenadores
+name: clagoss/claude-code-para-disenadores
+url: https://github.com/Clagoss/claude-code-para-disenadores
+type: collection
+description: 'Repository of plugin lagos-diseno-es listed in gh:davepoon/buildwithclaude. Three Claude
+  Code skills for designers who build in Spanish: UI copy review in neutral Spanish with tú (voseo, vosotros,
+  leftover English, title case, missing ¿¡), WCAG 2.2 contrast measured on the project''s color tokens
+  in light and dark mode with the nearest passing color, and a basic SEO pass over a built or live site.…'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

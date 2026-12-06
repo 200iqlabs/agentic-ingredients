@@ -1,0 +1,16 @@
+id: gh:target1m/golviva-mcp
+name: target1m/golviva-mcp
+url: https://github.com/target1m/golviva-mcp
+type: collection
+description: 'Repository of plugin golviva listed in gh:davepoon/buildwithclaude. Golviva''s hosted, read-only
+  football (soccer) MCP server: match predictions for every match of 26 leagues, the European club competitions
+  and national teams (win, draw and loss chances, likeliest scores and scorers, predicted line-ups), title
+  and relegation chances, player valuations with the reasons behind them, scouting, live s…'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered:
+  on: 2026-12-06
+  via: gh:davepoon/buildwithclaude; gh:piebald-ai/awesome-gemini-cli-extensions
+harvest_hint: git clone; listed as a plugin in a marketplace.json

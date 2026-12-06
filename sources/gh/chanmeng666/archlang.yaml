@@ -1,0 +1,18 @@
+id: gh:chanmeng666/archlang
+name: chanmeng666/archlang
+url: https://github.com/ChanMeng666/archlang
+type: collection
+description: 'Repository of plugin archlang listed in gh:davepoon/buildwithclaude. Floor plans as code:
+  Claude writes a plain-text .arch file and the ArchLang compiler draws a dimensioned plan (SVG, DXF,
+  PDF) and reports what is wrong, with machine-applicable fixes. Five skills (author, brief to plan, edit,
+  review, export) drive the archlang CLI (Node 18+, run with npx), plus the hosted ArchLang MCP server
+  at…'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered:
+  on: 2026-12-06
+  via: gh:davepoon/buildwithclaude; gh:hashgraph-online/awesome-codex-plugins; gh:piebald-ai/awesome-gemini-cli;
+    gh:piebald-ai/awesome-gemini-cli-extensions
+harvest_hint: git clone; listed as a plugin in a marketplace.json

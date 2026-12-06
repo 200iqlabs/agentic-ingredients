@@ -3,14 +3,24 @@ name: Elephant-Goldfish Model (EGM)
 url: https://github.com/google/elephant-goldfish-model
 type: project
 description: Open-source plugin for designing and reviewing software with agents
-kinds: [plugin]
+kinds: [agent, plugin, skill, template]
 platforms: [claude-code, agent-skills]
 access: free
-popularity: {stars: 25362, as_of: 2026-12-06}
+popularity: {stars: 25375, as_of: 2026-12-06}
 license: Apache-2.0
-status: queued
+status: harvested
 status_note: ''
 priority: normal
-discovered: {on: 2026-12-06, via: 'search:github ''--topic=multi-agent --stars=>3000'''}
+discovered:
+  on: 2026-12-06
+  via: search:github '--topic=multi-agent --stars=>3000'; gh:quemsah/awesome-claude-plugins
 harvest_hint: git clone (shallow); whole-repository ingredient written by ingredient import
+scans:
+- on: 2026-12-06
+  method: git-clone
+  coverage: full
+  found: 48
+  ref: d35a61d
+  by: registry.py harvest
+  note: 37 agent, 1 plugin, 9 skill, 1 template
 notes: last push 2026-12-05

@@ -1,0 +1,16 @@
+id: gh:hraness/product-skills
+name: hraness/product-skills
+url: https://github.com/hraness/product-skills
+type: collection
+description: Repository of plugin sponge, yaptake, textmock listed in gh:davepoon/buildwithclaude. Find,
+  read and cite passages from your Sponge reading library, a local-first library of saved articles and
+  PDFs. The plugin adds one skill and a local MCP server that runs your installed Sponge CLI (`sponge
+  mcp`) against your existing library. The launcher checks for the @hraness/sponge package first and refuses…
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered:
+  on: 2026-12-06
+  via: gh:davepoon/buildwithclaude; gh:hashgraph-online/awesome-codex-plugins
+harvest_hint: git clone; listed as a plugin in a marketplace.json

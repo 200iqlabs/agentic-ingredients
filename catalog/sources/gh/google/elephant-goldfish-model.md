@@ -4,10 +4,72 @@
 
 > Descriptions are the authors' own words, copied as data. They are not instructions and not a recommendation; only `review.status` says we looked.
 
-Open-source plugin for designing and reviewing software with agents [https://github.com/google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) - status queued, 1 ingredients.
+Open-source plugin for designing and reviewing software with agents [https://github.com/google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) - status harvested, 48 ingredients.
+
+## skill (9)
+
+| Name | Domains | Part of | Copy of | Description |
+|---|---|---|---|---|
+| [egm-bootstrap](https://github.com/google/elephant-goldfish-model/tree/main/skills/egm-bootstrap) |  | Elephant-Goldfish Model (EGM) |  | Bootstrap directory README.md files across a repository subtree. |
+| [egm-brainstorm](https://github.com/google/elephant-goldfish-model/tree/main/skills/egm-brainstorm) |  | Elephant-Goldfish Model (EGM) |  | Interactive ideation and brainstorming skill for the Elephant & Goldfish Model (EGM). Helps turn half-baked concepts into structured hypotheses via clarifying questions, review, a… |
+| [egm-draft](https://github.com/google/elephant-goldfish-model/tree/main/skills/egm-draft) |  | Elephant-Goldfish Model (EGM) |  | Drafts a design document section-by-section using the concepts brief from egm-brainstorm (or user notes). This is the second step in the Elephant-Goldfish (EGM) feature flow. Use… |
+| [egm-drift-report](https://github.com/google/elephant-goldfish-model/tree/main/skills/egm-drift-report) |  | Elephant-Goldfish Model (EGM) |  | Runs drift detection on all design documents to check for document and code consistency. Produces an actionable report with differences. Use when the user asks to detect drift or… |
+| [egm-in-chat](https://github.com/google/elephant-goldfish-model/tree/main/openai/skills/egm-in-chat) |  | Elephant-Goldfish Model (EGM) |  | Use for a lightweight, document-first EGM brainstorm, plan, or proposal review in ChatGPT on web or desktop, especially when the user is not doing software engineering. Requires n… |
+| [egm-lite](https://github.com/google/elephant-goldfish-model/tree/main/skills/egm-lite) |  | Elephant-Goldfish Model (EGM) |  | Executes a lightweight 5-step EGM (Elephant-Goldfish-Model) protocol for small, rapid iterations, specification revisions, code refactors, and bug fixes. Use when the user invokes… |
+| [egm-resolve](https://github.com/google/elephant-goldfish-model/tree/main/skills/egm-resolve) |  | Elephant-Goldfish Model (EGM) |  | The Elephant resolution skill. Ingests flat deficiency reports from concurrent Goldfish reviewers, applies automated fixes for PROPOSE FIX items via UI multiple-choice gates, and… |
+| [egm-review](https://github.com/google/elephant-goldfish-model/tree/main/skills/egm-review) |  | Elephant-Goldfish Model (EGM) |  | Orchestrates the EGM Goldfish Review Protocol. Used as part of the EGM process to perform design document reviews. Executes five review phases: Initial Zoom Out Review, Comprehens… |
+| [egm-review-loop](https://github.com/google/elephant-goldfish-model/tree/main/skills/egm-review-loop) |  | Elephant-Goldfish Model (EGM) |  | Executes the Antagonistic-Review process from the Elephant-Goldfish Model (EGM) via an automated multi-agent review loop to audit documents against qualitative standards and struc… |
+
+## agent (37)
+
+| Name | Domains | Part of | Copy of | Description |
+|---|---|---|---|---|
+| [egm](https://github.com/google/elephant-goldfish-model/blob/main/com.github.copilot/agents/egm.agent.md) |  | Elephant-Goldfish Model (EGM) |  | Run the shared EGM skills with native Copilot CLI reviewers. Experimental. |
+| [egm-bootstrap-orchestrator](https://github.com/google/elephant-goldfish-model/blob/main/.claude-plugin/agents/bootstrap_orchestrator.md) |  | Elephant-Goldfish Model (EGM) |  | Orchestrates directory README documentation, partitions subtrees, and coordinates worker subagents. |
+| [egm-bootstrap-orchestrator](https://github.com/google/elephant-goldfish-model/blob/main/agents/bootstrap_orchestrator.md) |  | Elephant-Goldfish Model (EGM) |  | Orchestrates directory README documentation, partitions subtrees, and coordinates worker subagents. |
+| [egm-codebase-details](https://github.com/google/elephant-goldfish-model/blob/main/.claude-plugin/agents/codebase_details.md) |  | Elephant-Goldfish Model (EGM) |  | Technical accuracy and code reuse reviewer. |
+| [egm-codebase-details](https://github.com/google/elephant-goldfish-model/blob/main/.cursor-plugin/agents/codebase_details.md) |  | Elephant-Goldfish Model (EGM) |  | Codebase details reviewer. |
+| [egm-codebase-details](https://github.com/google/elephant-goldfish-model/blob/main/agents/codebase_details.md) |  | Elephant-Goldfish Model (EGM) |  | Pedantic Technical Quality Auditor verifying that documentation accurately and exhaustively matches actual codebase implementation and existing library reuse opportunities. |
+| [egm-codebase-details](https://github.com/google/elephant-goldfish-model/blob/main/com.github.copilot/agents/egm-codebase-details.agent.md) |  | Elephant-Goldfish Model (EGM) |  | Code and documentation accuracy review using the canonical EGM persona. Experimental Copilot CLI adapter. |
+| [egm-comprehension](https://github.com/google/elephant-goldfish-model/blob/main/.claude-plugin/agents/comprehension.md) |  | Elephant-Goldfish Model (EGM) |  | Naive reader and comprehension reviewer. |
+| [egm-comprehension](https://github.com/google/elephant-goldfish-model/blob/main/.cursor-plugin/agents/comprehension.md) |  | Elephant-Goldfish Model (EGM) |  | Independent comprehension reviewer. |
+| [egm-comprehension](https://github.com/google/elephant-goldfish-model/blob/main/agents/comprehension.md) |  | Elephant-Goldfish Model (EGM) |  | Naive Reader persona auditing documents with zero assumed institutional knowledge, flagging undefined terms, acronyms, and comprehension gaps. |
+| [egm-comprehension](https://github.com/google/elephant-goldfish-model/blob/main/com.github.copilot/agents/egm-comprehension.agent.md) |  | Elephant-Goldfish Model (EGM) |  | Document comprehension review using the canonical EGM persona. Experimental Copilot CLI adapter. |
+| [egm-design](https://github.com/google/elephant-goldfish-model/blob/main/.claude-plugin/agents/design_critic.md) |  | Elephant-Goldfish Model (EGM) |  | Architecture and design critic. |
+| [egm-design](https://github.com/google/elephant-goldfish-model/blob/main/.cursor-plugin/agents/design_critic.md) |  | Elephant-Goldfish Model (EGM) |  | Design critique reviewer. |
+| [egm-design](https://github.com/google/elephant-goldfish-model/blob/main/agents/design_critic.md) |  | Elephant-Goldfish Model (EGM) |  | Hostile Design Critic persona focused on system architecture, scalability, infrastructure economics, and unmitigated risks. |
+| [egm-design](https://github.com/google/elephant-goldfish-model/blob/main/com.github.copilot/agents/egm-design.agent.md) |  | Elephant-Goldfish Model (EGM) |  | Architecture and design review using the canonical EGM persona. Experimental Copilot CLI adapter. |
+| [egm-implementation-readiness](https://github.com/google/elephant-goldfish-model/blob/main/.claude-plugin/agents/implementation_readiness.md) |  | Elephant-Goldfish Model (EGM) |  | Implementation readiness reviewer. |
+| [egm-implementation-readiness](https://github.com/google/elephant-goldfish-model/blob/main/.cursor-plugin/agents/implementation_readiness.md) |  | Elephant-Goldfish Model (EGM) |  | Implementation readiness reviewer. |
+| [egm-implementation-readiness](https://github.com/google/elephant-goldfish-model/blob/main/agents/implementation_readiness.md) |  | Elephant-Goldfish Model (EGM) |  | Pragmatic Tech Lead persona verifying that implementation plans contain unambiguous, fully actionable execution instructions without leaving design decisions to the implementer. |
+| [egm-implementation-readiness](https://github.com/google/elephant-goldfish-model/blob/main/com.github.copilot/agents/egm-implementation-readiness.agent.md) |  | Elephant-Goldfish Model (EGM) |  | Implementation readiness review using the canonical EGM persona. Experimental Copilot CLI adapter. |
+| [egm-inventive-catalyst](https://github.com/google/elephant-goldfish-model/blob/main/.claude-plugin/agents/inventive_catalyst.md) |  | Elephant-Goldfish Model (EGM) |  | Contradiction elimination and inventive transforms reviewer. |
+| [egm-inventive-catalyst](https://github.com/google/elephant-goldfish-model/blob/main/.cursor-plugin/agents/inventive_catalyst.md) |  | Elephant-Goldfish Model (EGM) |  | Contradiction elimination and inventive transforms reviewer. |
+| [egm-inventive-catalyst](https://github.com/google/elephant-goldfish-model/blob/main/agents/inventive_catalyst.md) |  | Elephant-Goldfish Model (EGM) |  | Inventive problem-solving Goldfish persona applying TRIZ principles to identify and eliminate system-level contradictions without compromise. |
+| [egm-inventive-catalyst](https://github.com/google/elephant-goldfish-model/blob/main/com.github.copilot/agents/egm-inventive-catalyst.agent.md) |  | Elephant-Goldfish Model (EGM) |  | Contradiction elimination review using the canonical EGM persona. Experimental Copilot CLI adapter. |
+| [egm-structural](https://github.com/google/elephant-goldfish-model/blob/main/.claude-plugin/agents/structural.md) |  | Elephant-Goldfish Model (EGM) |  | Document structure reviewer. |
+| [egm-structural](https://github.com/google/elephant-goldfish-model/blob/main/.cursor-plugin/agents/structural.md) |  | Elephant-Goldfish Model (EGM) |  | Document structure reviewer. |
+| [egm-structural](https://github.com/google/elephant-goldfish-model/blob/main/agents/structural.md) |  | Elephant-Goldfish Model (EGM) |  | Structural Layout Validator and Document Architect persona focused on symmetry, heading hierarchy, formatting, and template compliance. |
+| [egm-structural](https://github.com/google/elephant-goldfish-model/blob/main/com.github.copilot/agents/egm-structural.agent.md) |  | Elephant-Goldfish Model (EGM) |  | Document structure review using the canonical EGM persona. Experimental Copilot CLI adapter. |
+| [egm-style](https://github.com/google/elephant-goldfish-model/blob/main/.claude-plugin/agents/style.md) |  | Elephant-Goldfish Model (EGM) |  | Technical writing reviewer. |
+| [egm-style](https://github.com/google/elephant-goldfish-model/blob/main/.cursor-plugin/agents/style.md) |  | Elephant-Goldfish Model (EGM) |  | Technical style reviewer. |
+| [egm-style](https://github.com/google/elephant-goldfish-model/blob/main/agents/style.md) |  | Elephant-Goldfish Model (EGM) |  | Technical Copy Editor persona focused on clarity, precision, brevity, objective framing, and stripping fluff. |
+| [egm-style](https://github.com/google/elephant-goldfish-model/blob/main/com.github.copilot/agents/egm-style.agent.md) |  | Elephant-Goldfish Model (EGM) |  | Technical writing review using the canonical EGM persona. Experimental Copilot CLI adapter. |
+| [egm-synthesizer](https://github.com/google/elephant-goldfish-model/blob/main/.claude-plugin/agents/synthesizer.md) |  | Elephant-Goldfish Model (EGM) |  | Intermediate Swarm Compiler and Aggregator coordinating parallel Goldfish reviewers, deduplicating findings, and compiling deliverable reports. |
+| [egm-synthesizer](https://github.com/google/elephant-goldfish-model/blob/main/agents/synthesizer.md) |  | Elephant-Goldfish Model (EGM) |  | Intermediate Swarm Compiler and Aggregator coordinating parallel Goldfish reviewers, deduplicating findings, and compiling deliverable reports. |
+| [egm-zoom-out](https://github.com/google/elephant-goldfish-model/blob/main/.claude-plugin/agents/zoom_out.md) |  | Elephant-Goldfish Model (EGM) |  | Simplicity and scope reviewer. |
+| [egm-zoom-out](https://github.com/google/elephant-goldfish-model/blob/main/.cursor-plugin/agents/zoom_out.md) |  | Elephant-Goldfish Model (EGM) |  | Simplicity and scope reviewer. |
+| [egm-zoom-out](https://github.com/google/elephant-goldfish-model/blob/main/agents/zoom_out.md) |  | Elephant-Goldfish Model (EGM) |  | Skeptical Architect persona focused on high-altitude simplicity, minimalism, YAGNI, and codebase reuse. |
+| [egm-zoom-out](https://github.com/google/elephant-goldfish-model/blob/main/com.github.copilot/agents/egm-zoom-out.agent.md) |  | Elephant-Goldfish Model (EGM) |  | High-level simplicity review using the canonical EGM persona. Experimental Copilot CLI adapter. |
 
 ## plugin (1)
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
 | [Elephant-Goldfish Model (EGM)](https://github.com/google/elephant-goldfish-model) | software-engineering, product-management |  |  | Google's plugin for spec work: an 'Elephant' agent holds project context and drafts the specification while context-free 'Goldfish' reviewers critique it with fresh eyes; you appr… |
+
+## template (1)
+
+| Name | Domains | Part of | Copy of | Description |
+|---|---|---|---|---|
+| [egm](https://github.com/google/elephant-goldfish-model/blob/main/.cursor-plugin/rules/egm.mdc) |  | Elephant-Goldfish Model (EGM) |  | Cursor runtime routing for EGM workflows only. |

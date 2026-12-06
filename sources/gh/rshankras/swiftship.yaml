@@ -1,0 +1,14 @@
+id: gh:rshankras/swiftship
+name: rshankras/swiftship
+url: https://github.com/rshankras/SwiftShip
+type: collection
+description: 'Repository of plugin apple listed in gh:rshankras/claude-code-apple-skills. SwiftShip —
+  55 /apple:* workflow commands + 6 pinned agents: idea validation, roadmap, plan, build, review, TestFlight,
+  App Store submission, and post-launch growth. Install apple-skills alongside it (its commands read that
+  library).'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:rshankras/claude-code-apple-skills'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

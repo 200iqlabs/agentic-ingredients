@@ -3,17 +3,30 @@ name: composio-community/awesome-claude-plugins
 url: https://github.com/composio-community/awesome-claude-plugins
 type: awesome-list
 description: Curated list of Claude Code plugins with some included examples.
-kinds: [plugin, skill, agent, command]
+kinds: [agent, command, hook, plugin, skill]
 platforms: [claude-code]
 access: free
 size: ~23 SKILL.md, ~12 agent files, ~26 command files, ~25 plugin manifests (2026-12-06)
-popularity: {stars: 2013, as_of: 2026-12-06}
+popularity: {stars: 2014, as_of: 2026-12-06}
 license: unknown
-status: queued
+status: harvested
 status_note: ''
 priority: normal
 discovered:
   on: 2026-12-06
   via: search:github '--topic claude-code-plugins --sort stars --limit 50'
 harvest_hint: README.md + example plugins
+leads_to: ['gh:0xmariowu/agentlint', 'gh:backloghq/backlog', 'gh:composiohq/awesome-claude-plugins', 'gh:composiohq/awesome-claude-skills',
+  'gh:glen-web-app/glen-claude-code-plugin', 'gh:ibrahim-3d/nano-banana-claude-plugin', 'gh:jagmarques/asqav-claude-code',
+  'gh:joeymnguyen/skill-bus', 'gh:josstei/maestro-orchestrate', 'gh:mksglu/claude-context-mode', 'gh:mnfst/manifest',
+  'gh:moresl/cchub', 'gh:onome-aj/security-sweep-plugin', 'gh:phoenixrr2113/agntk', 'gh:phoenixrr2113/codebase-graph',
+  'gh:prajapatimehul/aws-cost-saver', 'gh:shepsci/kaggle-skill', 'gh:taisly/agent', 'gh:yaniv-golan/claude-familiar']
+scans:
+- on: 2026-12-06
+  method: git-clone
+  coverage: full
+  found: 88
+  ref: c511c77
+  by: registry.py harvest
+  note: 12 agent, 26 command, 2 hook, 25 plugin, 23 skill, 19 leads to other repositories
 notes: last push 2026-11-05

@@ -1,0 +1,11 @@
+id: gh:milisp/mcp-linker
+name: milisp/mcp-linker
+url: https://github.com/milisp/mcp-linker
+type: collection
+description: Repository linked from the list gh:roggeohta/awesome-codex-cli.
+kinds: [skill, agent, plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:roggeohta/awesome-codex-cli'}
+harvest_hint: git clone; found as a link in a list - layout unknown

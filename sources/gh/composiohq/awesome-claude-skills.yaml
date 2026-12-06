@@ -13,7 +13,9 @@ license: unknown
 status: harvested
 status_note: ''
 priority: high
-discovered: {on: 2026-12-06, via: known}
+discovered:
+  on: 2026-12-06
+  via: known; gh:behisecc/awesome-claude-skills; gh:composio-community/awesome-claude-plugins
 harvest_hint: <skill>/SKILL.md at repo root and composio-skills/; many copies of upstream skills - dedupe
   by content_hash
 scans:

@@ -1,0 +1,13 @@
+id: gh:ascit31/darkmoon-mcp-server
+name: ascit31/darkmoon-mcp-server
+url: https://github.com/ASCIT31/darkmoon-mcp-server
+type: collection
+description: Repository linked from the list gh:hashgraph-online/awesome-codex-plugins.
+kinds: [plugin, skill]
+access: free
+status: discovered
+status_note: ''
+discovered:
+  on: 2026-12-06
+  via: gh:hashgraph-online/awesome-codex-plugins; gh:piebald-ai/awesome-gemini-cli-extensions
+harvest_hint: git clone; found as a link in a list - layout unknown

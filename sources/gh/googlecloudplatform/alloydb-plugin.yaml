@@ -10,6 +10,8 @@ license: Apache-2.0
 status: discovered
 status_note: ''
 priority: normal
-discovered: {on: 2026-12-06, via: 'web:claude.com/plugins; gh:google/skills'}
+discovered:
+  on: 2026-12-06
+  via: web:claude.com/plugins; gh:google/skills; gh:piebald-ai/awesome-gemini-cli-extensions
 harvest_hint: git clone; listed as a plugin in a marketplace.json
 notes: last push 2026-12-03T22:37:57Z; requested as gemini-cli-extensions/alloydb

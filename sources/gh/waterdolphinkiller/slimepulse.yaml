@@ -1,0 +1,16 @@
+id: gh:waterdolphinkiller/slimepulse
+name: waterdolphinkiller/slimepulse
+url: https://github.com/waterdolphinkiller/slimepulse
+type: collection
+description: Repository of plugin slimepulse listed in gh:davepoon/buildwithclaude. Lightweight (~2 MB)
+  3D WebGL2 desktop companion and visual lie-detector for Claude Code, Codex CLI, Cursor, and Gemini CLI.
+  Ships a zero-dependency 5-tool stdio MCP server (`slimepulse_record_evidence`, `slimepulse_verify_claim`,
+  `slimepulse_set_state`, `slimepulse_notify`, `slimepulse_report_usage`) plus local hook scripts (`…
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered:
+  on: 2026-12-06
+  via: gh:davepoon/buildwithclaude; gh:piebald-ai/awesome-gemini-cli
+harvest_hint: git clone; listed as a plugin in a marketplace.json

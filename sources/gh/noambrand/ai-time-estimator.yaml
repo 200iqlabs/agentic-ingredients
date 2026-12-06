@@ -1,0 +1,14 @@
+id: gh:noambrand/ai-time-estimator
+name: noambrand/ai-time-estimator
+url: https://github.com/noambrand/ai-time-estimator
+type: collection
+description: Repository of plugin ai-time-estimator listed in gh:davepoon/buildwithclaude. Answers "how
+  long will this take?" in Claude Code's own working minutes, measured from your local transcripts. A
+  read-only subagent counts the work in 2-3 scenarios and a script turns the counts into a P10-P90 range.
+  A Stop hook scores every estimate against the session transcript, and after 10 scores the ranges correct…
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

@@ -1,0 +1,16 @@
+id: gh:shivanshmehendiratta/groundsocial-skills
+name: shivanshmehendiratta/groundsocial-skills
+url: https://github.com/shivanshmehendiratta/groundsocial-skills
+type: collection
+description: 'Repository of plugin groundsocial-skills listed in gh:davepoon/buildwithclaude. 20 skills
+  for social media research on the Groundsocial API: brand mention scans, competitor audits, creator vetting,
+  subreddit and Reddit pain-point research, TikTok and cross-platform trend scans, YouTube transcripts,
+  comment mining and more. Read-only; ships the hosted Groundsocial MCP server (OAuth or API key).'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered:
+  on: 2026-12-06
+  via: gh:davepoon/buildwithclaude; gh:hashgraph-online/awesome-codex-plugins
+harvest_hint: git clone; listed as a plugin in a marketplace.json

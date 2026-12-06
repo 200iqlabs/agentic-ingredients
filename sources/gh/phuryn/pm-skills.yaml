@@ -15,7 +15,8 @@ status_note: ''
 priority: high
 discovered:
   on: 2026-12-06
-  via: search:github '--topic agent-skills --sort stars --limit 50'; gh:voltagent/awesome-agent-skills
+  via: search:github '--topic agent-skills --sort stars --limit 50'; gh:voltagent/awesome-agent-skills;
+    gh:heilcheng/awesome-agent-skills; gh:quemsah/awesome-claude-plugins
 harvest_hint: pm-<area>/{skills,commands}/; one plugin per area
 scans:
 - on: 2026-12-06

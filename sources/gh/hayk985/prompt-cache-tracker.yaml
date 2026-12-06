@@ -1,0 +1,13 @@
+id: gh:hayk985/prompt-cache-tracker
+name: hayk985/prompt-cache-tracker
+url: https://github.com/Hayk985/prompt-cache-tracker
+type: collection
+description: Repository of plugin prompt-cache-tracker listed in gh:davepoon/buildwithclaude. Shows how
+  long your prompt cache has left and refreshes it before it expires, so your next message after a break
+  doesn't pay to rebuild it.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

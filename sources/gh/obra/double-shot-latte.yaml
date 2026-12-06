@@ -1,0 +1,13 @@
+id: gh:obra/double-shot-latte
+name: obra/double-shot-latte
+url: https://github.com/obra/double-shot-latte
+type: collection
+description: Repository of plugin double-shot-latte listed in gh:obra/superpowers-marketplace. Stop 'Would
+  you like me to continue?' interruptions. Automatically evaluates whether Claude should continue working
+  using Claude-judged decision making.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:obra/superpowers-marketplace'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

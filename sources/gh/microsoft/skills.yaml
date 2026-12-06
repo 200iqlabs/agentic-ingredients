@@ -13,7 +13,7 @@ license: MIT
 status: harvested
 status_note: ''
 priority: high
-discovered: {on: 2026-12-06, via: known}
+discovered: {on: 2026-12-06, via: 'known; gh:heilcheng/awesome-agent-skills'}
 harvest_hint: .github/plugins/<plugin>/skills, .github/skills - under .github/
 scans:
 - on: 2026-12-06

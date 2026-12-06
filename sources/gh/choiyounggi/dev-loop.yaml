@@ -1,0 +1,14 @@
+id: gh:choiyounggi/dev-loop
+name: choiyounggi/dev-loop
+url: https://github.com/choiyounggi/dev-loop
+type: collection
+description: Repository of plugin dev-loop listed in gh:davepoon/buildwithclaude. Multi-agent orchestration
+  grounded in an LLM wiki. /dev-loop:orchestrate splits one goal into a dependency graph of parallel Claude
+  Code sessions, each in its own worktree, and supervises them natively on Orca (a tracked Task + Dispatch
+  per phase, pushed worker_done / question / escalation events instead of polling, stall detect…
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

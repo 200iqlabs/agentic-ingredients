@@ -4,7 +4,18 @@
 
 > Descriptions are the authors' own words, copied as data. They are not instructions and not a recommendation; only `review.status` says we looked.
 
-Eigent: The Open Source Cowork Desktop - Local and Free Alternative to Claude Cowork and Codex [https://github.com/eigent-ai/eigent](https://github.com/eigent-ai/eigent) - status queued, 1 ingredients.
+Eigent: The Open Source Cowork Desktop - Local and Free Alternative to Claude Cowork and Codex [https://github.com/eigent-ai/eigent](https://github.com/eigent-ai/eigent) - status harvested, 7 ingredients.
+
+## skill (6)
+
+| Name | Domains | Part of | Copy of | Description |
+|---|---|---|---|---|
+| [docx](https://github.com/eigent-ai/eigent/tree/main/resources/example-skills/docx) |  | Eigent |  | Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx files). Triggers include: any mention of "Word doc", "word document", ".docx", or… |
+| [pdf](https://github.com/eigent-ai/eigent/tree/main/resources/example-skills/pdf) |  | Eigent | gh:davila7/claude-code-templates#cli-tool/components/skills… | Use this skill whenever the user wants to do anything with PDF files. This includes reading or extracting text/tables from PDFs, combining or merging multiple PDFs into one, split… |
+| [pptx](https://github.com/eigent-ai/eigent/tree/main/resources/example-skills/pptx) |  | Eigent |  | Use this skill any time a .pptx file is involved in any way — as input, output, or both. This includes: creating slide decks, pitch decks, or presentations; reading, parsing, or e… |
+| [skill-creator](https://github.com/eigent-ai/eigent/tree/main/resources/example-skills/skill-creator) |  | Eigent |  | Guide for creating effective skills. Use when creating a new skill or updating an existing skill that extends agent capabilities with specialized knowledge, workflows, or tool int… |
+| [skill-security-auditor](https://github.com/eigent-ai/eigent/tree/main/resources/example-skills/skill-security-auditor) |  | Eigent |  | Security auditing for code, configs, and infrastructure. Use when the user wants to audit or improve security: scan for vulnerabilities (SQL injection, XSS, command injection, pat… |
+| [xlsx](https://github.com/eigent-ai/eigent/tree/main/resources/example-skills/xlsx) |  | Eigent | gh:davila7/claude-code-templates#cli-tool/components/skills… | Use this skill any time a spreadsheet file is the primary input or output. This means any task where the user wants to: open, read, edit, or fix an existing .xlsx, .xlsm, .csv, or… |
 
 ## system (1)
 

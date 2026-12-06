@@ -1,0 +1,13 @@
+id: gh:router-for-me/cliproxyapi
+name: router-for-me/cliproxyapi
+url: https://github.com/router-for-me/CLIProxyAPI
+type: collection
+description: Repository linked from the list gh:awesome-opencode/awesome-opencode.
+kinds: [plugin, agent, template]
+access: free
+status: discovered
+status_note: ''
+discovered:
+  on: 2026-12-06
+  via: gh:awesome-opencode/awesome-opencode; gh:piebald-ai/awesome-gemini-cli; gh:roggeohta/awesome-codex-cli
+harvest_hint: git clone; found as a link in a list - layout unknown

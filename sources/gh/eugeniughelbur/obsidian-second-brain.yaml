@@ -6,14 +6,22 @@ description: 'Persistent memory for Claude Code, Codex and 6 other AI agents, st
   in your Obsidian vault. New: Crew, one shared logbook so Claude Code, Codex, Cursor and Grok Bot know
   what each other did. 48 commands: semantic search, self-rewriting notes, key-less research, scheduled
   agents.'
-kinds: [system]
+kinds: [command, hook, skill, system]
 platforms: [claude-code, codex, agent-skills]
 access: free
 popularity: {stars: 5575, as_of: 2026-12-06}
 license: MIT
-status: queued
+status: harvested
 status_note: ''
 priority: normal
 discovered: {on: 2026-12-06, via: 'search:web ''second brain Claude Code Obsidian starter kit'''}
 harvest_hint: git clone (shallow); whole-repository ingredient written by ingredient import
+scans:
+- on: 2026-12-06
+  method: git-clone
+  coverage: full
+  found: 52
+  ref: 1d87080
+  by: registry.py harvest
+  note: 49 command, 1 hook, 1 skill, 1 system
 notes: last push 2026-12-05

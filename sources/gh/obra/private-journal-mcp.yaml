@@ -1,0 +1,13 @@
+id: gh:obra/private-journal-mcp
+name: obra/private-journal-mcp
+url: https://github.com/obra/private-journal-mcp
+type: collection
+description: Repository of plugin private-journal-mcp listed in gh:obra/superpowers-marketplace. Private
+  journaling MCP server with semantic search. Multi-section entries (reflections, observations, project
+  notes, technical insights), local AI embeddings, and full-text retrieval.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:obra/superpowers-marketplace'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

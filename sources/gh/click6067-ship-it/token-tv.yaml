@@ -1,0 +1,15 @@
+id: gh:click6067-ship-it/token-tv
+name: click6067-ship-it/token-tv
+url: https://github.com/click6067-ship-it/token-tv
+type: collection
+description: Repository of plugin tokentv listed in gh:davepoon/buildwithclaude. Your TokenTV desk clock
+  shows Clawd raising a hand while Claude Code waits for your permission, a bow when a turn is done, a
+  courtroom for a risky command, a ghost for a deleted file, its back turned for a rude prompt, dizzy
+  after a failed tool and Claude Code's thinking word; /tokentv pet, snack and sound on|off. Tells the
+  Token…
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

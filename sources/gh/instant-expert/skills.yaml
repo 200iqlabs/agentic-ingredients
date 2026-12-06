@@ -1,0 +1,14 @@
+id: gh:instant-expert/skills
+name: instant-expert/skills
+url: https://github.com/Instant-Expert/skills
+type: collection
+description: Repository of plugin ask-human-expert listed in gh:davepoon/buildwithclaude. Ask real executives,
+  operators and domain experts a question through Instant Expert and get a written or voice answer or
+  a short call. It finds people by description or reaches a named person, and the user approves every
+  live order. Starts in a free test mode with no account; you pay only if someone answers.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

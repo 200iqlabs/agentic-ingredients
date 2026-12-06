@@ -3,14 +3,23 @@ name: beevibe
 url: https://github.com/beevibe-ai/beevibe
 type: project
 description: The agent-native OS for companies.
-kinds: [system]
+kinds: [skill, system]
 platforms: [generic]
 access: free
 popularity: {stars: 341, as_of: 2026-12-06}
 license: Apache-2.0
-status: queued
+status: harvested
 status_note: ''
 priority: low
 discovered: {on: 2026-12-06, via: 'search:github ''company os agents --stars=>200'''}
 harvest_hint: git clone (shallow); whole-repository ingredient written by ingredient import
+leads_to: ['gh:beevibe-ai/architecture-deep-research']
+scans:
+- on: 2026-12-06
+  method: git-clone
+  coverage: full
+  found: 5
+  ref: 81530cc
+  by: registry.py harvest
+  note: 5 skill, 1 leads to other repositories
 notes: last push 2026-12-04

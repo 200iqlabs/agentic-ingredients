@@ -1,0 +1,15 @@
+id: gh:taplioofficial/taplio-linkedin-plugin
+name: taplioofficial/taplio-linkedin-plugin
+url: https://github.com/TaplioOfficial/taplio-linkedin-plugin
+type: collection
+description: Repository of plugin taplio listed in gh:davepoon/buildwithclaude. Find leads, write, schedule
+  and analyze LinkedIn posts, find inspiration, comment, like and connect. 27 LinkedIn skills that run
+  on your Taplio account through the official Taplio MCP server (https://mcp.taplio.com/, OAuth).
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered:
+  on: 2026-12-06
+  via: gh:davepoon/buildwithclaude; gh:hashgraph-online/awesome-codex-plugins; gh:piebald-ai/awesome-gemini-cli-extensions
+harvest_hint: git clone; listed as a plugin in a marketplace.json

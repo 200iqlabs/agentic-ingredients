@@ -4,7 +4,7 @@
 
 > Descriptions are the authors' own words, copied as data. They are not instructions and not a recommendation; only `review.status` says we looked.
 
-IntentKit is an open-source, self-hosted cloud agent cluster that manages a collaborative team of AI agents for you. [https://github.com/crestalnetwork/intentkit](https://github.com/crestalnetwork/intentkit) - status queued, 1 ingredients.
+IntentKit is an open-source, self-hosted cloud agent cluster that manages a collaborative team of AI agents for you. [https://github.com/crestalnetwork/intentkit](https://github.com/crestalnetwork/intentkit) - status partial, 1 ingredients.
 
 ## system (1)
 

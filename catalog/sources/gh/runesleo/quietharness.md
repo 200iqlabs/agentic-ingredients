@@ -4,10 +4,16 @@
 
 > Descriptions are the authors' own words, copied as data. They are not instructions and not a recommendation; only `review.status` says we looked.
 
-QuietHarness — AI 一人公司操作系统（AI One-Person Company OS）：机会研究、产品研发、内容生产、Agent 协作的开源工具与工作流。 [https://github.com/runesleo/quietharness](https://github.com/runesleo/quietharness) - status queued, 1 ingredients.
+QuietHarness — AI 一人公司操作系统（AI One-Person Company OS）：机会研究、产品研发、内容生产、Agent 协作的开源工具与工作流。 [https://github.com/runesleo/quietharness](https://github.com/runesleo/quietharness) - status harvested, 2 ingredients.
 
 ## system (1)
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
 | [QuietHarness](https://github.com/runesleo/quietharness) | operations, product-management |  |  | AI one-person-company OS: open tools and workflows for opportunity research, product development, content production and agent collaboration (Chinese). Use it as a template for ru… |
+
+## template (1)
+
+| Name | Domains | Part of | Copy of | Description |
+|---|---|---|---|---|
+| [quiet-harness](https://github.com/runesleo/quietharness/blob/main/templates/cursor/quiet-harness.mdc) |  | QuietHarness |  | QuietHarness baseline |

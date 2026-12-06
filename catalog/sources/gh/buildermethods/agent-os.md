@@ -4,7 +4,17 @@
 
 > Descriptions are the authors' own words, copied as data. They are not instructions and not a recommendation; only `review.status` says we looked.
 
-Agent OS is a system for injecting your codebase standards and writing better specs for spec-driven development. [https://github.com/buildermethods/agent-os](https://github.com/buildermethods/agent-os) - status queued, 1 ingredients.
+Agent OS is a system for injecting your codebase standards and writing better specs for spec-driven development. [https://github.com/buildermethods/agent-os](https://github.com/buildermethods/agent-os) - status harvested, 6 ingredients.
+
+## command (5)
+
+| Name | Domains | Part of | Copy of | Description |
+|---|---|---|---|---|
+| [discover-standards](https://github.com/buildermethods/agent-os/blob/main/commands/agent-os/discover-standards.md) |  | Agent OS |  | Extract tribal knowledge from your codebase into concise, documented standards. |
+| [index-standards](https://github.com/buildermethods/agent-os/blob/main/commands/agent-os/index-standards.md) |  | Agent OS |  | Rebuild and maintain the standards index file ('index.yml'). |
+| [inject-standards](https://github.com/buildermethods/agent-os/blob/main/commands/agent-os/inject-standards.md) |  | Agent OS |  | Inject relevant standards into the current context, formatted appropriately for the situation. |
+| [plan-product](https://github.com/buildermethods/agent-os/blob/main/commands/agent-os/plan-product.md) |  | Agent OS |  | Establish foundational product documentation through an interactive conversation. Creates mission, roadmap, and tech stack files in 'agent-os/product/'. |
+| [shape-spec](https://github.com/buildermethods/agent-os/blob/main/commands/agent-os/shape-spec.md) |  | Agent OS |  | Gather context and structure planning for significant work. **Run this command while in plan mode.** |
 
 ## system (1)
 

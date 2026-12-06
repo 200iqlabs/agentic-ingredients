@@ -3,17 +3,26 @@ name: JimLiu/baoyu-skills
 url: https://github.com/JimLiu/baoyu-skills
 type: collection
 description: 'Chinese creator''s skills for content: article illustration, slides, cover images, posting.'
-kinds: [skill]
+kinds: [plugin, skill]
 platforms: [agent-skills]
 access: free
 size: ~23 SKILL.md (2026-12-06)
 popularity: {stars: 28244, as_of: 2026-12-06}
 license: MIT
-status: queued
+status: harvested
 status_note: ''
 priority: normal
 discovered:
   on: 2026-12-06
-  via: search:github '--topic claude-skills --sort stars --limit 50'
+  via: search:github '--topic claude-skills --sort stars --limit 50'; gh:quemsah/awesome-claude-plugins;
+    gh:roggeohta/awesome-codex-cli
 harvest_hint: skills/baoyu-*/SKILL.md
+scans:
+- on: 2026-12-06
+  method: git-clone
+  coverage: full
+  found: 24
+  ref: bf1ff07
+  by: registry.py harvest
+  note: 1 plugin, 23 skill
 notes: last push 2026-11-20

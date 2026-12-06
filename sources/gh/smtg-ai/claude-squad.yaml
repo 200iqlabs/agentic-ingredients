@@ -6,11 +6,19 @@ description: Manage multiple AI terminal agents like Claude Code, Codex, OpenCod
 kinds: [system]
 platforms: [claude-code, codex, opencode]
 access: free
-popularity: {stars: 8932, as_of: 2026-12-06}
+popularity: {stars: 8934, as_of: 2026-12-06}
 license: AGPL-3.0
-status: queued
-status_note: ''
+status: partial
+status_note: no ingredient layout recognised by the harvester
 priority: low
 discovered: {on: 2026-12-06, via: 'known; gh:hesreallyhim/awesome-claude-code'}
 harvest_hint: git clone (shallow); whole-repository ingredient written by ingredient import
+scans:
+- on: 2026-12-06
+  method: git-clone
+  coverage: full
+  found: 0
+  ref: 070eb93
+  by: registry.py harvest
+  note: ''
 notes: last push 2026-11-13; AGPL-3.0

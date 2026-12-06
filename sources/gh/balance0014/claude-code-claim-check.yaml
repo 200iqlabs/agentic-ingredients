@@ -1,0 +1,15 @@
+id: gh:balance0014/claude-code-claim-check
+name: balance0014/claude-code-claim-check
+url: https://github.com/Balance0014/claude-code-claim-check
+type: collection
+description: Repository of plugin claim-check listed in gh:davepoon/buildwithclaude. Stop hook for Claude
+  Code. When the agent ends a turn saying something is fixed, deployed, done or passing, it checks that
+  something ran without failing after the last code edit; in a turn with no edits and nothing run, the
+  reply has to cite proof, such as a commit hash, a pass count with no failures or an HTTP 2xx status.
+  A…
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

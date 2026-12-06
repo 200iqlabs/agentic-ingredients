@@ -1,0 +1,14 @@
+id: gh:useorpheus/orpheus-statusline
+name: useorpheus/orpheus-statusline
+url: https://github.com/useorpheus/orpheus-statusline
+type: collection
+description: Repository of plugin orpheus listed in gh:davepoon/buildwithclaude. Connects the Claude Code
+  agents on a computer to the Orpheus board with one command, /orpheus:connect. The command prints a link
+  and a code; approve it in the browser and the sessions show on the board with each account's 5-hour
+  and weekly use. Also /orpheus:status and /orpheus:disconnect. Needs Node.js 18+ and tmux.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

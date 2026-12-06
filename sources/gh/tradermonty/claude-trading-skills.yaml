@@ -3,17 +3,26 @@ name: tradermonty/claude-trading-skills
 url: https://github.com/tradermonty/claude-trading-skills
 type: collection
 description: 'Claude Code skills for equity investors and traders: market analysis, technicals, portfolio.'
-kinds: [skill, agent, plugin]
+kinds: [agent, command, plugin, skill]
 platforms: [claude-code]
 access: free
 size: ~171 SKILL.md, ~8 agent files, ~2 command files, ~8 plugin manifests (2026-12-06)
-popularity: {stars: 9958, as_of: 2026-12-06}
+popularity: {stars: 9967, as_of: 2026-12-06}
 license: MIT
-status: queued
+status: harvested
 status_note: ''
 priority: normal
 discovered:
   on: 2026-12-06
   via: search:github 'skills claude in:name --sort stars --limit 50'
 harvest_hint: plugins/<area>/skills/*/SKILL.md
+scans:
+- on: 2026-12-06
+  method: git-clone
+  coverage: full
+  found: 175
+  ref: 2e3fff6
+  by: registry.py harvest
+  note: 8 agent, 2 command, 4 plugin, 161 skill, 4 non-GitHub entries not followed, 93 translated files
+    skipped, 10 per-tool copies merged into their originals
 notes: last push 2026-12-05

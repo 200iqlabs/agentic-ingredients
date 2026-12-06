@@ -1,0 +1,14 @@
+id: gh:avinashgaurav/pm-os
+name: avinashgaurav/pm-os
+url: https://github.com/avinashgaurav/pm-os
+type: collection
+description: 'Repository of plugin pm-os listed in gh:davepoon/buildwithclaude. Eight product-manager
+  skills: PRD, user stories, OKRs, backlog prioritization, funnel read, competitor profile, launch checklist
+  and exec update. Every figure must come from your input or be labelled as an assumption, target or TBD;
+  no invented benchmarks. Evals are in the repo.'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

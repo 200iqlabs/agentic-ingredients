@@ -1,0 +1,15 @@
+id: gh:cygnux-labs/tracekit
+name: cygnux-labs/tracekit
+url: https://github.com/Cygnux-Labs/Tracekit
+type: collection
+description: 'Repository of plugin tracekit listed in gh:davepoon/buildwithclaude. Hooks that send each
+  Claude Code tool call to a local Tracekit signer before it runs: allowed, denied with the rule that
+  matched, or held until you approve it from another terminal. The signer signs every call, decision and
+  result into a hash-chained record that `tracekit verify` checks offline. Needs the tracekit-ai Python
+  pack…'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

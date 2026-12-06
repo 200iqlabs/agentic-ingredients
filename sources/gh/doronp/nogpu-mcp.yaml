@@ -1,0 +1,14 @@
+id: gh:doronp/nogpu-mcp
+name: doronp/nogpu-mcp
+url: https://github.com/doronp/nogpu-mcp
+type: collection
+description: Repository of plugin nogpu listed in gh:davepoon/buildwithclaude. Finds your app's recurring
+  LLM classification or routing call (intent routing, ticket triage, moderation, pick-one-category) and
+  extracts its past decisions locally into nogpu.jsonl, printing only counts and the label histogram.
+  Only after you say yes, it uploads that file to nogpu.dev (the plugin author's service) for a free repor…
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

@@ -14,6 +14,7 @@ status_note: ''
 priority: normal
 discovered:
   on: 2026-12-06
-  via: search:github '--topic claude-code-plugin --sort stars --limit 50'; gh:hesreallyhim/awesome-claude-code
+  via: search:github '--topic claude-code-plugin --sort stars --limit 50'; gh:hesreallyhim/awesome-claude-code;
+    gh:roggeohta/awesome-codex-cli
 harvest_hint: plugins/<plugin>/
 notes: last push 2026-12-05

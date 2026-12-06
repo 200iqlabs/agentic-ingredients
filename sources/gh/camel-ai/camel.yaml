@@ -4,14 +4,22 @@ url: https://github.com/camel-ai/camel
 type: project
 description: '🐫 CAMEL: The first and the best multi-agent framework. Finding the Scaling Law of Agents.
   https://www.camel-ai.org'
-kinds: [system]
+kinds: [agent, skill, system]
 platforms: [generic]
 access: free
 popularity: {stars: 18085, as_of: 2026-12-06}
 license: Apache-2.0
-status: queued
+status: harvested
 status_note: ''
 priority: low
 discovered: {on: 2026-12-06, via: known}
 harvest_hint: git clone (shallow); whole-repository ingredient written by ingredient import
+scans:
+- on: 2026-12-06
+  method: git-clone
+  coverage: full
+  found: 6
+  ref: 89b2949
+  by: registry.py harvest
+  note: 1 agent, 5 skill
 notes: last push 2026-11-30

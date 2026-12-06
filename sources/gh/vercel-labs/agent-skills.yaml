@@ -13,7 +13,9 @@ license: unknown
 status: harvested
 status_note: ''
 priority: high
-discovered: {on: 2026-12-06, via: 'known; web:skills.sh; gh:voltagent/awesome-agent-skills'}
+discovered:
+  on: 2026-12-06
+  via: known; web:skills.sh; gh:voltagent/awesome-agent-skills; gh:heilcheng/awesome-agent-skills
 harvest_hint: skills/*/SKILL.md
 scans:
 - on: 2026-12-06

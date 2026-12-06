@@ -1,0 +1,17 @@
+id: gh:prateeks367/voicemoat-skills
+name: prateeks367/voicemoat-skills
+url: https://github.com/prateeks367/voicemoat-skills
+type: collection
+description: 'Repository of plugin voicemoat-skills listed in gh:davepoon/buildwithclaude. Twenty-six
+  free skills for content on LinkedIn and Twitter: draft in your voice, audit a draft before you publish,
+  draft comments, fix opening lines and endings, read your numbers and plan the week. They need no account;
+  connecting VoiceMoat (Pro, Enterprise or the $5 Pro trial) adds a voice profile trained on your own
+  p…'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered:
+  on: 2026-12-06
+  via: gh:davepoon/buildwithclaude; gh:hashgraph-online/awesome-codex-plugins
+harvest_hint: git clone; listed as a plugin in a marketplace.json

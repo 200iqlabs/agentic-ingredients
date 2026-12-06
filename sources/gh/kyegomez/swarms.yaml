@@ -3,14 +3,22 @@ name: Swarms
 url: https://github.com/kyegomez/swarms
 type: project
 description: 'The Enterprise-Grade Multi-Agent Orchestration Framework. Website: https://swarms.ai'
-kinds: [system]
+kinds: [skill, system, template]
 platforms: [generic]
 access: free
 popularity: {stars: 7423, as_of: 2026-12-06}
 license: Apache-2.0
-status: queued
+status: harvested
 status_note: ''
 priority: low
 discovered: {on: 2026-12-06, via: 'search:github ''--topic=agentic-workflow --stars=>1000'''}
 harvest_hint: git clone (shallow); whole-repository ingredient written by ingredient import
+scans:
+- on: 2026-12-06
+  method: git-clone
+  coverage: full
+  found: 7
+  ref: 96edd9d
+  by: registry.py harvest
+  note: 6 skill, 1 template
 notes: last push 2026-12-06

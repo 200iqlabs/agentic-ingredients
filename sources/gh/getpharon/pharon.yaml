@@ -1,0 +1,14 @@
+id: gh:getpharon/pharon
+name: getpharon/pharon
+url: https://github.com/getpharon/pharon
+type: collection
+description: 'Repository of plugin pharon listed in gh:davepoon/buildwithclaude. Pharon, the warning light
+  for your stack: keeps a local inventory of your packages, runtimes, container images, CI actions and
+  services, and alerts your team when a compromised release, an exploited vulnerability, a vendor breach
+  or an end-of-life date reaches it. Scans run on your machine and only the inventory is uploaded, after…'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

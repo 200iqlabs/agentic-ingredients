@@ -1,0 +1,17 @@
+id: gh:logbrewco/skills
+name: logbrewco/skills
+url: https://github.com/LogBrewCo/skills
+type: collection
+description: Repository of plugin logbrew listed in gh:davepoon/buildwithclaude. Error tracking, logs,
+  APM, and product analytics your AI agent can read. Generous free tier, no card needed. Connects the
+  hosted LogBrew MCP server over OAuth and adds 4 skills to debug a production error, add error tracking
+  to an app, read product analytics, and check a release. Reads only the projects you approve. Every step
+  th…
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered:
+  on: 2026-12-06
+  via: gh:davepoon/buildwithclaude; gh:hashgraph-online/awesome-codex-plugins
+harvest_hint: git clone; listed as a plugin in a marketplace.json

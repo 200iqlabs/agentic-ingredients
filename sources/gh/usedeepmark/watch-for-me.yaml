@@ -1,0 +1,13 @@
+id: gh:usedeepmark/watch-for-me
+name: usedeepmark/watch-for-me
+url: https://github.com/usedeepmark/watch-for-me
+type: collection
+description: 'Repository of plugin watch-for-me listed in gh:davepoon/buildwithclaude. Watch any video
+  (YouTube, X, Instagram, TikTok, local files) on-device: local speech transcription plus keyframes read
+  by your agent, several videos in parallel.'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

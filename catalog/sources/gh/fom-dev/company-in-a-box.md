@@ -4,7 +4,7 @@
 
 > Descriptions are the authors' own words, copied as data. They are not instructions and not a recommendation; only `review.status` says we looked.
 
-A complete AI-powered organizational structure: 42 agents, 10 playbooks, one company. [https://github.com/fom-dev/company-in-a-box](https://github.com/fom-dev/company-in-a-box) - status queued, 1 ingredients.
+A complete AI-powered organizational structure: 42 agents, 10 playbooks, one company. [https://github.com/fom-dev/company-in-a-box](https://github.com/fom-dev/company-in-a-box) - status partial, 1 ingredients.
 
 ## team (1)
 

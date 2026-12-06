@@ -3,14 +3,22 @@ name: HumanLayer
 url: https://github.com/humanlayer/humanlayer
 type: project
 description: multiplayer coding agent workspace
-kinds: [system]
+kinds: [hook, plugin, skill, system]
 platforms: [claude-code, codex, opencode]
 access: free
 popularity: {stars: 13006, as_of: 2026-12-06}
 license: Apache-2.0
-status: queued
+status: harvested
 status_note: ''
 priority: low
 discovered: {on: 2026-12-06, via: known}
 harvest_hint: git clone (shallow); whole-repository ingredient written by ingredient import
+scans:
+- on: 2026-12-06
+  method: git-clone
+  coverage: full
+  found: 76
+  ref: '7947410'
+  by: registry.py harvest
+  note: 1 hook, 3 plugin, 72 skill
 notes: last push 2026-12-06

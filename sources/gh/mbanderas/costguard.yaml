@@ -1,0 +1,11 @@
+id: gh:mbanderas/costguard
+name: mbanderas/costguard
+url: https://github.com/mbanderas/costguard
+type: collection
+description: Repository of plugin costguard listed in gh:hashgraph-online/awesome-codex-plugins.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:hashgraph-online/awesome-codex-plugins'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

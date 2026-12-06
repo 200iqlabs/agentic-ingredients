@@ -4,7 +4,7 @@
 
 > Descriptions are the authors' own words, copied as data. They are not instructions and not a recommendation; only `review.status` says we looked.
 
-No fortress, purely open ground. OpenManus is Coming. [https://github.com/FoundationAgents/OpenManus](https://github.com/FoundationAgents/OpenManus) - status queued, 1 ingredients.
+No fortress, purely open ground. OpenManus is Coming. [https://github.com/FoundationAgents/OpenManus](https://github.com/FoundationAgents/OpenManus) - status partial, 1 ingredients.
 
 ## system (1)
 

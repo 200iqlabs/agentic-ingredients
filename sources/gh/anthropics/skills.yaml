@@ -12,7 +12,10 @@ license: unknown
 status: harvested
 status_note: ''
 priority: high
-discovered: {on: 2026-12-06, via: 'known; web:skills.sh; gh:hesreallyhim/awesome-claude-code'}
+discovered:
+  on: 2026-12-06
+  via: known; web:skills.sh; gh:hesreallyhim/awesome-claude-code; gh:behisecc/awesome-claude-skills; gh:heilcheng/awesome-agent-skills;
+    gh:quemsah/awesome-claude-plugins; gh:travisvn/awesome-claude-skills
 harvest_hint: git clone; skills live under skills/*/SKILL.md
 scans:
 - on: 2026-12-06

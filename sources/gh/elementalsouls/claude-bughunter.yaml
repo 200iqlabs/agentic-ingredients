@@ -3,17 +3,25 @@ name: elementalsouls/Claude-BugHunter
 url: https://github.com/elementalsouls/Claude-BugHunter
 type: collection
 description: 'Claude Code skill bundle for bug bounty and red-team work: 85 skills and commands.'
-kinds: [skill, command, plugin]
+kinds: [command, plugin, skill]
 platforms: [claude-code]
 access: free
 size: ~85 SKILL.md, ~16 command files, ~1 plugin manifests (2026-12-06)
-popularity: {stars: 35629, as_of: 2026-12-06}
+popularity: {stars: 35639, as_of: 2026-12-06}
 license: MIT
-status: queued
+status: harvested
 status_note: ''
 priority: normal
 discovered:
   on: 2026-12-06
-  via: search:github '--topic claude-skills --sort stars --limit 50'
+  via: search:github '--topic claude-skills --sort stars --limit 50'; gh:quemsah/awesome-claude-plugins
 harvest_hint: skills/*/SKILL.md, commands/
+scans:
+- on: 2026-12-06
+  method: git-clone
+  coverage: full
+  found: 102
+  ref: 3174adf
+  by: registry.py harvest
+  note: 16 command, 1 plugin, 85 skill
 notes: last push 2026-12-06

@@ -11,5 +11,6 @@ status: discovered
 status_note: ''
 discovered:
   on: 2026-12-06
-  via: gh:github/awesome-copilot; gh:voltagent/awesome-agent-skills
+  via: gh:github/awesome-copilot; gh:voltagent/awesome-agent-skills; gh:hashgraph-online/awesome-codex-plugins;
+    gh:heilcheng/awesome-agent-skills; gh:piebald-ai/awesome-gemini-cli; gh:piebald-ai/awesome-gemini-cli-extensions
 harvest_hint: git clone; listed as a plugin in a marketplace.json

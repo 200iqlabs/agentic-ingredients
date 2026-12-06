@@ -1,0 +1,14 @@
+id: gh:arcticfox2029/chamnan
+name: arcticfox2029/chamnan
+url: https://github.com/ArcticFox2029/chamnan
+type: collection
+description: Repository of plugin chamnan listed in gh:davepoon/buildwithclaude. Makes a repository know
+  itself and preserve the engineering context built while you work with it, so an agent stops rediscovering
+  both. An architecture index and an impact map instead of scanning files; work state, session records
+  and the decisions behind them instead of losing context between sessions; the procedures, tools and…
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

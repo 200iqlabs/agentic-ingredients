@@ -1,0 +1,16 @@
+id: gh:mohamedalani/mimikflow-mcp
+name: mohamedalani/mimikflow-mcp
+url: https://github.com/mohamedalani/mimikflow-mcp
+type: collection
+description: 'Repository of plugin mimikflow listed in gh:davepoon/buildwithclaude. MimikFlow connector
+  and two skills for Claude Code. Work your hot leads from your AI assistant: buying signals, multichannel
+  follow-up (LinkedIn, email, WhatsApp), who to call first, replies to approve and booked meetings. Connects
+  the hosted MimikFlow MCP server (https://mimikflow.com/api/mcp, Streamable HTTP, OAuth sign-in, n…'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered:
+  on: 2026-12-06
+  via: gh:davepoon/buildwithclaude; gh:piebald-ai/awesome-gemini-cli
+harvest_hint: git clone; listed as a plugin in a marketplace.json

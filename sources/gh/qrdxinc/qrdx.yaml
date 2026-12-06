@@ -1,0 +1,16 @@
+id: gh:qrdxinc/qrdx
+name: qrdxinc/qrdx
+url: https://github.com/qrdxinc/qrdx
+type: collection
+description: 'Repository of plugin qrdx listed in gh:davepoon/buildwithclaude. Styled, scannable QR codes
+  from Claude Code: a skill that runs the QRdx CLI (@qrdx/cli, pinned) on your machine, and the hosted
+  QRdx MCP server for scan-checked designs, barcodes, Wi-Fi, contact and payment codes, and dynamic codes.
+  No account or key needed to draw codes; the dynamic-code tools ask you to sign in.'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered:
+  on: 2026-12-06
+  via: gh:davepoon/buildwithclaude; gh:heilcheng/awesome-agent-skills; gh:piebald-ai/awesome-gemini-cli-extensions
+harvest_hint: git clone; listed as a plugin in a marketplace.json

@@ -1,0 +1,16 @@
+id: gh:majny/sectionsight
+name: majny/sectionsight
+url: https://github.com/Majny/sectionsight
+type: collection
+description: 'Repository of plugin sectionsight listed in gh:davepoon/buildwithclaude. Sets up cookieless,
+  privacy-first website analytics in your own site: time per page section, scroll, goals and 404s from
+  a small tracker and a same-origin collector, an optional consent banner, PostHog session replay only
+  after consent, one Slack or e-mail line per notable visit, a weekly digest, and health alerts. A Playwri…'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered:
+  on: 2026-12-06
+  via: gh:davepoon/buildwithclaude; gh:hashgraph-online/awesome-codex-plugins
+harvest_hint: git clone; listed as a plugin in a marketplace.json

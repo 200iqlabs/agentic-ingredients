@@ -3,18 +3,27 @@ name: wanshuiyin/Auto-claude-code-research-in-sleep
 url: https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep
 type: collection
 description: 'ARIS: Markdown-only skills for autonomous ML research loops, with Codex variants.'
-kinds: [skill, agent, command]
+kinds: [agent, command, skill, system]
 platforms: [agent-skills, claude-code, codex]
 access: free
 size: ~197 SKILL.md, ~3 agent files, ~1 command files, ~2 plugin manifests (2026-12-06)
-popularity: {stars: 20482, as_of: 2026-12-06}
+popularity: {stars: 20483, as_of: 2026-12-06}
 license: MIT
-status: queued
+status: harvested
 status_note: ''
 priority: normal
 discovered:
   on: 2026-12-06
   via: search:github '--topic claude-code-skills --sort stars --limit 50'; search:github 'claude code
-    framework --stars=>1000'; gh:hesreallyhim/awesome-claude-code; gh:voltagent/awesome-agent-skills
+    framework --stars=>1000'; gh:hesreallyhim/awesome-claude-code; gh:voltagent/awesome-agent-skills;
+    gh:roggeohta/awesome-codex-cli
 harvest_hint: skills/<skill>/SKILL.md plus skills/skills-codex*/ variant copies
+scans:
+- on: 2026-12-06
+  method: git-clone
+  coverage: full
+  found: 202
+  ref: ae2e4ae
+  by: registry.py harvest
+  note: 3 agent, 1 command, 197 skill, 1 system
 notes: last push 2026-12-02

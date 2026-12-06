@@ -1,0 +1,14 @@
+id: gh:aloim/phaneslightplugin
+name: aloim/phaneslightplugin
+url: https://github.com/Aloim/phaneslightplugin
+type: collection
+description: 'Repository of plugin phaneslight listed in gh:davepoon/buildwithclaude. Multi-agent orchestration
+  and project-memory system for Claude Code. One command turns a repository into a wired multi-agent environment:
+  a project-specific agent roster, a documentation and session-summary tree, a tested script library,
+  and enforcement hooks that hold size and stamp discipline at the harness layer. Re-runnab…'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

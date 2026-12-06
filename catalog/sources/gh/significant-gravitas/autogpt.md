@@ -4,10 +4,33 @@
 
 > Descriptions are the authors' own words, copied as data. They are not instructions and not a recommendation; only `review.status` says we looked.
 
-AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access. [https://github.com/Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) - status queued, 1 ingredients.
+AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access. [https://github.com/Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) - status harvested, 14 ingredients.
+
+## skill (12)
+
+| Name | Domains | Part of | Copy of | Description |
+|---|---|---|---|---|
+| [open-pr](https://github.com/Significant-Gravitas/AutoGPT/tree/master/.claude/skills/open-pr) |  | AutoGPT Platform |  | Open a pull request with proper PR template, test coverage, and review workflow. Guides agents through creating a PR that follows repo conventions, ensures existing behaviors aren… |
+| [orchestrate](https://github.com/Significant-Gravitas/AutoGPT/tree/master/.claude/skills/orchestrate) |  | AutoGPT Platform |  | Meta-agent supervisor that manages a fleet of Claude Code agents running in tmux windows. Auto-discovers spare worktrees, spawns agents, monitors state, kicks idle agents, approve… |
+| [perf-compare](https://github.com/Significant-Gravitas/AutoGPT/tree/master/.claude/skills/perf-compare) |  | AutoGPT Platform |  | Shared measurement recipe for AutoGPT performance work. Compares a baseline and a candidate in Sentry (two releases, two environments such as preview pr-&lt;n&gt; deploys, or two time w… |
+| [pr-address](https://github.com/Significant-Gravitas/AutoGPT/tree/master/.claude/skills/pr-address) |  | AutoGPT Platform |  | Address PR review comments and loop until CI green and all comments resolved. TRIGGER when user asks to address comments, fix PR feedback, respond to reviewers, or babysit/monitor… |
+| [pr-polish](https://github.com/Significant-Gravitas/AutoGPT/tree/master/.claude/skills/pr-polish) |  | AutoGPT Platform |  | Alternate /pr-review and /pr-address on a PR until the PR is truly mergeable — no new review findings, zero unresolved inline threads, zero unaddressed top-level reviews or issue… |
+| [pr-review](https://github.com/Significant-Gravitas/AutoGPT/tree/master/.claude/skills/pr-review) |  | AutoGPT Platform |  | Review a PR for correctness, security, code quality, and testing issues. TRIGGER when user asks to review a PR, check PR quality, or give feedback on a PR. |
+| [pr-test](https://github.com/Significant-Gravitas/AutoGPT/tree/master/.claude/skills/pr-test) |  | AutoGPT Platform |  | E2E manual testing of PRs/branches using docker compose, agent-browser, and API calls. TRIGGER when user asks to manually test a PR, test a feature end-to-end, or run integration… |
+| [process-vulnerability-report](https://github.com/Significant-Gravitas/AutoGPT/tree/master/.claude/skills/process-vulnerability-report) |  | AutoGPT Platform |  | Take one reported vulnerability from the triage queue to a published GitHub security advisory — triage, verify, fix, author the advisory body, hand to a maintainer to publish. TRI… |
+| [setup-repo](https://github.com/Significant-Gravitas/AutoGPT/tree/master/.claude/skills/setup-repo) |  | AutoGPT Platform |  | Initialize a worktree-based repo layout for parallel development. Creates a main worktree, a reviews worktree for PR reviews, and N numbered work branches. Handles .env creation,… |
+| [vercel-react-best-practices](https://github.com/Significant-Gravitas/AutoGPT/tree/master/.claude/skills/vercel-react-best-practices) |  | AutoGPT Platform |  | React and Next.js performance optimization guidelines from Vercel Engineering. This skill should be used when writing, reviewing, or refactoring React/Next.js code to ensure optim… |
+| [worktree](https://github.com/Significant-Gravitas/AutoGPT/tree/master/.claude/skills/worktree) |  | AutoGPT Platform |  | Set up a new git worktree for parallel development. Creates the worktree, copies .env files, installs dependencies, and generates Prisma client. TRIGGER when user asks to set up a… |
+| [write-frontend-tests](https://github.com/Significant-Gravitas/AutoGPT/tree/master/.claude/skills/write-frontend-tests) |  | AutoGPT Platform |  | Analyze the current branch diff against dev, plan integration tests for changed frontend pages/components, and write them. TRIGGER when user asks to write frontend tests, add test… |
 
 ## system (1)
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
 | [AutoGPT Platform](https://github.com/Significant-Gravitas/AutoGPT) | operations, marketing, sales |  |  | Platform where a coordinator ('Otto') brings in specialist Experts for content, sales, research and recurring operations work; self-hostable or managed. Use it when you want a hos… |
+
+## template (1)
+
+| Name | Domains | Part of | Copy of | Description |
+|---|---|---|---|---|
+| [copilot-instructions](https://github.com/Significant-Gravitas/AutoGPT/blob/master/.github/copilot-instructions.md) |  | AutoGPT Platform |  | This file provides comprehensive onboarding information for GitHub Copilot coding agent to work efficiently with the AutoGPT repository. |

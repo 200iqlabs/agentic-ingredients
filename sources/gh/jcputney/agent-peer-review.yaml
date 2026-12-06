@@ -1,0 +1,11 @@
+id: gh:jcputney/agent-peer-review
+name: jcputney/agent-peer-review
+url: https://github.com/jcputney/agent-peer-review
+type: collection
+description: Repository linked from the list gh:roggeohta/awesome-codex-cli.
+kinds: [skill, agent, plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:roggeohta/awesome-codex-cli'}
+harvest_hint: git clone; found as a link in a list - layout unknown

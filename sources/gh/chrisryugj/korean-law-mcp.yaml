@@ -1,0 +1,14 @@
+id: gh:chrisryugj/korean-law-mcp
+name: chrisryugj/korean-law-mcp
+url: https://github.com/chrisryugj/korean-law-mcp
+type: collection
+description: 'Repository of plugin korean-law listed in gh:davepoon/buildwithclaude. Search and read Korean
+  law through the official Ministry of Government Legislation (법제처) Open API: statutes, precedents, administrative
+  rules, local ordinances, treaties and legal interpretations. Also checks legal citations in Claude''s
+  answers against the source for existence and content. Runs the korean-law-mcp MCP server vi…'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

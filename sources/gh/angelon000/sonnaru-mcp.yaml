@@ -1,0 +1,16 @@
+id: gh:angelon000/sonnaru-mcp
+name: angelon000/sonnaru-mcp
+url: https://github.com/angelon000/sonnaru-mcp
+type: collection
+description: 'Repository of plugin sonnaru-human-help listed in gh:davepoon/buildwithclaude. Connects
+  Sonnaru''s public remote MCP server (https://sonnaru.com/mcp/public, Streamable HTTP, no sign-in or
+  API key, read-only) for AI work that needs a person in Korea: native Korean review of AI-written or
+  translated text, human judgment, and on-site checks in Korea. Three tools: list_services, how_to_request_human_h…'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered:
+  on: 2026-12-06
+  via: gh:davepoon/buildwithclaude; gh:hashgraph-online/awesome-codex-plugins; gh:piebald-ai/awesome-gemini-cli-extensions
+harvest_hint: git clone; listed as a plugin in a marketplace.json

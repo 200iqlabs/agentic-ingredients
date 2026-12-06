@@ -1,0 +1,14 @@
+id: gh:agentkitco/agentkit-dev-skills
+name: agentkitco/agentkit-dev-skills
+url: https://github.com/agentkitco/agentkit-dev-skills
+type: collection
+description: 'Repository of plugin agentkit-dev-skills listed in gh:davepoon/buildwithclaude. 13 MIT-licensed
+  SKILL.md skills for everyday developer work: review-my-diff, repro-first-debugging, pr-description,
+  safe-refactor, dependency-upgrade (shows the target version and files and waits for a yes before changing
+  anything), explain-codebase, security-quick-review, prove-it-ran (make the agent show real test o…'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

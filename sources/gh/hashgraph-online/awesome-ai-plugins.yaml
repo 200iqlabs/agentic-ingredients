@@ -12,7 +12,9 @@ license: Apache-2.0
 status: discovered
 status_note: ''
 priority: normal
-discovered: {on: 2026-12-06, via: 'search:github ''awesome claude code --sort stars --limit 50'''}
+discovered:
+  on: 2026-12-06
+  via: search:github 'awesome claude code --sort stars --limit 50'; gh:hashgraph-online/awesome-codex-plugins
 harvest_hint: README.md
 leads_to: ['gh:aiskillstore/marketplace', 'gh:alirezarezvani/claude-skills', 'gh:hashgraph-online/awesome-codex-plugins',
   'gh:jeffallan/claude-skills', 'gh:mohitagw15856/pm-claude-skills', 'gh:mvanhorn/last30days-skill', 'gh:othmanadi/planning-with-files',

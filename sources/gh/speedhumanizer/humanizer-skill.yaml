@@ -1,0 +1,14 @@
+id: gh:speedhumanizer/humanizer-skill
+name: speedhumanizer/humanizer-skill
+url: https://github.com/speedhumanizer/humanizer-skill
+type: collection
+description: 'Repository of plugin speedhumanizer listed in gh:davepoon/buildwithclaude. Rewrites AI-sounding
+  text so it reads naturally and checks it with an AI detector. One skill, a standard-library Python script
+  and the hosted SpeedHumanizer MCP server (https://speedhumanizer.ai/mcp, OAuth sign-in). Text you rewrite
+  or check with them is sent to speedhumanizer.ai. Rewriting uses a word balance: new account…'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

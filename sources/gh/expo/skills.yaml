@@ -15,6 +15,8 @@ license: MIT
 status: discovered
 status_note: ''
 priority: normal
-discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official; known'}
+discovered:
+  on: 2026-12-06
+  via: gh:anthropics/claude-plugins-official; known; gh:heilcheng/awesome-agent-skills; gh:travisvn/awesome-claude-skills
 harvest_hint: git clone; listed as a plugin in a marketplace.json
 notes: last push 2026-12-04

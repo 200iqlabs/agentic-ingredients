@@ -1,0 +1,11 @@
+id: gh:kevin-2023-code/job-agent
+name: kevin-2023-code/job-agent
+url: https://github.com/kevin-2023-code/job-agent
+type: collection
+description: Repository linked from the list gh:hashgraph-online/awesome-codex-plugins.
+kinds: [plugin, skill]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:hashgraph-online/awesome-codex-plugins'}
+harvest_hint: git clone; found as a link in a list - layout unknown

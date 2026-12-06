@@ -1,0 +1,11 @@
+id: gh:galleonlabs/hypergrok-trading-desk
+name: galleonlabs/hypergrok-trading-desk
+url: https://github.com/galleonlabs/hypergrok-trading-desk
+type: collection
+description: Repository linked from the list gh:behisecc/awesome-claude-skills.
+kinds: [skill]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:behisecc/awesome-claude-skills'}
+harvest_hint: git clone; found as a link in a list - layout unknown

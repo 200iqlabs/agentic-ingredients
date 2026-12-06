@@ -1,0 +1,11 @@
+id: gh:krmisystems/fantasy-football-manager
+name: krmisystems/fantasy-football-manager
+url: https://github.com/krmisystems/fantasy-football-manager
+type: collection
+description: Repository linked from the list gh:hashgraph-online/awesome-codex-plugins.
+kinds: [plugin, skill]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:hashgraph-online/awesome-codex-plugins'}
+harvest_hint: git clone; found as a link in a list - layout unknown

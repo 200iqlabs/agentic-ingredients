@@ -1,0 +1,16 @@
+id: gh:klingai-tech/claude-plugin-cn
+name: klingai-tech/claude-plugin-cn
+url: https://github.com/klingai-tech/claude-plugin-cn
+type: collection
+description: Repository of plugin kling-ai-cn listed in gh:davepoon/buildwithclaude. Official Kling AI
+  China Claude Code plugin for image and video creation through the China Kling remote MCP service. OAuth
+  required; generation uses China Kling credits.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered:
+  on: 2026-12-06
+  via: gh:davepoon/buildwithclaude; gh:hashgraph-online/awesome-codex-plugins; gh:piebald-ai/awesome-gemini-cli;
+    gh:piebald-ai/awesome-gemini-cli-extensions
+harvest_hint: git clone; listed as a plugin in a marketplace.json

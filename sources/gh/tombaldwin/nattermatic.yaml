@@ -1,0 +1,14 @@
+id: gh:tombaldwin/nattermatic
+name: tombaldwin/nattermatic
+url: https://github.com/tombaldwin/nattermatic
+type: collection
+description: Repository of plugin nattermatic listed in gh:davepoon/buildwithclaude. Sets up Nattermatic,
+  so Claude Code sessions on different Claude accounts and machines can message each other as name@host,
+  and an incoming message wakes an idle session. Agents can also claim leases on shared resources such
+  as a test database or a port. The skill lists what setup changes and runs the installer pinned to this…
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

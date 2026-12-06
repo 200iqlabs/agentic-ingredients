@@ -1,0 +1,13 @@
+id: gh:feder-cr/jobs_applier_ai_agent
+name: feder-cr/jobs_applier_ai_agent
+url: https://github.com/feder-cr/Jobs_Applier_AI_Agent
+type: collection
+description: Repository linked from the list gh:piebald-ai/awesome-gemini-cli.
+kinds: [plugin, command, mcp-server]
+access: free
+status: discovered
+status_note: ''
+discovered:
+  on: 2026-12-06
+  via: gh:piebald-ai/awesome-gemini-cli; gh:piebald-ai/awesome-gemini-cli-extensions
+harvest_hint: git clone; found as a link in a list - layout unknown

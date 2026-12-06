@@ -10,11 +10,22 @@ access: free
 size: 6 files, no recognised ingredient files (README list) (2026-12-06)
 popularity: {stars: 1348, as_of: 2026-12-06}
 license: MIT
-status: queued
+status: mined
 status_note: ''
 priority: normal
 discovered:
   on: 2026-12-06
   via: search:github 'plugin marketplace claude --sort stars --limit 50'
 harvest_hint: .claude-plugin/marketplace.json only - every entry is an external repo
+leads_to: ['gh:obra/claude-session-driver', 'gh:obra/double-shot-latte', 'gh:obra/episodic-memory', 'gh:obra/private-journal-mcp',
+  'gh:obra/superpowers', 'gh:obra/superpowers-chrome', 'gh:obra/superpowers-developing-for-claude-code',
+  'gh:obra/superpowers-lab', 'gh:obra/the-elements-of-style']
+scans:
+- on: 2026-12-06
+  method: git-clone
+  coverage: full
+  found: 0
+  ref: 808dc47
+  by: registry.py harvest
+  note: 9 leads to other repositories
 notes: last push 2026-11-22

@@ -9,11 +9,43 @@ access: free
 size: ~1 SKILL.md (2026-12-06)
 popularity: {stars: 1748, as_of: 2026-12-06}
 license: unknown
-status: queued
+status: mined
 status_note: ''
 priority: normal
 discovered:
   on: 2026-12-06
   via: search:github '--topic claude-code-plugins --sort stars --limit 50'
 harvest_hint: awesomeclaudeplugins.com/ site sources; data rather than README links
+leads_to: ['gh:abhigyanpatwari/gitnexus', 'gh:addyosmani/agent-skills', 'gh:affaan-m/ecc', 'gh:agricidaniel/claude-seo',
+  'gh:ahujasid/mcp-for-blender', 'gh:alibaba/open-code-review', 'gh:alirezarezvani/claude-skills', 'gh:anthropics/claude-code',
+  'gh:anthropics/claude-plugins-official', 'gh:anthropics/financial-services', 'gh:anthropics/knowledge-work-plugins',
+  'gh:anthropics/skills', 'gh:apple/container', 'gh:ayghri/i-have-adhd', 'gh:blader/humanizer', 'gh:career-ops-hq/career-ops',
+  'gh:cathrynlavery/diagram-design', 'gh:ccxt/ccxt', 'gh:chromedevtools/chrome-devtools-mcp', 'gh:citrolabs/ego-lite',
+  'gh:clockworklabs/spacetimedb', 'gh:copilotkit/copilotkit', 'gh:coreyhaines31/marketingskills', 'gh:deusdata/codebase-memory-mcp',
+  'gh:dietrichgebert/ponytail', 'gh:earthtojake/text-to-cad', 'gh:egonex-ai/understand-anything', 'gh:elementalsouls/claude-bughunter',
+  'gh:every-app/open-seo', 'gh:everyinc/compound-engineering-plugin', 'gh:eyaltoledano/claude-task-master',
+  'gh:f/prompts.chat', 'gh:freestylefly/awesome-gpt-image-2', 'gh:garrytan/gbrain', 'gh:gastownhall/beads',
+  'gh:google/elephant-goldfish-model', 'gh:google/skills', 'gh:googlechrome/modern-web-guidance', 'gh:guillaumemeyer/watermarks-remover',
+  'gh:headroomlabs-ai/headroom', 'gh:heygen-com/hyperframes', 'gh:hkuds/cli-anything', 'gh:huggingface/diffusers',
+  'gh:hugohe3/ppt-master', 'gh:ifixai-ai/ifixai', 'gh:imbad0202/academic-research-skills', 'gh:jarrodwatts/claude-hud',
+  'gh:jimliu/baoyu-skills', 'gh:juliusbrussee/caveman', 'gh:kataras/iris', 'gh:keygraphhq/shannon', 'gh:kong/insomnia',
+  'gh:lemomo-ai/lemo-opuscar', 'gh:leonxlnx/taste-skill', 'gh:mattpocock/skills', 'gh:mem0ai/mem0', 'gh:mempalace/mempalace',
+  'gh:meta/astryx', 'gh:mksglu/context-mode', 'gh:mlflow/mlflow', 'gh:morluto/rea', 'gh:mukul975/anthropic-cybersecurity-skills',
+  'gh:multica-ai/andrej-karpathy-skills', 'gh:mvanhorn/last30days-skill', 'gh:n8n-io/n8n', 'gh:nextlevelbuilder/ui-ux-pro-max-skill',
+  'gh:nexu-io/open-design', 'gh:nutlope/hallmark', 'gh:obra/superpowers', 'gh:obsidianmd/obsidian-skills',
+  'gh:openai/codex-plugin-cc', 'gh:othmanadi/planning-with-files', 'gh:pascalorg/editor', 'gh:payloadcms/payload',
+  'gh:pbakaus/impeccable', 'gh:phuryn/pm-skills', 'gh:promptfoo/promptfoo', 'gh:rohitg00/agentmemory',
+  'gh:ruvnet/ruflo', 'gh:ruvnet/ruview', 'gh:saadeghi/daisyui', 'gh:sickn33/agentic-awesome-skills', 'gh:simstudioai/sim',
+  'gh:slidevjs/slidev', 'gh:storybookjs/storybook', 'gh:thedaviddias/front-end-checklist', 'gh:thedotmack/claude-mem',
+  'gh:tobi/qmd', 'gh:tw93/mole', 'gh:tw93/pake', 'gh:upstash/context7', 'gh:vercel-labs/agent-browser',
+  'gh:vercel/next.js', 'gh:volcengine/openviking', 'gh:voltagent/awesome-claude-code-subagents', 'gh:wshobson/agents',
+  'gh:yamadashy/repomix', 'gh:yeachan-heo/oh-my-claudecode', 'gh:zarazhangrui/frontend-slides', 'gh:zhulinsen/daily_stock_analysis']
+scans:
+- on: 2026-12-06
+  method: git-clone
+  coverage: full
+  found: 0
+  ref: 881d934
+  by: registry.py harvest
+  note: 100 leads to other repositories
 notes: overlaps with the aggregator track; last push 2026-12-06

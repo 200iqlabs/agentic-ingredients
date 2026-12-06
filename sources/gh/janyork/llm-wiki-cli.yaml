@@ -1,0 +1,13 @@
+id: gh:janyork/llm-wiki-cli
+name: janyork/llm-wiki-cli
+url: https://github.com/JanYork/llm-wiki-cli
+type: collection
+description: Repository linked from the list gh:awesome-opencode/awesome-opencode.
+kinds: [plugin, agent, template]
+access: free
+status: discovered
+status_note: ''
+discovered:
+  on: 2026-12-06
+  via: gh:awesome-opencode/awesome-opencode; gh:behisecc/awesome-claude-skills; gh:piebald-ai/awesome-gemini-cli
+harvest_hint: git clone; found as a link in a list - layout unknown

@@ -1,0 +1,14 @@
+id: gh:tonmoy007/forge-plugins
+name: tonmoy007/forge-plugins
+url: https://github.com/tonmoy007/forge-plugins
+type: collection
+description: 'Repository of plugin forge listed in gh:davepoon/buildwithclaude. Full-lifecycle SDLC orchestrator:
+  a 12-stage pipeline (SRS, architecture, spec, plan, build, eval, deploy, monitor, release) driven by
+  specialized agents, persistent cross-session memory, auto-reflection, gate enforcement, and semantic
+  skill mining that proposes new skills from recurring workflows.'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

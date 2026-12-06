@@ -11,7 +11,7 @@ license: MIT
 status: harvested
 status_note: ''
 priority: high
-discovered: {on: 2026-12-06, via: known}
+discovered: {on: 2026-12-06, via: 'known; gh:awesome-opencode/awesome-opencode'}
 harvest_hint: git clone (shallow); whole-repository ingredient written by ingredient import
 scans:
 - on: 2026-12-06

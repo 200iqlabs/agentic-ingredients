@@ -1,0 +1,15 @@
+id: gh:balance0014/claude-code-when-to-clear
+name: balance0014/claude-code-when-to-clear
+url: https://github.com/Balance0014/claude-code-when-to-clear
+type: collection
+description: Repository of plugin when-to-clear listed in gh:davepoon/buildwithclaude. Shows how much
+  of your Claude Code usage goes to re-reading long conversations, from the token counts already saved
+  in your local transcripts. A Stop hook prints a one-line reminder when a conversation passes 200k tokens
+  (once per size step; it never blocks), and a handoff skill writes a short note so /clear does not lose
+  y…
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

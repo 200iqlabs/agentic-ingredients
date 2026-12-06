@@ -3,17 +3,25 @@ name: wondelai/skills
 url: https://github.com/wondelai/skills
 type: collection
 description: ~200 skills encoding business, marketing, UX and coding frameworks from books.
-kinds: [skill, plugin]
+kinds: [plugin, skill, template]
 platforms: [agent-skills, claude-code]
 access: free
 size: ~199 SKILL.md, ~21 plugin manifests (2026-12-06)
-popularity: {stars: 3044, as_of: 2026-12-06}
+popularity: {stars: 3046, as_of: 2026-12-06}
 license: MIT
-status: queued
+status: harvested
 status_note: ''
 priority: normal
 discovered:
   on: 2026-12-06
-  via: search:github '--topic claude-code-skills --sort stars --limit 50'
+  via: search:github '--topic claude-code-skills --sort stars --limit 50'; gh:behisecc/awesome-claude-skills
 harvest_hint: plugins/<plugin>/skills/*/SKILL.md
+scans:
+- on: 2026-12-06
+  method: git-clone
+  coverage: full
+  found: 222
+  ref: 436074a
+  by: registry.py harvest
+  note: 21 plugin, 199 skill, 2 template, 10 non-GitHub entries not followed
 notes: last push 2026-11-30

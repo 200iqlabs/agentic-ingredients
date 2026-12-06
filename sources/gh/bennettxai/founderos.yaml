@@ -8,11 +8,19 @@ description: 'An open-source, single-operator business command center: run a one
 kinds: [system]
 platforms: [generic]
 access: free
-popularity: {stars: 1629, as_of: 2026-12-06}
+popularity: {stars: 1631, as_of: 2026-12-06}
 license: MIT
-status: queued
-status_note: ''
+status: partial
+status_note: no ingredient layout recognised by the harvester
 priority: low
 discovered: {on: 2026-12-06, via: 'search:github ''company os agents --stars=>200'''}
 harvest_hint: git clone (shallow); whole-repository ingredient written by ingredient import
+scans:
+- on: 2026-12-06
+  method: git-clone
+  coverage: full
+  found: 0
+  ref: e26392c
+  by: registry.py harvest
+  note: ''
 notes: last push 2026-11-21

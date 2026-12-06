@@ -1,0 +1,11 @@
+id: gh:zovo-one/mcp-leave
+name: zovo-one/mcp-leave
+url: https://github.com/zovo-one/mcp-leave
+type: collection
+description: Repository linked from the list gh:piebald-ai/awesome-gemini-cli-extensions.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:piebald-ai/awesome-gemini-cli-extensions'}
+harvest_hint: git clone; found as a link in a list - layout unknown

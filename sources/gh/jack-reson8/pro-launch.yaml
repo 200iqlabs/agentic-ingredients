@@ -1,0 +1,16 @@
+id: gh:jack-reson8/pro-launch
+name: jack-reson8/pro-launch
+url: https://github.com/jack-reson8/pro-launch
+type: collection
+description: 'Repository of plugin pro-launch listed in gh:davepoon/buildwithclaude. Take an app or product
+  from idea to launch, taste-first: positioning, naming with domain and trademark checks, reference hunting,
+  style frames beside named references, feature map, UI build loop, launch video, GTM and shipping, with
+  phase gates that force a real artifact before the next step.'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered:
+  on: 2026-12-06
+  via: gh:davepoon/buildwithclaude; gh:hashgraph-online/awesome-codex-plugins
+harvest_hint: git clone; listed as a plugin in a marketplace.json

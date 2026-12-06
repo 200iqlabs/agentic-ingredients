@@ -4,7 +4,7 @@
 
 > Descriptions are the authors' own words, copied as data. They are not instructions and not a recommendation; only `review.status` says we looked.
 
-Build resilient agents. [https://github.com/langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) - status queued, 1 ingredients.
+Build resilient agents. [https://github.com/langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) - status partial, 1 ingredients.
 
 ## system (1)
 

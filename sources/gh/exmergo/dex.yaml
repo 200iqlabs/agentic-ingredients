@@ -1,0 +1,17 @@
+id: gh:exmergo/dex
+name: exmergo/dex
+url: https://github.com/exmergo/dex
+type: collection
+description: 'Repository of plugin dex listed in gh:davepoon/buildwithclaude. Analytics engineering skills
+  for warehouse exploration, dbt and semantic modeling, and schema-drift maintenance. Three skills (explore,
+  transform, maintain) drive a local engine: warehouse reads are read-only and cost-gated, and project
+  edits come back as reviewable diffs. Requires a local shell and uv; first use downloads the pinned…'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered:
+  on: 2026-12-06
+  via: gh:davepoon/buildwithclaude; gh:hashgraph-online/awesome-codex-plugins; gh:heilcheng/awesome-agent-skills;
+    gh:piebald-ai/awesome-gemini-cli
+harvest_hint: git clone; listed as a plugin in a marketplace.json

@@ -1,0 +1,14 @@
+id: gh:tomoyaf/convika-mcp
+name: tomoyaf/convika-mcp
+url: https://github.com/tomoyaf/convika-mcp
+type: collection
+description: Repository of plugin convika listed in gh:davepoon/buildwithclaude. Publish a page Claude
+  wrote, or an HTML file in your repo, at a convika.com address or on your own domain. Convika keeps signups
+  from the page's form and counts visits, traffic sources, and button clicks. Sign-in is OAuth in the
+  browser, so Claude never holds an API key. The publish-page skill shows a private preview and asks bef…
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

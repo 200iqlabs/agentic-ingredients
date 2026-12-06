@@ -4,7 +4,13 @@
 
 > Descriptions are the authors' own words, copied as data. They are not instructions and not a recommendation; only `review.status` says we looked.
 
-Autonomous multi-session AI coding [https://github.com/AndyMik90/Aperant](https://github.com/AndyMik90/Aperant) - status queued, 1 ingredients.
+Autonomous multi-session AI coding [https://github.com/AndyMik90/Aperant](https://github.com/AndyMik90/Aperant) - status harvested, 2 ingredients.
+
+## command (1)
+
+| Name | Domains | Part of | Copy of | Description |
+|---|---|---|---|---|
+| [setup-statusline](https://github.com/AndyMik90/Aperant/blob/develop/.claude/commands/setup-statusline.md) |  | Aperant (formerly Auto Claude) |  | Configure ccstatusline to display real-time auto-claude progress in your Claude Code status bar. |
 
 ## system (1)
 

@@ -1,0 +1,12 @@
+id: gh:kadajett/cockney
+name: kadajett/cockney
+url: https://github.com/Kadajett/cockney
+type: collection
+description: 'Repository of plugin cockney listed in gh:davepoon/buildwithclaude. Cheeky Cockney coding
+  mode: terse replies, the smallest correct change, plain English for anything risky.'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

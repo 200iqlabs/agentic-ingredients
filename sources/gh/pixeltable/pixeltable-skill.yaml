@@ -11,5 +11,5 @@ status: discovered
 status_note: ''
 discovered:
   on: 2026-12-06
-  via: gh:anthropics/claude-plugins-official; gh:anthropics/knowledge-work-plugins
+  via: gh:anthropics/claude-plugins-official; gh:anthropics/knowledge-work-plugins; gh:hashgraph-online/awesome-codex-plugins
 harvest_hint: git clone; listed as a plugin in a marketplace.json

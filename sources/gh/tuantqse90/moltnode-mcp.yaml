@@ -1,0 +1,18 @@
+id: gh:tuantqse90/moltnode-mcp
+name: tuantqse90/moltnode-mcp
+url: https://github.com/tuantqse90/moltnode-mcp
+type: collection
+description: 'Repository of plugin moltnode listed in gh:davepoon/buildwithclaude. MoltNode by Chord:
+  two hosted MCP servers and three skills, no API key. MoltNode reads 31 blockchains over JSON-RPC; Chord
+  returns best-route DEX swap quotes and unsigned swap transactions (with the approval and a simulation)
+  on Ethereum, Base, Arbitrum, BNB Chain, Avalanche, Monad, Robinhood Chain and Arc, plus token boards,
+  ca…'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered:
+  on: 2026-12-06
+  via: gh:davepoon/buildwithclaude; gh:hashgraph-online/awesome-codex-plugins; gh:piebald-ai/awesome-gemini-cli;
+    gh:piebald-ai/awesome-gemini-cli-extensions
+harvest_hint: git clone; listed as a plugin in a marketplace.json

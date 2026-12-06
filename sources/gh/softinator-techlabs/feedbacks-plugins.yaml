@@ -1,0 +1,14 @@
+id: gh:softinator-techlabs/feedbacks-plugins
+name: softinator-techlabs/feedbacks-plugins
+url: https://github.com/Softinator-TechLabs/feedbacks-plugins
+type: collection
+description: Repository of plugin feedbacks listed in gh:davepoon/buildwithclaude. Read visual website
+  feedback, marked screenshots, recordings and team discussion through a scoped MCP connection. Includes
+  review-feedback and manage-feedbacks-context skills. Requires a Feedbacks server, Node 22.12+ or 24
+  and Git.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

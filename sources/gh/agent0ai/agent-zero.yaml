@@ -3,14 +3,22 @@ name: Agent Zero
 url: https://github.com/agent0ai/agent-zero
 type: project
 description: Agent Zero AI framework
-kinds: [system]
+kinds: [skill, system, template]
 platforms: [generic]
 access: free
 popularity: {stars: 20065, as_of: 2026-12-06}
 license: unknown
-status: queued
+status: harvested
 status_note: ''
 priority: low
 discovered: {on: 2026-12-06, via: known}
 harvest_hint: git clone (shallow); whole-repository ingredient written by ingredient import
+scans:
+- on: 2026-12-06
+  method: git-clone
+  coverage: full
+  found: 26
+  ref: a6e41ca
+  by: registry.py harvest
+  note: 25 skill, 1 template
 notes: GitHub reports NOASSERTION (custom license text); last push 2026-12-06

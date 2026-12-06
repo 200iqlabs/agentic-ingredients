@@ -16,6 +16,6 @@ status_note: ''
 priority: high
 discovered:
   on: 2026-12-06
-  via: gh:anthropics/claude-plugins-official; gh:voltagent/awesome-agent-skills; web:skills.sh
+  via: gh:anthropics/claude-plugins-official; gh:voltagent/awesome-agent-skills; web:skills.sh; gh:quemsah/awesome-claude-plugins
 harvest_hint: git clone; listed as a plugin in a marketplace.json
 notes: last push 2026-12-05

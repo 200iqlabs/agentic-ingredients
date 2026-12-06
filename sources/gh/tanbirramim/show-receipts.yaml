@@ -1,0 +1,14 @@
+id: gh:tanbirramim/show-receipts
+name: tanbirramim/show-receipts
+url: https://github.com/TanbirRamim/show-receipts
+type: collection
+description: Repository of plugin show-receipts listed in gh:davepoon/buildwithclaude. Stop hook for Claude
+  Code and Codex. When the agent ends with "all tests pass", "the build succeeds" or "lint is clean",
+  it checks the session transcript for a matching command that ran after the last edit and exited 0, and
+  blocks the stop if there isn't one. One file of standard-library Python, no LLM, no network.
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

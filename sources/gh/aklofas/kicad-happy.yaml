@@ -9,5 +9,6 @@ status: discovered
 status_note: ''
 discovered:
   on: 2026-12-06
-  via: gh:hesreallyhim/awesome-claude-code; gh:voltagent/awesome-agent-skills
+  via: gh:hesreallyhim/awesome-claude-code; gh:voltagent/awesome-agent-skills; gh:hashgraph-online/awesome-codex-plugins;
+    gh:roggeohta/awesome-codex-cli
 harvest_hint: git clone; found as a link in a list - layout unknown

@@ -1,0 +1,14 @@
+id: gh:vibesenpai/vibesenpai
+name: vibesenpai/vibesenpai
+url: https://github.com/vibesenpai/vibesenpai
+type: collection
+description: 'Repository of plugin vibesenpai listed in gh:davepoon/buildwithclaude. Reads the Claude
+  Code session transcripts already on disk and shows where the agent went wrong: the turns where it misread
+  intent, broke a stated constraint, misreported its own work or overreached, quoted in the developer''s
+  own words, plus edit retries, repeated calls and cache rebuilds. A pane beside the chat lists the findi…'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

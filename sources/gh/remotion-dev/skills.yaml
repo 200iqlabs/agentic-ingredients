@@ -7,11 +7,19 @@ kinds: [skill]
 platforms: [agent-skills]
 access: free
 size: ~14 SKILL.md (2026-12-06)
-popularity: {stars: 8857, as_of: 2026-12-06}
+popularity: {stars: 8862, as_of: 2026-12-06}
 license: unknown
-status: queued
+status: harvested
 status_note: ''
 priority: normal
 discovered: {on: 2026-12-06, via: 'gh:heilcheng/awesome-agent-skills; web:skills.sh'}
 harvest_hint: skills/*/SKILL.md
+scans:
+- on: 2026-12-06
+  method: git-clone
+  coverage: full
+  found: 14
+  ref: 10b5cd0
+  by: registry.py harvest
+  note: 14 skill
 notes: last push 2026-12-02

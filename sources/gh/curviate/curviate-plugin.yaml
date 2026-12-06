@@ -1,0 +1,13 @@
+id: gh:curviate/curviate-plugin
+name: curviate/curviate-plugin
+url: https://github.com/curviate/curviate-plugin
+type: collection
+description: 'Repository of plugin curviate listed in gh:davepoon/buildwithclaude. Agent skills for driving
+  LinkedIn work through the Curviate CLI: profiles and companies, search, inbox and messaging, posts and
+  comments, network, job postings, and the Sales Navigator and Recruiter surfaces.'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

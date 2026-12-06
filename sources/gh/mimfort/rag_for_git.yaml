@@ -1,0 +1,11 @@
+id: gh:mimfort/rag_for_git
+name: mimfort/rag_for_git
+url: https://github.com/mimfort/rag_for_git
+type: collection
+description: Repository linked from the list gh:hashgraph-online/awesome-codex-plugins.
+kinds: [plugin, skill]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:hashgraph-online/awesome-codex-plugins'}
+harvest_hint: git clone; found as a link in a list - layout unknown

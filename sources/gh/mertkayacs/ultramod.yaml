@@ -1,0 +1,14 @@
+id: gh:mertkayacs/ultramod
+name: mertkayacs/ultramod
+url: https://github.com/mertkayacs/ultramod
+type: collection
+description: 'Repository of plugin ultramod listed in gh:davepoon/buildwithclaude. All-in-one mod pack
+  for Claude Code: a usage limits and context HUD, a guard with undo for rm -rf and git reset --hard,
+  .env and secret protection, and a receipt for every turn. Ten mods in one plugin; needs Claude Code
+  2.1.287 or later.'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

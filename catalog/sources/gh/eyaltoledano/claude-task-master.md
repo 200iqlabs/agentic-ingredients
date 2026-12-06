@@ -4,10 +4,115 @@
 
 > Descriptions are the authors' own words, copied as data. They are not instructions and not a recommendation; only `review.status` says we looked.
 
-An AI-powered task-management system you can drop into Cursor, Lovable, Windsurf, Roo, and others. [https://github.com/eyaltoledano/claude-task-master](https://github.com/eyaltoledano/claude-task-master) - status queued, 1 ingredients.
+An AI-powered task-management system you can drop into Cursor, Lovable, Windsurf, Roo, and others. [https://github.com/eyaltoledano/claude-task-master](https://github.com/eyaltoledano/claude-task-master) - status harvested, 81 ingredients.
+
+## agent (3)
+
+| Name | Domains | Part of | Copy of | Description |
+|---|---|---|---|---|
+| [task-checker](https://github.com/eyaltoledano/claude-task-master/blob/main/packages/claude-code-plugin/agents/task-checker.md) |  | taskmaster |  | Use this agent to verify that tasks marked as 'review' have been properly implemented according to their specifications. This agent performs quality assurance by checking implemen… |
+| [task-executor](https://github.com/eyaltoledano/claude-task-master/blob/main/packages/claude-code-plugin/agents/task-executor.md) |  | taskmaster |  | Use this agent when you need to implement, complete, or work on a specific task that has been identified by the task-orchestrator or when explicitly asked to execute a particular… |
+| [task-orchestrator](https://github.com/eyaltoledano/claude-task-master/blob/main/packages/claude-code-plugin/agents/task-orchestrator.md) |  | taskmaster |  | Use this agent when you need to coordinate and manage the execution of Task Master tasks, especially when dealing with complex task dependencies and parallel execution opportuniti… |
+
+## command (50)
+
+| Name | Domains | Part of | Copy of | Description |
+|---|---|---|---|---|
+| [add-dependency](https://github.com/eyaltoledano/claude-task-master/blob/main/packages/claude-code-plugin/commands/add-dependency.md) |  | taskmaster |  | Add a dependency between tasks. |
+| [add-subtask](https://github.com/eyaltoledano/claude-task-master/blob/main/packages/claude-code-plugin/commands/add-subtask.md) |  | taskmaster |  | Add a subtask to a parent task. |
+| [add-task](https://github.com/eyaltoledano/claude-task-master/blob/main/packages/claude-code-plugin/commands/add-task.md) |  | taskmaster |  | Add new tasks with intelligent parsing and context awareness. |
+| [analyze-complexity](https://github.com/eyaltoledano/claude-task-master/blob/main/packages/claude-code-plugin/commands/analyze-complexity.md) |  | taskmaster |  | Analyze task complexity and generate expansion recommendations. |
+| [analyze-project](https://github.com/eyaltoledano/claude-task-master/blob/main/packages/claude-code-plugin/commands/analyze-project.md) |  | taskmaster |  | Advanced project analysis with actionable insights and recommendations. |
+| [auto-implement-tasks](https://github.com/eyaltoledano/claude-task-master/blob/main/packages/claude-code-plugin/commands/auto-implement-tasks.md) |  | taskmaster |  | Enhanced auto-implementation with intelligent code generation and testing. |
+| [command-pipeline](https://github.com/eyaltoledano/claude-task-master/blob/main/packages/claude-code-plugin/commands/command-pipeline.md) |  | taskmaster |  | Execute a pipeline of commands based on a specification. |
+| [complexity-report](https://github.com/eyaltoledano/claude-task-master/blob/main/packages/claude-code-plugin/commands/complexity-report.md) |  | taskmaster |  | Display the task complexity analysis report. |
+| [convert-task-to-subtask](https://github.com/eyaltoledano/claude-task-master/blob/main/packages/claude-code-plugin/commands/convert-task-to-subtask.md) |  | taskmaster |  | Convert an existing task into a subtask. |
+| [dedupe](https://github.com/eyaltoledano/claude-task-master/blob/main/.claude/commands/dedupe.md) |  | Taskmaster AI |  | Find duplicate GitHub issues |
+| [expand-all-tasks](https://github.com/eyaltoledano/claude-task-master/blob/main/packages/claude-code-plugin/commands/expand-all-tasks.md) |  | taskmaster |  | Expand all pending tasks that need subtasks. |
+| [expand-task](https://github.com/eyaltoledano/claude-task-master/blob/main/packages/claude-code-plugin/commands/expand-task.md) |  | taskmaster |  | Break down a complex task into subtasks. |
+| [fix-dependencies](https://github.com/eyaltoledano/claude-task-master/blob/main/packages/claude-code-plugin/commands/fix-dependencies.md) |  | taskmaster |  | Automatically fix dependency issues found during validation. |
+| [goham](https://github.com/eyaltoledano/claude-task-master/blob/main/.cursor/commands/goham.md) |  | Taskmaster AI |  | End-to-end workflow for working on tasks from a connected Hamster brief. All tasks from the brief are worked on in a single branch, with one PR created at the end. |
+| [ham](https://github.com/eyaltoledano/claude-task-master/blob/main/.claude/commands/go/ham.md) |  | Taskmaster AI |  | This command initiates the HAM (Hamster Automated Management) workflow for task execution. |
+| [help](https://github.com/eyaltoledano/claude-task-master/blob/main/packages/claude-code-plugin/commands/help.md) |  | taskmaster |  | Show help for Task Master AI commands. |
+| [init-project](https://github.com/eyaltoledano/claude-task-master/blob/main/packages/claude-code-plugin/commands/init-project.md) |  | taskmaster |  | Initialize a new Task Master project. |
+| [init-project-quick](https://github.com/eyaltoledano/claude-task-master/blob/main/packages/claude-code-plugin/commands/init-project-quick.md) |  | taskmaster |  | Quick initialization with auto-confirmation. |
+| [install-taskmaster](https://github.com/eyaltoledano/claude-task-master/blob/main/packages/claude-code-plugin/commands/install-taskmaster.md) |  | taskmaster |  | Check if Task Master is installed and install it if needed. |
+| [learn](https://github.com/eyaltoledano/claude-task-master/blob/main/packages/claude-code-plugin/commands/learn.md) |  | taskmaster |  | Learn about Task Master capabilities through interactive exploration. |
+| [list-tasks](https://github.com/eyaltoledano/claude-task-master/blob/main/packages/claude-code-plugin/commands/list-tasks.md) |  | taskmaster |  | List tasks with intelligent argument parsing. |
+| [list-tasks-by-status](https://github.com/eyaltoledano/claude-task-master/blob/main/packages/claude-code-plugin/commands/list-tasks-by-status.md) |  | taskmaster |  | List tasks filtered by a specific status. |
+| [list-tasks-with-subtasks](https://github.com/eyaltoledano/claude-task-master/blob/main/packages/claude-code-plugin/commands/list-tasks-with-subtasks.md) |  | taskmaster |  | List all tasks including their subtasks in a hierarchical view. |
+| [next-task](https://github.com/eyaltoledano/claude-task-master/blob/main/packages/claude-code-plugin/commands/next-task.md) |  | taskmaster |  | Intelligently determine and prepare the next action based on comprehensive context. |
+| [parse-prd](https://github.com/eyaltoledano/claude-task-master/blob/main/packages/claude-code-plugin/commands/parse-prd.md) |  | taskmaster |  | Parse a PRD document to generate tasks. |
+| [parse-prd-with-research](https://github.com/eyaltoledano/claude-task-master/blob/main/packages/claude-code-plugin/commands/parse-prd-with-research.md) |  | taskmaster |  | Parse PRD with enhanced research mode for better task generation. |
+| [pr-comments](https://github.com/eyaltoledano/claude-task-master/blob/main/.claude/commands/go/pr-comments.md) |  | Taskmaster AI |  | Fix PR review comments: PR # $ARGUMENTS |
+| [project-status](https://github.com/eyaltoledano/claude-task-master/blob/main/packages/claude-code-plugin/commands/project-status.md) |  | taskmaster |  | Enhanced status command with comprehensive project insights. |
+| [quick-install-taskmaster](https://github.com/eyaltoledano/claude-task-master/blob/main/packages/claude-code-plugin/commands/quick-install-taskmaster.md) |  | taskmaster |  | Quick install Task Master globally if not already installed. |
+| [remove-all-subtasks](https://github.com/eyaltoledano/claude-task-master/blob/main/packages/claude-code-plugin/commands/remove-all-subtasks.md) |  | taskmaster |  | Clear all subtasks from all tasks globally. |
+| [remove-dependency](https://github.com/eyaltoledano/claude-task-master/blob/main/packages/claude-code-plugin/commands/remove-dependency.md) |  | taskmaster |  | Remove a dependency between tasks. |
+| [remove-subtask](https://github.com/eyaltoledano/claude-task-master/blob/main/packages/claude-code-plugin/commands/remove-subtask.md) |  | taskmaster |  | Remove a subtask from its parent task. |
+| [remove-subtasks](https://github.com/eyaltoledano/claude-task-master/blob/main/packages/claude-code-plugin/commands/remove-subtasks.md) |  | taskmaster |  | Clear all subtasks from a specific task. |
+| [remove-task](https://github.com/eyaltoledano/claude-task-master/blob/main/packages/claude-code-plugin/commands/remove-task.md) |  | taskmaster |  | Remove a task permanently from the project. |
+| [setup-models](https://github.com/eyaltoledano/claude-task-master/blob/main/packages/claude-code-plugin/commands/setup-models.md) |  | taskmaster |  | Run interactive setup to configure AI models. |
+| [show-task](https://github.com/eyaltoledano/claude-task-master/blob/main/packages/claude-code-plugin/commands/show-task.md) |  | taskmaster |  | Show detailed task information with rich context and insights. |
+| [smart-workflow](https://github.com/eyaltoledano/claude-task-master/blob/main/packages/claude-code-plugin/commands/smart-workflow.md) |  | taskmaster |  | Execute an intelligent workflow based on current project state and recent commands. |
+| [sync-readme](https://github.com/eyaltoledano/claude-task-master/blob/main/packages/claude-code-plugin/commands/sync-readme.md) |  | taskmaster |  | Export tasks to README.md with professional formatting. |
+| [tm-main](https://github.com/eyaltoledano/claude-task-master/blob/main/packages/claude-code-plugin/commands/tm-main.md) |  | taskmaster |  | Comprehensive command structure for Task Master integration with Claude Code. |
+| [to-cancelled](https://github.com/eyaltoledano/claude-task-master/blob/main/packages/claude-code-plugin/commands/to-cancelled.md) |  | taskmaster |  | Cancel a task permanently. |
+| [to-deferred](https://github.com/eyaltoledano/claude-task-master/blob/main/packages/claude-code-plugin/commands/to-deferred.md) |  | taskmaster |  | Defer a task for later consideration. |
+| [to-done](https://github.com/eyaltoledano/claude-task-master/blob/main/packages/claude-code-plugin/commands/to-done.md) |  | taskmaster |  | Mark a task as completed. |
+| [to-in-progress](https://github.com/eyaltoledano/claude-task-master/blob/main/packages/claude-code-plugin/commands/to-in-progress.md) |  | taskmaster |  | Start working on a task by setting its status to in-progress. |
+| [to-pending](https://github.com/eyaltoledano/claude-task-master/blob/main/packages/claude-code-plugin/commands/to-pending.md) |  | taskmaster |  | Set a task's status to pending. |
+| [to-review](https://github.com/eyaltoledano/claude-task-master/blob/main/packages/claude-code-plugin/commands/to-review.md) |  | taskmaster |  | Set a task's status to review. |
+| [update-single-task](https://github.com/eyaltoledano/claude-task-master/blob/main/packages/claude-code-plugin/commands/update-single-task.md) |  | taskmaster |  | Update a single specific task with new information. |
+| [update-task](https://github.com/eyaltoledano/claude-task-master/blob/main/packages/claude-code-plugin/commands/update-task.md) |  | taskmaster |  | Update tasks with intelligent field detection and bulk operations. |
+| [update-tasks-from-id](https://github.com/eyaltoledano/claude-task-master/blob/main/packages/claude-code-plugin/commands/update-tasks-from-id.md) |  | taskmaster |  | Update multiple tasks starting from a specific ID. |
+| [validate-dependencies](https://github.com/eyaltoledano/claude-task-master/blob/main/packages/claude-code-plugin/commands/validate-dependencies.md) |  | taskmaster |  | Validate all task dependencies for issues. |
+| [view-models](https://github.com/eyaltoledano/claude-task-master/blob/main/packages/claude-code-plugin/commands/view-models.md) |  | taskmaster |  | View current AI model configuration. |
+
+## mcp-server (1)
+
+| Name | Domains | Part of | Copy of | Description |
+|---|---|---|---|---|
+| [task-master-ai](https://github.com/eyaltoledano/claude-task-master/blob/main/.mcp.json) |  | Taskmaster AI |  | MCP server configuration declaring: task-master-ai. |
+
+## plugin (1)
+
+| Name | Domains | Part of | Copy of | Description |
+|---|---|---|---|---|
+| [taskmaster](https://github.com/eyaltoledano/claude-task-master/tree/main/packages/claude-code-plugin) |  | Taskmaster AI |  | A task management system for ambitious AI-driven development that doesn't overwhelm and confuse Cursor. |
 
 ## system (1)
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
 | [Taskmaster AI](https://github.com/eyaltoledano/claude-task-master) | software-engineering, project-management |  |  | Task management system for AI-driven development: parses a PRD into dependency-aware tasks, expands them and feeds the next task to the coding agent via CLI or MCP. Use it to keep… |
+
+## template (25)
+
+| Name | Domains | Part of | Copy of | Description |
+|---|---|---|---|---|
+| [ai_providers](https://github.com/eyaltoledano/claude-task-master/blob/main/.cursor/rules/ai_providers.mdc) |  | Taskmaster AI |  | Guidelines for managing Task Master AI providers and models. |
+| [ai_services](https://github.com/eyaltoledano/claude-task-master/blob/main/.cursor/rules/ai_services.mdc) |  | Taskmaster AI |  | Guidelines for interacting with the unified AI service layer. |
+| [architecture](https://github.com/eyaltoledano/claude-task-master/blob/main/.cursor/rules/architecture.mdc) |  | Taskmaster AI |  | Describes the high-level architecture of the Task Master CLI application. |
+| [assets](https://github.com/eyaltoledano/claude-task-master/blob/main/assets/.windsurfrules) |  | Taskmaster AI |  | Below you will find a variety of important rules spanning: |
+| [changeset](https://github.com/eyaltoledano/claude-task-master/blob/main/.cursor/rules/changeset.mdc) |  | Taskmaster AI |  | Guidelines for using Changesets (npm run changeset) to manage versioning and changelogs. |
+| [commands](https://github.com/eyaltoledano/claude-task-master/blob/main/.cursor/rules/commands.mdc) |  | Taskmaster AI |  | Guidelines for implementing CLI commands using Commander.js |
+| [context_gathering](https://github.com/eyaltoledano/claude-task-master/blob/main/.cursor/rules/context_gathering.mdc) |  | Taskmaster AI |  | Standardized patterns for gathering and processing context from multiple sources in Task Master commands, particularly for AI-powered features. |
+| [cursor_rules](https://github.com/eyaltoledano/claude-task-master/blob/main/assets/rules/cursor_rules.mdc) |  | Taskmaster AI |  | Guidelines for creating and maintaining Cursor rules to ensure consistency and effectiveness. |
+| [dependencies](https://github.com/eyaltoledano/claude-task-master/blob/main/.cursor/rules/dependencies.mdc) |  | Taskmaster AI |  | Guidelines for managing task dependencies and relationships |
+| [dev_workflow](https://github.com/eyaltoledano/claude-task-master/blob/main/assets/rules/dev_workflow.mdc) |  | Taskmaster AI |  | Guide for using Taskmaster to manage task-driven development workflows |
+| [git_workflow](https://github.com/eyaltoledano/claude-task-master/blob/main/.cursor/rules/git_workflow.mdc) |  | Taskmaster AI |  | Git workflow integrated with Task Master for feature development and collaboration |
+| [glossary](https://github.com/eyaltoledano/claude-task-master/blob/main/.cursor/rules/glossary.mdc) |  | Taskmaster AI |  | Glossary of other Cursor rules |
+| [hamster](https://github.com/eyaltoledano/claude-task-master/blob/main/assets/rules/hamster.mdc) |  | Taskmaster AI |  | Guidelines for implementing tasks imported from Hamster using Task Master CLI |
+| [mcp](https://github.com/eyaltoledano/claude-task-master/blob/main/.cursor/rules/mcp.mdc) |  | Taskmaster AI |  | Guidelines for implementing and interacting with the Task Master MCP Server |
+| [new_features](https://github.com/eyaltoledano/claude-task-master/blob/main/.cursor/rules/new_features.mdc) |  | Taskmaster AI |  | Guidelines for integrating new features into the Task Master CLI |
+| [self_improve](https://github.com/eyaltoledano/claude-task-master/blob/main/assets/rules/self_improve.mdc) |  | Taskmaster AI |  | Guidelines for continuously improving Cursor rules based on emerging code patterns and best practices. |
+| [tags](https://github.com/eyaltoledano/claude-task-master/blob/main/.cursor/rules/tags.mdc) |  | Taskmaster AI |  | This document outlines the standardized patterns that **ALL** Task Master commands must follow to properly support the tagged task lists system. |
+| [taskmaster](https://github.com/eyaltoledano/claude-task-master/blob/main/assets/rules/taskmaster.mdc) |  | Taskmaster AI |  | Comprehensive reference for Taskmaster MCP tools and CLI commands. |
+| [taskmaster_hooks_workflow](https://github.com/eyaltoledano/claude-task-master/blob/main/assets/rules/taskmaster_hooks_workflow.mdc) |  | Taskmaster AI |  | When working with Taskmaster in Kiro, **avoid manually marking tasks as done**. The hook system automatically handles task completion based on: |
+| [tasks](https://github.com/eyaltoledano/claude-task-master/blob/main/.cursor/rules/tasks.mdc) |  | Taskmaster AI |  | Guidelines for implementing task management operations |
+| [telemetry](https://github.com/eyaltoledano/claude-task-master/blob/main/.cursor/rules/telemetry.mdc) |  | Taskmaster AI |  | Guidelines for integrating AI usage telemetry across Task Master. |
+| [test_workflow](https://github.com/eyaltoledano/claude-task-master/blob/main/.cursor/rules/test_workflow.mdc) |  | Taskmaster AI |  | Before implementing the TDD workflow, ensure your project has a proper testing framework configured. This section covers setup for different technology stacks. |
+| [tests](https://github.com/eyaltoledano/claude-task-master/blob/main/.cursor/rules/tests.mdc) |  | Taskmaster AI |  | Guidelines for implementing and maintaining tests for Task Master CLI |
+| [ui](https://github.com/eyaltoledano/claude-task-master/blob/main/.cursor/rules/ui.mdc) |  | Taskmaster AI |  | Guidelines for implementing and maintaining user interface components |
+| [utilities](https://github.com/eyaltoledano/claude-task-master/blob/main/.cursor/rules/utilities.mdc) |  | Taskmaster AI |  | - **Function Scope**: - ✅ DO: Create utility functions that serve multiple modules - ✅ DO: Keep functions single-purpose and focused - ❌ DON'T: Include business logic in utility f… |

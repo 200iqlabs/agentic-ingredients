@@ -1,0 +1,14 @@
+id: gh:manalens/game-marketing-skills
+name: manalens/game-marketing-skills
+url: https://github.com/manalens/game-marketing-skills
+type: collection
+description: 'Repository of plugin game-marketing listed in gh:davepoon/buildwithclaude. 22 skills for
+  indie game marketing: devlog ideas from git, Shorts scripts, Reddit plans checked against 200 subreddits''
+  rules, Steam page review, capsules, pricing, launch timeline, press kit, and wishlist attribution. The
+  skills only draft files; nothing posts for you.'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

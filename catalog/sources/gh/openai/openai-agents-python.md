@@ -4,7 +4,30 @@
 
 > Descriptions are the authors' own words, copied as data. They are not instructions and not a recommendation; only `review.status` says we looked.
 
-A lightweight, powerful framework for multi-agent workflows [https://github.com/openai/openai-agents-python](https://github.com/openai/openai-agents-python) - status queued, 1 ingredients.
+A lightweight, powerful framework for multi-agent workflows [https://github.com/openai/openai-agents-python](https://github.com/openai/openai-agents-python) - status harvested, 19 ingredients.
+
+## skill (18)
+
+| Name | Domains | Part of | Copy of | Description |
+|---|---|---|---|---|
+| [code-change-verification](https://github.com/openai/openai-agents-python/tree/main/.agents/skills/code-change-verification) |  | OpenAI Agents SDK |  | Run the required final formatting, lint, type, and test checks after eligible SDK changes pass review. |
+| [credit-note-fixer](https://github.com/openai/openai-agents-python/tree/main/examples/sandbox/docs/skills/credit-note-fixer) |  | OpenAI Agents SDK |  | Fix the tiny credit-note formatting bug and rerun the exact targeted test command. |
+| [csv-workbench](https://github.com/openai/openai-agents-python/tree/main/examples/tools/skills/csv-workbench) |  | OpenAI Agents SDK |  | Analyze CSV files in /mnt/data and return concise numeric summaries. |
+| [docs-sync](https://github.com/openai/openai-agents-python/tree/main/.agents/skills/docs-sync) |  | OpenAI Agents SDK |  | Audit or update English SDK documentation against the requested implementation scope. |
+| [examples-run-analysis](https://github.com/openai/openai-agents-python/tree/main/.agents/skills/examples-run-analysis) |  | OpenAI Agents SDK |  | Analyze logs and source from a completed manual examples run. Never execute or control examples. |
+| [final-release-review](https://github.com/openai/openai-agents-python/tree/main/.agents/skills/final-release-review) |  | OpenAI Agents SDK |  | Assess a Python SDK release candidate or release plan against the previous release and recommend ship or block. |
+| [implementation-final-review](https://github.com/openai/openai-agents-python/tree/main/.agents/skills/implementation-final-review) |  | OpenAI Agents SDK |  | Review completed implementation changes before final verification. Use when repository policy requires independent review or the user explicitly requests it. |
+| [implementation-kickoff](https://github.com/openai/openai-agents-python/tree/main/.agents/skills/implementation-kickoff) |  | OpenAI Agents SDK |  | Carry implementation through an isolated worktree and local handoff. Use only when this skill is explicitly invoked. |
+| [implementation-strategy](https://github.com/openai/openai-agents-python/tree/main/.agents/skills/implementation-strategy) |  | OpenAI Agents SDK |  | Choose supported scope and compatibility boundaries for SDK behavior changes; revisit when feedback changes the design. |
+| [maintainer-review](https://github.com/openai/openai-agents-python/tree/main/.agents/skills/maintainer-review) |  | OpenAI Agents SDK |  | Assess a GitHub issue or PR for demonstrated need, supported alternatives, correctness, and maintainer action. Desk review only. |
+| [openai-knowledge](https://github.com/openai/openai-agents-python/tree/main/.agents/skills/openai-knowledge) |  | OpenAI Agents SDK |  | Retrieve authoritative OpenAI API and platform documentation when an integration or claim needs current external evidence. |
+| [playwright](https://github.com/openai/openai-agents-python/tree/main/examples/sandbox/tutorials/vision_website_clone/skills/playwright) |  | OpenAI Agents SDK |  | Use when the task requires capturing or automating a real browser from the terminal. |
+| [pr-draft-summary](https://github.com/openai/openai-agents-python/tree/main/.agents/skills/pr-draft-summary) |  | OpenAI Agents SDK |  | Prepare the required local PR title, description, and branch suggestion after eligible implementation work is complete. |
+| [prior-auth-packet-builder](https://github.com/openai/openai-agents-python/tree/main/examples/sandbox/healthcare_support/skills/prior-auth-packet-builder) |  | OpenAI Agents SDK |  | Build a concise prior authorization packet from local case files and payer policy docs. |
+| [release-candidate-prep](https://github.com/openai/openai-agents-python/tree/main/.agents/skills/release-candidate-prep) |  | OpenAI Agents SDK |  | Prepare a local Python SDK release candidate in a dedicated worktree. Use only when explicitly invoked with a version. |
+| [runtime-behavior-probe](https://github.com/openai/openai-agents-python/tree/main/.agents/skills/runtime-behavior-probe) |  | OpenAI Agents SDK |  | Plan controlled runtime probes when explicitly invoked; execute only after the required probe approval. |
+| [sensitive-logging-audit](https://github.com/openai/openai-agents-python/tree/main/.agents/skills/sensitive-logging-audit) |  | OpenAI Agents SDK |  | Audit or fix sensitive-data exposure in Python SDK diagnostics, exceptions, logging, and telemetry. |
+| [test-coverage-improver](https://github.com/openai/openai-agents-python/tree/main/.agents/skills/test-coverage-improver) |  | OpenAI Agents SDK |  | Measure Python SDK coverage or address measured coverage gaps. Use for coverage audits and metric regressions, not routine test additions. |
 
 ## system (1)
 

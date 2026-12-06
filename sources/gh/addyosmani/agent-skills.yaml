@@ -15,7 +15,7 @@ status_note: ''
 priority: high
 discovered:
   on: 2026-12-06
-  via: search:github '--topic agent-skills --sort stars --limit 50'; web:skills.sh
+  via: search:github '--topic agent-skills --sort stars --limit 50'; web:skills.sh; gh:quemsah/awesome-claude-plugins
 harvest_hint: skills/*/SKILL.md, agents/, .claude/commands, .gemini/commands/*.toml
 scans:
 - on: 2026-12-06

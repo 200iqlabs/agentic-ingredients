@@ -3,15 +3,23 @@ name: android/skills
 url: https://github.com/android/skills
 type: vendor
 description: Official Android agent skills (identity, device AI, Jetpack and more).
-kinds: [skill, plugin]
+kinds: [plugin, skill]
 platforms: [agent-skills]
 access: free
 size: ~42 SKILL.md, ~2 plugin manifests (2026-12-06)
-popularity: {stars: 10891, as_of: 2026-12-06}
+popularity: {stars: 10893, as_of: 2026-12-06}
 license: Apache-2.0
-status: queued
+status: harvested
 status_note: ''
 priority: normal
 discovered: {on: 2026-12-06, via: 'search:github ''--topic skills --sort stars --limit 50'''}
 harvest_hint: <area>/<topic>/SKILL.md - no skills/ prefix
+scans:
+- on: 2026-12-06
+  method: git-clone
+  coverage: full
+  found: 43
+  ref: 34c494c
+  by: registry.py harvest
+  note: 1 plugin, 42 skill
 notes: last push 2026-12-04

@@ -1,0 +1,14 @@
+id: gh:shteynu/render-policy
+name: shteynu/render-policy
+url: https://github.com/shteynu/render-policy
+type: collection
+description: 'Repository of plugin render-policy listed in gh:davepoon/buildwithclaude. Two skills for
+  rendering agent output safely: replace innerHTML with render-policy''s sanitize-into-a-fragment renderers
+  for plain DOM, React and Angular, with image, link and host policies, streaming and ESLint rules; and
+  lint the CSP and tool metadata an MCP App declares before you publish it.'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

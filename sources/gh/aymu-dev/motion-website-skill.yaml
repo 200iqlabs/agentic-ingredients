@@ -1,0 +1,14 @@
+id: gh:aymu-dev/motion-website-skill
+name: aymu-dev/motion-website-skill
+url: https://github.com/aymu-dev/motion-website-skill
+type: collection
+description: Repository of plugin motion-website listed in gh:davepoon/buildwithclaude. Builds websites
+  and landing pages whose hero does something on screen (a camera fly-through into a photo, a WebGL particle
+  portrait, a photo that moves like water) in Next.js, React (Vite) or Astro with Tailwind CSS v4. Starts
+  from the full source of three released Aymu hero sections, rebrands the chosen one, then screensh…
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

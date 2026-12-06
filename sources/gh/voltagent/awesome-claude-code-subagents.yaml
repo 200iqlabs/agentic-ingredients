@@ -13,7 +13,9 @@ license: MIT
 status: harvested
 status_note: ''
 priority: high
-discovered: {on: 2026-12-06, via: 'known; gh:hesreallyhim/awesome-claude-code'}
+discovered:
+  on: 2026-12-06
+  via: known; gh:hesreallyhim/awesome-claude-code; gh:awesome-opencode/awesome-opencode; gh:quemsah/awesome-claude-plugins
 harvest_hint: categories/NN-<category>/*.md (not under agents/); category plugin.json files
 harvest_rules:
   agents: [categories/*/*.md]

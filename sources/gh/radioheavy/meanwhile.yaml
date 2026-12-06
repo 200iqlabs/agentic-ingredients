@@ -1,0 +1,14 @@
+id: gh:radioheavy/meanwhile
+name: radioheavy/meanwhile
+url: https://github.com/radioheavy/meanwhile
+type: collection
+description: 'Repository of plugin meanwhile listed in gh:davepoon/buildwithclaude. Meet someone while
+  Claude Code works: type /mw, get matched 1:1 with another developer who''s waiting on their agent, and
+  chat in a side panel. 18+ only. Matching uses the gender you pick and who you''re looking for; optional
+  view-once photo sharing. Anonymous, no account. Talks only to meanwhile.gripe (matching and chat relay);…'
+kinds: [plugin]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'gh:davepoon/buildwithclaude'}
+harvest_hint: git clone; listed as a plugin in a marketplace.json

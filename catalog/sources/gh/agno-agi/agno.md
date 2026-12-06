@@ -4,10 +4,28 @@
 
 > Descriptions are the authors' own words, copied as data. They are not instructions and not a recommendation; only `review.status` says we looked.
 
-The self-managing agent platform [https://github.com/agno-agi/agno](https://github.com/agno-agi/agno) - status queued, 1 ingredients.
+The self-managing agent platform [https://github.com/agno-agi/agno](https://github.com/agno-agi/agno) - status harvested, 9 ingredients.
+
+## skill (7)
+
+| Name | Domains | Part of | Copy of | Description |
+|---|---|---|---|---|
+| [code-review](https://github.com/agno-agi/agno/tree/main/cookbook/02_agents/16_skills/sample_skills/code-review) |  | Agno / AgentOS |  | Code review assistance with linting, style checking, and best practices |
+| [git-workflow](https://github.com/agno-agi/agno/tree/main/cookbook/02_agents/16_skills/sample_skills/git-workflow) |  | Agno / AgentOS |  | Git workflow guidance for commits, branches, and pull requests |
+| [haiku](https://github.com/agno-agi/agno/tree/main/cookbook/frameworks/antigravity/example_agent/skills/haiku) |  | Agno / AgentOS |  | When writing a haiku for this bot, follow these conventions: |
+| [intake](https://github.com/agno-agi/agno/tree/main/libs/agno/agno/company/skills/intake) |  | Agno / AgentOS |  | Inspect configured Sources and propose evidence-backed Backlog work. |
+| [refresh](https://github.com/agno-agi/agno/tree/main/libs/agno/agno/company/skills/refresh) |  | Agno / AgentOS |  | Refresh Goal status from current work and source evidence. |
+| [summary](https://github.com/agno-agi/agno/tree/main/libs/agno/agno/company/skills/summary) |  | Agno / AgentOS |  | Deliver the Goal summary through its configured interface and wiki. |
+| [system-info](https://github.com/agno-agi/agno/tree/main/cookbook/05_agent_os/23_skills/sample_skills/system-info) |  | Agno / AgentOS |  | Inspect the host operating system, Python runtime, and local files |
 
 ## system (1)
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
 | [Agno / AgentOS](https://github.com/agno-agi/agno) | agent-building, operations |  |  | Self-managing agent platform: build agents and teams with Agno, Claude Agent or Codex SDKs and run them as durable services on AgentOS to automate company operations. Use it to de… |
+
+## template (1)
+
+| Name | Domains | Part of | Copy of | Description |
+|---|---|---|---|---|
+| [rules](https://github.com/agno-agi/agno/blob/main/.cursorrules) |  | Agno / AgentOS |  | You are an expert in Python, Agno framework, and AI agent development. |
