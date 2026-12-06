@@ -178,7 +178,7 @@ def claudeskills(ctx: Ctx) -> Iterator[Item]:
                     origin = gh_origin(repo)
                     yield Item(key=f"{repo}/{x}", name=obj.get("n") or "", description=obj.get("d") or "", alt_names=[x],
                                kind=kind, origin=origin, url=f"https://github.com/{repo}" if origin else "",
-                               page=f"{CS}/skills/{repo}/{x}/", stars=obj.get("st"), installs=obj.get("i"),
+                               page=f"{CS}/skills/{repo}/{x}/", stars=num(obj.get("st")), installs=num(obj.get("i")),
                                platforms=plats, author=repo.split("/")[0] or None)
         elif section == "plugins":
             for _, kept in _pages(ctx, CS + listing, lambda p: _cs_cards(p, "/plugins/")):

@@ -3,7 +3,7 @@
 Rules it enforces (docs/contract.md -> Web sources):
 - only public, unauthenticated GET requests, with a generic client name and no contact data;
 - `robots.txt` of every domain is read first and obeyed (a disallowed URL is never requested);
-- at most `web.per_domain_rps` requests per second per domain; 429/503 wait (Retry-After or
+- at most `web.per_domain_rps` requests per second per domain; 429 and 5xx wait (Retry-After or
   back-off) and retry, and after `web.retries` give up;
 - a refusal (401/403/429 after retries, a bot challenge) raises `Refused` - the caller records it
   in the source record and never tries to get around it;
@@ -160,7 +160,7 @@ class Fetcher:
             except urllib.error.HTTPError as exc:
                 if exc.code in (404, 410):
                     raise NotFound(f"{url}: {exc.code}") from None
-                if exc.code in (429, 503) and attempt < self.retries:
+                if exc.code in (429, 500, 502, 503, 504) and attempt < self.retries:
                     wait = _retry_after(exc.headers.get("Retry-After")) or delay
                     self.log(f"{domain}: {exc.code}, waiting {wait:.0f} s before retry {attempt + 1}")
                     self.sleep(min(wait, 300))
