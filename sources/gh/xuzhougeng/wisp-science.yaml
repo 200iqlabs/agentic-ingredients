@@ -1,0 +1,15 @@
+id: gh:xuzhougeng/wisp-science
+name: xuzhougeng/wisp-science
+url: https://github.com/xuzhougeng/wisp-science
+type: collection
+description: Repository listed by web:skillagent.dev with 21 item(s) (skill), e.g. local-env-setup, pixi-environment-builder,
+  research-integrity-audit.
+kinds: [skill]
+access: free
+popularity: {stars: 1167, as_of: 2026-12-06}
+status: discovered
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'web:skillagent.dev'}
+harvest_hint: git clone; seeds from web:skillagent.dev point here (ingredients/web/ file of web:skillagent.dev,
+  field origin)

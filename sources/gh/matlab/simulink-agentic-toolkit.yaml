@@ -1,0 +1,15 @@
+id: gh:matlab/simulink-agentic-toolkit
+name: matlab/simulink-agentic-toolkit
+url: https://github.com/matlab/simulink-agentic-toolkit
+type: collection
+description: Repository listed by web:skillagent.dev with 43 item(s) (skill), e.g. stateflow-apply-layout,
+  simulink-manage-variant-configuration, simulink-configure-real-time-target.
+kinds: [skill]
+access: free
+popularity: {stars: 1148, as_of: 2026-12-06}
+status: discovered
+status_note: ''
+priority: high
+discovered: {on: 2026-12-06, via: 'web:skillagent.dev'}
+harvest_hint: git clone; seeds from web:skillagent.dev point here (ingredients/web/ file of web:skillagent.dev,
+  field origin)

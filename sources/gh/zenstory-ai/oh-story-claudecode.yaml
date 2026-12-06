@@ -1,0 +1,15 @@
+id: gh:zenstory-ai/oh-story-claudecode
+name: zenstory-ai/oh-story-claudecode
+url: https://github.com/zenstory-ai/oh-story-claudecode
+type: collection
+description: Repository listed by web:skillagent.dev with 14 item(s) (skill, template), e.g. story-cover,
+  story-review, story-short-analyze.
+kinds: [skill, template]
+access: free
+popularity: {stars: 9175, as_of: 2026-12-06}
+status: discovered
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'web:skillagent.dev'}
+harvest_hint: git clone; seeds from web:skillagent.dev point here (ingredients/web/ file of web:skillagent.dev,
+  field origin)

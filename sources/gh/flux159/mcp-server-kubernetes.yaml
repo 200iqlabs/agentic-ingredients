@@ -1,0 +1,14 @@
+id: gh:flux159/mcp-server-kubernetes
+name: flux159/mcp-server-kubernetes
+url: https://github.com/flux159/mcp-server-kubernetes
+type: collection
+description: Repository listed by web:geminicli.com/extensions with 1 item(s) (plugin), e.g. mcp-server-kubernetes.
+kinds: [plugin]
+access: free
+popularity: {stars: 1615, as_of: 2026-12-06}
+status: discovered
+status_note: ''
+priority: high
+discovered: {on: 2026-12-06, via: 'web:geminicli.com/extensions'}
+harvest_hint: git clone; seeds from web:geminicli.com/extensions point here (ingredients/web/ file of
+  web:geminicli.com/extensions, field origin)

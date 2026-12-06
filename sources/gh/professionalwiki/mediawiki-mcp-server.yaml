@@ -1,0 +1,14 @@
+id: gh:professionalwiki/mediawiki-mcp-server
+name: professionalwiki/mediawiki-mcp-server
+url: https://github.com/professionalwiki/mediawiki-mcp-server
+type: collection
+description: Repository listed by web:geminicli.com/extensions with 1 item(s) (plugin), e.g. mediawiki-mcp-server.
+kinds: [plugin]
+access: free
+popularity: {stars: 155, as_of: 2026-12-06}
+status: discovered
+status_note: ''
+priority: low
+discovered: {on: 2026-12-06, via: 'web:geminicli.com/extensions'}
+harvest_hint: git clone; seeds from web:geminicli.com/extensions point here (ingredients/web/ file of
+  web:geminicli.com/extensions, field origin)

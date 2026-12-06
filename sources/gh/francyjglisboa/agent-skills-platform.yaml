@@ -1,0 +1,14 @@
+id: gh:francyjglisboa/agent-skills-platform
+name: francyjglisboa/agent-skills-platform
+url: https://github.com/francyjglisboa/agent-skills-platform
+type: collection
+description: Repository listed by web:geminicli.com/extensions with 1 item(s) (plugin), e.g. agent-skills-platform.
+kinds: [plugin]
+access: free
+popularity: {stars: 2418, as_of: 2026-12-06}
+status: discovered
+status_note: ''
+priority: high
+discovered: {on: 2026-12-06, via: 'web:geminicli.com/extensions'}
+harvest_hint: git clone; seeds from web:geminicli.com/extensions point here (ingredients/web/ file of
+  web:geminicli.com/extensions, field origin)

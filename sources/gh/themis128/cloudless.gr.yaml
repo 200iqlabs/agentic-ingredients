@@ -1,0 +1,14 @@
+id: gh:themis128/cloudless.gr
+name: themis128/cloudless.gr
+url: https://github.com/themis128/cloudless.gr
+type: collection
+description: Repository listed by web:skillagent.dev with 4 item(s) (template), e.g. 06-security-rules,
+  10-ai-agent-rules, 08-workflow-rules.
+kinds: [template]
+access: free
+status: discovered
+status_note: ''
+priority: low
+discovered: {on: 2026-12-06, via: 'web:skillagent.dev'}
+harvest_hint: git clone; seeds from web:skillagent.dev point here (ingredients/web/ file of web:skillagent.dev,
+  field origin)

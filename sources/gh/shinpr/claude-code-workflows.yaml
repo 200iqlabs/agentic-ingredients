@@ -1,0 +1,15 @@
+id: gh:shinpr/claude-code-workflows
+name: shinpr/claude-code-workflows
+url: https://github.com/shinpr/claude-code-workflows
+type: collection
+description: Repository listed by web:skillagent.dev with 24 item(s) (skill), e.g. recipe-front-design,
+  recipe-front-review, recipe-review.
+kinds: [skill]
+access: free
+popularity: {stars: 725, as_of: 2026-12-06}
+status: discovered
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'web:skillagent.dev'}
+harvest_hint: git clone; seeds from web:skillagent.dev point here (ingredients/web/ file of web:skillagent.dev,
+  field origin)

@@ -1,0 +1,15 @@
+id: gh:arpitg1304/robotics-agent-skills
+name: arpitg1304/robotics-agent-skills
+url: https://github.com/arpitg1304/robotics-agent-skills
+type: collection
+description: Repository listed by web:skillagent.dev with 17 item(s) (skill), e.g. docker-ros2-development,
+  isaac-sim, lerobot.
+kinds: [skill]
+access: free
+popularity: {stars: 412, as_of: 2026-12-06}
+status: discovered
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'web:skillagent.dev'}
+harvest_hint: git clone; seeds from web:skillagent.dev point here (ingredients/web/ file of web:skillagent.dev,
+  field origin)

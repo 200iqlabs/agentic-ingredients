@@ -1,0 +1,15 @@
+id: gh:hypnguyen1209/offensive-claude
+name: hypnguyen1209/offensive-claude
+url: https://github.com/hypnguyen1209/offensive-claude
+type: collection
+description: Repository listed by web:skillagent.dev with 34 item(s) (skill), e.g. coding-mastery, edr-evasion,
+  initial-access.
+kinds: [skill]
+access: free
+popularity: {stars: 377, as_of: 2026-12-06}
+status: discovered
+status_note: ''
+priority: high
+discovered: {on: 2026-12-06, via: 'web:skillagent.dev'}
+harvest_hint: git clone; seeds from web:skillagent.dev point here (ingredients/web/ file of web:skillagent.dev,
+  field origin)

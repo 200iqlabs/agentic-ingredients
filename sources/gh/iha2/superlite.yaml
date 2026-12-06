@@ -1,0 +1,14 @@
+id: gh:iha2/superlite
+name: iha2/superlite
+url: https://github.com/iha2/superlite
+type: collection
+description: Repository listed by web:geminicli.com/extensions with 1 item(s) (plugin), e.g. superlite.
+kinds: [plugin]
+access: free
+popularity: {stars: 316, as_of: 2026-12-06}
+status: discovered
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'web:geminicli.com/extensions'}
+harvest_hint: git clone; seeds from web:geminicli.com/extensions point here (ingredients/web/ file of
+  web:geminicli.com/extensions, field origin)

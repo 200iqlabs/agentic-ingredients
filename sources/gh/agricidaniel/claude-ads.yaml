@@ -1,0 +1,15 @@
+id: gh:agricidaniel/claude-ads
+name: agricidaniel/claude-ads
+url: https://github.com/agricidaniel/claude-ads
+type: collection
+description: Repository listed by web:skillagent.dev with 6 item(s) (skill, template), e.g. claude-ads,
+  ads, ads-audit.
+kinds: [skill, template]
+access: free
+popularity: {stars: 11566, as_of: 2026-12-06}
+status: discovered
+status_note: ''
+priority: low
+discovered: {on: 2026-12-06, via: 'web:skillagent.dev'}
+harvest_hint: git clone; seeds from web:skillagent.dev point here (ingredients/web/ file of web:skillagent.dev,
+  field origin)

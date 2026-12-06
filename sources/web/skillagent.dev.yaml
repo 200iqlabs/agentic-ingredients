@@ -9,8 +9,8 @@ platforms: [agent-skills, claude-code, cursor, copilot, windsurf, gemini-cli]
 access: free
 size: '~15,000 entries: skill-md 12,123, mcp-server 1,473, cursor-rules 227, claude-commands 216, claude-md
   190, gemini-rules 128 ... (llms.txt, 2026-12-06)'
-status: partial
-status_note: 'trial run: stopped after 200 items (--limit)'
+status: harvested
+status_note: ''
 priority: normal
 discovered:
   on: 2026-12-06
@@ -19,6 +19,61 @@ harvest_hint: 'Public JSON API: GET https://skillagent.dev/api/skills?q=&format=
   (owner, repo, format, description, stars, score), /api/trending, /api/ai/search?q=; MCP at https://skillagent.dev/mcp
   (no auth); sitemap.xml.'
 harvest_rules: {adapter: skillagent}
+leads_to: ['gh:0x0funky/agent-sprite-forge', 'gh:0xsline/openchatcut', 'gh:a5c-ai/babysitter', 'gh:aaronnat23/disp8ch',
+  'gh:aaronontheweb/dotnet-skills', 'gh:actionbook/rust-skills', 'gh:addyosmani/web-quality-skills', 'gh:agentchengfeng/chengfeng-videocut-skills',
+  'gh:agricidaniel/claude-ads', 'gh:agricidaniel/claude-blog', 'gh:ai-builder-club/skills', 'gh:ai-evals-course/evals-skills',
+  'gh:aipoch/medical-research-skills', 'gh:aipoch/open-science', 'gh:aiworkskills/wechat-article-skills',
+  'gh:alexgreensh/token-optimizer', 'gh:alpacalabsllc/skills-for-architects', 'gh:alphagbm/skills', 'gh:amelnagdy/delegate-skills',
+  'gh:amelnagdy/guard-skills', 'gh:amirkiarafiei/open-scholar-peer', 'gh:anil-matcha/awesome-muse-connectors',
+  'gh:anombyte93/prd-taskmaster', 'gh:antfu/skills', 'gh:apanchoo/agency-agents-professions', 'gh:apify/agent-skills',
+  'gh:ar9av/obsidian-wiki', 'gh:ar9av/paperorchestra', 'gh:arjun988/blender-skills', 'gh:arpitg1304/robotics-agent-skills',
+  'gh:artemnovitckii/claude-animation-skills', 'gh:aspiers/ai-config', 'gh:asynkron/asynkron-skills',
+  'gh:athola/claude-night-market', 'gh:autoclaw-cc/xiaohongshu-skills', 'gh:avdlee/xcode-build-optimization-agent-skill',
+  'gh:axtonliu/axton-obsidian-visual-skills', 'gh:bagelhole/devops-security-agent-skills', 'gh:bankrbot/skills',
+  'gh:benchflow-ai/skillsbench', 'gh:bennypowers/cem', 'gh:breaking-brake/cc-wf-studio', 'gh:browserbase/skills',
+  'gh:brycewang-stanford/auto-empirical-research-skills', 'gh:brycewang-stanford/awesome-journal-skills',
+  'gh:builderio/skills', 'gh:cclank/lanshu-awesome-ai-video-kit', 'gh:charlie947/motion-graphics-skills',
+  'gh:charlie947/social-media-skills', 'gh:cherryhq/cherry-studio', 'gh:cisco-ai-defense/skill-scanner',
+  'gh:codeaholicguy/ai-devkit', 'gh:coreyhaines31/makerskills', 'gh:datadrivenconstruction/ddc_skills_for_ai_agents_in_construction',
+  'gh:datopian/portaljs', 'gh:davidondrej/skills', 'gh:decebals/claude-code-java', 'gh:devhax-heavy-industries/crustchan',
+  'gh:dongshuyan/compass-skills', 'gh:dtsola/xiaoyaosearch', 'gh:dzhng/skills', 'gh:elementalsouls/claude-osint',
+  'gh:ericosiu/ai-marketing-skills', 'gh:espennilsen/pi', 'gh:eternityspring/shuohao-skills', 'gh:fcakyon/phd-skills',
+  'gh:ferdinandobons/startup-skill', 'gh:firespring/givesource', 'gh:fy-agent/fyagent', 'gh:gannino/tf-kube-any-compute',
+  'gh:gentleman-programming/gentle-ai', 'gh:gentleman-programming/gentle-shell', 'gh:giuseppe-trisciuoglio/developer-kit',
+  'gh:google-deepmind/science-skills', 'gh:herdrdev/herdr', 'gh:higgsfield-ai/skills', 'gh:himself65/finance-skills',
+  'gh:hisn00w/asu-skills', 'gh:hkustdial/supervisor-skills', 'gh:htdt/godogen', 'gh:https-deeplearning-ai/sc-agent-skills-files',
+  'gh:huang-sir1/radiology-skills', 'gh:huangkiki/dailypaper-skills', 'gh:humanlayer/skills', 'gh:huytieu/cog-second-brain',
+  'gh:hypnguyen1209/offensive-claude', 'gh:iging/agent-spec', 'gh:inkeep/open-knowledge', 'gh:irinabuht12-oss/marketing-skills',
+  'gh:itsmostafa/aws-agent-skills', 'gh:jabrena/plinth', 'gh:jakeschincariol/day-trader-skill', 'gh:jakeschincariol/founder-skill',
+  'gh:jakeschincariol/linkedin-agent-skill', 'gh:jakeschincariol/trader-skill', 'gh:jakubkrehel/skills',
+  'gh:jetbrains/thinkrail', 'gh:jsmastery-pro/skills', 'gh:jtydhr88/screenwriting-skills', 'gh:kaelio/ktx',
+  'gh:kazukinagata/shinkoku', 'gh:kerpopule/hermes-jev-skills', 'gh:kharmanskyi/open-steps', 'gh:klotzkette/claude-fuer-deutsches-recht',
+  'gh:krillinai/opencreator', 'gh:kubesphere/kubesphere', 'gh:l3onav/rckb_firmware', 'gh:langchain-ai/langchain-skills',
+  'gh:latent-spaces/brag', 'gh:leanmcp/gateway-skills', 'gh:leoyeai/openclaw-master-skills', 'gh:lignertys/reddit-research-skills',
+  'gh:lijigang/ljg-skills', 'gh:liouinz/whatsapp-bot', 'gh:majiayu000/claude-skill-registry', 'gh:majidmanzarpour/threejs-game-skills',
+  'gh:malob/nix-config', 'gh:masriyan/claude-code-cybersecurity-skill', 'gh:matlab/matlab-agentic-toolkit',
+  'gh:matlab/simulink-agentic-toolkit', 'gh:maxrave-dev/kotlin-footguns', 'gh:mcncarl/yichen-skills',
+  'gh:mengto/skills', 'gh:michaelshimeles/skills', 'gh:microsoft/skills-for-fabric', 'gh:mikubaka88/ccfa-skills',
+  'gh:miqdadbadjuber/anti-slop', 'gh:nanocoai/nanoclaw', 'gh:neuralblitz/ncx', 'gh:nexscope-ai/amazon-skills',
+  'gh:noriaki/re-stock-app', 'gh:notque/vexjoy-agent', 'gh:nucliweb/webperf-snippets', 'gh:nwave-ai/nwave',
+  'gh:oliver-kriska/claude-elixir-phoenix', 'gh:onvoyage-ai/gtm-engineer-skills', 'gh:openraiser/nanoresearch',
+  'gh:opensensenova/sensenova-skills', 'gh:oppo-mente-lab/x-omniclaw', 'gh:outlinedriven/outline-driven-development',
+  'gh:owl-listener/designer-skills', 'gh:oxylabs/agent-skills', 'gh:p4nda0s/reverse-skills', 'gh:parcadei/continuous-claude-v3',
+  'gh:plaipin/rosclaw', 'gh:plannotator/effective-html', 'gh:plugin87/ux-ui-agent-skills', 'gh:posit-dev/skills',
+  'gh:q00/ouroboros', 'gh:randallliuxin/godotmaker', 'gh:realjustawall/perfect-ai', 'gh:redfox-data/redfox-community',
+  'gh:refoundai/lenny-skills', 'gh:reticlehq/reticle', 'gh:rmyndharis/antigravity-skills', 'gh:rohitg00/pro-workflow',
+  'gh:rohitg00/skillkit', 'gh:romainsimon/paperasse', 'gh:rrezartprebreza/spring-boot-skills', 'gh:rwi001/vs-code-ide',
+  'gh:sageox/ox', 'gh:sanyuan0704/sanyuan-skills', 'gh:scenario-labs/skills', 'gh:sergebulaev/instagram-skills',
+  'gh:shinpr/claude-code-workflows', 'gh:shivamchopra7/claude-skill-directory', 'gh:silverstein/minutes',
+  'gh:software-mansion/argent', 'gh:spark-to-paper-skills/spark-to-paper-skills', 'gh:spencermarx/open-code-review',
+  'gh:staruhub/claudeskills', 'gh:staskh/trading_skills', 'gh:syahiidkamil/software-engineer-ai-agent-atlas',
+  'gh:taracodlabs/aiden', 'gh:tech-leads-club/agent-skills', 'gh:tencentcloudbase/cloudbase-ai-toolkit',
+  'gh:tharsananarul/portfolio', 'gh:themis128/cloudless.gr', 'gh:thinkinaixyz/deepchat', 'gh:tobihagemann/turbo',
+  'gh:tody-agent/codymaster', 'gh:topoteretes/cognee', 'gh:trystan-sa/product-engineer-skills', 'gh:tunnckocore/skills',
+  'gh:tzachbon/smart-ralph', 'gh:uphiago/recon-skills', 'gh:uvwt/agentdock', 'gh:vercel/ai', 'gh:vibe-motion/skills',
+  'gh:vibeeval/vibecosystem', 'gh:vinvcn/mattpocock-skills-zh-cn', 'gh:wuyoscar/gpt-image2-skill', 'gh:xr843/master-skill',
+  'gh:xstongxue/best-skills', 'gh:xuzhougeng/wisp-science', 'gh:yuan1z0825/nature-skills', 'gh:yuezhiai/jonex',
+  'gh:zenstory-ai/drama-skills', 'gh:zenstory-ai/oh-story-claudecode', 'gh:zlanqing/codex-claude-academic-skills']
 scans:
 - on: 2026-12-06
   method: manual
@@ -36,4 +91,15 @@ scans:
   by: registry.py harvest (skillagent)
   note: '200 listed, 200 taken, 55 seeds (origin not harvested), 145 matched to harvested ingredients,
     11 skipped: MCP server (out of scope), not read: trial run: stopped after 200 items (--limit)'
+- on: 2026-12-06
+  method: api
+  coverage: full
+  found: 10082
+  listed: 13314
+  new: 10027
+  matched: 3230
+  by: registry.py harvest (skillagent)
+  note: '13314 listed, 13312 taken, 10082 seeds (origin not harvested), 3230 matched to harvested ingredients,
+    200 origin repositories added as discovered sources, 1470 skipped: MCP server (out of scope), 216
+    skipped: format other'
 notes: Good source for rules files / CLAUDE.md templates (kind template), which other directories ignore.

@@ -1,0 +1,15 @@
+id: gh:htdt/godogen
+name: htdt/godogen
+url: https://github.com/htdt/godogen
+type: collection
+description: Repository listed by web:skillagent.dev with 3 item(s) (skill, template), e.g. asset-gen,
+  godogen, engine-guide.
+kinds: [skill, template]
+access: free
+popularity: {stars: 7550, as_of: 2026-12-06}
+status: discovered
+status_note: ''
+priority: low
+discovered: {on: 2026-12-06, via: 'web:skillagent.dev'}
+harvest_hint: git clone; seeds from web:skillagent.dev point here (ingredients/web/ file of web:skillagent.dev,
+  field origin)

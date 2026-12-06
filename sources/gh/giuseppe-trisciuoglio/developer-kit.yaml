@@ -1,0 +1,15 @@
+id: gh:giuseppe-trisciuoglio/developer-kit
+name: giuseppe-trisciuoglio/developer-kit
+url: https://github.com/giuseppe-trisciuoglio/developer-kit
+type: collection
+description: Repository listed by web:skillagent.dev with 115 item(s) (skill), e.g. drawio-logical-diagrams,
+  aws-sdk-java-v2-bedrock, clean-architecture.
+kinds: [skill]
+access: free
+popularity: {stars: 375, as_of: 2026-12-06}
+status: discovered
+status_note: ''
+priority: high
+discovered: {on: 2026-12-06, via: 'web:skillagent.dev'}
+harvest_hint: git clone; seeds from web:skillagent.dev point here (ingredients/web/ file of web:skillagent.dev,
+  field origin)

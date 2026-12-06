@@ -1,0 +1,14 @@
+id: gh:tharsananarul/portfolio
+name: tharsananarul/portfolio
+url: https://github.com/tharsananarul/portfolio
+type: collection
+description: Repository listed by web:skillagent.dev with 5 item(s) (template), e.g. mobile-navigation,
+  HOW_TO_USE, frontend_best_practices.
+kinds: [template]
+access: free
+status: discovered
+status_note: ''
+priority: low
+discovered: {on: 2026-12-06, via: 'web:skillagent.dev'}
+harvest_hint: git clone; seeds from web:skillagent.dev point here (ingredients/web/ file of web:skillagent.dev,
+  field origin)

@@ -1,0 +1,15 @@
+id: gh:sergebulaev/instagram-skills
+name: sergebulaev/instagram-skills
+url: https://github.com/sergebulaev/instagram-skills
+type: collection
+description: Repository listed by web:skillagent.dev with 7 item(s) (skill), e.g. ig-humanizer, ig-audience-insights,
+  ig-caption-writer.
+kinds: [skill]
+access: free
+popularity: {stars: 496, as_of: 2026-12-06}
+status: discovered
+status_note: ''
+priority: low
+discovered: {on: 2026-12-06, via: 'web:skillagent.dev'}
+harvest_hint: git clone; seeds from web:skillagent.dev point here (ingredients/web/ file of web:skillagent.dev,
+  field origin)

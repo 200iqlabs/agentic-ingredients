@@ -1,0 +1,14 @@
+id: gh:amirkiarafiei/open-scholar-peer
+name: amirkiarafiei/open-scholar-peer
+url: https://github.com/amirkiarafiei/open-scholar-peer
+type: collection
+description: Repository listed by web:skillagent.dev with 4 item(s) (skill), e.g. osp-reviewer-agent,
+  osp-query-agent, osp-historian-agent.
+kinds: [skill]
+access: free
+status: discovered
+status_note: ''
+priority: low
+discovered: {on: 2026-12-06, via: 'web:skillagent.dev'}
+harvest_hint: git clone; seeds from web:skillagent.dev point here (ingredients/web/ file of web:skillagent.dev,
+  field origin)

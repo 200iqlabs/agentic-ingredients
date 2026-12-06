@@ -1,0 +1,14 @@
+id: gh:hellowind777/helloagents
+name: hellowind777/helloagents
+url: https://github.com/hellowind777/helloagents
+type: collection
+description: Repository listed by web:geminicli.com/extensions with 1 item(s) (plugin), e.g. helloagents.
+kinds: [plugin]
+access: free
+popularity: {stars: 710, as_of: 2026-12-06}
+status: discovered
+status_note: ''
+priority: high
+discovered: {on: 2026-12-06, via: 'web:geminicli.com/extensions'}
+harvest_hint: git clone; seeds from web:geminicli.com/extensions point here (ingredients/web/ file of
+  web:geminicli.com/extensions, field origin)

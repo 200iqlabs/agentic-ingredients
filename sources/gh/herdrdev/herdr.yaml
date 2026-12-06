@@ -1,0 +1,15 @@
+id: gh:herdrdev/herdr
+name: herdrdev/herdr
+url: https://github.com/herdrdev/herdr
+type: collection
+description: Repository listed by web:skillagent.dev with 3 item(s) (skill, template), e.g. herdr-throwaway-repro,
+  herdr, herdr.
+kinds: [skill, template]
+access: free
+popularity: {stars: 54353, as_of: 2026-12-06}
+status: discovered
+status_note: ''
+priority: low
+discovered: {on: 2026-12-06, via: 'web:skillagent.dev'}
+harvest_hint: git clone; seeds from web:skillagent.dev point here (ingredients/web/ file of web:skillagent.dev,
+  field origin)

@@ -1,0 +1,15 @@
+id: gh:himself65/finance-skills
+name: himself65/finance-skills
+url: https://github.com/himself65/finance-skills
+type: collection
+description: Repository listed by web:skillagent.dev with 25 item(s) (skill), e.g. tradingview-reader,
+  company-valuation, etf-premium.
+kinds: [skill]
+access: free
+popularity: {stars: 3348, as_of: 2026-12-06}
+status: discovered
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'web:skillagent.dev'}
+harvest_hint: git clone; seeds from web:skillagent.dev point here (ingredients/web/ file of web:skillagent.dev,
+  field origin)

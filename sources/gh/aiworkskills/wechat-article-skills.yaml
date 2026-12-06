@@ -1,0 +1,15 @@
+id: gh:aiworkskills/wechat-article-skills
+name: aiworkskills/wechat-article-skills
+url: https://github.com/aiworkskills/wechat-article-skills
+type: collection
+description: Repository listed by web:skillagent.dev with 9 item(s) (skill), e.g. aws-wechat-article-images,
+  aws-wechat-article-review, aws-wechat-article-writing.
+kinds: [skill]
+access: free
+popularity: {stars: 639, as_of: 2026-12-06}
+status: discovered
+status_note: ''
+priority: low
+discovered: {on: 2026-12-06, via: 'web:skillagent.dev'}
+harvest_hint: git clone; seeds from web:skillagent.dev point here (ingredients/web/ file of web:skillagent.dev,
+  field origin)

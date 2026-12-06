@@ -1,0 +1,15 @@
+id: gh:klotzkette/claude-fuer-deutsches-recht
+name: klotzkette/claude-fuer-deutsches-recht
+url: https://github.com/klotzkette/claude-fuer-deutsches-recht
+type: collection
+description: Repository listed by web:skillagent.dev with 32 item(s) (skill), e.g. juristischer-argumentationskern,
+  akte-anlegen, digital-daten-rechte-bearbeiten.
+kinds: [skill]
+access: free
+popularity: {stars: 1835, as_of: 2026-12-06}
+status: discovered
+status_note: ''
+priority: high
+discovered: {on: 2026-12-06, via: 'web:skillagent.dev'}
+harvest_hint: git clone; seeds from web:skillagent.dev point here (ingredients/web/ file of web:skillagent.dev,
+  field origin)

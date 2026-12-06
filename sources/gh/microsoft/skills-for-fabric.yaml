@@ -1,0 +1,15 @@
+id: gh:microsoft/skills-for-fabric
+name: microsoft/skills-for-fabric
+url: https://github.com/microsoft/skills-for-fabric
+type: collection
+description: Repository listed by web:skillagent.dev with 26 item(s) (skill), e.g. deployment-pipelines-authoring-cli,
+  git-integration-operations-cli, onelake-catalog-cli.
+kinds: [skill]
+access: free
+popularity: {stars: 1181, as_of: 2026-12-06}
+status: discovered
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'web:skillagent.dev'}
+harvest_hint: git clone; seeds from web:skillagent.dev point here (ingredients/web/ file of web:skillagent.dev,
+  field origin)

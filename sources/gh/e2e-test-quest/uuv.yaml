@@ -1,0 +1,14 @@
+id: gh:e2e-test-quest/uuv
+name: e2e-test-quest/uuv
+url: https://github.com/e2e-test-quest/uuv
+type: collection
+description: Repository listed by web:geminicli.com/extensions with 1 item(s) (plugin), e.g. uuv.
+kinds: [plugin]
+access: free
+popularity: {stars: 159, as_of: 2026-12-06}
+status: discovered
+status_note: ''
+priority: low
+discovered: {on: 2026-12-06, via: 'web:geminicli.com/extensions'}
+harvest_hint: git clone; seeds from web:geminicli.com/extensions point here (ingredients/web/ file of
+  web:geminicli.com/extensions, field origin)

@@ -1,0 +1,15 @@
+id: gh:latent-spaces/brag
+name: latent-spaces/brag
+url: https://github.com/latent-spaces/brag
+type: collection
+description: Repository listed by web:skillagent.dev with 3 item(s) (skill, template), e.g. brag, brag,
+  brag-slim.
+kinds: [skill, template]
+access: free
+popularity: {stars: 23473, as_of: 2026-12-06}
+status: discovered
+status_note: ''
+priority: low
+discovered: {on: 2026-12-06, via: 'web:skillagent.dev'}
+harvest_hint: git clone; seeds from web:skillagent.dev point here (ingredients/web/ file of web:skillagent.dev,
+  field origin)

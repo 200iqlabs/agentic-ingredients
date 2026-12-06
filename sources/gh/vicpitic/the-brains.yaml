@@ -1,0 +1,14 @@
+id: gh:vicpitic/the-brains
+name: vicpitic/the-brains
+url: https://github.com/vicpitic/the-brains
+type: collection
+description: Repository listed by web:geminicli.com/extensions with 1 item(s) (plugin), e.g. the-brains.
+kinds: [plugin]
+access: free
+popularity: {stars: 105, as_of: 2026-12-06}
+status: discovered
+status_note: ''
+priority: low
+discovered: {on: 2026-12-06, via: 'web:geminicli.com/extensions'}
+harvest_hint: git clone; seeds from web:geminicli.com/extensions point here (ingredients/web/ file of
+  web:geminicli.com/extensions, field origin)

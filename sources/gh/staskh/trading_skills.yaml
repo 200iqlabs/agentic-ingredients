@@ -1,0 +1,15 @@
+id: gh:staskh/trading_skills
+name: staskh/trading_skills
+url: https://github.com/staskh/trading_skills
+type: collection
+description: Repository listed by web:skillagent.dev with 9 item(s) (skill), e.g. ib-stop-loss, ib-trailing-stop,
+  ib-pmcc-advisor.
+kinds: [skill]
+access: free
+popularity: {stars: 369, as_of: 2026-12-06}
+status: discovered
+status_note: ''
+priority: low
+discovered: {on: 2026-12-06, via: 'web:skillagent.dev'}
+harvest_hint: git clone; seeds from web:skillagent.dev point here (ingredients/web/ file of web:skillagent.dev,
+  field origin)

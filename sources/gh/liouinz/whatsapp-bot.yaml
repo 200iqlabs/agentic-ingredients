@@ -1,0 +1,14 @@
+id: gh:liouinz/whatsapp-bot
+name: liouinz/whatsapp-bot
+url: https://github.com/liouinz/whatsapp-bot
+type: collection
+description: Repository listed by web:skillagent.dev with 4 item(s) (template), e.g. whatsapp-bot, whatsapp-bot,
+  whatsapp-bot.
+kinds: [template]
+access: free
+status: discovered
+status_note: ''
+priority: low
+discovered: {on: 2026-12-06, via: 'web:skillagent.dev'}
+harvest_hint: git clone; seeds from web:skillagent.dev point here (ingredients/web/ file of web:skillagent.dev,
+  field origin)

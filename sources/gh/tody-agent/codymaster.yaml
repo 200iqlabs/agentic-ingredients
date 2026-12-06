@@ -1,0 +1,14 @@
+id: gh:tody-agent/codymaster
+name: tody-agent/codymaster
+url: https://github.com/tody-agent/codymaster
+type: collection
+description: Repository listed by web:skillagent.dev with 12 item(s) (skill, template), e.g. cm-dockit,
+  cm-terminal, cm-tdd.
+kinds: [skill, template]
+access: free
+status: discovered
+status_note: ''
+priority: low
+discovered: {on: 2026-12-06, via: 'web:skillagent.dev'}
+harvest_hint: git clone; seeds from web:skillagent.dev point here (ingredients/web/ file of web:skillagent.dev,
+  field origin)

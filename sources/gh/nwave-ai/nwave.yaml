@@ -1,0 +1,15 @@
+id: gh:nwave-ai/nwave
+name: nwave-ai/nwave
+url: https://github.com/nwave-ai/nwave
+type: collection
+description: Repository listed by web:skillagent.dev with 100 item(s) (skill), e.g. nw-at-completeness-check,
+  nw-bdd-requirements, nw-devops.
+kinds: [skill]
+access: free
+popularity: {stars: 617, as_of: 2026-12-06}
+status: discovered
+status_note: ''
+priority: high
+discovered: {on: 2026-12-06, via: 'web:skillagent.dev'}
+harvest_hint: git clone; seeds from web:skillagent.dev point here (ingredients/web/ file of web:skillagent.dev,
+  field origin)

@@ -1,0 +1,14 @@
+id: gh:shivamchopra7/claude-skill-directory
+name: shivamchopra7/claude-skill-directory
+url: https://github.com/shivamchopra7/claude-skill-directory
+type: collection
+description: Repository listed by web:skillagent.dev with 7 item(s) (skill), e.g. survey-sdk-audit, commands-manager,
+  novel-to-game.
+kinds: [skill]
+access: free
+status: discovered
+status_note: ''
+priority: low
+discovered: {on: 2026-12-06, via: 'web:skillagent.dev'}
+harvest_hint: git clone; seeds from web:skillagent.dev point here (ingredients/web/ file of web:skillagent.dev,
+  field origin)

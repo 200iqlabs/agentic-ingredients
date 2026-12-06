@@ -1,0 +1,14 @@
+id: gh:moh4696/open-3d-skills
+name: moh4696/open-3d-skills
+url: https://github.com/moh4696/open-3d-skills
+type: collection
+description: Repository listed by web:geminicli.com/extensions with 1 item(s) (plugin), e.g. open-3d-skills.
+kinds: [plugin]
+access: free
+popularity: {stars: 678, as_of: 2026-12-06}
+status: discovered
+status_note: ''
+priority: high
+discovered: {on: 2026-12-06, via: 'web:geminicli.com/extensions'}
+harvest_hint: git clone; seeds from web:geminicli.com/extensions point here (ingredients/web/ file of
+  web:geminicli.com/extensions, field origin)

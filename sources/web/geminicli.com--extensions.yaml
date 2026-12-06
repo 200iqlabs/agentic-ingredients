@@ -8,22 +8,75 @@ kinds: [plugin, skill, mcp-server, command]
 platforms: [gemini-cli]
 access: free
 size: 6,253 extensions (page text, 2026-12-06)
-status: partial
-status_note: 'trial run: stopped after 200 items (--limit)'
+status: harvested
+status_note: ''
 priority: high
 discovered: {on: 2026-12-06, via: 'search:web ''Gemini CLI extensions gallery directory'''}
 harvest_hint: 'Server-rendered HTML: every card carries data-full-name and a github.com/<owner>/<repo>
   link (4,608 repo links on one page) - parse /extensions/ directly; no JSON endpoint found. Origins are
   GitHub repos.'
 harvest_rules: {adapter: gemini-gallery}
-leads_to: ['gh:bloom-directory/bloom', 'gh:jamkris/everything-gemini-code', 'gh:zscaler/zscaler-mcp-server',
-  'gh:obra/superpowers', 'gh:dietrichgebert/ponytail', 'gh:juliusbrussee/caveman', 'gh:heygen-com/hyperframes',
-  'gh:koala73/worldmonitor', 'gh:career-ops-hq/career-ops', 'gh:mvanhorn/last30days-skill', 'gh:tw93/mole',
-  'gh:upstash/context7', 'gh:ayghri/i-have-adhd', 'gh:chromedevtools/chrome-devtools-mcp', 'gh:wshobson/agents',
-  'gh:dayuanjiang/next-ai-draw-io', 'gh:mksglu/context-mode', 'gh:googleworkspace/cli', 'gh:github/github-mcp-server',
-  'gh:googlechrome/modern-web-guidance', 'gh:earthtojake/text-to-cad', 'gh:pascalorg/editor', 'gh:ahmedkhaleel2004/gitdiagram',
-  'gh:googleapis/mcp-toolbox', 'gh:kajisho5/ffmpeg-skill', 'gh:huggingface/skills', 'gh:wonderwhy-er/desktopcommandermcp',
-  'gh:rehan-remade/universal-modder', 'gh:max-sixty/worktrunk', 'gh:jnmetacode/superpowers-zh']
+leads_to: ['gh:aaaaqwq/agi-super-team', 'gh:abagames/slash-criticalthink', 'gh:activeing123/mcptoon',
+  'gh:adeze/raindrop-mcp', 'gh:agent-next/polymarket-paper-trader', 'gh:agentrq/agentrq', 'gh:ahmedkhaleel2004/gitdiagram',
+  'gh:aliyun/alibabacloud-ack-mcp-server', 'gh:amekala/ads-mcp', 'gh:amet13/overfull', 'gh:ant-intl/antom-ai-tools',
+  'gh:apache/magpie', 'gh:arc53/pastevault', 'gh:arisguimera/mobiai-core', 'gh:ashishsinha1602/schemagate',
+  'gh:asyncfuncai/ralph-wiggum-extension', 'gh:attilaszasz/sdd-pilot', 'gh:auscaster/silvertongue', 'gh:auth0/auth0-mcp-server',
+  'gh:automateyournetwork/geminicli_computeruse_extension', 'gh:avijit07x/cursorcam', 'gh:awkoy/notion-mcp-server',
+  'gh:axiomcodeai/axiomcodegraph', 'gh:ayghri/i-have-adhd', 'gh:azrtydxb/procoder', 'gh:azure/sap-automation',
+  'gh:blacktop/ipsw-skill', 'gh:bloom-directory/bloom', 'gh:career-ops-hq/career-ops', 'gh:chainbase-labs/agentkey',
+  'gh:chaitin/baizhi-agent-toolkit', 'gh:christos-antono/npctalk', 'gh:chromedevtools/chrome-devtools-mcp',
+  'gh:clear-capabilities/agentic-security', 'gh:codecoradev/uteke', 'gh:coinpaprika/dexpaprika-mcp', 'gh:confluentinc/mcp-confluent',
+  'gh:crowdstrike/falcon-mcp', 'gh:czarnak/totally-integrated-claude', 'gh:dash0hq/agent-skills', 'gh:dayuanjiang/next-ai-draw-io',
+  'gh:dealfluence/adeu', 'gh:desktop-commander/remote-desktop-commander', 'gh:desplega-ai/agent-swarm',
+  'gh:devcelio/resume-template', 'gh:dietrichgebert/ponytail', 'gh:dinglebear-ai/unraid', 'gh:djfksjd/ir-search',
+  'gh:docker/skills', 'gh:dojocodinglabs/remotion-superpowers', 'gh:dustinliang666-blip/lava-mcp', 'gh:dynatrace-oss/dynatrace-mcp',
+  'gh:e2e-test-quest/uuv', 'gh:earthtojake/text-to-cad', 'gh:elastic/gemini-cli-elasticsearch', 'gh:elevenlabs/elevenlabs-mcp',
+  'gh:entireio/skills', 'gh:epoko77-ai/im-not-ai', 'gh:explorium-ai/vibeprospecting-mcp', 'gh:fabricioctelles/skills',
+  'gh:fatihaydost/brand-identity-skill', 'gh:faviovazquez/showtime', 'gh:fivetran/connector_sdk_tools',
+  'gh:flightclaw/agents', 'gh:flux159/mcp-server-kubernetes', 'gh:francyjglisboa/agent-skills-platform',
+  'gh:freepeak/leankg', 'gh:frowningdev/orm-lens', 'gh:galdawave/pickle-rick-extension', 'gh:garagon/nanostack',
+  'gh:gemini-cli-extensions/conductor', 'gh:gemini-cli-extensions/firebase', 'gh:gemini-cli-extensions/flutter',
+  'gh:gemini-cli-extensions/genkit', 'gh:gemini-cli-extensions/jules', 'gh:gemini-cli-extensions/nanobanana',
+  'gh:gemini-cli-extensions/ralph', 'gh:gemini-cli-extensions/stitch', 'gh:gemini-cli-extensions/workspace',
+  'gh:giancarloerra/socraticode', 'gh:githits-com/githits-cli', 'gh:github/github-mcp-server', 'gh:glifxyz/glif-mcp-server',
+  'gh:gokayfem/image-to-sculpt', 'gh:gokayfem/shader-skills', 'gh:gokayfem/video-to-blender', 'gh:google/clasp',
+  'gh:googleapis/mcp-toolbox', 'gh:googlechrome/modern-web-guidance', 'gh:googlecloudplatform/gke-mcp',
+  'gh:googlecloudplatform/sre-plugin', 'gh:googlemaps/platform-ai', 'gh:googleworkspace/cli', 'gh:googleworkspace/developer-tools',
+  'gh:grafana/mcp-grafana', 'gh:green-pt/honey-for-devs', 'gh:grpcer/ownmem', 'gh:harness/mcp-server',
+  'gh:hashicorp/terraform-mcp-server', 'gh:hellowind777/helloagents', 'gh:heygen-com/hyperframes', 'gh:hiveforensics-ai/knolo-core',
+  'gh:hkust-knowcomp/deeprefine-skill', 'gh:hostinger/api-mcp-server', 'gh:huggingface/hf-mcp-server',
+  'gh:huggingface/skills', 'gh:hypothesi/mcp-server-tauri', 'gh:iha2/superlite', 'gh:ilang-ai/autocode',
+  'gh:innei/artideck', 'gh:intellectronica/gemini-cli-skillz', 'gh:itssosunny/im-not-strange-ai', 'gh:jamkris/everything-gemini-code',
+  'gh:jdhruv14/line-art-animation', 'gh:jduncan-rva/skill-porter', 'gh:jesseovo/last30days-skill-cn',
+  'gh:jesseovo/papercash', 'gh:jgraph/drawio-mcp', 'gh:jimmylv/bibigpt-skill', 'gh:jjongguet/oh-my-product',
+  'gh:jmagar/claude-homelab', 'gh:jnmetacode/superpowers-zh', 'gh:joonghyun-lee-frieren/oh-my-antigravity',
+  'gh:jovancoding/network-ai', 'gh:juliusbrussee/caveman', 'gh:juyterman1000/entroly', 'gh:k-dense-ai/science-superpowers',
+  'gh:kajisho5/ffmpeg-skill', 'gh:kitfunso/hippo-memory', 'gh:klarluft/gitwarren-app', 'gh:koala73/worldmonitor',
+  'gh:krakenfx/kraken-cli', 'gh:kucherenko/gangsta', 'gh:kyanitelabs/kinocut', 'gh:leandrodaf/3d-new-era-ai',
+  'gh:leepokai/jev-guard', 'gh:lichamnesia/lich-skills', 'gh:livsy90/ios-performance-agent-skills', 'gh:lmtydotcom/skills',
+  'gh:lovisdotio/motion2code', 'gh:lynxlangya/techne', 'gh:machina-sports/sports-skills', 'gh:manalkaff/opendesign',
+  'gh:marcusgoll/spec-flow', 'gh:max-sixty/worktrunk', 'gh:maxfreedompollard/compartment', 'gh:membaseai/membase',
+  'gh:microsoft/aspire-skills', 'gh:mitchstares/drawio-design', 'gh:mksglu/context-mode', 'gh:mocasus/unprompted',
+  'gh:moh4696/cinematic-skill', 'gh:moh4696/inkworks-skill', 'gh:moh4696/open-3d-skills', 'gh:mondoohq/cnspec',
+  'gh:mozilla/firefox-mcp', 'gh:mvanhorn/last30days-skill', 'gh:nagisanzenin/nonhuman', 'gh:neo4j-contrib/gds-agent',
+  'gh:neo4j-contrib/mcp-neo4j', 'gh:neo4j/agent-skills', 'gh:nestjs/agent-skills', 'gh:nodemaven/serpmaven',
+  'gh:nowledge-co/community', 'gh:nth5693/gemini-kit', 'gh:nvidia-ai-blueprints/portfolio-optimization',
+  'gh:nvidia/cuopt', 'gh:obedience-corp/festival', 'gh:obra/superpowers', 'gh:obsei/obsei', 'gh:opencoredev/social-sdk',
+  'gh:oss-invisible/playwright_mcp', 'gh:owl-listener/designpowers', 'gh:partcad/partcad', 'gh:pascalorg/editor',
+  'gh:patchorbit/domscribe', 'gh:patrickchugh/terravision', 'gh:poemswe/co-researcher', 'gh:professionalwiki/mediawiki-mcp-server',
+  'gh:qodo-ai/open-aware', 'gh:qverisai/qveris-agent-toolkit', 'gh:redis/mcp-redis', 'gh:referodesign/refero_skill',
+  'gh:rehan-remade/universal-modder', 'gh:reolink/reolink-cli', 'gh:robium-ai/robium', 'gh:roedyrustam/vibes-plug',
+  'gh:roman-rr/trading-skills', 'gh:rune-kit/rune', 'gh:ryuxdsgn/design-intelligence', 'gh:samber/cc-skills',
+  'gh:sceneview/sceneview', 'gh:shadcn-labs/snapcn', 'gh:shurikentrade/shuriken-skills', 'gh:siddhant-k-code/agent-trace',
+  'gh:smnandre/symfony-ux-skills', 'gh:social-media-skills/skills', 'gh:sourcey/sourcey', 'gh:spytrend/spytrend-mcp',
+  'gh:summerengine/summer', 'gh:surendranb/google-analytics-mcp', 'gh:sv-number/mcp-server', 'gh:taskade/mcp',
+  'gh:team-telnyx/ai', 'gh:thatguysam/doesitarm', 'gh:tiendung2k03/adb-control-gemini', 'gh:tmchow/illo-skill',
+  'gh:todoist/todoist-mcp', 'gh:toloka/tendem-mcp', 'gh:tornado-doc/tdoc', 'gh:trafalmejo/oscar', 'gh:trustabl/agent-reliability-analyzer',
+  'gh:turtle-hwan/im-ai-copyeditor', 'gh:tw93/mole', 'gh:tyh-labs/unsloth-buddy', 'gh:uipath/skills',
+  'gh:upstash/context7', 'gh:useapi/google-flow-api', 'gh:vicpitic/the-brains', 'gh:vitaecontext/vitaecontext',
+  'gh:vriteio/andesine', 'gh:wbh604/uzi-skill', 'gh:wellwelwel/lagune', 'gh:wonderwhy-er/desktopcommandermcp',
+  'gh:wshobson/agents', 'gh:xposedornot/xposedornot-api', 'gh:yuanbop/frugal', 'gh:zfinix/another', 'gh:zilliztech/mcp-server-milvus',
+  'gh:zscaler/zscaler-mcp-server']
 scans:
 - on: 2026-12-06
   method: scrape
@@ -41,5 +94,15 @@ scans:
   by: registry.py harvest (gemini-gallery)
   note: '202 listed, 200 taken, 173 seeds (origin not harvested), 27 matched to harvested ingredients,
     not read: trial run: stopped after 200 items (--limit)'
+- on: 2026-12-06
+  method: scrape
+  coverage: full
+  found: 6148
+  listed: 6265
+  new: 5975
+  matched: 114
+  by: registry.py harvest (gemini-gallery)
+  note: 6265 listed, 6262 taken, 6148 seeds (origin not harvested), 114 matched to harvested ingredients,
+    200 origin repositories added as discovered sources
 notes: leads_to are the first 30 distinct repos in page order (gallery default order). Many entries are
   cross-platform Claude/Codex skill repos too.

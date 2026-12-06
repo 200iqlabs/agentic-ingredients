@@ -1,0 +1,15 @@
+id: gh:tencentcloudbase/cloudbase-ai-toolkit
+name: tencentcloudbase/cloudbase-ai-toolkit
+url: https://github.com/tencentcloudbase/cloudbase-ai-toolkit
+type: collection
+description: Repository listed by web:skillagent.dev with 44 item(s) (skill, template), e.g. ai-model-nodejs,
+  ai-model-web, ai-model-wechat.
+kinds: [skill, template]
+access: free
+popularity: {stars: 1124, as_of: 2026-12-06}
+status: discovered
+status_note: ''
+priority: high
+discovered: {on: 2026-12-06, via: 'web:skillagent.dev'}
+harvest_hint: git clone; seeds from web:skillagent.dev point here (ingredients/web/ file of web:skillagent.dev,
+  field origin)

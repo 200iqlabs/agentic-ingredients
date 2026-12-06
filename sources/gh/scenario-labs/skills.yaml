@@ -1,0 +1,15 @@
+id: gh:scenario-labs/skills
+name: scenario-labs/skills
+url: https://github.com/scenario-labs/skills
+type: collection
+description: Repository listed by web:skillagent.dev with 159 item(s) (skill), e.g. Skill Development,
+  skills-pr-handle, scenario-blender-export.
+kinds: [skill]
+access: free
+popularity: {stars: 1048, as_of: 2026-12-06}
+status: discovered
+status_note: ''
+priority: high
+discovered: {on: 2026-12-06, via: 'web:skillagent.dev'}
+harvest_hint: git clone; seeds from web:skillagent.dev point here (ingredients/web/ file of web:skillagent.dev,
+  field origin)

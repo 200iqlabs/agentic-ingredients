@@ -1,0 +1,14 @@
+id: gh:iging/agent-spec
+name: iging/agent-spec
+url: https://github.com/iging/agent-spec
+type: collection
+description: Repository listed by web:skillagent.dev with 25 item(s) (template), e.g. rich-text, prd-generator,
+  spec-reviewer.
+kinds: [template]
+access: free
+status: discovered
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'web:skillagent.dev'}
+harvest_hint: git clone; seeds from web:skillagent.dev point here (ingredients/web/ file of web:skillagent.dev,
+  field origin)

@@ -1,0 +1,14 @@
+id: gh:apanchoo/agency-agents-professions
+name: apanchoo/agency-agents-professions
+url: https://github.com/apanchoo/agency-agents-professions
+type: collection
+description: Repository listed by web:skillagent.dev with 16 item(s) (skill), e.g. scrum-master-m1814,
+  industrial-packer-h3308, general-care-nurse-ide-j1506.
+kinds: [skill]
+access: free
+status: discovered
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'web:skillagent.dev'}
+harvest_hint: git clone; seeds from web:skillagent.dev point here (ingredients/web/ file of web:skillagent.dev,
+  field origin)

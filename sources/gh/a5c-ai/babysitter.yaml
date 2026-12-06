@@ -1,0 +1,15 @@
+id: gh:a5c-ai/babysitter
+name: a5c-ai/babysitter
+url: https://github.com/a5c-ai/babysitter
+type: collection
+description: Repository listed by web:skillagent.dev with 32 item(s) (skill), e.g. assimilate-popular-workflows,
+  process-builder, frontmatter-parsing.
+kinds: [skill]
+access: free
+popularity: {stars: 1809, as_of: 2026-12-06}
+status: discovered
+status_note: ''
+priority: high
+discovered: {on: 2026-12-06, via: 'web:skillagent.dev'}
+harvest_hint: git clone; seeds from web:skillagent.dev point here (ingredients/web/ file of web:skillagent.dev,
+  field origin)

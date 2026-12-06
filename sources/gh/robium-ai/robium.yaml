@@ -1,0 +1,14 @@
+id: gh:robium-ai/robium
+name: robium-ai/robium
+url: https://github.com/robium-ai/robium
+type: collection
+description: Repository listed by web:geminicli.com/extensions with 1 item(s) (plugin), e.g. robium.
+kinds: [plugin]
+access: free
+popularity: {stars: 111, as_of: 2026-12-06}
+status: discovered
+status_note: ''
+priority: low
+discovered: {on: 2026-12-06, via: 'web:geminicli.com/extensions'}
+harvest_hint: git clone; seeds from web:geminicli.com/extensions point here (ingredients/web/ file of
+  web:geminicli.com/extensions, field origin)

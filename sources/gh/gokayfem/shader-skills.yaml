@@ -1,0 +1,14 @@
+id: gh:gokayfem/shader-skills
+name: gokayfem/shader-skills
+url: https://github.com/gokayfem/shader-skills
+type: collection
+description: Repository listed by web:geminicli.com/extensions with 1 item(s) (plugin), e.g. shader-skills.
+kinds: [plugin]
+access: free
+popularity: {stars: 757, as_of: 2026-12-06}
+status: discovered
+status_note: ''
+priority: high
+discovered: {on: 2026-12-06, via: 'web:geminicli.com/extensions'}
+harvest_hint: git clone; seeds from web:geminicli.com/extensions point here (ingredients/web/ file of
+  web:geminicli.com/extensions, field origin)

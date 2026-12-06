@@ -1,0 +1,15 @@
+id: gh:cisco-ai-defense/skill-scanner
+name: cisco-ai-defense/skill-scanner
+url: https://github.com/cisco-ai-defense/skill-scanner
+type: collection
+description: Repository listed by web:skillagent.dev with 4 item(s) (template), e.g. codeguard-0-framework-and-languages,
+  codeguard-0-mobile-apps, codeguard-0-supply-chain-security.
+kinds: [template]
+access: free
+popularity: {stars: 2549, as_of: 2026-12-06}
+status: discovered
+status_note: ''
+priority: low
+discovered: {on: 2026-12-06, via: 'web:skillagent.dev'}
+harvest_hint: git clone; seeds from web:skillagent.dev point here (ingredients/web/ file of web:skillagent.dev,
+  field origin)

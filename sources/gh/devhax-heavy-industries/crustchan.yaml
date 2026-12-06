@@ -1,0 +1,14 @@
+id: gh:devhax-heavy-industries/crustchan
+name: devhax-heavy-industries/crustchan
+url: https://github.com/devhax-heavy-industries/crustchan
+type: collection
+description: Repository listed by web:skillagent.dev with 7 item(s) (template), e.g. containerization-docker-best-practices.instructions,
+  General Coding Standards, AI Assistant Guidelines.
+kinds: [template]
+access: free
+status: discovered
+status_note: ''
+priority: low
+discovered: {on: 2026-12-06, via: 'web:skillagent.dev'}
+harvest_hint: git clone; seeds from web:skillagent.dev point here (ingredients/web/ file of web:skillagent.dev,
+  field origin)

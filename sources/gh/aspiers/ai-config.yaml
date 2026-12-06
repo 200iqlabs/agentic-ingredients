@@ -1,0 +1,13 @@
+id: gh:aspiers/ai-config
+name: aspiers/ai-config
+url: https://github.com/aspiers/ai-config
+type: collection
+description: Repository listed by web:skillagent.dev with 5 item(s) (command), e.g. bc, bg, sc.
+kinds: [command]
+access: free
+status: discovered
+status_note: ''
+priority: low
+discovered: {on: 2026-12-06, via: 'web:skillagent.dev'}
+harvest_hint: git clone; seeds from web:skillagent.dev point here (ingredients/web/ file of web:skillagent.dev,
+  field origin)

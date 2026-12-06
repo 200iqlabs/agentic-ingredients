@@ -1,0 +1,14 @@
+id: gh:gemini-cli-extensions/jules
+name: gemini-cli-extensions/jules
+url: https://github.com/gemini-cli-extensions/jules
+type: collection
+description: Repository listed by web:geminicli.com/extensions with 1 item(s) (plugin), e.g. gemini-cli-jules.
+kinds: [plugin]
+access: free
+popularity: {stars: 419, as_of: 2026-12-06}
+status: discovered
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'web:geminicli.com/extensions'}
+harvest_hint: git clone; seeds from web:geminicli.com/extensions point here (ingredients/web/ file of
+  web:geminicli.com/extensions, field origin)
