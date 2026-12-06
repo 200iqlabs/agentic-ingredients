@@ -1,16 +1,31 @@
 id: web:verabadias.gumroad.com
-name: verabadias (Gumroad)
+name: Miguel Vera (verabadias, Gumroad)
 url: https://verabadias.gumroad.com/l/thzpk
 type: marketplace
-description: Gumroad seller of Claude Code agent teams (SEO team, n8n master agents team) priced pay-what-you-want
-  from $1-2 per search snippet.
-kinds: [team]
+description: Gumroad seller (profile "56k earned") of Claude Code agent teams - marketing landing-page
+  team (9 agents), WordPress site team (10 subagents), SEO team, Shadcn UI marketing system, AI-ranking
+  agents - plus a Next.js SaaS boilerplate and Hermes/landing pipelines.
+kinds: [team, workflow, template]
 platforms: [claude-code]
 access: paid
-status: discovered
-status_note: ''
+size: 9 products on the first profile page, more behind "Load more" (2026-12-06)
+status: harvested
+status_note: 3 team products read and recorded as ingredients; remaining 6+ products listed only by name
 discovered:
   on: 2026-12-06
   via: search:web 'buy Claude Code agent team kit department agents gumroad'
-harvest_hint: by hand (product page)
-notes: page body not readable by fetch (JS-rendered); price only from search snippet - verify in a browser
+harvest_hint: by hand (product pages); seller profile JSON not observed - Gumroad search JSON with query=verabadias
+  may work
+scans:
+- on: 2026-12-06
+  method: manual
+  coverage: sample
+  found: 3
+  by: browser pass
+  note: 'profile + 3 products; found: 3'
+notes: 'page body not readable by fetch (JS-rendered); price only from search snippet - verify in a browser
+  | prices and contents are now verified in a browser. Products not yet recorded: Cinematic Landing Pipeline
+  (PLN 36.90), Hermes Product Factory (PLN 36.90), Zero Effort AI Ranking Agents (PLN 57.41), Next.js
+  16 SaaS Boilerplate (PLN 36.90+), Shadcn Premium AI Agents Marketing System (PLN 36.90+), MKT Agents
+  ELITE (PLN 36.90+), WordPress One-Shot Generator team (standard, PLN 8.20+). | access detail: pay-what-you-want
+  from PLN 8.20 ~ $2; premium editions from PLN 36.90 ~ $9'

@@ -7,13 +7,17 @@ description: Directory of Claude Code plugin marketplaces and plugins grouped by
 kinds: [plugin, skill, agent]
 platforms: [claude-code]
 access: free
+size: 'llms-full.txt counters (2026-12-06): 133,821 plugins, 130,042 commands, 128,670 agents, 797,246
+  skills, 24,850 hooks, 19,141 MCP servers, 338 LSP servers'
 status: discovered
 status_note: Cloudflare challenge (HTTP 403) on 2026-12-06; description from search snippets.
 priority: normal
 discovered: {on: 2026-12-06, via: 'search:web ''claudepluginhub.com plugins directory'''}
-harvest_hint: robots.txt advertises https://www.claudepluginhub.com/sitemap-index.xml and llms.txt returns
-  200 (content blocked behind challenge for HTML). Pages /marketplaces/<owner>-<repo>, /plugins/<owner>-<plugin>.
-  Needs a real-browser fetcher.
+harvest_hint: 'Every HTML page (home, /marketplaces) shows a Cloudflare "checking you are not a bot" page
+  that does not clear by itself - protection against bots, needs a human. Not behind it: /llms.txt and
+  /llms-full.txt (counts plus "Top Plugins by Stars" with /plugins/<slug> links) and the sitemap. The
+  site ships a CLI and MCP server (npx claudepluginhub search|recommend|doctor|mcp) - the most promising
+  machine path; its backend endpoint was not visible because no list page rendered.'
 scans:
 - on: 2026-12-06
   method: manual
@@ -21,5 +25,13 @@ scans:
   found: 0
   by: aggregators-track agent
   note: 'checked live today: landing page, llms.txt/robots/sitemap and entry points'
-notes: Search results show many forks of claude-plugins-official listed as separate marketplaces - expect
-  heavy duplication.
+- on: 2026-12-06
+  method: manual
+  coverage: sample
+  found: 0
+  by: browser pass
+  note: 'llms.txt, llms-full.txt; found: 0 (top-20 by stars are all mattpocock/skills, morluto/rea, openclaw/openclaw
+    - already known)'
+notes: 'Search results show many forks of claude-plugins-official listed as separate marketplaces - expect
+  heavy duplication. | browser pass 2026-12-06 status_note (status unchanged): ochrona przed botami -
+  wymaga człowieka (Cloudflare challenge in a real browser, 2026-12-06); only llms-full.txt read'

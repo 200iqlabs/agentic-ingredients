@@ -7,8 +7,8 @@ description: 'Directory claiming to index Claude Code plugins across plugin mark
 kinds: [plugin, skill]
 platforms: [claude-code]
 access: free
-status: discovered
-status_note: Vercel Security Checkpoint (HTTP 429) on 2026-12-06; size claim unverified.
+status: dead
+status_note: redirects to www.claudemarket.ai (2026-12-06) - same site as web:claudemarket.ai
 priority: low
 discovered:
   on: 2026-12-06
@@ -21,3 +21,9 @@ scans:
   found: 0
   by: aggregators-track agent
   note: 'checked live today: landing page, llms.txt/robots/sitemap and entry points'
+- on: 2026-12-06
+  method: manual
+  coverage: full
+  found: 0
+  by: browser pass
+  note: 'found: 0; note: redirect only'

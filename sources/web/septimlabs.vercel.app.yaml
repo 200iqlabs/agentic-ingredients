@@ -12,4 +12,12 @@ discovered:
   on: 2026-12-06
   via: search:web 'gumroad claude code agents pack marketing sales team subagents'
 harvest_hint: by hand (product page)
-notes: ''
+scans:
+- on: 2026-12-06
+  method: manual
+  coverage: full
+  found: 0
+  by: browser pass
+  note: 'found: 0; note: deployment paused'
+notes: 'browser pass 2026-12-06 status_note (status unchanged): Vercel ''Deployment Paused'' (HTTP 402)
+  on 2026-12-06; the same studio is live at septimlabs-hq.pages.dev - see the new source web:septimlabs-hq.pages.dev'

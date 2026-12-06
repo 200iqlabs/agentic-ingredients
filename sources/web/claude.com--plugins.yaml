@@ -7,8 +7,8 @@ description: Anthropic's official plugin directory for Claude and Claude Code ('
 kinds: [plugin, skill, mcp-server, agent, command, hook]
 platforms: [claude-code, claude-apps]
 access: free
-size: 620 plugins on claude.com (2026-12-06); marketplace.json of claude-plugins-official lists 316 plugins
-  (55 local, rest from external GitHub repos)
+size: 1,289 connectors and 623 plugins on claude.com/marketplace/connectors-plugins; 50 partner products
+  on /marketplace/agents-products (2026-12-06)
 popularity: {stars: 49253, as_of: 2026-12-06}
 license: Apache-2.0
 status: harvested
@@ -17,7 +17,10 @@ priority: high
 discovered: {on: 2026-12-06, via: known}
 harvest_hint: 'Machine-readable: gh:anthropics/claude-plugins-official -> .claude-plugin/marketplace.json
   (gh api repos/anthropics/claude-plugins-official/contents/.claude-plugin/marketplace.json); each plugin
-  has source (local path or git URL). The web page has no install counts or ranking.'
+  has source (local path or git URL). The web page has no install counts or ranking. | claude.com/marketplace/connectors-plugins
+  is SSR (no JSON XHR besides /api/country), sorts Recommended/Most popular/Trending/Newest/A-Z, no counts
+  per item. /marketplace/agents-products is enterprise SaaS sold through Anthropic billing (Cursor, CodeRabbit,
+  Checkmarx...) - out of scope. claude.com/skills is a product page with no catalog.'
 harvest_rules: {adapter: claude-plugins}
 leads_to: ['gh:1password/1password-claude-plugin', 'gh:42crunch-ai/claude-plugins', 'gh:aaquib90/proxymail-qa-plugin',
   'gh:adobe/skills', 'gh:adspirer/adspirer-analytics-claude-plugin', 'gh:adspirer/adspirer-claude-plugin',
@@ -115,5 +118,13 @@ scans:
   by: registry.py harvest (claude-plugins)
   note: 623 listed, 623 taken, 283 seeds (origin not harvested), 337 matched to harvested ingredients,
     200 origin repositories added as discovered sources
-notes: leads_to are the external repos referenced most often in marketplace.json (no popularity ranking
-  exists). Separate claude.com/skills and /marketplace/connectors-plugins pages not examined.
+- on: 2026-12-06
+  method: manual
+  coverage: sample
+  found: 283
+  by: browser pass
+  note: 'marketplace home, connectors-plugins, agents-products, /skills; found: 0'
+notes: 'leads_to are the external repos referenced most often in marketplace.json (no popularity ranking
+  exists). Separate claude.com/skills and /marketplace/connectors-plugins pages not examined. | Top plugins
+  on the page: Frontend Design, Superpowers, Code Review, Context7, Code Simplifier, Playwright. Connectors
+  are MCP servers - out of scope for mass harvest.'

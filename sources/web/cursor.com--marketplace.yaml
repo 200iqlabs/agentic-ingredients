@@ -15,9 +15,12 @@ priority: high
 discovered:
   on: 2026-12-06
   via: search:web 'agent skills SKILL.md registry search Codex Cursor Gemini CLI'
-harvest_hint: 'Sitemap https://cursor.com/sitemap-marketplace.xml enumerates /marketplace/<publisher>/<slug>;
-  pages show no GitHub links or install counts in fetched HTML - component contents likely need the Cursor
-  app or JS. Note: cursor.com/llms.txt currently serves unrelated xAI docs (verify again).'
+harvest_hint: 'Still served at cursor.com/marketplace (the Grok Build directory points to grok.com/marketplace/plugins
+  as the official marketplace - check whether that becomes the canonical home). Pages are SSR Next.js
+  with no JSON list endpoint (only auth/analytics XHR). In the browser-rendered plugin page the origin
+  repo IS linked (e.g. /marketplace/supabase -> github.com/supabase-community/supabase-plugin and its
+  release tag) - plain fetch missed it. Adapter: sitemap-marketplace.xml for URLs + rendered detail page
+  for repo link.'
 leads_to: ['gh:cursor/plugins']
 scans:
 - on: 2026-12-06
@@ -33,3 +36,12 @@ scans:
   by: web-sources-agent
   note: robots.txt allows /marketplace (closes /api/); sitemap-marketplace.xml lists 4,642 URLs; one plugin
     page is ~2.5 MB of HTML (4,310 pages = ~10 GB) with a meta description and links into gh:cursor/plugins
+- on: 2026-12-06
+  method: manual
+  coverage: sample
+  found: 0
+  by: browser pass
+  note: 'home, 1 detail page; found: 0'
+notes: home shows category blocks with "View N more" (Recently added +36, Developer Tools +32, Infrastructure
+  +25, Security +22) and Automations (assign reviewers, daily digest, find vulnerabilities, fix bugs reported
+  in Slack, triage failed GitHub Actions) - automations are workflow-type items worth a look.

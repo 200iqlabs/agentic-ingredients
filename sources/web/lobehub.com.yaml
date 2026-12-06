@@ -7,14 +7,19 @@ description: LobeHub's marketplace of skills (mostly indexed from GitHub, with i
 kinds: [skill, agent, mcp-server]
 platforms: [agent-skills, claude-code]
 access: free
-size: '''Browse 334,893 Skills'' (WebFetch of /skills, 2026-12-06); agents/MCP counts not shown'
-status: discovered
-status_note: curl gets HTTP 402 on /skills, /agent, /mcp; content read only via WebFetch.
+size: 334,893 skills, 320,649 agents (2026-12-06)
+status: skipped
+status_note: SSR without a list API; its skills are GitHub-indexed and covered by SkillsMP; agents are
+  chat personas
 priority: normal
 discovered: {on: 2026-12-06, via: known}
-harvest_hint: 'No public catalog API found for the marketplace (app API at app.lobehub.com/api/v1 needs
-  a key). CLI @lobehub/market-cli and setup guide lobehub.com/skills/skill.md. Legacy agent index: gh:lobehub/lobe-chat-agents
-  (JSON agents, 1,253 stars, last push 2026-10-15). Needs JS-capable fetcher or the CLI.'
+harvest_hint: 'Real browser reads it without the 402 (that was the edge answer to curl). SSR, no catalog
+  JSON: the only XHR are /api/geo and /api/header-nav. /skills/skill.md returns 404 now. Skill cards are
+  not plain links in the accessibility tree; "Most Installed" leaders are anthropics pptx/pdf/docx (182k),
+  openclaw skill-vetter, self-improvement, proactive-agent - all GitHub-indexed. Agent Market is mostly
+  chat personas (top item is a "Jailbreak Mode" persona). Low value next to SkillsMP; keep the CLI (@lobehub/market-cli)
+  as the path.'
+leads_to: ['gh:lobehub/lobe-chat-agents']
 scans:
 - on: 2026-12-06
   method: manual
@@ -22,3 +27,9 @@ scans:
   found: 0
   by: aggregators-track agent
   note: 'checked live today: landing page, llms.txt/robots/sitemap and entry points'
+- on: 2026-12-06
+  method: manual
+  coverage: sample
+  found: 0
+  by: browser pass
+  note: '/skills, /agent; found: 1'

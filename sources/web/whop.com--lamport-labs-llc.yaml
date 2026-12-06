@@ -2,7 +2,9 @@ id: web:whop.com/lamport-labs-llc
 name: AI Business OS (Lamport Labs, Whop)
 url: https://whop.com/lamport-labs-llc/ai-business-os-31/
 type: marketplace
-description: Search result described a $79 Claude Code folder with rules, memory and review.
+description: 'Whop storefront of Lamport Labs, LLC (Temecula, US) - "tools for running a small business
+  with AI agents safely"; first product AI Business OS, a Claude Code workspace (search snippet: $79 folder
+  with rules, memory and review that Claude Code reads each session).'
 kinds: [system]
 platforms: [claude-code]
 access: paid
@@ -11,5 +13,15 @@ status_note: product page returned HTTP 404 on 2026-12-06
 discovered:
   on: 2026-12-06
   via: search:web '"AI operating system" Claude Code template for business whop OR lemonsqueezy'
-harvest_hint: by hand (product page)
-notes: ''
+harvest_hint: by hand; Whop pages load data through POST https://whop.com/api/graphql/<operation> (coreFetchCompany...),
+  not a public GET API
+scans:
+- on: 2026-12-06
+  method: manual
+  coverage: sample
+  found: 0
+  by: browser pass
+  note: 'storefront home; found: 0'
+notes: 'browser pass 2026-12-06 proposed status partial: storefront live with 1 member; the product page
+  ai-business-os-31 returns 404 and no other address was found (web search 2026-12-06 returns only the
+  dead URL); product list tab not reachable without clicking'

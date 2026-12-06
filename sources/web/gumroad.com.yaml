@@ -2,16 +2,36 @@ id: web:gumroad.com
 name: Gumroad
 url: https://gumroad.com/discover?query=claude%20code%20agents
 type: marketplace
-description: Creator shop platform; several Claude Code agent teams and OS kits are sold by individual
-  sellers.
+description: Creator shop platform; Claude Code agent teams, "OS" kits and skill bundles are sold by individual
+  sellers, mixed with many guides and n8n template packs.
 kinds: [team, system]
 platforms: [claude-code]
 access: mixed
+size: 'search totals (2026-12-06): ''claude code agents'' 417 (87 with tag claude code), ''AI agent system''
+  1,443, ''claude code skills'' 611, ''AI agent team'' 921'
 status: partial
 status_note: discover search is JS-rendered and returned no listings to fetch; only seller pages found
   through web search are recorded - needs a browser
 discovered:
   on: 2026-12-06
   via: search:web 'buy Claude Code agent team kit department agents gumroad'
-harvest_hint: by hand (product page)
-notes: ''
+harvest_hint: 'Machine-readable: the discover page''s own JSON - GET https://gumroad.com/products/search?query=<q>&tags=<tag>&sort=most_reviewed
+  returns {total, tags_data, filetypes_data, products[]} with name, seller.profile_url, ratings, price_cents,
+  currency_code, is_pay_what_you_want, url and a 100-char description; ~9 products per page (paging param
+  not found yet - try from=). No login, no bot check in the browser. Relevance is weak: most hits are
+  guides, courses and n8n templates; filter by tags ''claude code'', ''claude skills'', ''ai agents''.'
+leads_to: ['web:verabadias.gumroad.com', 'web:yourchatgptguide.gumroad.com', 'web:osofnotion.gumroad.com']
+scans:
+- on: 2026-12-06
+  method: manual
+  coverage: sample
+  found: 0
+  by: browser pass
+  note: '4 queries x first page, most_reviewed; found: 4'
+notes: 'also seen, not recorded as ingredients (guides or single prompts): Claude Skills for Business
+  (usamaakrm, free, a guide to Anthropic''s 31 small-business skills, 69 ratings), Gratis Starter Kit
+  (markkashef, free), 15 Claude Cowork Skills plugin (brockster6202, free), AI Coding Production Safety
+  Kit - 12 rules (devrimozcay, $39), 10 Folders You Need to Master Claude Code (digitalwealthwithsa, $12),
+  The Claude Social Media Team Playbook (bilalahmadai, free PDF), Motion Video Director skill (miftahul48,
+  $3.99+). | browser pass 2026-12-06 status_note (status unchanged): 4 searches read via JSON, most-reviewed
+  first; kits worth recording: verabadias teams, Claude OS; the rest are guides/courses'

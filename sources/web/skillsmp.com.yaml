@@ -2,20 +2,23 @@ id: web:skillsmp.com
 name: SkillsMP (Agent Skills Marketplace)
 url: https://skillsmp.com
 type: aggregator
-description: Large directory that auto-indexes SKILL.md skills from public GitHub repos (min. 2 stars)
-  with category, star and freshness filters.
+description: 'Largest skills catalog: auto-indexes SKILL.md files from public GitHub repos, with creator,
+  occupation (US SOC), category and repository views, an X-posts community feed and "Skills over MCP".'
 kinds: [skill]
 platforms: [agent-skills, claude-code, codex]
 access: free
-size: self-reported 2,000,000+ skills (third-party pages, 2026); not verified - site blocked us
-status: discovered
-status_note: Cloudflare challenge (HTTP 403 'Just a moment...') for curl and WebFetch on 2026-12-06; counts
-  come from search snippets only.
+size: 4,565,602 SKILL.md files, 626,740 repos, 405,927 creators (site counters, 2026-12-06)
+status: mined
+status_note: 'top repositories checked against the registry: nearly all already known; 3 new leads recorded'
 priority: high
 discovered: {on: 2026-12-06, via: known}
-harvest_hint: 'Documented REST API needing a Bearer API key: GET https://skillsmp.com/api/v1/skills/search?q=,
-  /api/v1/skills/ai-search?q= (docs: https://skillsmp.com/docs/api, developer portal /developers). Needs
-  an account/API key (operator decision) or a real browser. Origins are GitHub repos.'
+harvest_hint: 'HTML is behind a Cloudflare challenge for curl, but in a real browser the site''s own JSON
+  endpoint answers without login: GET https://skillsmp.com/api/catalog-search?q=<words>&sortBy=stars|relevance|recent&type=all|repository
+  (type=repositories is rejected: INVALID_SEARCH_TYPE). Items are repositories with githubUrl, stars,
+  matchedSkillCount and up to ~7 matched skills (name, description, githubUrl, sourceSkillPath). No pagination
+  field seen in the first page. Creator ranking on /creators (SSR). Every item leads to its GitHub origin.
+  An adapter needs a browser-grade fetcher (Cloudflare) or the keyed /api/v1.'
+leads_to: ['gh:cursor/plugins', 'gh:ibelick/skills', 'gh:haltakov/rsa-audit']
 scans:
 - on: 2026-12-06
   method: manual
@@ -23,3 +26,19 @@ scans:
   found: 0
   by: aggregators-track agent
   note: 'checked live today: landing page, llms.txt/robots/sitemap and entry points'
+- on: 2026-12-06
+  method: manual
+  coverage: sample
+  found: 0
+  by: browser pass
+  note: 'home page, /creators top 90, catalog-search for ''agent'', ''skills'', ''poteto-mode''; found:
+    3'
+notes: 'access detail: browsing and the catalog JSON need no login; the documented /api/v1 needs a key;
+  a /pricing page exists | most popular origins seen (stars from catalog-search, all already in the registry
+  unless marked): morluto/rea (489k), openclaw/openclaw (395k), mattpocock/skills (339k), obra/superpowers
+  (333k), anthropics/skills (204k), nextlevelbuilder/ui-ux-pro-max-skill (158k), vercel-labs/agent-browser
+  (55k), cursor/plugins (21.5k, NEW - pstack), coreyhaines31/marketingskills; top creators by catalog
+  order: microsoft, openclaw, morluto, affaan-m (952 skills in 1 repo), obra, anthropics, mattpocock,
+  vinta, NousResearch, deepseek-ai, openai, github, huggingface, anomalyco, n8n-io, Significant-Gravitas,
+  vercel, garrytan, ruvnet, nexu-io, HKUDS, paperclipai, mvanhorn (753 skills), NVIDIA (1,588). Featured
+  collection "向阳乔木" (joeseesun, 73 skills) - repository name not resolved.'

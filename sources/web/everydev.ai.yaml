@@ -2,18 +2,20 @@ id: web:everydev.ai
 name: EveryDev.ai - Claude Code marketplaces
 url: https://www.everydev.ai/tools/claude-code-marketplaces
 type: aggregator
-description: Developer tools directory with a page listing Claude Code plugin marketplaces (snippet claims
-  2,900+).
+description: Developer-tools directory; the recorded page is a tool profile of the Claude Code Marketplaces
+  directory (claudemarketplaces.com), not a list of ingredients.
 kinds: [plugin]
 platforms: [claude-code]
 access: free
-status: discovered
-status_note: Vercel Security Checkpoint (HTTP 429) on 2026-12-06; contents not verified.
+status: mined
+status_note: profile page of claudemarketplaces.com (2,900+ marketplaces, 5+ stars filter, daily GitHub
+  discovery, open source); no ingredients of its own
 priority: low
 discovered:
   on: 2026-12-06
   via: search:web 'best claude code plugin marketplaces directories 2026'
-harvest_hint: Unknown - blocked; likely duplicates claudemarketplaces.com.
+harvest_hint: none needed - read web:claudemarketplaces.com directly
+leads_to: ['web:claudemarketplaces.com']
 scans:
 - on: 2026-12-06
   method: manual
@@ -21,3 +23,9 @@ scans:
   found: 0
   by: aggregators-track agent
   note: 'checked live today: landing page, llms.txt/robots/sitemap and entry points'
+- on: 2026-12-06
+  method: manual
+  coverage: full
+  found: 0
+  by: browser pass
+  note: '1 page; found: 0'

@@ -2,19 +2,23 @@ id: web:cursor.directory
 name: Cursor Directory
 url: https://cursor.directory
 type: aggregator
-description: Community directory of Cursor plugins, rules (.mdc) and MCP servers; data repo moved to cursor/community-plugins.
+description: Community directory of plugins for Cursor/Grok Build - MCP servers, skills and rules - ranked
+  by installs in the last 30 days; each plugin page links its origin GitHub repository.
 kinds: [plugin, template, mcp-server, skill]
 platforms: [cursor, windsurf]
 access: free
+size: 10.8k+ plugins from 98.8k+ developers (2026-12-06)
 popularity: {stars: 4026, as_of: 2026-12-06}
-status: discovered
-status_note: Vercel Security Checkpoint (HTTP 429) on 2026-12-06 for curl and WebFetch; site content not
-  read.
+status: mined
+status_note: top-30 trending read; detail pages of 5 checked for origin repos
 priority: normal
 discovered: {on: 2026-12-06, via: known}
-harvest_hint: Data repo gh:cursor/community-plugins (gh:leerob/directories redirects there; 4,026 stars,
-  pushed 2026-12-01) - submissions are via the site, so the repo may not hold all data; check repo layout
-  via gh api. Site itself needs a real-browser fetcher.
+harvest_hint: 'No JSON API: pages are server-rendered Next.js (React Server Components, ?_rsc= requests).
+  List: home with Trending/Top/New (install counts in the text); detail /plugins/<slug> carries a link
+  to the origin repository (e.g. github.com/galleonlabs/hypergrok-trading-desk). Adapter: scrape home
+  + detail pages, or read gh:cursor/community-plugins for the rules. No bot check in the browser.'
+leads_to: ['gh:cursor/plugins', 'gh:cursor/community-plugins', 'gh:satriahq/taskaid-plugins', 'gh:galleonlabs/hypergrok-trading-desk',
+  'gh:uizze/uizze']
 scans:
 - on: 2026-12-06
   method: manual
@@ -22,3 +26,16 @@ scans:
   found: 0
   by: aggregators-track agent
   note: 'checked live today: landing page, llms.txt/robots/sitemap and entry points'
+- on: 2026-12-06
+  method: manual
+  coverage: top-30
+  found: 0
+  by: browser pass
+  note: 'trending, installs last 30 days; found: 3'
+notes: 'url: https://grok-build.directory (cursor.directory now redirects there; the site says "Cursor
+  is now Grok Build"); name: Cursor Directory (now Grok Build Directory) | trending top (installs/30 d):
+  Tripsy 354, Next.js rules 333, X 324, Uizze 297 (uizze/uizze), Remote Desktop Commander 234, Uiux Design
+  rules 210, Front End rules 194, pstack 159 (cursor/plugins), Website Design 144, Grok Voice 143, Treg
+  130, Trends MCP 129, Superpowers 76 (obra/superpowers), HyperGrok 71 (galleonlabs/hypergrok-trading-desk
+  - "seven-role Hyperliquid desk", 7 roles + 17 skills), Taskaid 66 (satriahq/taskaid-plugins). Rules
+  (Next.js, Python...) are hosted by the directory itself. Install counts are small - low priority.'

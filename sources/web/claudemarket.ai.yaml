@@ -2,17 +2,24 @@ id: web:claudemarket.ai
 name: Claude Market
 url: https://claudemarket.ai
 type: aggregator
-description: Claude Code marketplace/directory with blog round-ups of skills directories and marketplaces.
+description: Directory of skills, MCP servers, plugins and connectors with install counts (all-time 223M
+  installs, figures match skills.sh-style counters), plus a paid marketplace of OpenClaw/Hermes Agent
+  personas, skills and bundles.
 kinds: [skill, plugin]
 platforms: [claude-code]
-access: free
-status: discovered
-status_note: Vercel Security Checkpoint (HTTP 429) for curl and WebFetch on 2026-12-06; contents not verified.
+access: mixed
+size: '23,000+ items (home), FAQ: 13,870+ MCP servers, 4,384+ skills; skills ranking 341 pages; marketplace
+  18 products (2026-12-06)'
+status: mined
+status_note: top-44 skills by installs read (all origins already known); marketplace read in full (4 big
+  items recorded)
 priority: low
 discovered:
   on: 2026-12-06
   via: search:web 'best claude code plugin marketplaces directories 2026'
-harvest_hint: Unknown - blocked by bot protection; needs a real-browser fetcher.
+harvest_hint: 'No bot check in a real browser (the earlier 429 was the Vercel checkpoint for curl). SSR
+  Next.js, no JSON list endpoint seen. URL scheme /skills/<owner>/<repo>/<skill> carries the GitHub origin;
+  ranking pages by install count; /marketplace lists paid items. CLI: npx claudemarket search <q>.'
 scans:
 - on: 2026-12-06
   method: manual
@@ -20,3 +27,14 @@ scans:
   found: 0
   by: aggregators-track agent
   note: 'checked live today: landing page, llms.txt/robots/sitemap and entry points'
+- on: 2026-12-06
+  method: manual
+  coverage: top-44
+  found: 4
+  by: browser pass
+  note: 'top-44 skills + full marketplace (18 products); found: 4'
+notes: 'top skills by installs: vercel-labs/skills find-skills 3.7M, mattpocock/skills grill-me 1.3M (and
+  14 more mattpocock skills in top 44), vercel-labs/agent-browser 1M, anthropics/skills frontend-design
+  956K, heygen-com/hyperframes 806K, flowkit-labs/skills reddit-automation 793K, vercel-labs/agent-skills
+  772K, ~25 Lark/Feishu skills (open.feishu.cn) ~745K each. Sponsored rows mixed into the ranking (incl.
+  a "Claude watermark remover").'
