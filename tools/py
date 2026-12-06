@@ -1,0 +1,48 @@
+#!/bin/sh
+# tools/py - the one way to start Python in this repository.
+#
+#   tools/py tools/registry.py find "fill in a PDF form"
+#   tools/py -m unittest
+#
+# No single interpreter name works on every station: Windows may have no `python3`, or only
+# the Microsoft Store stub that prints an install hint and exits; macOS may have a system
+# `python3` that is too old. So nothing here calls `python` or `python3` by name - it calls
+# this file, which picks, in order:
+#
+#   1. the repository's own environment, `.venv/` (made by `tools/py tools/setup.py`):
+#      `.venv/bin/python` on macOS and Linux, `.venv/Scripts/python.exe` in Git Bash on Windows;
+#   2. the first of `python3`, `python`, `py -3` that actually runs and is new enough.
+#
+# Arguments and stdin go to the interpreter unchanged, and so does its exit code. When no
+# candidate qualifies: a message on stderr and exit 127. Keep this file POSIX `sh` with LF
+# line endings (.gitattributes) - macOS ships bash 3.2 and Git Bash chokes on `\r`.
+
+MIN_MAJOR=3
+MIN_MINOR=10
+
+# Windows prints in the locale code page unless told otherwise; UTF-8 mode makes every
+# station behave the same. A value set by the caller wins.
+: "${PYTHONUTF8:=1}"
+export PYTHONUTF8
+
+case $0 in */*) here=${0%/*} ;; *) here=. ;; esac
+root=$here/..
+
+for venv_py in "$root/.venv/bin/python" "$root/.venv/Scripts/python.exe"; do
+  if [ -x "$venv_py" ]; then exec "$venv_py" "$@"; fi
+done
+
+probe="import sys; sys.exit(0 if sys.version_info >= ($MIN_MAJOR, $MIN_MINOR) else 1)"
+
+# A candidate counts only if it runs the probe: `command -v` alone would accept the Store
+# stub, which exists on PATH but is not an interpreter.
+usable() {
+  command -v "$1" >/dev/null 2>&1 && "$@" -c "$probe" </dev/null >/dev/null 2>&1
+}
+
+if usable python3; then exec python3 "$@"; fi
+if usable python; then exec python "$@"; fi
+if usable py -3; then exec py -3 "$@"; fi
+
+echo "tools/py: no Python $MIN_MAJOR.$MIN_MINOR or newer found (tried .venv, python3, python, py -3)" >&2
+exit 127

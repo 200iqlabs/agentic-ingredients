@@ -1,0 +1,139 @@
+# Closed vocabularies of the registry (docs/contract.md -> Vocabularies).
+# A value not listed here is a validation error. A new value is added here, with its
+# definition, in the same commit as the first record that uses it.
+# Domains also carry example keywords: the automatic classifier (`registry.py classify`)
+# embeds the definition together with the keywords.
+
+kinds:
+  skill: A packaged capability with instructions that an agent loads on demand (SKILL.md and alike).
+  agent: One agent, subagent or persona definition.
+  command: A slash command or a reusable prompt invoked by name.
+  hook: An event hook wired into a harness (runs on tool calls, session start, stop and similar events).
+  mcp-server: A tool server speaking the Model Context Protocol.
+  plugin: An installable bundle of skills, agents, commands, hooks or MCP servers.
+  team: A set of agents designed to work together as one function or department.
+  system: A whole agentic system - a framework, a methodology, a company or project operating system, a starter kit.
+  workflow: An orchestration recipe - a multi-agent pipeline or an automation template.
+  template: Rules files, CLAUDE.md or AGENTS.md templates, scaffolds and prompt libraries.
+
+domains:
+  software-engineering:
+    definition: Writing, refactoring, reviewing and documenting code; languages, frameworks and architecture.
+    keywords: [code, programming, refactor, code review, api, backend, frontend, typescript, python, react, architecture, debugging, git, pull request, framework, library, sdk]
+  testing-qa:
+    definition: Testing software and assuring its quality - unit, integration, end-to-end and performance tests.
+    keywords: [test, unit test, e2e, playwright, jest, pytest, tdd, coverage, qa, regression, test automation, mutation testing, load testing]
+  devops-infrastructure:
+    definition: Deploying and running software - CI/CD, cloud, containers, infrastructure as code, monitoring and incident response.
+    keywords: [devops, ci/cd, kubernetes, docker, terraform, aws, gcp, azure, deployment, monitoring, observability, sre, incident, cloud, helm, github actions]
+  security:
+    definition: Application and infrastructure security - vulnerabilities, threat modelling, secrets, audits and compliance controls for code.
+    keywords: [security, vulnerability, owasp, pentest, threat model, secrets, audit, cve, authentication, authorization, sast, encryption, malware]
+  data-analytics:
+    definition: Working with data - SQL, analysis, dashboards, data pipelines and data engineering.
+    keywords: [data, sql, analytics, dashboard, etl, pipeline, bigquery, pandas, spreadsheet analysis, metrics, bi, data engineering, dbt, warehouse]
+  ai-ml:
+    definition: Building with machine learning and LLMs - models, training, prompting, RAG and evaluation of models (not the agent harness itself).
+    keywords: [machine learning, llm, model, training, fine-tuning, rag, embeddings, prompt engineering, inference, pytorch, mlops, vector database]
+  design-ux:
+    definition: Visual, interface and experience design - UI, UX, design systems, accessibility and brand.
+    keywords: [design, ui, ux, figma, design system, accessibility, wireframe, prototype, brand guidelines, css, typography, theme, frontend design]
+  product-management:
+    definition: Deciding what to build - product discovery, requirements, PRDs, roadmaps and user research.
+    keywords: [product, prd, requirements, roadmap, user story, discovery, feature spec, product manager, prioritization, user research, specification]
+  project-management:
+    definition: Planning and tracking work - tasks, sprints, issues, status reports and coordination of people.
+    keywords: [project, task, sprint, jira, linear, kanban, planning, status report, milestone, issue tracking, standup, scrum, agile]
+  marketing:
+    definition: Reaching and growing an audience - campaigns, SEO, social media, advertising, brand and growth.
+    keywords: [marketing, seo, social media, campaign, ads, growth, brand, newsletter, landing page, content marketing, analytics, email marketing, positioning]
+  sales:
+    definition: Selling - prospecting, outreach, CRM, proposals, pipelines and closing deals.
+    keywords: [sales, prospecting, outreach, crm, lead, cold email, proposal, pipeline, deal, b2b, account executive, sales call, pricing]
+  customer-support:
+    definition: Helping customers after the sale - support tickets, help desks, knowledge bases and customer success.
+    keywords: [support, customer service, ticket, helpdesk, zendesk, faq, customer success, knowledge base, chat support, onboarding customers]
+  content-writing:
+    definition: Producing written content - articles, copywriting, editing, documentation prose and translation.
+    keywords: [writing, copywriting, blog, article, editing, proofreading, documentation, translation, storytelling, tone of voice, technical writing]
+  research:
+    definition: Finding and synthesising information - web research, literature review, competitive and market analysis.
+    keywords: [research, web search, literature review, competitive analysis, market research, deep research, citations, summarize sources, investigation]
+  finance-accounting:
+    definition: Money matters - accounting, bookkeeping, financial analysis, invoicing, budgeting and tax.
+    keywords: [finance, accounting, invoice, budget, tax, financial model, bookkeeping, cash flow, valuation, investment, payments, cfo]
+  legal-compliance:
+    definition: Law and regulation - contracts, privacy, GDPR, regulatory compliance and policies.
+    keywords: [legal, contract, gdpr, compliance, privacy policy, terms of service, regulation, nda, lawyer, license, ai act, risk]
+  hr-recruiting:
+    definition: People operations - hiring, interviews, onboarding employees, performance and HR policies.
+    keywords: [hr, recruiting, hiring, interview, candidate, job description, onboarding, employee, performance review, talent, resume]
+  operations:
+    definition: Running a business - processes, operations, procurement, logistics, internal tooling and business automation.
+    keywords: [operations, process, sop, automation, workflow, procurement, logistics, supply chain, back office, business process, vendor management]
+  documents-office:
+    definition: Office documents and files - PDF, Word, Excel, PowerPoint, forms, spreadsheets and presentations.
+    keywords: [pdf, docx, word, excel, xlsx, powerpoint, pptx, spreadsheet, form filling, presentation, slides, document conversion]
+  media-creative:
+    definition: Creating images, video, audio, music and other creative or generative media.
+    keywords: [image, video, audio, music, generative art, illustration, animation, photo, podcast, gif, canvas, creative, 3d]
+  education-learning:
+    definition: Teaching and learning - tutoring, courses, explanations, quizzes and study aids.
+    keywords: [education, learning, tutor, course, teaching, quiz, flashcards, student, curriculum, explain, lesson]
+  personal-productivity:
+    definition: Helping one person get their own work done - notes, email, calendar, habits and personal knowledge management.
+    keywords: [productivity, notes, email, calendar, todo, personal assistant, obsidian, journaling, time management, inbox, reminders]
+  agent-building:
+    definition: Making skills and agents themselves - authoring skills, orchestration, memory, context engineering, harness configuration and evaluation of agents.
+    keywords: [skill creator, agent, subagent, orchestration, multi-agent, memory, context engineering, mcp, hooks, claude code, evaluation, prompt library, plugin development, meta]
+  industry-specific:
+    definition: Work tied to one industry (healthcare, real estate, e-commerce, gaming and so on); the industry goes into tags.
+    keywords: [healthcare, medical, real estate, ecommerce, retail, gaming, game development, blockchain, crypto, biology, chemistry, insurance, manufacturing, automotive]
+  other:
+    definition: Anything that fits none of the domains above.
+    keywords: []
+
+platforms:
+  agent-skills: The portable SKILL.md standard read by several harnesses.
+  claude-code: Anthropic's Claude Code command-line harness.
+  claude-apps: Claude desktop, web and mobile apps.
+  claude-agent-sdk: Anthropic's Claude Agent SDK.
+  codex: OpenAI Codex CLI.
+  cursor: The Cursor editor.
+  gemini-cli: Google's Gemini CLI.
+  copilot: GitHub Copilot.
+  opencode: The OpenCode harness.
+  windsurf: The Windsurf editor.
+  openai-agents-sdk: OpenAI Agents SDK.
+  crewai: The CrewAI framework.
+  langgraph: The LangGraph framework.
+  autogen: Microsoft AutoGen.
+  n8n: The n8n automation platform.
+  generic: Plain prompts or Markdown usable anywhere.
+
+source_types:
+  aggregator: A site or directory indexing items hosted elsewhere.
+  marketplace: Sells or distributes items it hosts, paid ones included.
+  registry: An official or package registry with an API.
+  awesome-list: A curated list of links.
+  collection: A repository holding many ingredients.
+  project: A repository that is one system or framework.
+  vendor: An official vendor repository or documentation.
+  community: A forum, newsletter or channel that is a source of leads.
+
+source_statuses:
+  discovered: We know it exists; nothing done yet.
+  queued: Decided to harvest it.
+  harvested: Its ingredients are in the registry.
+  mined: An aggregator or list whose leads were extracted into sources/.
+  partial: Harvested in part; the note says which part.
+  skipped: In scope, not worth it now; the note says why.
+  out-of-scope: Outside the registry's scope; the note says why.
+  dead: Gone.
+
+# Fields below are closed too, but small enough that the contract lists them inline.
+access: [free, paid, mixed]
+priorities: [high, normal, low]
+pricing: [free, paid, freemium]
+scan_methods: [git-clone, api, scrape, manual]
+review_statuses: [unreviewed, reviewed, tried, recommended, rejected]

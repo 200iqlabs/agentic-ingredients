@@ -1,0 +1,52 @@
+# Settings of the registry tools (docs/contract.md). Paths are relative to the repository root.
+
+embedding:
+  # The model tag; a station may override it with the environment variable below.
+  # Vectors of two different tags are never compared: changing it means `registry.py index` again.
+  model: embeddinggemma-2:270m-q8_0-text
+  env_override: INGREDIENTS_EMBED_MODEL
+  dimensions: 768
+  ollama_url: http://127.0.0.1:11434
+  batch_size: 32
+  request_timeout_s: 600
+  keep_alive: 10m
+  # Text embedded for an ingredient and for a query (fields: name, kind, text, domains, tags, platforms / query).
+  # `text` is the summary when present, otherwise the author's description.
+  document_template: "title: {name} | text: {kind}. {text} Domains: {domains}. Tags: {tags}. Platforms: {platforms}."
+  query_template: "task: search result | query: {query}"
+  # Longest text sent for one ingredient, in characters (the model reads ~2k tokens).
+  max_text_chars: 2000
+
+classify:
+  # Domains are embedded as documents, an ingredient as a classification query.
+  domain_template: "title: {domain} | text: {definition} Keywords: {keywords}."
+  item_template: "task: classification | query: {name}. {kind}. {text}"
+  # A second and third domain are kept only when their score is within this margin of the first.
+  secondary_margin: 0.03
+
+paths:
+  sources: sources
+  searches: searches
+  ingredients: ingredients
+  catalog: catalog
+  ledger: LEDGER.md
+  index: index/ingredients.sqlite
+  embed_cache: .cache/embeddings.sqlite
+  clones: .cache/clones
+
+limits:
+  description_chars: 1000
+  # Files above this size are skipped by the harvester (never read).
+  max_file_bytes: 1000000
+  clone_timeout_s: 600
+  max_tags: 8
+  max_domains: 3
+  default_top: 10
+  # Main files smaller than this get no content_hash (an empty hooks.json is not a copy of another).
+  hash_min_bytes: 200
+  # Characters of the description shown in catalog/ and in `find` output.
+  snippet_chars: 180
+
+search_log:
+  # `search-log seen` reports earlier queries whose word overlap is at least this (0..1).
+  seen_threshold: 0.5
