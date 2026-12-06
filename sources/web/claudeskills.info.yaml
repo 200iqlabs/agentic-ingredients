@@ -10,7 +10,8 @@ access: free
 size: '51,921 items from 10,776 repos: 42,828 skills, 6,365 plugins, 2,179 subagents, 467 commands, 25
   hooks, 21 memory tools, 18 automations, 18 CLAUDE.md examples (API /meta, 2026-12-06)'
 status: partial
-status_note: 'trial run: stopped after 15 items (--limit)'
+status_note: https://claudeskills.info/claude-code-commands/directory/ listed nothing (layout changed?);
+  https://claudeskills.info/hooks/ listed nothing (layout changed?)
 priority: high
 discovered:
   on: 2026-12-06
@@ -80,5 +81,18 @@ scans:
   by: registry.py harvest (claudeskills)
   note: '15 listed, 15 taken, 15 seeds (origin not harvested), 0 matched to harvested ingredients, not
     read: trial run: stopped after 15 items (--limit)'
+- on: 2026-12-06
+  method: scrape
+  coverage: partial
+  found: 42898
+  listed: 51273
+  new: 6660
+  matched: 6972
+  by: registry.py harvest (claudeskills)
+  note: '51273 listed, 49870 taken, 42898 seeds (origin not harvested), 6972 matched to harvested ingredients,
+    2 skipped: page gone (404), not read: https://claudeskills.info/claude-code-commands/directory/ listed
+    nothing (layout changed?); https://claudeskills.info/hooks/ listed nothing (layout changed?); https://claudeskills.info/automations/
+    listed nothing (layout changed?); https://claudeskills.info/memory-tools/ listed nothing (layout changed?);
+    https://claudeskills.info/claude-md-examples/ listed nothing (layout changed?)'
 notes: '''stars'' in API results are repository stars of the source repo, not per-item. Best machine-readable
   entry point found today for subagents, commands and hooks.'
