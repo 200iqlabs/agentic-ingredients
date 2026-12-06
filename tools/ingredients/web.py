@@ -15,6 +15,7 @@ Nothing fetched is executed: callers parse JSON, XML or HTML as data.
 from __future__ import annotations
 
 import gzip
+import http.client
 import hashlib
 import json
 import re
@@ -179,6 +180,13 @@ class Fetcher:
                     delay *= 2
                     continue
                 raise RegistryError(f"{url}: {exc.reason}") from None
+            except (http.client.HTTPException, ConnectionError, TimeoutError) as exc:
+                # the connection dropped before or during the answer - transient, treated like an unreachable host
+                if attempt < self.retries:
+                    self.sleep(delay)
+                    delay *= 2
+                    continue
+                raise RegistryError(f"{url}: {exc}") from None
             if not robots and any(m in body[:5000] for m in CHALLENGE_MARKS[:3]):
                 raise Refused(url, "bot protection page instead of content")
             if keep is not None:
