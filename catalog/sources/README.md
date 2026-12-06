@@ -5,12 +5,12 @@
 | Source | Name | Ingredients | Stars |
 |---|---|---|---|
 | [web:claudeskills.info](web/claudeskills.info.md) | Claude Skills Hub (claudeskills.info) | 42898 |  |
+| [web:skills.sh](web/skills.sh.md) | skills.sh (The Agent Skills Directory, Vercel Lab… | 16148 |  |
 | [gh:sickn33/agentic-awesome-skills](gh/sickn33/agentic-awesome-skills.md) | sickn33/agentic-awesome-skills | 10738 | 50908 |
 | [web:skillagent.dev](web/skillagent.dev.md) | SkillAgent | 10082 |  |
 | [web:n8n.io](web/n8n.io.md) | n8n workflow templates | 9438 |  |
 | [web:geminicli.com/extensions](web/geminicli.com--extensions.md) | Gemini CLI Extensions gallery (official) | 6148 |  |
 | [gh:hashgraph-online/awesome-codex-plugins](gh/hashgraph-online/awesome-codex-plugins.md) | hashgraph-online/awesome-codex-plugins | 5038 | 1650 |
-| [web:skills.sh](web/skills.sh.md) | skills.sh (The Agent Skills Directory, Vercel Lab… | 2570 |  |
 | [gh:davila7/claude-code-templates](gh/davila7/claude-code-templates.md) | davila7/claude-code-templates | 1852 | 34833 |
 | [gh:davepoon/buildwithclaude](gh/davepoon/buildwithclaude.md) | davepoon/buildwithclaude | 1408 | 3834 |
 | [web:clawhub.ai](web/clawhub.ai.md) | ClawHub (OpenClaw registry) | 1190 |  |

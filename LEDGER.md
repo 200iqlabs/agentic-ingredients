@@ -8,23 +8,23 @@ Every place we know of, by status. A source is never deleted: a rejected one kee
 
 | Sources by status | | Ingredients by kind (copies excluded) | |
 |---|---|---|---|
-| discovered | 3471 | skill | 66360 |
+| discovered | 3671 | skill | 79938 |
 | queued | 0 | agent | 4813 |
-| harvested | 122 | command | 2653 |
+| harvested | 123 | command | 2653 |
 | mined | 16 | hook | 284 |
-| partial | 23 | mcp-server | 308 |
+| partial | 22 | mcp-server | 308 |
 | skipped | 34 | plugin | 13484 |
 | out-of-scope | 14 | team | 35 |
 | dead | 8 | system | 64 |
-| **all sources** | 3688 | workflow | 9459 |
+| **all sources** | 3888 | workflow | 9459 |
 |  |  | template | 2694 |
-|  |  | **all ingredients** | 100154 |
+|  |  | **all ingredients** | 113732 |
 
 ## Queue - 0 sources to harvest
 
 Nothing queued.
 
-## discovered (3471)
+## discovered (3671)
 
 | Source | Name | Type | Last scan | Found | Ingredients | Note |
 |---|---|---|---|---|---|---|
@@ -70,10 +70,12 @@ Nothing queued.
 | [gh:aaaaqwq/agi-super-team](https://github.com/aaaaqwq/agi-super-team) | aaaaqwq/agi-super-team | collection |  |  | 0 | web:geminicli.com/extensions |
 | [gh:aaddrick/attention-control](https://github.com/aaddrick/attention-control) | aaddrick/attention-control | collection |  |  | 0 | gh:heilcheng/awesome-agent-skills |
 | [gh:aaddrick/building-with-typesafe-jev](https://github.com/aaddrick/building-with-typesafe-jev) | aaddrick/building-with-typesafe-jev | collection |  |  | 0 | gh:heilcheng/awesome-agent-skills |
+| [gh:aahl/skills](https://github.com/aahl/skills) | aahl/skills | collection |  |  | 0 | web:skills.sh |
 | [gh:aannoo/claude-hook-comms](https://github.com/aannoo/claude-hook-comms) | aannoo/claude-hook-comms | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
 | [gh:aannoo/hcom](https://github.com/aannoo/hcom) | aannoo/hcom | collection |  |  | 0 | gh:awesome-opencode/awesome-opencode; gh:piebald-ai/awesome-gemini-cli; gh:roggeohta/awesome-codex-cli |
 | [gh:aaquib90/proxymail-qa-plugin](https://github.com/aaquib90/proxymail-qa-plugin) | aaquib90/proxymail-qa-plugin | collection |  |  | 0 | web:claude.com/plugins |
 | [gh:aaron-he-zhu/aaron-marketing-skills](https://github.com/aaron-he-zhu/aaron-marketing-skills) | aaron-he-zhu/aaron-marketing-skills | collection |  |  | 0 | gh:voltagent/awesome-agent-skills |
+| [gh:aaron-he-zhu/seo-geo-claude-skills](https://github.com/aaron-he-zhu/seo-geo-claude-skills) | aaron-he-zhu/seo-geo-claude-skills | collection |  |  | 0 | web:skills.sh |
 | [gh:aaronnat23/disp8ch](https://github.com/aaronnat23/disp8ch) | aaronnat23/disp8ch | collection |  |  | 0 | web:skillagent.dev |
 | [gh:aaronontheweb/dotnet-skills](https://github.com/aaronontheweb/dotnet-skills) | aaronontheweb/dotnet-skills | collection |  |  | 0 | web:skillagent.dev |
 | [gh:aaronpowell/github-copilot-dependabot-canvas](https://github.com/aaronpowell/github-copilot-dependabot-canvas) | aaronpowell/github-copilot-dependabot-canvas | collection |  |  | [1](catalog/sources/gh/aaronpowell/github-copilot-dependabot-canvas.md) | gh:github/awesome-copilot |
@@ -137,6 +139,7 @@ Nothing queued.
 | [gh:agentrhq/webcmd](https://github.com/agentrhq/webcmd) | agentrhq/webcmd | collection |  |  | 0 | gh:behisecc/awesome-claude-skills |
 | [gh:agentrq/agentrq](https://github.com/agentrq/agentrq) | agentrq/agentrq | collection |  |  | 0 | web:geminicli.com/extensions |
 | [gh:agents-squads/squads-cli](https://github.com/agents-squads/squads-cli) | agents-squads/squads-cli | collection |  |  | 0 | gh:piebald-ai/awesome-gemini-cli |
+| [gh:agents365-ai/365-skills](https://github.com/agents365-ai/365-skills) | agents365-ai/365-skills | collection |  |  | 0 | web:skills.sh |
 | [gh:agentskills/agentskills](https://github.com/agentskills/agentskills) | agentskills/agentskills | collection |  |  | 0 | gh:heilcheng/awesome-agent-skills |
 | [gh:agentsmd/agents.md](https://github.com/agentsmd/agents.md) | agentsmd/agents.md | collection |  |  | 0 | gh:roggeohta/awesome-codex-cli |
 | [gh:agentsmesh/agentsmesh](https://github.com/AgentsMesh/AgentsMesh) | agentsmesh/agentsmesh | collection |  |  | 0 | gh:roggeohta/awesome-codex-cli |
@@ -154,6 +157,8 @@ Nothing queued.
 | [gh:ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | ahujasid/mcp-for-blender | collection |  |  | 0 | gh:quemsah/awesome-claude-plugins |
 | [gh:ai-builder-club/skills](https://github.com/ai-builder-club/skills) | ai-builder-club/skills | collection |  |  | 0 | web:skillagent.dev |
 | [gh:ai-evals-course/evals-skills](https://github.com/ai-evals-course/evals-skills) | ai-evals-course/evals-skills | collection |  |  | 0 | web:skillagent.dev |
+| [gh:ai-native-camp/camp-2](https://github.com/ai-native-camp/camp-2) | ai-native-camp/camp-2 | collection |  |  | 0 | web:skills.sh |
+| [gh:aicodeking/deepseek-stack](https://github.com/aicodeking/deepseek-stack) | aicodeking/deepseek-stack | collection |  |  | 0 | web:skills.sh |
 | [gh:aicodertudou/claude-code-tudou](https://github.com/AICoderTudou/claude-code-tudou) | aicodertudou/claude-code-tudou | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
 | [gh:aident-ai/aident-skill](https://github.com/Aident-AI/aident-skill) | aident-ai/aident-skill | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
 | [gh:aidevgtm/gtm-cofounder](https://github.com/AIDevGTM/gtm-cofounder) | aidevgtm/gtm-cofounder | collection |  |  | 0 | gh:voltagent/awesome-agent-skills |
@@ -170,10 +175,12 @@ Nothing queued.
 | [gh:aiven/aiven-ai-plugins](https://github.com/aiven/aiven-ai-plugins) | aiven/aiven-ai-plugins | collection |  |  | [1](catalog/sources/gh/aiven/aiven-ai-plugins.md) | gh:anthropics/claude-plugins-official; web:claude.com/plugins |
 | [gh:aiworkskills/wechat-article-skills](https://github.com/aiworkskills/wechat-article-skills) | aiworkskills/wechat-article-skills | collection |  |  | 0 | web:skillagent.dev |
 | [gh:aixlehq/flow](https://github.com/AixleHQ/flow) | aixlehq/flow | collection |  |  | 0 | gh:piebald-ai/awesome-gemini-cli |
+| [gh:aj-geddes/useful-ai-prompts](https://github.com/aj-geddes/useful-ai-prompts) | aj-geddes/useful-ai-prompts | collection |  |  | 0 | web:skills.sh |
 | [gh:ajnart/self-host](https://github.com/ajnart/self-host) | ajnart/self-host | collection |  |  | 0 | gh:awesome-opencode/awesome-opencode; gh:behisecc/awesome-claude-skills; gh:hashgraph-online/awesome-codex-plugins; gh:… |
 | [gh:akii-technologies-ltd/akii-seo-ai-search-optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) | akii-technologies-ltd/akii-seo-ai-search-optimizer | collection |  |  | 0 | gh:voltagent/awesome-agent-skills |
 | [gh:akin-ozer/cc-devops-skills](https://github.com/akin-ozer/cc-devops-skills) | akin-ozer/cc-devops-skills | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
 | [gh:aklofas/kicad-happy](https://github.com/aklofas/kicad-happy) | aklofas/kicad-happy | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code; gh:voltagent/awesome-agent-skills; gh:hashgraph-online/awesome-codex-plugins; gh:r… |
+| [gh:aladicf/better-web-ui](https://github.com/aladicf/better-web-ui) | aladicf/better-web-ui | collection |  |  | 0 | web:skills.sh |
 | [gh:alapha888/session-handoff-kit](https://github.com/alapha888/session-handoff-kit) | alapha888/session-handoff-kit | collection |  |  | 0 | gh:piebald-ai/awesome-gemini-cli |
 | [gh:albertcollell-qurrent/pm-copilot-starter](https://github.com/albertcollell-qurrent/pm-copilot-starter) | pm-copilot-starter | project |  |  | 0 | search:github 'second brain claude code' |
 | [gh:alchaincyf/huashu-skills](https://github.com/alchaincyf/huashu-skills) | alchaincyf/huashu-skills | collection |  |  | 0 | search:github '--topic claude-code-skills --sort stars --limit 50' |
@@ -226,6 +233,7 @@ Nothing queued.
 | [gh:altorank/altorank](https://github.com/AltoRank/altorank) | altorank/altorank | collection |  |  | 0 | gh:piebald-ai/awesome-gemini-cli |
 | [gh:alvarosanchez/ocp](https://github.com/alvarosanchez/ocp) | alvarosanchez/ocp | collection |  |  | 0 | gh:awesome-opencode/awesome-opencode |
 | [gh:alvinunreal/oh-my-opencode-slim](https://github.com/alvinunreal/oh-my-opencode-slim) | alvinunreal/oh-my-opencode-slim | collection |  |  | 0 | gh:awesome-opencode/awesome-opencode |
+| [gh:am-will/codex-skills](https://github.com/am-will/codex-skills) | am-will/codex-skills | collection |  |  | 0 | web:skills.sh |
 | [gh:amadeusbio-ai/molecular_animation](https://github.com/AmadeusBio-ai/Molecular_Animation) | amadeusbio-ai/molecular_animation | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
 | [gh:amadeusitgroup/amadeus-travel-toolkit](https://github.com/amadeusitgroup/amadeus-travel-toolkit) | amadeusitgroup/amadeus-travel-toolkit | collection |  |  | 0 | web:claude.com/plugins |
 | [gh:amd/skills](https://github.com/amd/skills) | amd/skills | collection |  |  | [1](catalog/sources/gh/amd/skills.md) | gh:anthropics/claude-plugins-official; web:claude.com/plugins |
@@ -240,6 +248,7 @@ Nothing queued.
 | [gh:amirkiarafiei/subagent-cli-skills](https://github.com/amirkiarafiei/subagent-cli-skills) | amirkiarafiei/subagent-cli-skills | collection |  |  | 0 | gh:voltagent/awesome-agent-skills |
 | [gh:amplitude/mcp-marketplace](https://github.com/amplitude/mcp-marketplace) | amplitude/mcp-marketplace | collection |  |  | [1](catalog/sources/gh/amplitude/mcp-marketplace.md) | gh:anthropics/claude-plugins-official; web:claude.com/plugins |
 | [gh:amzn/selling-partner-agentic-toolkit](https://github.com/amzn/selling-partner-agentic-toolkit) | amzn/selling-partner-agentic-toolkit | collection |  |  | [1](catalog/sources/gh/amzn/selling-partner-agentic-toolkit.md) | gh:anthropics/claude-plugins-official; gh:anthropics/knowledge-work-plugins |
+| [gh:analogjs/angular-skills](https://github.com/analogjs/angular-skills) | analogjs/angular-skills | collection |  |  | 0 | web:skills.sh |
 | [gh:ananddtyagi/cc-marketplace](https://github.com/ananddtyagi/cc-marketplace) | ananddtyagi/cc-marketplace | collection |  |  | 0 | search:github 'plugin marketplace claude --sort stars --limit 50' |
 | [gh:anasfik/flutterguard](https://github.com/anasfik/FlutterGuard) | anasfik/flutterguard | collection |  |  | 0 | gh:voltagent/awesome-agent-skills |
 | [gh:anbeime/skill](https://github.com/anbeime/skill) | anbeime/skill | collection |  |  | 0 | search:github '--topic claude-skills --sort stars --limit 50' |
@@ -288,6 +297,7 @@ Nothing queued.
 | [gh:apache/magpie](https://github.com/apache/magpie) | apache/magpie | collection |  |  | 0 | web:geminicli.com/extensions |
 | [gh:apanchoo/agency-agents-professions](https://github.com/apanchoo/agency-agents-professions) | apanchoo/agency-agents-professions | collection |  |  | 0 | web:skillagent.dev |
 | [gh:apex-engine-dev/apex-verify](https://github.com/apex-engine-dev/apex-verify) | apex-engine-dev/apex-verify | collection |  |  | 0 | gh:piebald-ai/awesome-gemini-cli |
+| [gh:apidojo-io/apidojo-skills](https://github.com/apidojo-io/apidojo-skills) | apidojo-io/apidojo-skills | collection |  |  | 0 | web:skills.sh |
 | [gh:apify/agent-skills](https://github.com/apify/agent-skills) | apify/agent-skills | collection |  |  | 0 | web:skillagent.dev |
 | [gh:apify/apify-claude-code-plugin](https://github.com/apify/apify-claude-code-plugin) | apify/apify-claude-code-plugin | collection |  |  | 0 | web:claude.com/plugins |
 | [gh:apify/apify-github-copilot-plugin](https://github.com/apify/apify-github-copilot-plugin) | apify/apify-github-copilot-plugin | collection |  |  | [1](catalog/sources/gh/apify/apify-github-copilot-plugin.md) | gh:github/awesome-copilot |
@@ -318,11 +328,13 @@ Nothing queued.
 | [gh:arifszn/slide-wright](https://github.com/arifszn/slide-wright) | arifszn/slide-wright | collection |  |  | 0 | gh:voltagent/awesome-agent-skills; gh:heilcheng/awesome-agent-skills |
 | [gh:arilivigni/gh-skills-builder](https://github.com/arilivigni/gh-skills-builder) | arilivigni/gh-skills-builder | collection |  |  | [1](catalog/sources/gh/arilivigni/gh-skills-builder.md) | gh:github/awesome-copilot |
 | [gh:arisguimera/mobiai-core](https://github.com/arisguimera/mobiai-core) | arisguimera/mobiai-core | collection |  |  | 0 | web:geminicli.com/extensions |
+| [gh:arize-ai/arize-skills](https://github.com/arize-ai/arize-skills) | arize-ai/arize-skills | collection |  |  | 0 | web:skills.sh |
 | [gh:arjith/copilot-kubuntu-desktop-kit](https://github.com/arjith/copilot-kubuntu-desktop-kit) | arjith/copilot-kubuntu-desktop-kit | collection |  |  | [1](catalog/sources/gh/arjith/copilot-kubuntu-desktop-kit.md) | gh:github/awesome-copilot |
 | [gh:arjun988/blender-skills](https://github.com/arjun988/blender-skills) | arjun988/blender-skills | collection |  |  | 0 | web:skillagent.dev |
 | [gh:armanckeser/stard](https://github.com/armanckeser/stard) | armanckeser/stard | collection |  |  | 0 | gh:heilcheng/awesome-agent-skills |
 | [gh:armoriq/armorcodex](https://github.com/armoriq/armorCodex) | armoriq/armorcodex | collection |  |  | [1](catalog/sources/gh/armoriq/armorcodex.md) | gh:hashgraph-online/awesome-codex-plugins |
 | [gh:armoriq/armorgemini](https://github.com/armoriq/armorGemini) | armoriq/armorgemini | collection |  |  | 0 | gh:piebald-ai/awesome-gemini-cli; gh:piebald-ai/awesome-gemini-cli-extensions |
+| [gh:arnabbagxd/brand-building-skills](https://github.com/arnabbagxd/brand-building-skills) | arnabbagxd/brand-building-skills | collection |  |  | 0 | web:skills.sh |
 | [gh:arnav8452/atom](https://github.com/Arnav8452/atom) | arnav8452/atom | collection |  |  | 0 | gh:piebald-ai/awesome-gemini-cli |
 | [gh:arnavpisces/opencode-sidebar](https://github.com/arnavpisces/opencode-sidebar) | arnavpisces/opencode-sidebar | collection |  |  | 0 | gh:awesome-opencode/awesome-opencode |
 | [gh:arpitg1304/robotics-agent-skills](https://github.com/arpitg1304/robotics-agent-skills) | arpitg1304/robotics-agent-skills | collection |  |  | 0 | web:skillagent.dev |
@@ -337,15 +349,18 @@ Nothing queued.
 | [gh:ashishsinha1602/schemagate](https://github.com/ashishsinha1602/schemagate) | ashishsinha1602/schemagate | collection |  |  | 0 | web:geminicli.com/extensions |
 | [gh:ashutos1997/claude-design-auditor-skill](https://github.com/Ashutos1997/claude-design-auditor-skill) | ashutos1997/claude-design-auditor-skill | collection |  |  | 0 | gh:behisecc/awesome-claude-skills |
 | [gh:asklokesh/claudeskill-loki-mode](https://github.com/asklokesh/claudeskill-loki-mode) | asklokesh/claudeskill-loki-mode | collection |  |  | 0 | gh:travisvn/awesome-claude-skills |
+| [gh:asmartbear/asb-skills](https://github.com/asmartbear/asb-skills) | asmartbear/asb-skills | collection |  |  | 0 | web:skills.sh |
 | [gh:asoscan/aso-skills](https://github.com/ASOScan/aso-skills) | asoscan/aso-skills | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
 | [gh:aspiers/ai-config](https://github.com/aspiers/ai-config) | aspiers/ai-config | collection |  |  | 0 | web:skillagent.dev |
 | [gh:assafkip/claudemy](https://github.com/assafkip/claudemy) | assafkip/claudemy | collection |  |  | 0 | gh:voltagent/awesome-agent-skills; gh:behisecc/awesome-claude-skills |
+| [gh:assistant-ui/skills](https://github.com/assistant-ui/skills) | assistant-ui/skills | collection |  |  | 0 | web:skills.sh |
 | [gh:astro-han/claude-pace](https://github.com/Astro-Han/claude-pace) | astro-han/claude-pace | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
 | [gh:astro-han/karpathy-llm-wiki](https://github.com/Astro-Han/karpathy-llm-wiki) | astro-han/karpathy-llm-wiki | collection |  |  | 0 | gh:behisecc/awesome-claude-skills |
 | [gh:astronomer/agents](https://github.com/astronomer/agents) | astronomer/agents | collection |  |  | [1](catalog/sources/gh/astronomer/agents.md) | gh:anthropics/claude-plugins-official; web:claude.com/plugins |
 | [gh:asyncfuncai/ralph-wiggum-extension](https://github.com/asyncfuncai/ralph-wiggum-extension) | asyncfuncai/ralph-wiggum-extension | collection |  |  | 0 | web:geminicli.com/extensions |
 | [gh:asynkron/asynkron-skills](https://github.com/asynkron/asynkron-skills) | asynkron/asynkron-skills | collection |  |  | 0 | web:skillagent.dev |
 | [gh:asyntai/mcp-bridge](https://github.com/asyntai/mcp-bridge) | asyntai/mcp-bridge | collection |  |  | [1](catalog/sources/gh/asyntai/mcp-bridge.md) | gh:davepoon/buildwithclaude |
+| [gh:asyrafhussin/agent-skills](https://github.com/asyrafhussin/agent-skills) | asyrafhussin/agent-skills | collection |  |  | 0 | web:skills.sh |
 | [gh:ateymoori/oh-my-android](https://github.com/ateymoori/oh-my-android) | ateymoori/oh-my-android | collection |  |  | 0 | gh:behisecc/awesome-claude-skills; gh:heilcheng/awesome-agent-skills; gh:piebald-ai/awesome-gemini-cli |
 | [gh:athevon/genjutsu](https://github.com/AThevon/genjutsu) | athevon/genjutsu | collection |  |  | 0 | gh:behisecc/awesome-claude-skills |
 | [gh:athola/claude-night-market](https://github.com/athola/claude-night-market) | athola/claude-night-market | collection |  |  | 0 | web:skillagent.dev |
@@ -417,6 +432,7 @@ Nothing queued.
 | [gh:backblaze-labs/claude-skill-b2-cloud-storage](https://github.com/backblaze-labs/claude-skill-b2-cloud-storage) | backblaze-labs/claude-skill-b2-cloud-storage | collection |  |  | 0 | gh:heilcheng/awesome-agent-skills |
 | [gh:backloghq/backlog](https://github.com/backloghq/backlog) | backloghq/backlog | collection |  |  | 0 | gh:composio-community/awesome-claude-plugins |
 | [gh:backnotprop/plannotator](https://github.com/backnotprop/plannotator) | backnotprop/plannotator | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code; gh:awesome-opencode/awesome-opencode; gh:behisecc/awesome-claude-skills |
+| [gh:backnotprop/pstack](https://github.com/backnotprop/pstack) | backnotprop/pstack | collection |  |  | 0 | web:skills.sh |
 | [gh:backstabslash/goccc](https://github.com/backstabslash/goccc) | backstabslash/goccc | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
 | [gh:backtrue/thinkwithblack-skill](https://github.com/backtrue/thinkwithblack-skill) | backtrue/thinkwithblack-skill | collection |  |  | 0 | gh:voltagent/awesome-agent-skills; gh:heilcheng/awesome-agent-skills |
 | [gh:badlogic/pi-skills](https://github.com/badlogic/pi-skills) | badlogic/pi-skills | collection |  |  | 0 | gh:roggeohta/awesome-codex-cli |
@@ -448,6 +464,7 @@ Nothing queued.
 | [gh:ben-vargas/ai-sdk-provider-codex-cli](https://github.com/ben-vargas/ai-sdk-provider-codex-cli) | ben-vargas/ai-sdk-provider-codex-cli | collection |  |  | 0 | gh:roggeohta/awesome-codex-cli |
 | [gh:benchfleet/benchfleet-mcp](https://github.com/benchfleet/benchfleet-mcp) | benchfleet/benchfleet-mcp | collection |  |  | 0 | gh:piebald-ai/awesome-gemini-cli-extensions |
 | [gh:benchflow-ai/skillsbench](https://github.com/benchflow-ai/skillsbench) | benchflow-ai/skillsbench | collection |  |  | 0 | web:skillagent.dev |
+| [gh:bencium/bencium-marketplace](https://github.com/bencium/bencium-marketplace) | bencium/bencium-marketplace | collection |  |  | 0 | web:skills.sh |
 | [gh:bennfocus/codex-cli.el](https://github.com/bennfocus/codex-cli.el) | bennfocus/codex-cli.el | collection |  |  | 0 | gh:roggeohta/awesome-codex-cli |
 | [gh:bennypowers/cem](https://github.com/bennypowers/cem) | bennypowers/cem | collection |  |  | 0 | web:skillagent.dev |
 | [gh:benthompsondev/usageloop](https://github.com/benthompsondev/usageloop) | benthompsondev/usageloop | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
@@ -476,18 +493,22 @@ Nothing queued.
 | [gh:bitjaru/styleseed](https://github.com/bitjaru/styleseed) | bitjaru/styleseed | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
 | [gh:bitmovin/skills](https://github.com/bitmovin/skills) | bitmovin/skills | collection |  |  | 0 | web:claude.com/plugins |
 | [gh:bitwize-music-studio/claude-ai-music-skills](https://github.com/bitwize-music-studio/claude-ai-music-skills) | bitwize-music-studio/claude-ai-music-skills | collection |  |  | 0 | gh:voltagent/awesome-agent-skills; gh:behisecc/awesome-claude-skills |
+| [gh:bklit/bklit-ui](https://github.com/bklit/bklit-ui) | bklit/bklit-ui | collection |  |  | 0 | web:skills.sh |
 | [gh:blackrock/advisor-center-agent-skills](https://github.com/blackrock/advisor-center-agent-skills) | blackrock/advisor-center-agent-skills | collection |  |  | [1](catalog/sources/gh/blackrock/advisor-center-agent-skills.md) | gh:anthropics/claude-plugins-official; gh:anthropics/knowledge-work-plugins |
 | [gh:blacktop/ipsw-skill](https://github.com/blacktop/ipsw-skill) | blacktop/ipsw-skill | collection |  |  | 0 | web:geminicli.com/extensions |
+| [gh:blacktwist/social-media-skills](https://github.com/blacktwist/social-media-skills) | blacktwist/social-media-skills | collection |  |  | 0 | web:skills.sh |
 | [gh:blackwell-systems/agent-lsp](https://github.com/blackwell-systems/agent-lsp) | blackwell-systems/agent-lsp | collection |  |  | 0 | gh:behisecc/awesome-claude-skills |
 | [gh:blackwell-systems/gcf-codex-plugin](https://github.com/blackwell-systems/gcf-codex-plugin) | blackwell-systems/gcf-codex-plugin | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
 | [gh:blader/humanizer](https://github.com/blader/humanizer) | blader/humanizer | collection |  |  | 0 | search:github '--topic agent-skills --sort stars --limit 50'; web:claudemarketplaces.com; gh:voltagent/awesome-agent-sk… |
 | [gh:blaxel-ai/agent-skills](https://github.com/blaxel-ai/agent-skills) | blaxel-ai/agent-skills | collection |  |  | 0 | web:claude.com/plugins |
 | [gh:blockchainhb/launchfast_codex_plugin](https://github.com/BlockchainHB/launchfast_codex_plugin) | blockchainhb/launchfast_codex_plugin | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
+| [gh:blockmatic-icebox/basilic-skills](https://github.com/blockmatic-icebox/basilic-skills) | blockmatic-icebox/basilic-skills | collection |  |  | 0 | web:skills.sh |
 | [gh:blockvectra/mcp](https://github.com/blockvectra/mcp) | blockvectra/mcp | collection |  |  | 0 | gh:piebald-ai/awesome-gemini-cli; gh:piebald-ai/awesome-gemini-cli-extensions |
 | [gh:bloom-directory/bloom](https://github.com/bloom-directory/bloom) | bloom-directory/bloom | project |  |  | 0 | web:geminicli.com/extensions; gh:voltagent/awesome-agent-skills |
 | [gh:bloopai/vibe-kanban](https://github.com/BloopAI/vibe-kanban) | bloopai/vibe-kanban | collection |  |  | 0 | gh:awesome-opencode/awesome-opencode |
 | [gh:bluzername/claude-code-terminal-title](https://github.com/bluzername/claude-code-terminal-title) | bluzername/claude-code-terminal-title | collection |  |  | 0 | gh:behisecc/awesome-claude-skills |
 | [gh:bnc4vk/codex-tui-proof](https://github.com/bnc4vk/codex-tui-proof) | bnc4vk/codex-tui-proof | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
+| [gh:bobmatnyc/claude-mpm-skills](https://github.com/bobmatnyc/claude-mpm-skills) | bobmatnyc/claude-mpm-skills | collection |  |  | 0 | web:skills.sh |
 | [gh:boltz-bio/boltz-api-skills](https://github.com/boltz-bio/boltz-api-skills) | boltz-bio/boltz-api-skills | collection |  |  | [1](catalog/sources/gh/boltz-bio/boltz-api-skills.md) | gh:anthropics/claude-plugins-official |
 | [gh:bomx/distribb-skill](https://github.com/Bomx/distribb-skill) | bomx/distribb-skill | collection |  |  | 0 | gh:voltagent/awesome-agent-skills |
 | [gh:bonusly/bonusly-claude-plugin](https://github.com/bonusly/bonusly-claude-plugin) | bonusly/bonusly-claude-plugin | collection |  |  | 0 | web:claude.com/plugins |
@@ -504,11 +525,13 @@ Nothing queued.
 | [gh:brainblend-ai/atomic-agents](https://github.com/BrainBlend-AI/atomic-agents) | brainblend-ai/atomic-agents | collection |  |  | [1](catalog/sources/gh/brainblend-ai/atomic-agents.md) | gh:anthropics/claude-plugins-official |
 | [gh:brajendrak00068/agentic-ai-video-production](https://github.com/brajendrak00068/agentic-ai-video-production) | brajendrak00068/agentic-ai-video-production | collection |  |  | [1](catalog/sources/gh/brajendrak00068/agentic-ai-video-production.md) | gh:davepoon/buildwithclaude; gh:piebald-ai/awesome-gemini-cli-extensions |
 | [gh:brattlof/skillet](https://github.com/Brattlof/skillet) | brattlof/skillet | collection |  |  | 0 | gh:piebald-ai/awesome-gemini-cli |
+| [gh:brave/brave-search-skills](https://github.com/brave/brave-search-skills) | brave/brave-search-skills | collection |  |  | 0 | web:skills.sh |
 | [gh:breadstick-crumbs/fanout](https://github.com/Breadstick-Crumbs/fanout) | breadstick-crumbs/fanout | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
 | [gh:breaking-brake/cc-wf-studio](https://github.com/breaking-brake/cc-wf-studio) | breaking-brake/cc-wf-studio | collection |  |  | 0 | web:skillagent.dev |
 | [gh:brethofai/brethof-brain-client](https://github.com/BrethofAI/brethof-brain-client) | brethofai/brethof-brain-client | collection |  |  | 0 | gh:piebald-ai/awesome-gemini-cli |
 | [gh:bria-ai/bria-skill](https://github.com/Bria-AI/bria-skill) | bria-ai/bria-skill | collection |  |  | 0 | gh:behisecc/awesome-claude-skills; gh:heilcheng/awesome-agent-skills |
 | [gh:brianhuang813/clawd-actor](https://github.com/BrianHuang813/clawd-actor) | brianhuang813/clawd-actor | collection |  |  | [1](catalog/sources/gh/brianhuang813/clawd-actor.md) | gh:davepoon/buildwithclaude |
+| [gh:brianlovin/agent-config](https://github.com/brianlovin/agent-config) | brianlovin/agent-config | collection |  |  | 0 | web:skills.sh |
 | [gh:brianrwagner/ai-marketing-claude-code-skills](https://github.com/BrianRWagner/ai-marketing-claude-code-skills) | brianrwagner/ai-marketing-claude-code-skills | collection |  |  | 0 | gh:voltagent/awesome-agent-skills |
 | [gh:brianrwagner/ai-marketing-skills](https://github.com/BrianRWagner/ai-marketing-skills) | brianrwagner/ai-marketing-skills | collection |  |  | 0 | gh:heilcheng/awesome-agent-skills |
 | [gh:briansmith80/claude-code-status-bar](https://github.com/briansmith80/claude-code-status-bar) | briansmith80/claude-code-status-bar | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
@@ -538,14 +561,17 @@ Nothing queued.
 | [gh:bwhdx/brain-starter](https://github.com/bwhdx/brain-starter) | brain-starter | project |  |  | 0 | search:web 'second brain Claude Code Obsidian starter kit' |
 | [gh:byackee/muxbay](https://github.com/byackee/muxbay) | byackee/muxbay | collection |  |  | 0 | gh:piebald-ai/awesome-gemini-cli |
 | [gh:c5huracan/meyhem](https://github.com/c5huracan/meyhem) | c5huracan/meyhem | collection |  |  | 0 | gh:heilcheng/awesome-agent-skills |
+| [gh:caffeinelabs/skills](https://github.com/caffeinelabs/skills) | caffeinelabs/skills | collection |  |  | 0 | web:skills.sh |
 | [gh:caliber-ai-org/ai-setup](https://github.com/caliber-ai-org/ai-setup) | caliber-ai-org/ai-setup | collection |  |  | 0 | gh:roggeohta/awesome-codex-cli |
 | [gh:calle-ai/call-e-integrations](https://github.com/CALLE-AI/call-e-integrations) | calle-ai/call-e-integrations | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
 | [gh:callstackincubator/agent-skills](https://github.com/callstackincubator/agent-skills) | callstackincubator/agent-skills | vendor |  |  | 0 | known; gh:heilcheng/awesome-agent-skills; gh:roggeohta/awesome-codex-cli |
+| [gh:calm-north/seojuice-skills](https://github.com/calm-north/seojuice-skills) | calm-north/seojuice-skills | collection |  |  | 0 | web:skills.sh |
 | [gh:candorsystems/candor-finance](https://github.com/candorsystems/candor-finance) | candorsystems/candor-finance | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins; gh:piebald-ai/awesome-gemini-cli; gh:piebald-ai/awesome-gemini-cli-extensions |
 | [gh:canva-sdks/canva-skills](https://github.com/canva-sdks/canva-skills) | canva-sdks/canva-skills | collection |  |  | [1](catalog/sources/gh/canva-sdks/canva-skills.md) | gh:anthropics/claude-plugins-official; gh:anthropics/knowledge-work-plugins |
 | [gh:caopulan/notification-skill](https://github.com/caopulan/Notification-Skill) | caopulan/notification-skill | collection |  |  | 0 | gh:heilcheng/awesome-agent-skills |
 | [gh:cap-go/capgo-skills](https://github.com/Cap-go/capgo-skills) | cap-go/capgo-skills | collection |  |  | 0 | gh:voltagent/awesome-agent-skills; gh:behisecc/awesome-claude-skills |
 | [gh:cap-js/mcp-server](https://github.com/cap-js/mcp-server) | cap-js/mcp-server | collection |  |  | [1](catalog/sources/gh/cap-js/mcp-server.md) | gh:anthropics/claude-plugins-official; web:claude.com/plugins |
+| [gh:capawesome-team/skills](https://github.com/capawesome-team/skills) | capawesome-team/skills | collection |  |  | 0 | web:skills.sh |
 | [gh:carboneio/carbone-skill](https://github.com/carboneio/carbone-skill) | carboneio/carbone-skill | collection |  |  | [1](catalog/sources/gh/carboneio/carbone-skill.md) | gh:anthropics/claude-plugins-official; gh:anthropics/knowledge-work-plugins |
 | [gh:carlrannaberg/claudekit](https://github.com/carlrannaberg/claudekit) | carlrannaberg/claudekit | collection |  |  | 0 | search:github 'claude code hooks --sort stars --limit 50'; gh:hesreallyhim/awesome-claude-code |
 | [gh:carrasquelalex1/hipocampo](https://github.com/carrasquelalex1/hipocampo) | carrasquelalex1/hipocampo | collection |  |  | 0 | gh:awesome-opencode/awesome-opencode |
@@ -554,6 +580,7 @@ Nothing queued.
 | [gh:carsxe/carsxe-codex-plugin](https://github.com/carsxe/carsxe-codex-plugin) | carsxe/carsxe-codex-plugin | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
 | [gh:carta/plugins](https://github.com/carta/plugins) | carta/plugins | collection |  |  | [3](catalog/sources/gh/carta/plugins.md) | gh:anthropics/claude-plugins-official; web:claude.com/plugins; gh:anthropics/knowledge-work-plugins |
 | [gh:cassette-editor/oh-my-cassette](https://github.com/Cassette-Editor/oh-my-cassette) | cassette-editor/oh-my-cassette | collection |  |  | [1](catalog/sources/gh/cassette-editor/oh-my-cassette.md) | gh:awesome-opencode/awesome-opencode; gh:hashgraph-online/awesome-codex-plugins |
+| [gh:catalystbyzoho/agent-skills](https://github.com/catalystbyzoho/agent-skills) | catalystbyzoho/agent-skills | collection |  |  | 0 | web:skills.sh |
 | [gh:catalystbyzoho/claude-plugin](https://github.com/catalystbyzoho/claude-plugin) | catalystbyzoho/claude-plugin | collection |  |  | [1](catalog/sources/gh/catalystbyzoho/claude-plugin.md) | gh:anthropics/claude-plugins-official |
 | [gh:catalystbyzoho/copilot-plugin](https://github.com/catalystbyzoho/copilot-plugin) | catalystbyzoho/copilot-plugin | collection |  |  | [1](catalog/sources/gh/catalystbyzoho/copilot-plugin.md) | gh:github/awesome-copilot |
 | [gh:cathrynlavery/codex-skill](https://github.com/cathrynlavery/codex-skill) | cathrynlavery/codex-skill | collection |  |  | 0 | gh:roggeohta/awesome-codex-cli |
@@ -571,6 +598,7 @@ Nothing queued.
 | [gh:cerredz/vidbyte-memory](https://github.com/cerredz/vidbyte-memory) | cerredz/vidbyte-memory | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins; gh:piebald-ai/awesome-gemini-cli; gh:piebald-ai/awesome-gemini-cli-extensions |
 | [gh:ces107/agent-forge](https://github.com/Ces107/agent-forge) | ces107/agent-forge | collection |  |  | [1](catalog/sources/gh/ces107/agent-forge.md) | gh:davepoon/buildwithclaude |
 | [gh:cesarandreslopez/sidekick-for-claude-max](https://github.com/cesarandreslopez/sidekick-for-claude-max) | cesarandreslopez/sidekick-for-claude-max | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
+| [gh:cesartevisual/threejs-skills](https://github.com/cesartevisual/threejs-skills) | cesartevisual/threejs-skills | collection |  |  | 0 | web:skills.sh |
 | [gh:cexll/codex-mcp-server](https://github.com/cexll/codex-mcp-server) | cexll/codex-mcp-server | collection |  |  | 0 | gh:roggeohta/awesome-codex-cli |
 | [gh:chachamaru127/claude-code-harness](https://github.com/Chachamaru127/claude-code-harness) | chachamaru127/claude-code-harness | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
 | [gh:chadboyda/agent-gtm-skills](https://github.com/chadboyda/agent-gtm-skills) | chadboyda/agent-gtm-skills | collection |  |  | 0 | gh:heilcheng/awesome-agent-skills |
@@ -581,6 +609,7 @@ Nothing queued.
 | [gh:chanmeng666/archlang](https://github.com/ChanMeng666/archlang) | chanmeng666/archlang | collection |  |  | [1](catalog/sources/gh/chanmeng666/archlang.md) | gh:davepoon/buildwithclaude; gh:hashgraph-online/awesome-codex-plugins; gh:piebald-ai/awesome-gemini-cli; gh:piebald-ai… |
 | [gh:channelerh/codex-skin-packs](https://github.com/ChannelerH/codex-skin-packs) | channelerh/codex-skin-packs | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
 | [gh:chaosrealmsai/agent-cli-spec](https://github.com/ChaosRealmsAI/agent-cli-spec) | chaosrealmsai/agent-cli-spec | collection |  |  | 0 | gh:heilcheng/awesome-agent-skills |
+| [gh:charleswiltgen/axiom](https://github.com/charleswiltgen/axiom) | charleswiltgen/axiom | collection |  |  | 0 | web:skills.sh |
 | [gh:charlie85270/dorothy](https://github.com/Charlie85270/Dorothy) | charlie85270/dorothy | collection |  |  | 0 | gh:voltagent/awesome-agent-skills |
 | [gh:charlie947/motion-graphics-skills](https://github.com/charlie947/motion-graphics-skills) | charlie947/motion-graphics-skills | collection |  |  | 0 | web:skillagent.dev |
 | [gh:charlie947/social-media-skills](https://github.com/charlie947/social-media-skills) | charlie947/social-media-skills | collection |  |  | 0 | web:skillagent.dev |
@@ -589,6 +618,7 @@ Nothing queued.
 | [gh:chatway-app/chatway-mcp-server](https://github.com/chatway-app/chatway-mcp-server) | chatway-app/chatway-mcp-server | collection |  |  | 0 | web:claude.com/plugins |
 | [gh:chauncygu/collection-claude-code-source-code](https://github.com/chauncygu/collection-claude-code-source-code) | chauncygu/collection-claude-code-source-code | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
 | [gh:chdb-io/chdb-agent-plugin](https://github.com/chdb-io/chdb-agent-plugin) | chdb-io/chdb-agent-plugin | collection |  |  | 0 | web:claude.com/plugins |
+| [gh:cheaper-inference/omniroute](https://github.com/cheaper-inference/omniroute) | cheaper-inference/omniroute | collection |  |  | 0 | web:skills.sh |
 | [gh:checkly/checkly-plugin](https://github.com/checkly/checkly-plugin) | checkly/checkly-plugin | collection |  |  | 0 | web:claude.com/plugins |
 | [gh:checkout-page/ecommerce-skills](https://github.com/checkout-page/ecommerce-skills) | checkout-page/ecommerce-skills | collection |  |  | 0 | gh:voltagent/awesome-agent-skills |
 | [gh:chenhg5/cc-connect](https://github.com/chenhg5/cc-connect) | chenhg5/cc-connect | collection |  |  | 0 | gh:roggeohta/awesome-codex-cli |
@@ -600,6 +630,7 @@ Nothing queued.
 | [gh:choiyounggi/dev-loop](https://github.com/choiyounggi/dev-loop) | choiyounggi/dev-loop | collection |  |  | [1](catalog/sources/gh/choiyounggi/dev-loop.md) | gh:davepoon/buildwithclaude |
 | [gh:choiyounggi/groundwork](https://github.com/choiyounggi/groundwork) | choiyounggi/groundwork | collection |  |  | [2](catalog/sources/gh/choiyounggi/groundwork.md) | gh:davepoon/buildwithclaude |
 | [gh:choiyounggi/linkly](https://github.com/choiyounggi/linkly) | choiyounggi/linkly | collection |  |  | [2](catalog/sources/gh/choiyounggi/linkly.md) | gh:davepoon/buildwithclaude |
+| [gh:chrisbanes/skills](https://github.com/chrisbanes/skills) | chrisbanes/skills | collection |  |  | 0 | web:skills.sh |
 | [gh:chrisleyva/todo-slash-command](https://github.com/chrisleyva/todo-slash-command) | chrisleyva/todo-slash-command | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
 | [gh:chrisryugj/kordoc](https://github.com/chrisryugj/kordoc) | chrisryugj/kordoc | collection |  |  | [1](catalog/sources/gh/chrisryugj/kordoc.md) | gh:voltagent/awesome-agent-skills; gh:davepoon/buildwithclaude |
 | [gh:chrisryugj/korean-law-mcp](https://github.com/chrisryugj/korean-law-mcp) | chrisryugj/korean-law-mcp | collection |  |  | [1](catalog/sources/gh/chrisryugj/korean-law-mcp.md) | gh:davepoon/buildwithclaude |
@@ -632,10 +663,12 @@ Nothing queued.
 | [gh:clear-capabilities/agentic-security](https://github.com/clear-capabilities/agentic-security) | clear-capabilities/agentic-security | collection |  |  | 0 | web:geminicli.com/extensions |
 | [gh:cleatdev/cleat](https://github.com/cleatdev/cleat) | cleatdev/cleat | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
 | [gh:clensh/variantgate-agent](https://github.com/Clensh/variantgate-agent) | clensh/variantgate-agent | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins; gh:piebald-ai/awesome-gemini-cli; gh:piebald-ai/awesome-gemini-cli-extensions |
+| [gh:clerk/skills](https://github.com/clerk/skills) | clerk/skills | collection |  |  | 0 | web:skills.sh |
 | [gh:click6067-ship-it/token-tv](https://github.com/click6067-ship-it/token-tv) | click6067-ship-it/token-tv | collection |  |  | [1](catalog/sources/gh/click6067-ship-it/token-tv.md) | gh:davepoon/buildwithclaude |
 | [gh:clickhouse/agent-skills](https://github.com/ClickHouse/agent-skills) | clickhouse/agent-skills | collection |  |  | [1](catalog/sources/gh/clickhouse/agent-skills.md) | gh:anthropics/claude-plugins-official; gh:heilcheng/awesome-agent-skills |
 | [gh:clickhouse/clickhouse-claude-code-plugin](https://github.com/ClickHouse/clickhouse-claude-code-plugin) | clickhouse/clickhouse-claude-code-plugin | collection |  |  | [1](catalog/sources/gh/clickhouse/clickhouse-claude-code-plugin.md) | gh:anthropics/claude-plugins-official; gh:anthropics/knowledge-work-plugins |
 | [gh:clickhouse/loom](https://github.com/ClickHouse/loom) | clickhouse/loom | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins; gh:piebald-ai/awesome-gemini-cli; gh:piebald-ai/awesome-gemini-cli-extensions |
+| [gh:cline/skills](https://github.com/cline/skills) | cline/skills | collection |  |  | 0 | web:skills.sh |
 | [gh:clipugc/clipugc-cli](https://github.com/clipugc/ClipUGC-CLI) | clipugc/clipugc-cli | collection |  |  | 0 | gh:piebald-ai/awesome-gemini-cli; gh:piebald-ai/awesome-gemini-cli-extensions |
 | [gh:clivejefferies/mobile-debug-tools](https://github.com/clivejefferies/mobile-debug-tools) | clivejefferies/mobile-debug-tools | collection |  |  | [1](catalog/sources/gh/clivejefferies/mobile-debug-tools.md) | gh:davepoon/buildwithclaude |
 | [gh:clockworklabs/spacetimedb](https://github.com/clockworklabs/SpacetimeDB) | clockworklabs/spacetimedb | collection |  |  | 0 | gh:quemsah/awesome-claude-plugins |
@@ -663,10 +696,13 @@ Nothing queued.
 | [gh:codecoradev/uteke](https://github.com/codecoradev/uteke) | codecoradev/uteke | collection |  |  | 0 | web:geminicli.com/extensions |
 | [gh:coderabbitai/skills](https://github.com/coderabbitai/skills) | coderabbitai/skills | collection |  |  | [1](catalog/sources/gh/coderabbitai/skills.md) | gh:anthropics/claude-plugins-official; gh:voltagent/awesome-agent-skills; gh:heilcheng/awesome-agent-skills |
 | [gh:codermagefox/claudecode-codex-subagents](https://github.com/CoderMageFox/claudecode-codex-subagents) | codermagefox/claudecode-codex-subagents | collection |  |  | 0 | gh:roggeohta/awesome-codex-cli |
+| [gh:codestable/codestable](https://github.com/codestable/codestable) | codestable/codestable | collection |  |  | 0 | web:skills.sh |
+| [gh:codewithmukesh/dotnet-agent-kit](https://github.com/codewithmukesh/dotnet-agent-kit) | codewithmukesh/dotnet-agent-kit | collection |  |  | 0 | web:skills.sh |
 | [gh:codexstar69/bug-hunter](https://github.com/codexstar69/bug-hunter) | codexstar69/bug-hunter | collection |  |  | 0 | gh:roggeohta/awesome-codex-cli |
 | [gh:codingmoh/open-codex](https://github.com/codingmoh/open-codex) | codingmoh/open-codex | collection |  |  | 0 | gh:roggeohta/awesome-codex-cli |
 | [gh:codspeedhq/codspeed](https://github.com/CodSpeedHQ/codspeed) | codspeedhq/codspeed | collection |  |  | [1](catalog/sources/gh/codspeedhq/codspeed.md) | gh:anthropics/claude-plugins-official |
 | [gh:coffeefuelbump/csv-data-summarizer-claude-skill](https://github.com/coffeefuelbump/csv-data-summarizer-claude-skill) | coffeefuelbump/csv-data-summarizer-claude-skill | collection |  |  | 0 | gh:behisecc/awesome-claude-skills; gh:heilcheng/awesome-agent-skills |
+| [gh:cognitedata/builder-skills](https://github.com/cognitedata/builder-skills) | cognitedata/builder-skills | collection |  |  | 0 | web:skills.sh |
 | [gh:cognyai/claude-code-marketing-skills](https://github.com/cognyai/claude-code-marketing-skills) | cognyai/claude-code-marketing-skills | collection |  |  | 0 | gh:behisecc/awesome-claude-skills; gh:heilcheng/awesome-agent-skills |
 | [gh:cohesivity-org/cohesivity-plugin](https://github.com/cohesivity-org/cohesivity-plugin) | cohesivity-org/cohesivity-plugin | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins; gh:piebald-ai/awesome-gemini-cli; gh:piebald-ai/awesome-gemini-cli-extensions |
 | [gh:coinpaprika/dexpaprika-mcp](https://github.com/coinpaprika/dexpaprika-mcp) | coinpaprika/dexpaprika-mcp | collection |  |  | 0 | web:geminicli.com/extensions |
@@ -704,9 +740,11 @@ Nothing queued.
 | [gh:contextstream/mcp-server](https://github.com/contextstream/mcp-server) | contextstream/mcp-server | collection |  |  | 0 | gh:awesome-opencode/awesome-opencode |
 | [gh:continuum-ai-corp/orcapromptvault](https://github.com/Continuum-AI-Corp/OrcaPromptVault) | continuum-ai-corp/orcapromptvault | collection |  |  | 0 | gh:piebald-ai/awesome-gemini-cli |
 | [gh:continuum-ai-corp/orcareplay](https://github.com/Continuum-AI-Corp/OrcaReplay) | continuum-ai-corp/orcareplay | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code; gh:voltagent/awesome-agent-skills; gh:awesome-opencode/awesome-opencode; gh:behise… |
+| [gh:convex/agent-skills](https://github.com/convex/agent-skills) | convex/agent-skills | collection |  |  | 0 | web:skills.sh |
 | [gh:cooklang/cooklang-skills](https://github.com/cooklang/cooklang-skills) | cooklang/cooklang-skills | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
 | [gh:copilot/concepts](https://github.com/copilot/concepts) | copilot/concepts | collection |  |  | 0 | gh:heilcheng/awesome-agent-skills |
 | [gh:copilotkit/copilotkit](https://github.com/CopilotKit/CopilotKit) | copilotkit/copilotkit | collection |  |  | 0 | gh:quemsah/awesome-claude-plugins |
+| [gh:coralogix/cx-cli](https://github.com/coralogix/cx-cli) | coralogix/cx-cli | collection |  |  | 0 | web:skills.sh |
 | [gh:coreyhaines31/makerskills](https://github.com/coreyhaines31/makerskills) | coreyhaines31/makerskills | collection |  |  | 0 | web:skillagent.dev |
 | [gh:cortexkit/opencode-magic-context](https://github.com/cortexkit/opencode-magic-context) | cortexkit/opencode-magic-context | collection |  |  | 0 | gh:awesome-opencode/awesome-opencode |
 | [gh:cosmoblk/email-marketing-bible](https://github.com/CosmoBlk/email-marketing-bible) | cosmoblk/email-marketing-bible | collection |  |  | 0 | gh:voltagent/awesome-agent-skills; gh:behisecc/awesome-claude-skills; gh:hashgraph-online/awesome-codex-plugins |
@@ -723,6 +761,7 @@ Nothing queued.
 | [gh:crawlbase/n8n-nodes-crawlbase](https://github.com/crawlbase/n8n-nodes-crawlbase) | crawlbase/n8n-nodes-crawlbase | collection |  |  | 0 | gh:voltagent/awesome-agent-skills |
 | [gh:creviolabs/crevio-mcp](https://github.com/creviolabs/crevio-mcp) | creviolabs/crevio-mcp | collection |  |  | 0 | gh:piebald-ai/awesome-gemini-cli-extensions |
 | [gh:crocodile-labs/openmoat](https://github.com/crocodile-labs/openmoat) | crocodile-labs/openmoat | collection |  |  | 0 | gh:piebald-ai/awesome-gemini-cli |
+| [gh:crontap/skills](https://github.com/crontap/skills) | crontap/skills | collection |  |  | 0 | web:skills.sh |
 | [gh:crowdsecurity/crowdsec-skill](https://github.com/crowdsecurity/crowdsec-skill) | crowdsecurity/crowdsec-skill | collection |  |  | [1](catalog/sources/gh/crowdsecurity/crowdsec-skill.md) | gh:anthropics/claude-plugins-official |
 | [gh:crowdstrike/agentworks-skills](https://github.com/CrowdStrike/agentworks-skills) | crowdstrike/agentworks-skills | collection |  |  | [1](catalog/sources/gh/crowdstrike/agentworks-skills.md) | gh:github/awesome-copilot |
 | [gh:crowdstrike/falcon-mcp](https://github.com/crowdstrike/falcon-mcp) | crowdstrike/falcon-mcp | collection |  |  | 0 | web:geminicli.com/extensions |
@@ -741,10 +780,12 @@ Nothing queued.
 | [gh:curviate/curviate-plugin](https://github.com/curviate/curviate-plugin) | curviate/curviate-plugin | collection |  |  | [1](catalog/sources/gh/curviate/curviate-plugin.md) | gh:davepoon/buildwithclaude |
 | [gh:customerio/claude-plugin](https://github.com/customerio/claude-plugin) | customerio/claude-plugin | collection |  |  | 0 | web:claude.com/plugins |
 | [gh:cvelasquez/agent-workbench](https://github.com/cvelasquez/agent-workbench) | cvelasquez/agent-workbench | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code; gh:piebald-ai/awesome-gemini-cli |
+| [gh:cxuu/golang-skills](https://github.com/cxuu/golang-skills) | cxuu/golang-skills | collection |  |  | 0 | web:skills.sh |
 | [gh:cygnux-labs/tracekit](https://github.com/Cygnux-Labs/Tracekit) | cygnux-labs/tracekit | collection |  |  | [1](catalog/sources/gh/cygnux-labs/tracekit.md) | gh:davepoon/buildwithclaude |
 | [gh:cyperx84/claude-skills-mental-models](https://github.com/cyperx84/claude-skills-mental-models) | cyperx84/claude-skills-mental-models | collection |  |  | 0 | gh:voltagent/awesome-agent-skills |
 | [gh:cyphercodes/location-picker](https://github.com/cyphercodes/location-picker) | cyphercodes/location-picker | collection |  |  | 0 | gh:heilcheng/awesome-agent-skills |
 | [gh:cypress-io/ai-toolkit](https://github.com/cypress-io/ai-toolkit) | cypress-io/ai-toolkit | collection |  |  | 0 | gh:voltagent/awesome-agent-skills |
+| [gh:cyrusagents/cyrus](https://github.com/cyrusagents/cyrus) | cyrusagents/cyrus | collection |  |  | 0 | web:skills.sh |
 | [gh:cyucelen/isola](https://github.com/cyucelen/isola) | cyucelen/isola | collection |  |  | 0 | gh:heilcheng/awesome-agent-skills |
 | [gh:czarnak/totally-integrated-claude](https://github.com/czarnak/totally-integrated-claude) | czarnak/totally-integrated-claude | collection |  |  | 0 | web:geminicli.com/extensions |
 | [gh:d-shey/autoharness](https://github.com/D-Shey/autoharness) | d-shey/autoharness | collection |  |  | 0 | gh:piebald-ai/awesome-gemini-cli |
@@ -770,12 +811,14 @@ Nothing queued.
 | [gh:dargonlee/skill-switch](https://github.com/DargonLee/skill-switch) | dargonlee/skill-switch | collection |  |  | 0 | gh:roggeohta/awesome-codex-cli |
 | [gh:darkworldcoder/market-mirror](https://github.com/DarkWorldCoder/market-mirror) | darkworldcoder/market-mirror | collection |  |  | 0 | gh:piebald-ai/awesome-gemini-cli; gh:piebald-ai/awesome-gemini-cli-extensions |
 | [gh:darrenhinde/opencode-agents](https://github.com/darrenhinde/opencode-agents) | darrenhinde/opencode-agents | collection |  |  | 0 | gh:awesome-opencode/awesome-opencode |
+| [gh:dart-lang/skills](https://github.com/dart-lang/skills) | dart-lang/skills | collection |  |  | 0 | web:skills.sh |
 | [gh:dash0hq/agent-skills](https://github.com/dash0hq/agent-skills) | dash0hq/agent-skills | collection |  |  | 0 | web:geminicli.com/extensions |
 | [gh:dash0hq/dash0-agent-plugin](https://github.com/dash0hq/dash0-agent-plugin) | dash0hq/dash0-agent-plugin | collection |  |  | [1](catalog/sources/gh/dash0hq/dash0-agent-plugin.md) | gh:anthropics/claude-plugins-official |
 | [gh:data-x-api/skills](https://github.com/data-x-api/skills) | data-x-api/skills | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
 | [gh:databricks-solutions/consort](https://github.com/databricks-solutions/consort) | databricks-solutions/consort | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
 | [gh:databricks/databricks-agent-skills](https://github.com/databricks/databricks-agent-skills) | databricks/databricks-agent-skills | collection |  |  | [1](catalog/sources/gh/databricks/databricks-agent-skills.md) | gh:anthropics/claude-plugins-official; search:github 'copilot skills plugins --sort stars --limit 50' |
 | [gh:databuddy-analytics/skills](https://github.com/databuddy-analytics/skills) | databuddy-analytics/skills | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins; gh:piebald-ai/awesome-gemini-cli-extensions |
+| [gh:datadog-labs/agent-skills](https://github.com/datadog-labs/agent-skills) | datadog-labs/agent-skills | collection |  |  | 0 | web:skills.sh |
 | [gh:datadog-labs/claude-code-plugin](https://github.com/datadog-labs/claude-code-plugin) | datadog-labs/claude-code-plugin | collection |  |  | [1](catalog/sources/gh/datadog-labs/claude-code-plugin.md) | gh:anthropics/claude-plugins-official; gh:anthropics/knowledge-work-plugins |
 | [gh:datadog-labs/copilot-plugin](https://github.com/datadog-labs/copilot-plugin) | datadog-labs/copilot-plugin | collection |  |  | [1](catalog/sources/gh/datadog-labs/copilot-plugin.md) | gh:github/awesome-copilot |
 | [gh:datadrivenconstruction/ddc_skills_for_ai_agents_in_construction](https://github.com/datadrivenconstruction/ddc_skills_for_ai_agents_in_construction) | datadrivenconstruction/ddc_skills_for_ai_agents_i… | collection |  |  | 0 | web:skillagent.dev |
@@ -784,6 +827,7 @@ Nothing queued.
 | [gh:dataiku/dataiku-headless](https://github.com/dataiku/dataiku-headless) | dataiku/dataiku-headless | collection |  |  | 0 | web:claude.com/plugins |
 | [gh:datarobot-oss/datarobot-agent-skills](https://github.com/datarobot-oss/datarobot-agent-skills) | datarobot-oss/datarobot-agent-skills | collection |  |  | [1](catalog/sources/gh/datarobot-oss/datarobot-agent-skills.md) | gh:anthropics/claude-plugins-official; gh:anthropics/knowledge-work-plugins |
 | [gh:datopian/portaljs](https://github.com/datopian/portaljs) | datopian/portaljs | collection |  |  | 0 | web:skillagent.dev |
+| [gh:daveebbelaar/bama](https://github.com/daveebbelaar/bama) | daveebbelaar/bama | collection |  |  | 0 | web:skills.sh |
 | [gh:davidkaya/github-copilot-usage-insights](https://github.com/davidkaya/github-copilot-usage-insights) | davidkaya/github-copilot-usage-insights | collection |  |  | [1](catalog/sources/gh/davidkaya/github-copilot-usage-insights.md) | gh:github/awesome-copilot |
 | [gh:davidmosiah/delx-plugins](https://github.com/davidmosiah/delx-plugins) | davidmosiah/delx-plugins | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
 | [gh:davidondrej/skills](https://github.com/davidondrej/skills) | davidondrej/skills | collection |  |  | 0 | web:skillagent.dev |
@@ -792,6 +836,7 @@ Nothing queued.
 | [gh:dayuanjiang/next-ai-draw-io](https://github.com/DayuanJiang/next-ai-draw-io) | DayuanJiang/next-ai-draw-io | project |  |  | 0 | web:geminicli.com/extensions |
 | [gh:dazuiba/ccnotify](https://github.com/dazuiba/CCNotify) | dazuiba/ccnotify | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
 | [gh:dbalas/preview-lab](https://github.com/dbalas/preview-lab) | dbalas/preview-lab | collection |  |  | [1](catalog/sources/gh/dbalas/preview-lab.md) | gh:github/awesome-copilot; gh:hashgraph-online/awesome-codex-plugins; gh:piebald-ai/awesome-gemini-cli |
+| [gh:dceoy/speckit-agent-skills](https://github.com/dceoy/speckit-agent-skills) | dceoy/speckit-agent-skills | collection |  |  | 0 | web:skills.sh |
 | [gh:ddisisto/si](https://github.com/ddisisto/si) | ddisisto/si | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
 | [gh:deadinternetstudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) | deadinternetstudios/100x-engineer-skill | collection |  |  | [1](catalog/sources/gh/deadinternetstudios/100x-engineer-skill.md) | gh:voltagent/awesome-agent-skills; gh:davepoon/buildwithclaude |
 | [gh:deadwavewave/opencove](https://github.com/DeadWaveWave/opencove) | deadwavewave/opencove | collection |  |  | 0 | gh:roggeohta/awesome-codex-cli |
@@ -835,6 +880,7 @@ Nothing queued.
 | [gh:digidai/product-manager-skills](https://github.com/Digidai/product-manager-skills) | digidai/product-manager-skills | collection |  |  | 0 | gh:voltagent/awesome-agent-skills; gh:behisecc/awesome-claude-skills; gh:heilcheng/awesome-agent-skills |
 | [gh:digipulse-engineering/gaai-framework](https://github.com/digipulse-engineering/GAAI-framework) | digipulse-engineering/gaai-framework | collection |  |  | 0 | gh:roggeohta/awesome-codex-cli |
 | [gh:digital-process-tools/claude-remember](https://github.com/Digital-Process-Tools/claude-remember) | digital-process-tools/claude-remember | collection |  |  | [1](catalog/sources/gh/digital-process-tools/claude-remember.md) | gh:anthropics/claude-plugins-official |
+| [gh:digitalsamba/agent-video-toolkit](https://github.com/digitalsamba/agent-video-toolkit) | digitalsamba/agent-video-toolkit | collection |  |  | 0 | web:skills.sh |
 | [gh:digitalsamba/claude-code-video-toolkit](https://github.com/digitalsamba/claude-code-video-toolkit) | digitalsamba/claude-code-video-toolkit | collection |  |  | 0 | gh:behisecc/awesome-claude-skills |
 | [gh:dimillian/codexmonitor](https://github.com/Dimillian/CodexMonitor) | dimillian/codexmonitor | collection |  |  | 0 | gh:roggeohta/awesome-codex-cli |
 | [gh:dimillian/codexskillmanager](https://github.com/Dimillian/CodexSkillManager) | dimillian/codexskillmanager | collection |  |  | 0 | gh:roggeohta/awesome-codex-cli |
@@ -857,6 +903,7 @@ Nothing queued.
 | [gh:dkm0315/frappe-agent](https://github.com/Dkm0315/frappe-agent) | dkm0315/frappe-agent | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
 | [gh:dliedke/claudecodeextension](https://github.com/dliedke/ClaudeCodeExtension) | dliedke/claudecodeextension | collection |  |  | 0 | gh:roggeohta/awesome-codex-cli |
 | [gh:dmoshehun-prog/learn-from-materials](https://github.com/dmoshehun-prog/learn-from-materials) | dmoshehun-prog/learn-from-materials | collection |  |  | 0 | gh:voltagent/awesome-agent-skills |
+| [gh:doany-ai/skills](https://github.com/doany-ai/skills) | doany-ai/skills | collection |  |  | 0 | web:skills.sh |
 | [gh:docker/skills](https://github.com/docker/skills) | docker/skills | collection |  |  | 0 | web:geminicli.com/extensions |
 | [gh:docspring/docspring-agent-playbook](https://github.com/DocSpring/docspring-agent-playbook) | docspring/docspring-agent-playbook | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
 | [gh:docspring/skills](https://github.com/DocSpring/skills) | docspring/skills | collection |  |  | [1](catalog/sources/gh/docspring/skills.md) | gh:github/awesome-copilot |
@@ -869,6 +916,7 @@ Nothing queued.
 | [gh:domitorai/scarwise](https://github.com/DomitorAI/scarwise) | domitorai/scarwise | collection |  |  | 0 | gh:piebald-ai/awesome-gemini-cli |
 | [gh:donchitos/claude-code-game-studios](https://github.com/Donchitos/Claude-Code-Game-Studios) | Donchitos/Claude-Code-Game-Studios | project |  |  | 0 | search:github 'ai-agents skills --sort stars --limit 50'; gh:hesreallyhim/awesome-claude-code |
 | [gh:dongshuyan/compass-skills](https://github.com/dongshuyan/compass-skills) | dongshuyan/compass-skills | collection |  |  | 0 | web:skillagent.dev |
+| [gh:dontbesilent2025/dbskill](https://github.com/dontbesilent2025/dbskill) | dontbesilent2025/dbskill | collection |  |  | 0 | web:skills.sh |
 | [gh:dontpayfull/ainotate](https://github.com/dontpayfull/AInotate) | dontpayfull/ainotate | collection |  |  | [1](catalog/sources/gh/dontpayfull/ainotate.md) | gh:davepoon/buildwithclaude; gh:piebald-ai/awesome-gemini-cli-extensions |
 | [gh:dooly6276/claude-bulkhead](https://github.com/dooly6276/claude-bulkhead) | dooly6276/claude-bulkhead | collection |  |  | [1](catalog/sources/gh/dooly6276/claude-bulkhead.md) | gh:github/awesome-copilot; gh:davepoon/buildwithclaude; gh:hashgraph-online/awesome-codex-plugins; gh:piebald-ai/awesom… |
 | [gh:doomsday-network/bounty-guard](https://github.com/doomsday-network/bounty-guard) | doomsday-network/bounty-guard | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
@@ -907,6 +955,7 @@ Nothing queued.
 | [gh:dv04/dhi-orbit](https://github.com/Dv04/dhi-orbit) | dv04/dhi-orbit | collection |  |  | 0 | gh:piebald-ai/awesome-gemini-cli |
 | [gh:dvdsosa/scientific-writing-skills](https://github.com/dvdsosa/scientific-writing-skills) | dvdsosa/scientific-writing-skills | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
 | [gh:dvnghiem/flowdeck](https://github.com/DVNghiem/FlowDeck) | dvnghiem/flowdeck | collection |  |  | 0 | gh:awesome-opencode/awesome-opencode |
+| [gh:dylantarre/animation-principles](https://github.com/dylantarre/animation-principles) | dylantarre/animation-principles | collection |  |  | 0 | web:skills.sh |
 | [gh:dynatrace-oss/dynatrace-mcp](https://github.com/dynatrace-oss/dynatrace-mcp) | dynatrace-oss/dynatrace-mcp | collection |  |  | 0 | web:geminicli.com/extensions |
 | [gh:dynatrace/dynatrace-for-ai](https://github.com/Dynatrace/dynatrace-for-ai) | dynatrace/dynatrace-for-ai | collection |  |  | [1](catalog/sources/gh/dynatrace/dynatrace-for-ai.md) | gh:anthropics/claude-plugins-official |
 | [gh:dyoshikawa/rulesync](https://github.com/dyoshikawa/rulesync) | dyoshikawa/rulesync | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code; gh:piebald-ai/awesome-gemini-cli |
@@ -915,6 +964,7 @@ Nothing queued.
 | [gh:dzmitrys-dev/supamem](https://github.com/dzmitrys-dev/supamem) | dzmitrys-dev/supamem | collection |  |  | 0 | gh:awesome-opencode/awesome-opencode |
 | [gh:e2e-inc/e2e](https://github.com/e2e-inc/e2e) | e2e-inc/e2e | collection |  |  | [1](catalog/sources/gh/e2e-inc/e2e.md) | gh:github/awesome-copilot; gh:voltagent/awesome-agent-skills |
 | [gh:e2e-test-quest/uuv](https://github.com/e2e-test-quest/uuv) | e2e-test-quest/uuv | collection |  |  | 0 | web:geminicli.com/extensions |
+| [gh:eachlabs/skills](https://github.com/eachlabs/skills) | eachlabs/skills | collection |  |  | 0 | web:skills.sh |
 | [gh:earthtojake/text-to-cad](https://github.com/earthtojake/text-to-cad) | earthtojake/text-to-cad | project |  |  | 0 | web:geminicli.com/extensions; gh:quemsah/awesome-claude-plugins |
 | [gh:eastlondoner/cursor-tools](https://github.com/eastlondoner/cursor-tools) | eastlondoner/cursor-tools | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
 | [gh:easyjoy-technologies/omnifire-agent-plugin](https://github.com/EasyJoy-Technologies/omnifire-agent-plugin) | easyjoy-technologies/omnifire-agent-plugin | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
@@ -938,6 +988,8 @@ Nothing queued.
 | [gh:ehmo/platform-design-skills](https://github.com/ehmo/platform-design-skills) | ehmo/platform-design-skills | collection |  |  | 0 | gh:voltagent/awesome-agent-skills |
 | [gh:ejentum/ejentum-mcp](https://github.com/ejentum/ejentum-mcp) | ejentum/ejentum-mcp | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
 | [gh:el-frontend/software-engineering-skills](https://github.com/el-frontend/software-engineering-skills) | el-frontend/software-engineering-skills | collection |  |  | 0 | web:aitmpl.com |
+| [gh:el4cteo/blender-skills](https://github.com/el4cteo/blender-skills) | el4cteo/blender-skills | collection |  |  | 0 | web:skills.sh |
+| [gh:el4cteo/roblox-skills](https://github.com/el4cteo/roblox-skills) | el4cteo/roblox-skills | collection |  |  | 0 | web:skills.sh |
 | [gh:elastic/claude-plugin](https://github.com/elastic/claude-plugin) | elastic/claude-plugin | collection |  |  | 0 | web:claude.com/plugins |
 | [gh:elastic/gemini-cli-elasticsearch](https://github.com/elastic/gemini-cli-elasticsearch) | elastic/gemini-cli-elasticsearch | collection |  |  | 0 | web:geminicli.com/extensions |
 | [gh:eldorado-ling/opencode-handoff-p2p](https://github.com/Eldorado-ling/opencode-handoff-p2p) | eldorado-ling/opencode-handoff-p2p | collection |  |  | 0 | gh:awesome-opencode/awesome-opencode |
@@ -945,11 +997,13 @@ Nothing queued.
 | [gh:elementalsouls/claude-osint](https://github.com/elementalsouls/claude-osint) | elementalsouls/claude-osint | collection |  |  | 0 | web:skillagent.dev |
 | [gh:eleven-estudio/claude-pinboard](https://github.com/Eleven-Estudio/claude-pinboard) | eleven-estudio/claude-pinboard | collection |  |  | [1](catalog/sources/gh/eleven-estudio/claude-pinboard.md) | gh:davepoon/buildwithclaude |
 | [gh:elevenlabs/elevenlabs-mcp](https://github.com/elevenlabs/elevenlabs-mcp) | elevenlabs/elevenlabs-mcp | collection |  |  | 0 | web:geminicli.com/extensions |
+| [gh:elevenlabs/skills](https://github.com/elevenlabs/skills) | elevenlabs/skills | collection |  |  | 0 | web:skills.sh |
 | [gh:eli-alvarado/us-watchlist-alerts](https://github.com/eli-alvarado/us-watchlist-alerts) | eli-alvarado/us-watchlist-alerts | collection |  |  | 0 | gh:piebald-ai/awesome-gemini-cli |
 | [gh:eliasjunit/vibestretch](https://github.com/Eliasjunit/vibestretch) | eliasjunit/vibestretch | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
 | [gh:elirantutia/vibeyard](https://github.com/elirantutia/vibeyard) | elirantutia/vibeyard | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
 | [gh:elithril/blender-kiln](https://github.com/elithril/blender-kiln) | elithril/blender-kiln | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code; gh:voltagent/awesome-agent-skills; gh:behisecc/awesome-claude-skills |
 | [gh:elizaos/elizaos.github.io](https://github.com/elizaOS/elizaos.github.io) | elizaos/elizaos.github.io | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
+| [gh:elvisun/newsjack](https://github.com/elvisun/newsjack) | elvisun/newsjack | collection |  |  | 0 | web:skills.sh |
 | [gh:emanuele-web04/remodex](https://github.com/Emanuele-web04/remodex) | emanuele-web04/remodex | collection |  |  | 0 | gh:roggeohta/awesome-codex-cli |
 | [gh:emaynard/claude-family-history-research-skill](https://github.com/emaynard/claude-family-history-research-skill) | emaynard/claude-family-history-research-skill | collection |  |  | 0 | gh:behisecc/awesome-claude-skills |
 | [gh:emblemcompany/agent-skills](https://github.com/EmblemCompany/Agent-skills) | emblemcompany/agent-skills | collection |  |  | 0 | gh:behisecc/awesome-claude-skills |
@@ -957,6 +1011,7 @@ Nothing queued.
 | [gh:eminbudak/launch-film](https://github.com/EminBudak/launch-film) | eminbudak/launch-film | collection |  |  | [1](catalog/sources/gh/eminbudak/launch-film.md) | gh:github/awesome-copilot; gh:hashgraph-online/awesome-codex-plugins |
 | [gh:emotixco/claude-skills-founder](https://github.com/emotixco/claude-skills-founder) | emotixco/claude-skills-founder | collection |  |  | 0 | gh:voltagent/awesome-agent-skills |
 | [gh:en/copilot](https://github.com/en/copilot) | en/copilot | collection |  |  | 0 | gh:voltagent/awesome-agent-skills |
+| [gh:encoredev/skills](https://github.com/encoredev/skills) | encoredev/skills | collection |  |  | 0 | web:skills.sh |
 | [gh:endeavoryen/chrome-cdp-ex](https://github.com/EndeavorYen/chrome-cdp-ex) | endeavoryen/chrome-cdp-ex | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
 | [gh:endgame-labs/endgame-plugin](https://github.com/endgame-labs/endgame-plugin) | endgame-labs/endgame-plugin | collection |  |  | 0 | web:claude.com/plugins |
 | [gh:endorlabs/ai-plugins](https://github.com/endorlabs/ai-plugins) | endorlabs/ai-plugins | collection |  |  | [1](catalog/sources/gh/endorlabs/ai-plugins.md) | gh:anthropics/claude-plugins-official; web:claude.com/plugins |
@@ -964,6 +1019,7 @@ Nothing queued.
 | [gh:eneskeremaydin/seniormode](https://github.com/EnesKeremAYDIN/SeniorMode) | eneskeremaydin/seniormode | collection |  |  | [1](catalog/sources/gh/eneskeremaydin/seniormode.md) | gh:davepoon/buildwithclaude |
 | [gh:entireio/skills](https://github.com/entireio/skills) | entireio/skills | collection |  |  | 0 | web:geminicli.com/extensions |
 | [gh:entropy-data/dataproduct-builder-dbt](https://github.com/entropy-data/dataproduct-builder-dbt) | entropy-data/dataproduct-builder-dbt | collection |  |  | [1](catalog/sources/gh/entropy-data/dataproduct-builder-dbt.md) | gh:hashgraph-online/awesome-codex-plugins |
+| [gh:enzed/r3f-skills](https://github.com/enzed/r3f-skills) | enzed/r3f-skills | collection |  |  | 0 | web:skills.sh |
 | [gh:eon-io/claude-code-eon-plugin](https://github.com/eon-io/claude-code-eon-plugin) | eon-io/claude-code-eon-plugin | collection |  |  | 0 | web:claude.com/plugins |
 | [gh:epam/timebase-agent-plugins](https://github.com/epam/TimeBase-Agent-Plugins) | epam/timebase-agent-plugins | collection |  |  | [1](catalog/sources/gh/epam/timebase-agent-plugins.md) | gh:github/awesome-copilot |
 | [gh:ephraimduncan/opencode-cursor](https://github.com/ephraimduncan/opencode-cursor) | ephraimduncan/opencode-cursor | collection |  |  | 0 | gh:awesome-opencode/awesome-opencode |
@@ -974,6 +1030,7 @@ Nothing queued.
 | [gh:epicsagas/velith](https://github.com/epicsagas/Velith) | epicsagas/velith | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
 | [gh:epoko77-ai/im-not-ai](https://github.com/epoko77-ai/im-not-ai) | epoko77-ai/im-not-ai | collection |  |  | 0 | web:geminicli.com/extensions |
 | [gh:equibles/equibles-claude-plugin](https://github.com/equibles/equibles-claude-plugin) | equibles/equibles-claude-plugin | collection |  |  | 0 | web:claude.com/plugins |
+| [gh:equinor/fusion-skills](https://github.com/equinor/fusion-skills) | equinor/fusion-skills | collection |  |  | 0 | web:skills.sh |
 | [gh:erfouni/solidworks-gpt-plugin](https://github.com/Erfouni/solidworks-GPT-plugin) | erfouni/solidworks-gpt-plugin | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
 | [gh:ericandrechek/pacer](https://github.com/EricAndrechek/Pacer) | ericandrechek/pacer | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
 | [gh:ericbuess/claude-code-docs](https://github.com/ericbuess/claude-code-docs) | ericbuess/claude-code-docs | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
@@ -1023,6 +1080,7 @@ Nothing queued.
 | [gh:fainir/plainer-code](https://github.com/fainir/plainer-code) | fainir/plainer-code | collection |  |  | 0 | gh:piebald-ai/awesome-gemini-cli-extensions |
 | [gh:fainir/recall](https://github.com/fainir/recall) | fainir/recall | collection |  |  | 0 | gh:piebald-ai/awesome-gemini-cli; gh:piebald-ai/awesome-gemini-cli-extensions |
 | [gh:fal-ai-community/skills](https://github.com/fal-ai-community/skills) | fal-ai-community/skills | collection |  |  | 0 | gh:heilcheng/awesome-agent-skills |
+| [gh:fandhe-ai/agent-cli-skills](https://github.com/fandhe-ai/agent-cli-skills) | fandhe-ai/agent-cli-skills | collection |  |  | 0 | web:skills.sh |
 | [gh:farion1231/cc-switch](https://github.com/farion1231/cc-switch) | farion1231/cc-switch | collection |  |  | 0 | gh:roggeohta/awesome-codex-cli |
 | [gh:fastcrw/crw](https://github.com/fastcrw/crw) | fastcrw/crw | collection |  |  | 0 | gh:heilcheng/awesome-agent-skills |
 | [gh:fastly/fastly-agent-toolkit](https://github.com/fastly/fastly-agent-toolkit) | fastly/fastly-agent-toolkit | collection |  |  | [1](catalog/sources/gh/fastly/fastly-agent-toolkit.md) | gh:anthropics/claude-plugins-official; gh:anthropics/knowledge-work-plugins |
@@ -1046,6 +1104,7 @@ Nothing queued.
 | [gh:feraterra/feraterra-sdk](https://github.com/FeraTerra/feraterra-sdk) | feraterra/feraterra-sdk | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
 | [gh:ferdinandobons/startup-skill](https://github.com/ferdinandobons/startup-skill) | ferdinandobons/startup-skill | collection |  |  | 0 | web:skillagent.dev |
 | [gh:ferrumclaudepilgrim/claude-code-android](https://github.com/ferrumclaudepilgrim/claude-code-android) | ferrumclaudepilgrim/claude-code-android | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
+| [gh:fetcher-sh/fetcher-skills](https://github.com/fetcher-sh/fetcher-skills) | fetcher-sh/fetcher-skills | collection |  |  | 0 | web:skills.sh |
 | [gh:fetchproof/skill](https://github.com/fetchproof/skill) | fetchproof/skill | collection |  |  | [1](catalog/sources/gh/fetchproof/skill.md) | gh:hashgraph-online/awesome-codex-plugins |
 | [gh:fibtecltd/fibtec-docugen-plugin](https://github.com/fibtecltd/fibtec-docugen-plugin) | fibtecltd/fibtec-docugen-plugin | collection |  |  | 0 | web:claude.com/plugins |
 | [gh:fibtecltd/fibtec-etlgen-plugin](https://github.com/fibtecltd/fibtec-etlgen-plugin) | fibtecltd/fibtec-etlgen-plugin | collection |  |  | 0 | web:claude.com/plugins |
@@ -1062,6 +1121,7 @@ Nothing queued.
 | [gh:firecrawl/firecrawl-claude-plugin](https://github.com/firecrawl/firecrawl-claude-plugin) | firecrawl/firecrawl-claude-plugin | collection |  |  | [1](catalog/sources/gh/firecrawl/firecrawl-claude-plugin.md) | gh:anthropics/claude-plugins-official |
 | [gh:firecrawl/firecrawl-codex-plugin](https://github.com/firecrawl/firecrawl-codex-plugin) | firecrawl/firecrawl-codex-plugin | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
 | [gh:firecrawl/firecrawl-mcp-server](https://github.com/firecrawl/firecrawl-mcp-server) | firecrawl/firecrawl-mcp-server | collection |  |  | 0 | gh:piebald-ai/awesome-gemini-cli |
+| [gh:firecrawl/firecrawl-workflows](https://github.com/firecrawl/firecrawl-workflows) | firecrawl/firecrawl-workflows | collection |  |  | 0 | web:skills.sh |
 | [gh:firecrawl/skills](https://github.com/firecrawl/skills) | firecrawl/skills | collection |  |  | 0 | gh:heilcheng/awesome-agent-skills |
 | [gh:firespring/givesource](https://github.com/firespring/givesource) | firespring/givesource | collection |  |  | 0 | web:skillagent.dev |
 | [gh:firetiger-oss/claude-plugin](https://github.com/firetiger-oss/claude-plugin) | firetiger-oss/claude-plugin | collection |  |  | 0 | web:claude.com/plugins |
@@ -1105,6 +1165,7 @@ Nothing queued.
 | [gh:freeman14/shotboard-mcp](https://github.com/freeman14/shotboard-mcp) | freeman14/shotboard-mcp | collection |  |  | 0 | gh:piebald-ai/awesome-gemini-cli |
 | [gh:freepeak/leankg](https://github.com/freepeak/leankg) | freepeak/leankg | collection |  |  | 0 | web:geminicli.com/extensions |
 | [gh:freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2) | freestylefly/awesome-gpt-image-2 | collection |  |  | 0 | gh:quemsah/awesome-claude-plugins |
+| [gh:freshtechbro/claudedesignskills](https://github.com/freshtechbro/claudedesignskills) | freshtechbro/claudedesignskills | collection |  |  | 0 | web:skills.sh |
 | [gh:frihet-io/frihet-mcp](https://github.com/Frihet-io/frihet-mcp) | frihet-io/frihet-mcp | collection |  |  | 0 | gh:voltagent/awesome-agent-skills |
 | [gh:frmoretto/clarity-gate](https://github.com/frmoretto/clarity-gate) | frmoretto/clarity-gate | collection |  |  | 0 | gh:voltagent/awesome-agent-skills |
 | [gh:frmoretto/stream-coding](https://github.com/frmoretto/stream-coding) | frmoretto/stream-coding | collection |  |  | 0 | gh:heilcheng/awesome-agent-skills |
@@ -1112,6 +1173,7 @@ Nothing queued.
 | [gh:frumu-ai/tandem-codex-plugin](https://github.com/frumu-ai/tandem-codex-plugin) | frumu-ai/tandem-codex-plugin | collection |  |  | [1](catalog/sources/gh/frumu-ai/tandem-codex-plugin.md) | gh:hashgraph-online/awesome-codex-plugins |
 | [gh:fuergaosi233/claude-code-proxy](https://github.com/fuergaosi233/claude-code-proxy) | fuergaosi233/claude-code-proxy | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
 | [gh:fujibee/agmsg](https://github.com/fujibee/agmsg) | fujibee/agmsg | collection |  |  | 0 | gh:voltagent/awesome-agent-skills |
+| [gh:full-stack-skills/tauri-skills](https://github.com/full-stack-skills/tauri-skills) | full-stack-skills/tauri-skills | collection |  |  | 0 | web:skills.sh |
 | [gh:fullenrich/fullenrich-skills](https://github.com/fullenrich/fullenrich-skills) | fullenrich/fullenrich-skills | collection |  |  | 0 | web:claude.com/plugins |
 | [gh:fullselfbrowsing/fsb](https://github.com/fullselfbrowsing/FSB) | fullselfbrowsing/fsb | collection |  |  | 0 | gh:voltagent/awesome-agent-skills |
 | [gh:fullstorydev/fullstory-skills](https://github.com/fullstorydev/fullstory-skills) | fullstorydev/fullstory-skills | collection |  |  | [1](catalog/sources/gh/fullstorydev/fullstory-skills.md) | gh:anthropics/claude-plugins-official |
@@ -1133,6 +1195,7 @@ Nothing queued.
 | [gh:garethmanning/education-agent-skills](https://github.com/GarethManning/education-agent-skills) | garethmanning/education-agent-skills | collection |  |  | 0 | gh:voltagent/awesome-agent-skills; gh:hashgraph-online/awesome-codex-plugins |
 | [gh:garrytan/gbrain](https://github.com/garrytan/gbrain) | garrytan/gbrain | collection |  |  | 0 | gh:quemsah/awesome-claude-plugins |
 | [gh:garrytan/gstack](https://github.com/garrytan/gstack) | garrytan/gstack | project |  |  | [1](catalog/sources/gh/garrytan/gstack.md) | search:github '--topic agent-skills --sort stars --limit 50'; known; web:claudemarketplaces.com; gh:hesreallyhim/awesom… |
+| [gh:gasserane/personal-skills](https://github.com/gasserane/personal-skills) | gasserane/personal-skills | collection |  |  | 0 | web:skills.sh |
 | [gh:gastownhall/beads](https://github.com/gastownhall/beads) | gastownhall/beads | collection |  |  | 0 | gh:quemsah/awesome-claude-plugins |
 | [gh:gaurav-1313/codecall](https://github.com/GAURAV-1313/codecall) | gaurav-1313/codecall | collection |  |  | 0 | gh:voltagent/awesome-agent-skills; gh:piebald-ai/awesome-gemini-cli |
 | [gh:gc-ai-inc/gc-ai-claude-plugin](https://github.com/GC-AI-Inc/gc-ai-claude-plugin) | gc-ai-inc/gc-ai-claude-plugin | collection |  |  | [1](catalog/sources/gh/gc-ai-inc/gc-ai-claude-plugin.md) | gh:anthropics/claude-plugins-official; gh:anthropics/knowledge-work-plugins |
@@ -1180,20 +1243,25 @@ Nothing queued.
 | [gh:get-concord-ai/concord-mcp](https://github.com/Get-Concord-AI/concord-mcp) | get-concord-ai/concord-mcp | collection |  |  | 0 | gh:piebald-ai/awesome-gemini-cli |
 | [gh:get-convex/convex-backend-skill](https://github.com/get-convex/convex-backend-skill) | get-convex/convex-backend-skill | collection |  |  | 0 | web:claude.com/plugins |
 | [gh:getagentseal/codeburn](https://github.com/getagentseal/codeburn) | getagentseal/codeburn | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
+| [gh:getagentseal/founder-playbook](https://github.com/getagentseal/founder-playbook) | getagentseal/founder-playbook | collection |  |  | 0 | web:skills.sh |
 | [gh:getaxonflow/axonflow-codex-plugin](https://github.com/getaxonflow/axonflow-codex-plugin) | getaxonflow/axonflow-codex-plugin | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
+| [gh:getcargohq/cargo-skills](https://github.com/getcargohq/cargo-skills) | getcargohq/cargo-skills | collection |  |  | 0 | web:skills.sh |
 | [gh:getclera/mcp](https://github.com/getclera/mcp) | getclera/mcp | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins; gh:piebald-ai/awesome-gemini-cli |
 | [gh:getcrossbeam/crossbeam-claude-skills](https://github.com/getcrossbeam/crossbeam-claude-skills) | getcrossbeam/crossbeam-claude-skills | collection |  |  | 0 | web:claude.com/plugins |
 | [gh:getdevintern/devintern](https://github.com/getdevintern/devintern) | getdevintern/devintern | collection |  |  | 0 | gh:piebald-ai/awesome-gemini-cli |
 | [gh:gethrbr/context-tax](https://github.com/gethrbr/context-tax) | gethrbr/context-tax | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
 | [gh:getosmo/osmo-ai-plugins](https://github.com/getosmo/osmo-ai-plugins) | getosmo/osmo-ai-plugins | collection |  |  | 0 | gh:piebald-ai/awesome-gemini-cli; gh:piebald-ai/awesome-gemini-cli-extensions |
 | [gh:getpapi/papi](https://github.com/getpapi/papi) | getpapi/papi | collection |  |  | [1](catalog/sources/gh/getpapi/papi.md) | gh:davepoon/buildwithclaude |
+| [gh:getpaseo/paseo](https://github.com/getpaseo/paseo) | getpaseo/paseo | collection |  |  | 0 | web:skills.sh |
 | [gh:getpharon/pharon](https://github.com/getpharon/pharon) | getpharon/pharon | collection |  |  | [1](catalog/sources/gh/getpharon/pharon.md) | gh:davepoon/buildwithclaude |
 | [gh:getrunheed/runheed-plugin](https://github.com/getrunheed/runheed-plugin) | getrunheed/runheed-plugin | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins; gh:piebald-ai/awesome-gemini-cli; gh:piebald-ai/awesome-gemini-cli-extensions |
 | [gh:getsentry/cli](https://github.com/getsentry/cli) | getsentry/cli | collection |  |  | [1](catalog/sources/gh/getsentry/cli.md) | gh:anthropics/claude-plugins-official |
 | [gh:getsentry/plugin-claude](https://github.com/getsentry/plugin-claude) | getsentry/plugin-claude | collection |  |  | [1](catalog/sources/gh/getsentry/plugin-claude.md) | gh:anthropics/claude-plugins-official |
+| [gh:getsentry/sentry-for-ai](https://github.com/getsentry/sentry-for-ai) | getsentry/sentry-for-ai | collection |  |  | 0 | web:skills.sh |
 | [gh:getsupertab/claude-marketplace](https://github.com/getsupertab/claude-marketplace) | getsupertab/claude-marketplace | collection |  |  | [1](catalog/sources/gh/getsupertab/claude-marketplace.md) | gh:davepoon/buildwithclaude |
 | [gh:gettaskhold/taskhold-plugin](https://github.com/gettaskhold/taskhold-plugin) | gettaskhold/taskhold-plugin | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins; gh:piebald-ai/awesome-gemini-cli-extensions |
 | [gh:gfargo/tui-design-skill](https://github.com/gfargo/tui-design-skill) | gfargo/tui-design-skill | collection |  |  | 0 | gh:voltagent/awesome-agent-skills |
+| [gh:ghaida/intent](https://github.com/ghaida/intent) | ghaida/intent | collection |  |  | 0 | web:skills.sh |
 | [gh:ghiaog123/ai-native-sdlc](https://github.com/ghiaog123/ai-native-sdlc) | ghiaog123/ai-native-sdlc | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
 | [gh:giancarloerra/socraticode](https://github.com/giancarloerra/socraticode) | giancarloerra/socraticode | collection |  |  | 0 | web:geminicli.com/extensions |
 | [gh:giasip/giasip-skills](https://github.com/GiaSip/giasip-skills) | giasip/giasip-skills | collection |  |  | 0 | gh:voltagent/awesome-agent-skills |
@@ -1222,6 +1290,7 @@ Nothing queued.
 | [gh:glitternetwork/pinme](https://github.com/glitternetwork/pinme) | glitternetwork/pinme | collection |  |  | 0 | gh:behisecc/awesome-claude-skills |
 | [gh:global-database/mcp-server](https://github.com/global-database/mcp-server) | global-database/mcp-server | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins; gh:piebald-ai/awesome-gemini-cli-extensions |
 | [gh:global-solo/banking-access-index-mcp](https://github.com/global-solo/banking-access-index-mcp) | global-solo/banking-access-index-mcp | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
+| [gh:gmgnai/gmgn-skills](https://github.com/gmgnai/gmgn-skills) | gmgnai/gmgn-skills | collection |  |  | 0 | web:skills.sh |
 | [gh:gmh5225/awesome-skills](https://github.com/gmh5225/awesome-skills) | gmh5225/awesome-skills | collection |  |  | 0 | gh:roggeohta/awesome-codex-cli |
 | [gh:gmickel/sheets-cli](https://github.com/gmickel/sheets-cli) | gmickel/sheets-cli | collection |  |  | 0 | gh:heilcheng/awesome-agent-skills |
 | [gh:gmr/claude-status](https://github.com/gmr/claude-status) | gmr/claude-status | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
@@ -1230,6 +1299,7 @@ Nothing queued.
 | [gh:gokayfem/image-to-sculpt](https://github.com/gokayfem/image-to-sculpt) | gokayfem/image-to-sculpt | collection |  |  | 0 | web:geminicli.com/extensions |
 | [gh:gokayfem/shader-skills](https://github.com/gokayfem/shader-skills) | gokayfem/shader-skills | collection |  |  | 0 | web:geminicli.com/extensions |
 | [gh:gokayfem/video-to-blender](https://github.com/gokayfem/video-to-blender) | gokayfem/video-to-blender | collection |  |  | 0 | web:geminicli.com/extensions |
+| [gh:goldsky-io/goldsky-agent](https://github.com/goldsky-io/goldsky-agent) | goldsky-io/goldsky-agent | collection |  |  | 0 | web:skills.sh |
 | [gh:goldziher/basemind](https://github.com/Goldziher/basemind) | goldziher/basemind | collection |  |  | 0 | gh:awesome-opencode/awesome-opencode |
 | [gh:golproductions/check-gemini](https://github.com/golproductions/check-gemini) | golproductions/check-gemini | collection |  |  | 0 | gh:piebald-ai/awesome-gemini-cli |
 | [gh:gomarble-ai/marketing-agent](https://github.com/gomarble-ai/marketing-agent) | gomarble-ai/marketing-agent | collection |  |  | 0 | gh:voltagent/awesome-agent-skills |
@@ -1241,6 +1311,7 @@ Nothing queued.
 | [gh:google-github-actions/run-gemini-cli](https://github.com/google-github-actions/run-gemini-cli) | google-github-actions/run-gemini-cli | collection |  |  | 0 | gh:piebald-ai/awesome-gemini-cli |
 | [gh:google/agents-cli](https://github.com/google/agents-cli) | google/agents-cli | collection |  |  | 0 | web:skills.sh |
 | [gh:google/clasp](https://github.com/google/clasp) | google/clasp | collection |  |  | 0 | web:geminicli.com/extensions |
+| [gh:google/mantis](https://github.com/google/mantis) | google/mantis | collection |  |  | 0 | web:skills.sh |
 | [gh:googleapis/mcp-toolbox](https://github.com/googleapis/mcp-toolbox) | googleapis/mcp-toolbox | project |  |  | 0 | web:geminicli.com/extensions |
 | [gh:googlechrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) | googlechrome/modern-web-guidance | collection |  |  | [1](catalog/sources/gh/googlechrome/modern-web-guidance.md) | gh:anthropics/claude-plugins-official; web:geminicli.com/extensions; gh:anthropics/knowledge-work-plugins; gh:github/aw… |
 | [gh:googlecloudplatform/alloydb-omni-plugin](https://github.com/GoogleCloudPlatform/alloydb-omni-plugin) | GoogleCloudPlatform/alloydb-omni-plugin | collection |  |  | [1](catalog/sources/gh/googlecloudplatform/alloydb-omni-plugin.md) | web:claude.com/plugins; gh:google/skills |
@@ -1279,6 +1350,7 @@ Nothing queued.
 | [gh:gowtham012/pinpoint](https://github.com/gowtham012/pinpoint) | gowtham012/pinpoint | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
 | [gh:grafana/ai-marketplace](https://github.com/grafana/ai-marketplace) | grafana/ai-marketplace | collection |  |  | [3](catalog/sources/gh/grafana/ai-marketplace.md) | gh:anthropics/claude-plugins-official; web:claude.com/plugins; gh:anthropics/knowledge-work-plugins |
 | [gh:grafana/mcp-grafana](https://github.com/grafana/mcp-grafana) | grafana/mcp-grafana | collection |  |  | 0 | web:geminicli.com/extensions |
+| [gh:grafana/skills](https://github.com/grafana/skills) | grafana/skills | collection |  |  | 0 | web:skills.sh |
 | [gh:grahama1970/claude-code-mcp-enhanced](https://github.com/grahama1970/claude-code-mcp-enhanced) | grahama1970/claude-code-mcp-enhanced | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
 | [gh:grahama1970/claude-task-runner](https://github.com/grahama1970/claude-task-runner) | grahama1970/claude-task-runner | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
 | [gh:grain-team/grain-meeting-memory-plugin](https://github.com/grain-team/grain-meeting-memory-plugin) | grain-team/grain-meeting-memory-plugin | collection |  |  | 0 | web:claude.com/plugins |
@@ -1324,11 +1396,14 @@ Nothing queued.
 | [gh:hacks4snacks/tmforge](https://github.com/Hacks4Snacks/tmforge) | hacks4snacks/tmforge | collection |  |  | [1](catalog/sources/gh/hacks4snacks/tmforge.md) | gh:github/awesome-copilot |
 | [gh:hadifrt20/vouch](https://github.com/hadifrt20/vouch) | hadifrt20/vouch | collection |  |  | 0 | web:claude.com/plugins |
 | [gh:hagan/claudia-statusline](https://github.com/hagan/claudia-statusline) | hagan/claudia-statusline | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
+| [gh:hairyf/skills](https://github.com/hairyf/skills) | hairyf/skills | collection |  |  | 0 | web:skills.sh |
 | [gh:halberdllc/dank-meme-sounds](https://github.com/HalberdLLC/dank-meme-sounds) | halberdllc/dank-meme-sounds | collection |  |  | 0 | gh:piebald-ai/awesome-gemini-cli |
 | [gh:halberdllc/leadmerlin-mcp](https://github.com/HalberdLLC/leadmerlin-mcp) | halberdllc/leadmerlin-mcp | collection |  |  | 0 | gh:piebald-ai/awesome-gemini-cli |
 | [gh:haleclipse/ccometixline](https://github.com/Haleclipse/CCometixLine) | haleclipse/ccometixline | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
 | [gh:haleclipse/claudix](https://github.com/Haleclipse/Claudix) | haleclipse/claudix | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
 | [gh:haleclipse/codex-jetbrains](https://github.com/Haleclipse/Codex-JetBrains) | haleclipse/codex-jetbrains | collection |  |  | 0 | gh:roggeohta/awesome-codex-cli |
+| [gh:halt-catch-fire/mutiny](https://github.com/halt-catch-fire/mutiny) | halt-catch-fire/mutiny | collection |  |  | 0 | web:skills.sh |
+| [gh:halt-catch-fire/superpowers](https://github.com/halt-catch-fire/superpowers) | halt-catch-fire/superpowers | collection |  |  | 0 | web:skills.sh |
 | [gh:haltakov/rsa-audit](https://github.com/haltakov/rsa-audit) | rsa-audit | project |  |  | 0 | web:skillsmp.com |
 | [gh:hamidi-dev/opentab](https://github.com/hamidi-dev/opentab) | hamidi-dev/opentab | collection |  |  | 0 | gh:awesome-opencode/awesome-opencode |
 | [gh:hamza-aziz-ai/codex-claude-council](https://github.com/hamza-aziz-ai/codex-claude-council) | hamza-aziz-ai/codex-claude-council | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
@@ -1337,6 +1412,7 @@ Nothing queued.
 | [gh:hangsman/claude-code-source](https://github.com/hangsman/claude-code-source) | hangsman/claude-code-source | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
 | [gh:hanhuark/mechanical-engineering-research-skill](https://github.com/hanhuark/mechanical-engineering-research-skill) | hanhuark/mechanical-engineering-research-skill | collection |  |  | 0 | gh:voltagent/awesome-agent-skills; gh:hashgraph-online/awesome-codex-plugins |
 | [gh:hanshs474/movoa-mcp](https://github.com/hanshs474/movoa-mcp) | hanshs474/movoa-mcp | collection |  |  | [1](catalog/sources/gh/hanshs474/movoa-mcp.md) | gh:davepoon/buildwithclaude |
+| [gh:haowjy/creative-writing-skills](https://github.com/haowjy/creative-writing-skills) | haowjy/creative-writing-skills | collection |  |  | 0 | web:skills.sh |
 | [gh:happier-dev/happier](https://github.com/happier-dev/happier) | happier-dev/happier | collection |  |  | 0 | gh:awesome-opencode/awesome-opencode |
 | [gh:happy520ai/unified-ai-system](https://github.com/happy520ai/unified-ai-system) | happy520ai/unified-ai-system | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
 | [gh:harborrank/harborrank-skills](https://github.com/harborrank/harborrank-skills) | harborrank/harborrank-skills | collection |  |  | 0 | gh:piebald-ai/awesome-gemini-cli-extensions |
@@ -1357,6 +1433,7 @@ Nothing queued.
 | [gh:hdeibler/universal-design-principles](https://github.com/HDeibler/universal-design-principles) | hdeibler/universal-design-principles | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
 | [gh:headcrab/telecodex](https://github.com/Headcrab/telecodex) | headcrab/telecodex | collection |  |  | 0 | gh:roggeohta/awesome-codex-cli |
 | [gh:headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) | headroomlabs-ai/headroom | project |  |  | 0 | web:claudemarketplaces.com; gh:quemsah/awesome-claude-plugins |
+| [gh:hedera-dev/hedera-skills](https://github.com/hedera-dev/hedera-skills) | hedera-dev/hedera-skills | collection |  |  | 0 | web:skills.sh |
 | [gh:hedralab/eskill](https://github.com/hedralab/eskill) | hedralab/eskill | collection |  |  | 0 | gh:voltagent/awesome-agent-skills |
 | [gh:helius-labs/core-ai](https://github.com/helius-labs/core-ai) | helius-labs/core-ai | collection |  |  | 0 | gh:voltagent/awesome-agent-skills |
 | [gh:helloianneo/awesome-claude-code-skills](https://github.com/helloianneo/awesome-claude-code-skills) | helloianneo/awesome-claude-code-skills | awesome-list |  |  | 0 | search:github 'skills claude in:name --sort stars --limit 50' |
@@ -1378,6 +1455,7 @@ Nothing queued.
 | [gh:hesreallyhim/inkverse-fork](https://github.com/hesreallyhim/inkverse-fork) | hesreallyhim/inkverse-fork | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
 | [gh:heurema/signum](https://github.com/heurema/signum) | heurema/signum | collection |  |  | 0 | gh:piebald-ai/awesome-gemini-cli |
 | [gh:heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | heygen-com/hyperframes | collection |  |  | [1](catalog/sources/gh/heygen-com/hyperframes.md) | gh:anthropics/claude-plugins-official; web:geminicli.com/extensions; gh:voltagent/awesome-agent-skills; gh:piebald-ai/a… |
+| [gh:heygen-com/skills](https://github.com/heygen-com/skills) | heygen-com/skills | collection |  |  | 0 | web:skills.sh |
 | [gh:heymegabyte/agent-skills](https://github.com/heymegabyte/agent-skills) | heymegabyte/agent-skills | collection |  |  | 0 | gh:piebald-ai/awesome-gemini-cli |
 | [gh:heymrun/heym](https://github.com/heymrun/heym) | heymrun/heym | collection |  |  | 0 | gh:awesome-opencode/awesome-opencode |
 | [gh:heyrenan/showreel](https://github.com/HeyRenan/showreel) | heyrenan/showreel | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
@@ -1420,6 +1498,8 @@ Nothing queued.
 | [gh:huangjia2019/claude-code-engineering](https://github.com/huangjia2019/claude-code-engineering) | huangjia2019/claude-code-engineering | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
 | [gh:huangkiki/dailypaper-skills](https://github.com/huangkiki/dailypaper-skills) | huangkiki/dailypaper-skills | collection |  |  | 0 | web:skillagent.dev |
 | [gh:huangserva/claude-code-cli](https://github.com/huangserva/claude-code-cli) | huangserva/claude-code-cli | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
+| [gh:huaweicloud/huaweicloud-skills](https://github.com/huaweicloud/huaweicloud-skills) | huaweicloud/huaweicloud-skills | collection |  |  | 0 | web:skills.sh |
+| [gh:hubspot/agent-cli-skills](https://github.com/hubspot/agent-cli-skills) | hubspot/agent-cli-skills | collection |  |  | 0 | web:skills.sh |
 | [gh:hubspot/hubspot-mcp-plugins](https://github.com/HubSpot/hubspot-mcp-plugins) | hubspot/hubspot-mcp-plugins | collection |  |  | [1](catalog/sources/gh/hubspot/hubspot-mcp-plugins.md) | gh:anthropics/claude-plugins-official; gh:anthropics/knowledge-work-plugins |
 | [gh:hueyexe/opencode-ensemble](https://github.com/hueyexe/opencode-ensemble) | hueyexe/opencode-ensemble | collection |  |  | 0 | gh:awesome-opencode/awesome-opencode |
 | [gh:huggingface/diffusers](https://github.com/huggingface/diffusers) | huggingface/diffusers | collection |  |  | 0 | gh:quemsah/awesome-claude-plugins |
@@ -1449,6 +1529,7 @@ Nothing queued.
 | [gh:hypothesi/a11ied](https://github.com/hypothesi/a11ied) | hypothesi/a11ied | collection |  |  | 0 | gh:piebald-ai/awesome-gemini-cli |
 | [gh:hypothesi/mcp-server-tauri](https://github.com/hypothesi/mcp-server-tauri) | hypothesi/mcp-server-tauri | collection |  |  | 0 | web:geminicli.com/extensions |
 | [gh:hyprh/self-starter](https://github.com/hyprh/self-starter) | hyprh/self-starter | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
+| [gh:hyva-themes/hyva-ai-tools](https://github.com/hyva-themes/hyva-ai-tools) | hyva-themes/hyva-ai-tools | collection |  |  | 0 | web:skills.sh |
 | [gh:i18next/i18next-cli](https://github.com/i18next/i18next-cli) | i18next/i18next-cli | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
 | [gh:i2v-ai/i2v-mcp](https://github.com/i2v-ai/i2v-mcp) | i2v-ai/i2v-mcp | collection |  |  | 0 | gh:piebald-ai/awesome-gemini-cli; gh:piebald-ai/awesome-gemini-cli-extensions |
 | [gh:iart-ai/motion-design-skills](https://github.com/iart-ai/motion-design-skills) | iart-ai/motion-design-skills | collection |  |  | 0 | gh:heilcheng/awesome-agent-skills |
@@ -1471,6 +1552,7 @@ Nothing queued.
 | [gh:ilang-ai/imprint](https://github.com/ilang-ai/Imprint) | ilang-ai/imprint | collection |  |  | 0 | gh:behisecc/awesome-claude-skills |
 | [gh:illusionaireal/oh-my-patent](https://github.com/illusionaireal/oh-my-patent) | illusionaireal/oh-my-patent | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
 | [gh:illyism/seo-skills](https://github.com/Illyism/seo-skills) | illyism/seo-skills | collection |  |  | 0 | gh:voltagent/awesome-agent-skills |
+| [gh:ilteoood/harness](https://github.com/ilteoood/harness) | ilteoood/harness | collection |  |  | 0 | web:skills.sh |
 | [gh:ilyautov/humanizer-ru](https://github.com/ilyautov/humanizer-ru) | ilyautov/humanizer-ru | collection |  |  | 0 | gh:voltagent/awesome-agent-skills |
 | [gh:ilyautov/small-business-ru](https://github.com/ilyautov/small-business-ru) | ilyautov/small-business-ru | collection |  |  | 0 | gh:voltagent/awesome-agent-skills |
 | [gh:ilysenko/codex-desktop-linux](https://github.com/ilysenko/codex-desktop-linux) | ilysenko/codex-desktop-linux | collection |  |  | 0 | gh:roggeohta/awesome-codex-cli |
@@ -1481,6 +1563,7 @@ Nothing queued.
 | [gh:imolatte/claude-cli-telegram](https://github.com/Imolatte/claude-cli-telegram) | imolatte/claude-cli-telegram | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
 | [gh:incident-io/skills](https://github.com/incident-io/skills) | incident-io/skills | collection |  |  | [1](catalog/sources/gh/incident-io/skills.md) | gh:anthropics/claude-plugins-official; gh:anthropics/knowledge-work-plugins; gh:github/awesome-copilot |
 | [gh:indranilbanerjee/digital-marketing-pro](https://github.com/indranilbanerjee/digital-marketing-pro) | indranilbanerjee/digital-marketing-pro | collection |  |  | 0 | gh:voltagent/awesome-agent-skills; gh:hashgraph-online/awesome-codex-plugins |
+| [gh:inference-sh/skills](https://github.com/inference-sh/skills) | inference-sh/skills | collection |  |  | 0 | web:skills.sh |
 | [gh:infor-cloud/infor-industry-ai-for-claude](https://github.com/infor-cloud/infor-industry-ai-for-claude) | infor-cloud/infor-industry-ai-for-claude | collection |  |  | 0 | web:claude.com/plugins |
 | [gh:infrasity-labs/dev-gtm-claude-skills](https://github.com/infrasity-labs/dev-gtm-claude-skills) | infrasity-labs/dev-gtm-claude-skills | collection |  |  | 0 | gh:voltagent/awesome-agent-skills; gh:behisecc/awesome-claude-skills |
 | [gh:inhotel-io/govisit-toolkit](https://github.com/inhotel-io/govisit-toolkit) | inhotel-io/govisit-toolkit | collection |  |  | [4](catalog/sources/gh/inhotel-io/govisit-toolkit.md) | gh:davepoon/buildwithclaude |
@@ -1489,11 +1572,13 @@ Nothing queued.
 | [gh:inkline/inkline](https://github.com/inkline/inkline) | inkline/inkline | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
 | [gh:innei/artideck](https://github.com/innei/artideck) | innei/artideck | collection |  |  | 0 | web:geminicli.com/extensions |
 | [gh:innei/ryugi](https://github.com/Innei/ryugi) | innei/ryugi | collection |  |  | 0 | gh:voltagent/awesome-agent-skills; gh:heilcheng/awesome-agent-skills |
+| [gh:inngest/inngest-skills](https://github.com/inngest/inngest-skills) | inngest/inngest-skills | collection |  |  | 0 | web:skills.sh |
 | [gh:inox-network/claude-code-safety-guard](https://github.com/inoX-Network/claude-code-safety-guard) | inox-network/claude-code-safety-guard | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
 | [gh:insta-fusion/bettercallgpt](https://github.com/insta-fusion/bettercallgpt) | insta-fusion/bettercallgpt | collection |  |  | [1](catalog/sources/gh/insta-fusion/bettercallgpt.md) | gh:davepoon/buildwithclaude |
 | [gh:installtally/installtally-ai-plugins](https://github.com/InstallTally/installtally-ai-plugins) | installtally/installtally-ai-plugins | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
 | [gh:instant-expert/skills](https://github.com/Instant-Expert/skills) | instant-expert/skills | collection |  |  | [1](catalog/sources/gh/instant-expert/skills.md) | gh:davepoon/buildwithclaude |
 | [gh:integromat/make-skills](https://github.com/integromat/make-skills) | integromat/make-skills | collection |  |  | 0 | web:claude.com/plugins |
+| [gh:intellectronica/agent-skills](https://github.com/intellectronica/agent-skills) | intellectronica/agent-skills | collection |  |  | 0 | web:skills.sh |
 | [gh:intellectronica/gemini-cli-skillz](https://github.com/intellectronica/gemini-cli-skillz) | intellectronica/gemini-cli-skillz | collection |  |  | 0 | web:geminicli.com/extensions |
 | [gh:intelligent-internet/opencode-a2a](https://github.com/Intelligent-Internet/opencode-a2a) | intelligent-internet/opencode-a2a | collection |  |  | 0 | gh:awesome-opencode/awesome-opencode |
 | [gh:intentic/intentic](https://github.com/intentic/intentic) | intentic/intentic | collection |  |  | 0 | gh:awesome-opencode/awesome-opencode; gh:piebald-ai/awesome-gemini-cli |
@@ -1529,15 +1614,20 @@ Nothing queued.
 | [gh:jack-reson8/renhua](https://github.com/jack-reson8/renhua) | jack-reson8/renhua | collection |  |  | [1](catalog/sources/gh/jack-reson8/renhua.md) | gh:davepoon/buildwithclaude; gh:hashgraph-online/awesome-codex-plugins |
 | [gh:jack-reson8/skill-skill](https://github.com/jack-reson8/skill-skill) | jack-reson8/skill-skill | collection |  |  | [1](catalog/sources/gh/jack-reson8/skill-skill.md) | gh:davepoon/buildwithclaude; gh:hashgraph-online/awesome-codex-plugins |
 | [gh:jackalope-dev/jackalope](https://github.com/Jackalope-Dev/jackalope) | jackalope-dev/jackalope | collection |  |  | 0 | gh:piebald-ai/awesome-gemini-cli |
+| [gh:jackwener/opencli](https://github.com/jackwener/opencli) | jackwener/opencli | collection |  |  | 0 | web:skills.sh |
 | [gh:jackyst0/awesome-agent-skills](https://github.com/JackyST0/awesome-agent-skills) | JackyST0/awesome-agent-skills | awesome-list |  |  | 0 | search:github 'awesome claude code --sort stars --limit 50' |
 | [gh:jacob-g-park/polaris-datainsight-doc-extract](https://github.com/jacob-g-park/polaris-datainsight-doc-extract) | jacob-g-park/polaris-datainsight-doc-extract | collection |  |  | 0 | gh:behisecc/awesome-claude-skills |
+| [gh:jaganpro/sf-skills](https://github.com/jaganpro/sf-skills) | jaganpro/sf-skills | collection |  |  | 0 | web:skills.sh |
 | [gh:jagmarques/asqav-claude-code](https://github.com/jagmarques/asqav-claude-code) | jagmarques/asqav-claude-code | collection |  |  | 0 | gh:composio-community/awesome-claude-plugins |
 | [gh:jahro-console/unity-agent-skills](https://github.com/jahro-console/unity-agent-skills) | jahro-console/unity-agent-skills | collection |  |  | 0 | gh:behisecc/awesome-claude-skills |
 | [gh:jakedahn/pomodoro](https://github.com/jakedahn/pomodoro) | jakedahn/pomodoro | collection |  |  | 0 | gh:heilcheng/awesome-agent-skills |
 | [gh:jakeschincariol/day-trader-skill](https://github.com/jakeschincariol/day-trader-skill) | jakeschincariol/day-trader-skill | collection |  |  | 0 | web:skillagent.dev |
 | [gh:jakeschincariol/founder-skill](https://github.com/jakeschincariol/founder-skill) | jakeschincariol/founder-skill | collection |  |  | 0 | web:skillagent.dev |
+| [gh:jakeschincariol/instagram-agent-skill](https://github.com/jakeschincariol/instagram-agent-skill) | jakeschincariol/instagram-agent-skill | collection |  |  | 0 | web:skills.sh |
 | [gh:jakeschincariol/linkedin-agent-skill](https://github.com/jakeschincariol/linkedin-agent-skill) | jakeschincariol/linkedin-agent-skill | collection |  |  | 0 | web:skillagent.dev |
+| [gh:jakeschincariol/replica-skill](https://github.com/jakeschincariol/replica-skill) | jakeschincariol/replica-skill | collection |  |  | 0 | web:skills.sh |
 | [gh:jakeschincariol/trader-skill](https://github.com/jakeschincariol/trader-skill) | jakeschincariol/trader-skill | collection |  |  | 0 | web:skillagent.dev |
+| [gh:jakeschincariol/youtube-agent-skill](https://github.com/jakeschincariol/youtube-agent-skill) | jakeschincariol/youtube-agent-skill | collection |  |  | 0 | web:skills.sh |
 | [gh:jaktestowac/awesome-copilot-for-testers](https://github.com/jaktestowac/awesome-copilot-for-testers) | jaktestowac/awesome-copilot-for-testers | collection |  |  | 0 | search:github '--topic copilot-instructions --sort stars --limit 50' |
 | [gh:jakubkrehel/skills](https://github.com/jakubkrehel/skills) | jakubkrehel/skills | collection |  |  | 0 | web:skillagent.dev |
 | [gh:jamditis/claude-skills-journalism](https://github.com/jamditis/claude-skills-journalism) | jamditis/claude-skills-journalism | collection |  |  | 0 | search:github 'skills claude in:name --sort stars --limit 50' |
@@ -1589,6 +1679,7 @@ Nothing queued.
 | [gh:jhesham/cross-llm-delivery](https://github.com/jhesham/cross-llm-delivery) | jhesham/cross-llm-delivery | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
 | [gh:jiahuired/redcode](https://github.com/JiaHuiRed/RedCode) | jiahuired/redcode | collection |  |  | 0 | gh:awesome-opencode/awesome-opencode |
 | [gh:jiaqili1024/s2f-agent](https://github.com/JiaqiLi1024/s2f-agent) | jiaqili1024/s2f-agent | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
+| [gh:jihe520/mathmodelagent](https://github.com/jihe520/mathmodelagent) | jihe520/mathmodelagent | collection |  |  | 0 | web:skills.sh |
 | [gh:jimmylv/bibigpt-skill](https://github.com/jimmylv/bibigpt-skill) | jimmylv/bibigpt-skill | collection |  |  | 0 | web:geminicli.com/extensions |
 | [gh:jimmysadek/video-fetcher-to-markdown](https://github.com/JimmySadek/video-fetcher-to-markdown) | jimmysadek/video-fetcher-to-markdown | collection |  |  | 0 | gh:voltagent/awesome-agent-skills |
 | [gh:jingjing2222/rust-reverse-engineering-skill](https://github.com/jingjing2222/rust-reverse-engineering-skill) | jingjing2222/rust-reverse-engineering-skill | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
@@ -1604,6 +1695,7 @@ Nothing queued.
 | [gh:jobspipe/mcp](https://github.com/jobspipe/mcp) | jobspipe/mcp | collection |  |  | 0 | gh:piebald-ai/awesome-gemini-cli; gh:piebald-ai/awesome-gemini-cli-extensions |
 | [gh:joelfarthing/codex-process-jobs](https://github.com/joelfarthing/codex-process-jobs) | joelfarthing/codex-process-jobs | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
 | [gh:joelfarthing/codex-usage-and-resets](https://github.com/joelfarthing/codex-usage-and-resets) | joelfarthing/codex-usage-and-resets | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
+| [gh:joellewis/finance_skills](https://github.com/joellewis/finance_skills) | joellewis/finance_skills | collection |  |  | 0 | web:skills.sh |
 | [gh:joexk1/wudland-plugins](https://github.com/joexk1/wudland-plugins) | joexk1/wudland-plugins | collection |  |  | [1](catalog/sources/gh/joexk1/wudland-plugins.md) | gh:davepoon/buildwithclaude |
 | [gh:joeymnguyen/skill-bus](https://github.com/joeymnguyen/skill-bus) | joeymnguyen/skill-bus | collection |  |  | 0 | gh:composio-community/awesome-claude-plugins |
 | [gh:johannesjo/parallel-code](https://github.com/johannesjo/parallel-code) | johannesjo/parallel-code | collection |  |  | 0 | gh:awesome-opencode/awesome-opencode; gh:piebald-ai/awesome-gemini-cli |
@@ -1639,6 +1731,7 @@ Nothing queued.
 | [gh:jsmastery-pro/skills](https://github.com/jsmastery-pro/skills) | jsmastery-pro/skills | collection |  |  | 0 | web:skillagent.dev |
 | [gh:jsonbored/awesome-claude](https://github.com/JSONbored/awesome-claude) | jsonbored/awesome-claude | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
 | [gh:jsonbored/claudepro-directory](https://github.com/JSONbored/claudepro-directory) | jsonbored/claudepro-directory | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
+| [gh:jssblck/agents](https://github.com/jssblck/agents) | jssblck/agents | collection |  |  | 0 | web:skills.sh |
 | [gh:jthack/ffuf_claude_skill](https://github.com/jthack/ffuf_claude_skill) | jthack/ffuf_claude_skill | collection |  |  | 0 | gh:voltagent/awesome-agent-skills; gh:behisecc/awesome-claude-skills; gh:travisvn/awesome-claude-skills |
 | [gh:jthack/threat-hunting-with-sigma-rules-skill](https://github.com/jthack/threat-hunting-with-sigma-rules-skill) | jthack/threat-hunting-with-sigma-rules-skill | collection |  |  | 0 | gh:heilcheng/awesome-agent-skills |
 | [gh:jturntdev/krypton](https://github.com/jturntdev/krypton) | jturntdev/krypton | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
@@ -1655,6 +1748,7 @@ Nothing queued.
 | [gh:junsw/feature-track](https://github.com/JunsW/feature-track) | junsw/feature-track | collection |  |  | 0 | gh:behisecc/awesome-claude-skills |
 | [gh:just-every/code](https://github.com/just-every/code) | just-every/code | collection |  |  | 0 | gh:roggeohta/awesome-codex-cli |
 | [gh:juyterman1000/entroly](https://github.com/juyterman1000/entroly) | juyterman1000/entroly | collection |  |  | 0 | web:geminicli.com/extensions |
+| [gh:jwynia/agent-skills](https://github.com/jwynia/agent-skills) | jwynia/agent-skills | collection |  |  | 0 | web:skills.sh |
 | [gh:k-dense-ai/claude-scientific-skills](https://github.com/K-Dense-AI/claude-scientific-skills) | k-dense-ai/claude-scientific-skills | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code; gh:behisecc/awesome-claude-skills; gh:travisvn/awesome-claude-skills |
 | [gh:k-dense-ai/science-superpowers](https://github.com/k-dense-ai/science-superpowers) | k-dense-ai/science-superpowers | collection |  |  | 0 | web:geminicli.com/extensions |
 | [gh:k-kolomeitsev/data-structure-protocol](https://github.com/k-kolomeitsev/data-structure-protocol) | k-kolomeitsev/data-structure-protocol | collection |  |  | 0 | gh:voltagent/awesome-agent-skills; gh:heilcheng/awesome-agent-skills |
@@ -1741,7 +1835,9 @@ Nothing queued.
 | [gh:kombai-io/agent-plugins](https://github.com/kombai-io/agent-plugins) | kombai-io/agent-plugins | collection |  |  | 0 | web:claude.com/plugins |
 | [gh:kong/insomnia](https://github.com/Kong/insomnia) | kong/insomnia | collection |  |  | 0 | gh:quemsah/awesome-claude-plugins |
 | [gh:kortix-ai/companyos](https://github.com/kortix-ai/CompanyOS) | kortix-ai/CompanyOS | project |  |  | [1](catalog/sources/gh/kortix-ai/companyos.md) | search:github 'ai-agents skills --sort stars --limit 50'; search:github '--topic=multi-agent --stars=&gt;3000' |
+| [gh:kostja94/marketing-skills](https://github.com/kostja94/marketing-skills) | kostja94/marketing-skills | collection |  |  | 0 | web:skills.sh |
 | [gh:kotinder/codex-roomcomm](https://github.com/kotinder/codex-roomcomm) | kotinder/codex-roomcomm | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
+| [gh:kotlin/kotlin-agent-skills](https://github.com/kotlin/kotlin-agent-skills) | kotlin/kotlin-agent-skills | collection |  |  | 0 | web:skills.sh |
 | [gh:kowalah-dev/kowalah-plugin](https://github.com/kowalah-dev/kowalah-plugin) | kowalah-dev/kowalah-plugin | collection |  |  | 0 | web:claude.com/plugins |
 | [gh:kpr111/claude-code](https://github.com/KPR111/Claude-Code) | kpr111/claude-code | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
 | [gh:krakenfx/kraken-cli](https://github.com/krakenfx/kraken-cli) | krakenfx/kraken-cli | collection |  |  | 0 | web:geminicli.com/extensions |
@@ -1804,6 +1900,7 @@ Nothing queued.
 | [gh:launchdarkly/ai-tooling](https://github.com/launchdarkly/ai-tooling) | launchdarkly/ai-tooling | collection |  |  | 0 | web:claude.com/plugins |
 | [gh:launchnotes/mcp-server-guide](https://github.com/launchnotes/mcp-server-guide) | launchnotes/mcp-server-guide | collection |  |  | 0 | web:claude.com/plugins |
 | [gh:lawve-ai/awesome-legal-skills](https://github.com/lawve-ai/awesome-legal-skills) | lawve-ai/awesome-legal-skills | collection |  |  | 0 | search:github 'awesome agent skills --sort stars --limit 50'; gh:voltagent/awesome-agent-skills |
+| [gh:layerai/skills](https://github.com/layerai/skills) | layerai/skills | collection |  |  | 0 | web:skills.sh |
 | [gh:layervai/codex-plugins](https://github.com/layervai/codex-plugins) | layervai/codex-plugins | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
 | [gh:layr-labs/avs-vibe-developer-guide](https://github.com/Layr-Labs/avs-vibe-developer-guide) | layr-labs/avs-vibe-developer-guide | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
 | [gh:lazyagi/lazymind](https://github.com/LazyAGI/LazyMind) | lazyagi/lazymind | collection |  |  | 0 | gh:heilcheng/awesome-agent-skills |
@@ -1847,9 +1944,11 @@ Nothing queued.
 | [gh:lightjunction/anime-reaction-gif](https://github.com/LIghtJUNction/anime-reaction-gif) | lightjunction/anime-reaction-gif | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
 | [gh:lignertys/reddit-research-skills](https://github.com/lignertys/reddit-research-skills) | lignertys/reddit-research-skills | collection |  |  | 0 | web:skillagent.dev |
 | [gh:lijigang/ljg-skills](https://github.com/lijigang/ljg-skills) | lijigang/ljg-skills | collection |  |  | 0 | web:skillagent.dev |
+| [gh:lilmgenius/paperthin](https://github.com/lilmgenius/paperthin) | lilmgenius/paperthin | collection |  |  | 0 | web:skills.sh |
 | [gh:lindblomstefan/skills-library](https://github.com/lindblomstefan/skills-library) | lindblomstefan/skills-library | collection |  |  | 0 | gh:voltagent/awesome-agent-skills |
 | [gh:linespottingorg/grokbuildremote-agents](https://github.com/LinespottingOrg/GrokBuildRemote-Agents) | linespottingorg/grokbuildremote-agents | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
 | [gh:ling71671/open-claudecode](https://github.com/LING71671/Open-ClaudeCode) | ling71671/open-claudecode | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
+| [gh:lingzhi227/agent-research-skills](https://github.com/lingzhi227/agent-research-skills) | lingzhi227/agent-research-skills | collection |  |  | 0 | web:skills.sh |
 | [gh:linhay/harmony-next.skills](https://github.com/linhay/harmony-next.skills) | linhay/harmony-next.skills | collection |  |  | 0 | gh:heilcheng/awesome-agent-skills |
 | [gh:linked-api/linkedin-skills](https://github.com/Linked-API/linkedin-skills) | linked-api/linkedin-skills | collection |  |  | 0 | gh:voltagent/awesome-agent-skills; gh:behisecc/awesome-claude-skills |
 | [gh:linkly-hq/linkly-claude-plugin](https://github.com/linkly-hq/linkly-claude-plugin) | linkly-hq/linkly-claude-plugin | collection |  |  | 0 | web:claude.com/plugins |
@@ -1874,10 +1973,12 @@ Nothing queued.
 | [gh:lmammino/c4-codebase-architecture-skill](https://github.com/lmammino/c4-codebase-architecture-skill) | lmammino/c4-codebase-architecture-skill | collection |  |  | 0 | gh:heilcheng/awesome-agent-skills |
 | [gh:lmtydotcom/skills](https://github.com/lmtydotcom/skills) | lmtydotcom/skills | collection |  |  | 0 | web:geminicli.com/extensions |
 | [gh:lobehub/lobe-chat-agents](https://github.com/lobehub/lobe-chat-agents) | LobeHub legacy agent index | collection |  |  | 0 | web:lobehub.com |
+| [gh:lobehub/lobehub](https://github.com/lobehub/lobehub) | lobehub/lobehub | collection |  |  | 0 | web:skills.sh |
 | [gh:log-10x/log10x-plugin](https://github.com/log-10x/log10x-plugin) | log-10x/log10x-plugin | collection |  |  | 0 | gh:piebald-ai/awesome-gemini-cli |
 | [gh:logbrewco/skills](https://github.com/LogBrewCo/skills) | logbrewco/skills | collection |  |  | [1](catalog/sources/gh/logbrewco/skills.md) | gh:davepoon/buildwithclaude; gh:hashgraph-online/awesome-codex-plugins |
 | [gh:lognorm/lognorm-mcp](https://github.com/lognorm/lognorm-mcp) | lognorm/lognorm-mcp | collection |  |  | 0 | gh:piebald-ai/awesome-gemini-cli |
 | [gh:logrocket/logrocket-claude-plugin](https://github.com/LogRocket/logrocket-claude-plugin) | logrocket/logrocket-claude-plugin | collection |  |  | [1](catalog/sources/gh/logrocket/logrocket-claude-plugin.md) | gh:anthropics/claude-plugins-official |
+| [gh:longbridge/skills](https://github.com/longbridge/skills) | longbridge/skills | collection |  |  | 0 | web:skills.sh |
 | [gh:lookfree/cc-harness](https://github.com/lookfree/cc-harness) | lookfree/cc-harness | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
 | [gh:loomaly/loomaly](https://github.com/loomaly/loomaly) | loomaly/loomaly | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
 | [gh:loongphy/codex-auth](https://github.com/Loongphy/codex-auth) | loongphy/codex-auth | collection |  |  | 0 | gh:roggeohta/awesome-codex-cli |
@@ -1942,12 +2043,14 @@ Nothing queued.
 | [gh:maksim-burtsev/simple-man](https://github.com/Maksim-Burtsev/simple-man) | maksim-burtsev/simple-man | collection |  |  | 0 | gh:voltagent/awesome-agent-skills; gh:hashgraph-online/awesome-codex-plugins |
 | [gh:maksimzayats/acodex](https://github.com/maksimzayats/acodex) | maksimzayats/acodex | collection |  |  | 0 | gh:roggeohta/awesome-codex-cli |
 | [gh:malob/nix-config](https://github.com/malob/nix-config) | malob/nix-config | collection |  |  | 0 | web:skillagent.dev |
+| [gh:manaflow-ai/cmux](https://github.com/manaflow-ai/cmux) | manaflow-ai/cmux | collection |  |  | 0 | web:skills.sh |
 | [gh:manalens/game-marketing-skills](https://github.com/manalens/game-marketing-skills) | manalens/game-marketing-skills | collection |  |  | [1](catalog/sources/gh/manalens/game-marketing-skills.md) | gh:davepoon/buildwithclaude |
 | [gh:manalkaff/opendesign](https://github.com/manalkaff/opendesign) | manalkaff/opendesign | collection |  |  | 0 | web:geminicli.com/extensions |
 | [gh:manamama/puzzles_for_ais](https://github.com/Manamama/Puzzles_for_AIs) | manamama/puzzles_for_ais | collection |  |  | 0 | gh:piebald-ai/awesome-gemini-cli |
 | [gh:manavmishra/zeroslop](https://github.com/manavmishra/ZeroSlop) | manavmishra/zeroslop | collection |  |  | 0 | gh:voltagent/awesome-agent-skills; gh:behisecc/awesome-claude-skills; gh:heilcheng/awesome-agent-skills |
 | [gh:manitofigh/codex-share](https://github.com/manitofigh/codex-share) | manitofigh/codex-share | collection |  |  | 0 | gh:roggeohta/awesome-codex-cli |
 | [gh:mano7onam/puenteo](https://github.com/mano7onam/puenteo) | mano7onam/puenteo | collection |  |  | 0 | gh:piebald-ai/awesome-gemini-cli |
+| [gh:manutej/luxor-claude-marketplace](https://github.com/manutej/luxor-claude-marketplace) | manutej/luxor-claude-marketplace | collection |  |  | 0 | web:skills.sh |
 | [gh:manzaltu/claude-code-ide.el](https://github.com/manzaltu/claude-code-ide.el) | manzaltu/claude-code-ide.el | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
 | [gh:mapbox/mapbox-agent-skills](https://github.com/mapbox/mapbox-agent-skills) | mapbox/mapbox-agent-skills | collection |  |  | [1](catalog/sources/gh/mapbox/mapbox-agent-skills.md) | gh:anthropics/claude-plugins-official |
 | [gh:marcello-pichini/ai-science-tracker](https://github.com/marcello-pichini/ai-science-tracker) | marcello-pichini/ai-science-tracker | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins; gh:piebald-ai/awesome-gemini-cli; gh:piebald-ai/awesome-gemini-cli-extensions |
@@ -1959,6 +2062,7 @@ Nothing queued.
 | [gh:marcusrbrown/systematic](https://github.com/marcusrbrown/systematic) | marcusrbrown/systematic | collection |  |  | 0 | gh:awesome-opencode/awesome-opencode |
 | [gh:mark1708/opencode-agents-sidebar](https://github.com/Mark1708/opencode-agents-sidebar) | mark1708/opencode-agents-sidebar | collection |  |  | 0 | gh:awesome-opencode/awesome-opencode |
 | [gh:mark1708/opencode-usage-monitor](https://github.com/Mark1708/opencode-usage-monitor) | mark1708/opencode-usage-monitor | collection |  |  | 0 | gh:awesome-opencode/awesome-opencode |
+| [gh:markdown-viewer/skills](https://github.com/markdown-viewer/skills) | markdown-viewer/skills | collection |  |  | 0 | web:skills.sh |
 | [gh:martindelophy/ai-video-editor](https://github.com/MartinDelophy/ai-video-editor) | martindelophy/ai-video-editor | collection |  |  | 0 | gh:voltagent/awesome-agent-skills |
 | [gh:martinille/codex-tasklist](https://github.com/martinille/codex-tasklist) | martinille/codex-tasklist | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
 | [gh:marvkr/better-design](https://github.com/marvkr/better-design) | marvkr/better-design | collection |  |  | 0 | gh:voltagent/awesome-agent-skills |
@@ -1994,17 +2098,24 @@ Nothing queued.
 | [gh:mbanderas/costguard](https://github.com/mbanderas/costguard) | mbanderas/costguard | collection |  |  | [1](catalog/sources/gh/mbanderas/costguard.md) | gh:hashgraph-online/awesome-codex-plugins |
 | [gh:mbanderas/maestro](https://github.com/mbanderas/maestro) | mbanderas/maestro | collection |  |  | [1](catalog/sources/gh/mbanderas/maestro.md) | gh:hashgraph-online/awesome-codex-plugins |
 | [gh:mbenhard/unship](https://github.com/mbenhard/unship) | mbenhard/unship | collection |  |  | 0 | gh:awesome-opencode/awesome-opencode |
+| [gh:mbfinotti/advertising-skills](https://github.com/mbfinotti/advertising-skills) | mbfinotti/advertising-skills | collection |  |  | 0 | web:skills.sh |
+| [gh:mbfinotti/partnerships-skills](https://github.com/mbfinotti/partnerships-skills) | mbfinotti/partnerships-skills | collection |  |  | 0 | web:skills.sh |
+| [gh:mbfinotti/revops-skills](https://github.com/mbfinotti/revops-skills) | mbfinotti/revops-skills | collection |  |  | 0 | web:skills.sh |
+| [gh:mbfinotti/sales-skills](https://github.com/mbfinotti/sales-skills) | mbfinotti/sales-skills | collection |  |  | 0 | web:skills.sh |
 | [gh:mblode/agent-skills](https://github.com/mblode/agent-skills) | mblode/agent-skills | collection |  |  | 0 | gh:voltagent/awesome-agent-skills; gh:heilcheng/awesome-agent-skills |
 | [gh:mcncarl/yichen-skills](https://github.com/mcncarl/yichen-skills) | mcncarl/yichen-skills | collection |  |  | 0 | web:skillagent.dev |
 | [gh:mco-org/mco](https://github.com/mco-org/mco) | mco-org/mco | collection |  |  | 0 | gh:roggeohta/awesome-codex-cli |
 | [gh:mcollina/skills](https://github.com/mcollina/skills) | mcollina/skills | collection |  |  | 0 | gh:voltagent/awesome-agent-skills; gh:heilcheng/awesome-agent-skills |
 | [gh:mdrbx/nerv-ui](https://github.com/mdrbx/nerv-ui) | mdrbx/nerv-ui | collection |  |  | 0 | gh:heilcheng/awesome-agent-skills |
 | [gh:medadembha/docflow](https://github.com/MedAdemBHA/docflow) | medadembha/docflow | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
+| [gh:medusajs/medusa-agent-skills](https://github.com/medusajs/medusa-agent-skills) | medusajs/medusa-agent-skills | collection |  |  | 0 | web:skills.sh |
 | [gh:meeting-ai/memo-claude-plugin](https://github.com/meeting-ai/memo-claude-plugin) | meeting-ai/memo-claude-plugin | collection |  |  | 0 | web:claude.com/plugins |
 | [gh:megascenes-app/claude-plugins](https://github.com/megascenes-app/claude-plugins) | megascenes-app/claude-plugins | collection |  |  | 0 | web:claude.com/plugins |
 | [gh:mehrdadxzaker/koto](https://github.com/mehrdadxzaker/Koto) | mehrdadxzaker/koto | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
+| [gh:melvynx/video-agent-skills](https://github.com/melvynx/video-agent-skills) | melvynx/video-agent-skills | collection |  |  | 0 | web:skills.sh |
 | [gh:mem0ai/mem0](https://github.com/mem0ai/mem0) | mem0ai/mem0 | collection |  |  | 0 | gh:awesome-opencode/awesome-opencode; gh:quemsah/awesome-claude-plugins |
 | [gh:membaseai/membase](https://github.com/membaseai/membase) | membaseai/membase | collection |  |  | 0 | web:geminicli.com/extensions |
+| [gh:membranedev/application-skills](https://github.com/membranedev/application-skills) | membranedev/application-skills | collection |  |  | 0 | web:skills.sh |
 | [gh:mempalace/mempalace](https://github.com/MemPalace/mempalace) | mempalace/mempalace | collection |  |  | 0 | gh:quemsah/awesome-claude-plugins |
 | [gh:memtomem/memtomem](https://github.com/memtomem/memtomem) | memtomem/memtomem | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
 | [gh:menantonio83-hue/codex-plugin-tnt-risk-api](https://github.com/menantonio83-hue/codex-plugin-tnt-risk-api) | menantonio83-hue/codex-plugin-tnt-risk-api | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
@@ -2083,6 +2194,7 @@ Nothing queued.
 | [gh:mirkobozzetto/espresso](https://github.com/mirkobozzetto/espresso) | mirkobozzetto/espresso | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
 | [gh:miroapp/miro-ai](https://github.com/miroapp/miro-ai) | miroapp/miro-ai | collection |  |  | [1](catalog/sources/gh/miroapp/miro-ai.md) | gh:anthropics/claude-plugins-official; gh:anthropics/knowledge-work-plugins |
 | [gh:mirrowel/llm-api-key-proxy](https://github.com/Mirrowel/LLM-API-Key-Proxy) | mirrowel/llm-api-key-proxy | collection |  |  | 0 | gh:awesome-opencode/awesome-opencode |
+| [gh:mirzaaghazadeh/iphone-duo-skills](https://github.com/mirzaaghazadeh/iphone-duo-skills) | mirzaaghazadeh/iphone-duo-skills | collection |  |  | 0 | web:skills.sh |
 | [gh:mishanefedov/agentwatch](https://github.com/mishanefedov/agentwatch) | mishanefedov/agentwatch | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
 | [gh:mitchstares/drawio-design](https://github.com/mitchstares/drawio-design) | mitchstares/drawio-design | collection |  |  | 0 | web:geminicli.com/extensions |
 | [gh:mixpanel/ai-plugins](https://github.com/mixpanel/ai-plugins) | mixpanel/ai-plugins | collection |  |  | 0 | web:claude.com/plugins |
@@ -2113,6 +2225,7 @@ Nothing queued.
 | [gh:mohamedomar11111/growth-architect-foundry](https://github.com/mohamedOmar11111/growth-architect-foundry) | mohamedomar11111/growth-architect-foundry | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
 | [gh:mohammadhijjawi97/since-cutoff](https://github.com/MohammadHijjawi97/since-cutoff) | mohammadhijjawi97/since-cutoff | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins; gh:piebald-ai/awesome-gemini-cli; gh:piebald-ai/awesome-gemini-cli-extensions |
 | [gh:mohitagw15856/pm-claude-skills](https://github.com/mohitagw15856/pm-claude-skills) | mohitagw15856/pm-claude-skills | collection |  |  | 0 | search:github 'skills claude in:name --sort stars --limit 50'; gh:behisecc/awesome-claude-skills |
+| [gh:mohitmishra786/low-level-dev-skills](https://github.com/mohitmishra786/low-level-dev-skills) | mohitmishra786/low-level-dev-skills | collection |  |  | 0 | web:skills.sh |
 | [gh:moizibnyousaf/ai-agent-skills](https://github.com/MoizIbnYousaf/ai-agent-skills) | moizibnyousaf/ai-agent-skills | collection |  |  | 0 | gh:heilcheng/awesome-agent-skills |
 | [gh:momentic-ai/skills](https://github.com/momentic-ai/skills) | momentic-ai/skills | collection |  |  | 0 | gh:voltagent/awesome-agent-skills |
 | [gh:mondaycom/mcp](https://github.com/mondaycom/mcp) | mondaycom/mcp | collection |  |  | [1](catalog/sources/gh/mondaycom/mcp.md) | gh:anthropics/claude-plugins-official; gh:anthropics/knowledge-work-plugins |
@@ -2126,6 +2239,7 @@ Nothing queued.
 | [gh:moresl/cchub](https://github.com/Moresl/cchub) | moresl/cchub | collection |  |  | 0 | gh:composio-community/awesome-claude-plugins |
 | [gh:morluto/rea](https://github.com/morluto/rea) | morluto/rea | project |  |  | 0 | web:claudemarketplaces.com; gh:voltagent/awesome-agent-skills; gh:behisecc/awesome-claude-skills; gh:quemsah/awesome-cl… |
 | [gh:morningstar/morningstar-plugins](https://github.com/morningstar/morningstar-plugins) | morningstar/morningstar-plugins | collection |  |  | 0 | web:claude.com/plugins |
+| [gh:mosaic/ai](https://github.com/mosaic/ai) | mosaic/ai | collection |  |  | 0 | web:skills.sh |
 | [gh:motherduckdb/agent-skills](https://github.com/motherduckdb/agent-skills) | motherduckdb/agent-skills | collection |  |  | [1](catalog/sources/gh/motherduckdb/agent-skills.md) | gh:github/awesome-copilot |
 | [gh:motleyai/motley-skills-directory](https://github.com/motleyai/motley-skills-directory) | motleyai/motley-skills-directory | collection |  |  | 0 | web:claude.com/plugins |
 | [gh:mountainheads-private-limited/osmo-ai-plugins](https://github.com/Mountainheads-Private-limited/osmo-ai-plugins) | mountainheads-private-limited/osmo-ai-plugins | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins; gh:piebald-ai/awesome-gemini-cli; gh:piebald-ai/awesome-gemini-cli-extensions |
@@ -2147,6 +2261,7 @@ Nothing queued.
 | [gh:mrvladd-d/memobank](https://github.com/mrvladd-d/memobank) | mrvladd-d/memobank | collection |  |  | 0 | gh:roggeohta/awesome-codex-cli |
 | [gh:msg91/m91-skill](https://github.com/MSG91/m91-skill) | msg91/m91-skill | collection |  |  | 0 | gh:voltagent/awesome-agent-skills; gh:heilcheng/awesome-agent-skills |
 | [gh:msoltanov/proxmox-technical-writing-style-skill](https://github.com/msoltanov/Proxmox-Technical-Writing-Style-Skill) | msoltanov/proxmox-technical-writing-style-skill | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
+| [gh:msw-git/msw-ai-coding-plugins-official](https://github.com/msw-git/msw-ai-coding-plugins-official) | msw-git/msw-ai-coding-plugins-official | collection |  |  | 0 | web:skills.sh |
 | [gh:mte90/opencode-auto-resume](https://github.com/Mte90/opencode-auto-resume) | mte90/opencode-auto-resume | collection |  |  | 0 | gh:awesome-opencode/awesome-opencode |
 | [gh:mubaidr/gem-team](https://github.com/mubaidr/gem-team) | mubaidr/gem-team | collection |  |  | 0 | gh:awesome-opencode/awesome-opencode |
 | [gh:mubboo-ai/mubboo-flights-mcp](https://github.com/Mubboo-Ai/mubboo-flights-mcp) | mubboo-ai/mubboo-flights-mcp | collection |  |  | [1](catalog/sources/gh/mubboo-ai/mubboo-flights-mcp.md) | gh:davepoon/buildwithclaude |
@@ -2159,7 +2274,9 @@ Nothing queued.
 | [gh:mustafaakmese/agentmart-plugins](https://github.com/mustafaakmese/agentmart-plugins) | mustafaakmese/agentmart-plugins | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins; gh:piebald-ai/awesome-gemini-cli |
 | [gh:muthuishere/hand-drawn-diagrams](https://github.com/muthuishere/hand-drawn-diagrams) | muthuishere/hand-drawn-diagrams | collection |  |  | 0 | gh:voltagent/awesome-agent-skills; gh:heilcheng/awesome-agent-skills |
 | [gh:muzaqil555/gemini-pro-mcp](https://github.com/Muzaqil555/gemini-pro-mcp) | muzaqil555/gemini-pro-mcp | collection |  |  | 0 | gh:piebald-ai/awesome-gemini-cli |
+| [gh:mvanhorn/cli-printing-press](https://github.com/mvanhorn/cli-printing-press) | mvanhorn/cli-printing-press | collection |  |  | 0 | web:skills.sh |
 | [gh:mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | mvanhorn/last30days-skill | collection |  |  | [1](catalog/sources/gh/mvanhorn/last30days-skill.md) | search:github '--topic agent-skills --sort stars --limit 50'; web:geminicli.com/extensions; gh:voltagent/awesome-agent-… |
+| [gh:mvanhorn/printing-press-library](https://github.com/mvanhorn/printing-press-library) | mvanhorn/printing-press-library | collection |  |  | 0 | web:skills.sh |
 | [gh:mvikmanners/aw1-circuit-breaker](https://github.com/MvikManners/aw1-circuit-breaker) | mvikmanners/aw1-circuit-breaker | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
 | [gh:mvschwarz/openrig](https://github.com/mvschwarz/openrig) | mvschwarz/openrig | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
 | [gh:mxyhi/ok-skills](https://github.com/mxyhi/ok-skills) | mxyhi/ok-skills | collection |  |  | 0 | search:github '--topic codex-skills --sort stars --limit 50'; gh:roggeohta/awesome-codex-cli |
@@ -2170,6 +2287,7 @@ Nothing queued.
 | [gh:myr-aya/gouvernai-claude-code-plugin](https://github.com/Myr-Aya/GouvernAI-claude-code-plugin) | myr-aya/gouvernai-claude-code-plugin | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
 | [gh:n-uf/claude-machine-transfer](https://github.com/n-uf/claude-machine-transfer) | n-uf/claude-machine-transfer | collection |  |  | [1](catalog/sources/gh/n-uf/claude-machine-transfer.md) | gh:davepoon/buildwithclaude |
 | [gh:n8n-io/n8n](https://github.com/n8n-io/n8n) | n8n-io/n8n | project |  |  | 0 | web:claudemarketplaces.com; gh:quemsah/awesome-claude-plugins |
+| [gh:n8n-io/skills](https://github.com/n8n-io/skills) | n8n-io/skills | collection |  |  | 0 | web:skills.sh |
 | [gh:nagametw/formosa-humanizer](https://github.com/nagameTW/formosa-humanizer) | nagametw/formosa-humanizer | collection |  |  | 0 | gh:voltagent/awesome-agent-skills |
 | [gh:nagarjuna2997/ios-agent-skill](https://github.com/Nagarjuna2997/ios-agent-skill) | nagarjuna2997/ios-agent-skill | collection |  |  | 0 | gh:piebald-ai/awesome-gemini-cli |
 | [gh:nagisanzenin/claude-code-production-grade-plugin](https://github.com/nagisanzenin/claude-code-production-grade-plugin) | nagisanzenin/claude-code-production-grade-plugin | collection |  |  | 0 | gh:heilcheng/awesome-agent-skills |
@@ -2202,6 +2320,7 @@ Nothing queued.
 | [gh:neuralinitiative/claude-dnd-skill](https://github.com/neuralinitiative/claude-dnd-skill) | neuralinitiative/claude-dnd-skill | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
 | [gh:neuralnomadsai/codenomad](https://github.com/NeuralNomadsAI/CodeNomad) | neuralnomadsai/codenomad | collection |  |  | 0 | gh:awesome-opencode/awesome-opencode |
 | [gh:neurophant/punchtape](https://github.com/neurophant/punchtape) | neurophant/punchtape | collection |  |  | 0 | gh:piebald-ai/awesome-gemini-cli |
+| [gh:new-silvermoon/awesome-android-agent-skills](https://github.com/new-silvermoon/awesome-android-agent-skills) | new-silvermoon/awesome-android-agent-skills | collection |  |  | 0 | web:skills.sh |
 | [gh:newrelic-partners/github-copilot-plugin](https://github.com/newrelic-partners/Github-Copilot-plugin) | newrelic-partners/github-copilot-plugin | collection |  |  | [1](catalog/sources/gh/newrelic-partners/github-copilot-plugin.md) | gh:github/awesome-copilot |
 | [gh:newrelic/claude-code-plugin](https://github.com/newrelic/claude-code-plugin) | newrelic/claude-code-plugin | collection |  |  | [1](catalog/sources/gh/newrelic/claude-code-plugin.md) | gh:anthropics/claude-plugins-official |
 | [gh:nexscope-ai/amazon-skills](https://github.com/nexscope-ai/amazon-skills) | nexscope-ai/amazon-skills | collection |  |  | 0 | web:skillagent.dev |
@@ -2248,7 +2367,9 @@ Nothing queued.
 | [gh:noibu/ai-plugin](https://github.com/Noibu/ai-plugin) | noibu/ai-plugin | collection |  |  | [1](catalog/sources/gh/noibu/ai-plugin.md) | gh:anthropics/claude-plugins-official; gh:anthropics/knowledge-work-plugins |
 | [gh:noizai/skills](https://github.com/NoizAI/skills) | noizai/skills | collection |  |  | 0 | gh:voltagent/awesome-agent-skills; gh:behisecc/awesome-claude-skills; gh:heilcheng/awesome-agent-skills |
 | [gh:nokisenpai/codexquotatitle](https://github.com/nokisenpai/CodexQuotaTitle) | nokisenpai/codexquotatitle | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
+| [gh:nomadamas/k-skill](https://github.com/nomadamas/k-skill) | nomadamas/k-skill | collection |  |  | 0 | web:skills.sh |
 | [gh:nomhiro/copilot-session-jam](https://github.com/nomhiro/copilot-session-jam) | nomhiro/copilot-session-jam | collection |  |  | [1](catalog/sources/gh/nomhiro/copilot-session-jam.md) | gh:github/awesome-copilot |
+| [gh:nonlooped/roblox-suite](https://github.com/nonlooped/roblox-suite) | nonlooped/roblox-suite | collection |  |  | 0 | web:skills.sh |
 | [gh:noriaki/re-stock-app](https://github.com/noriaki/re-stock-app) | noriaki/re-stock-app | collection |  |  | 0 | web:skillagent.dev |
 | [gh:northlarkhq/tresca-mcp](https://github.com/northlarkhq/tresca-mcp) | northlarkhq/tresca-mcp | collection |  |  | 0 | gh:piebald-ai/awesome-gemini-cli |
 | [gh:not-so-fat/agent-deck](https://github.com/not-so-fat/agent-deck) | not-so-fat/agent-deck | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
@@ -2308,6 +2429,8 @@ Nothing queued.
 | [gh:oil-oil/oil-ui](https://github.com/oil-oil/oil-ui) | oil-oil/oil-ui | collection |  |  | 0 | gh:voltagent/awesome-agent-skills |
 | [gh:okdataapi/skills](https://github.com/okdataapi/skills) | okdataapi/skills | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
 | [gh:okuvshynov/cubestat](https://github.com/okuvshynov/cubestat) | okuvshynov/cubestat | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
+| [gh:okx/agent-skills](https://github.com/okx/agent-skills) | okx/agent-skills | collection |  |  | 0 | web:skills.sh |
+| [gh:okx/onchainos-skills](https://github.com/okx/onchainos-skills) | okx/onchainos-skills | collection |  |  | 0 | web:skills.sh |
 | [gh:oldcircle/geo-sleuth](https://github.com/Oldcircle/geo-sleuth) | oldcircle/geo-sleuth | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
 | [gh:oldyade/animated-sketch-diagram](https://github.com/OLDyade/animated-sketch-diagram) | oldyade/animated-sketch-diagram | collection |  |  | [1](catalog/sources/gh/oldyade/animated-sketch-diagram.md) | gh:davepoon/buildwithclaude |
 | [gh:olegvg/resume-tailor-plugin](https://github.com/olegvg/resume-tailor-plugin) | olegvg/resume-tailor-plugin | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
@@ -2325,6 +2448,7 @@ Nothing queued.
 | [gh:onesignal/onesignal-agent-plugin](https://github.com/onesignal/onesignal-agent-plugin) | onesignal/onesignal-agent-plugin | collection |  |  | 0 | web:claude.com/plugins |
 | [gh:onewave-ai/claude-skills](https://github.com/OneWave-AI/claude-skills) | OneWave-AI/claude-skills | collection |  |  | 0 | search:github 'skills claude in:name --sort stars --limit 50'; gh:voltagent/awesome-agent-skills |
 | [gh:onewesong/codex-viz](https://github.com/onewesong/codex-viz) | onewesong/codex-viz | collection |  |  | 0 | gh:roggeohta/awesome-codex-cli |
+| [gh:onmax/nuxt-skills](https://github.com/onmax/nuxt-skills) | onmax/nuxt-skills | collection |  |  | 0 | web:skills.sh |
 | [gh:onome-aj/security-sweep-plugin](https://github.com/Onome-AJ/security-sweep-plugin) | onome-aj/security-sweep-plugin | collection |  |  | 0 | gh:composio-community/awesome-claude-plugins |
 | [gh:onplana/onplana-mcp-server](https://github.com/Onplana/onplana-mcp-server) | onplana/onplana-mcp-server | collection |  |  | 0 | gh:piebald-ai/awesome-gemini-cli-extensions |
 | [gh:onurkanbakirci/awesome-codex-automations](https://github.com/onurkanbakirci/awesome-codex-automations) | onurkanbakirci/awesome-codex-automations | collection |  |  | 0 | gh:roggeohta/awesome-codex-cli |
@@ -2334,6 +2458,7 @@ Nothing queued.
 | [gh:op7418/nanobanana-ppt-skills](https://github.com/op7418/NanoBanana-PPT-Skills) | op7418/nanobanana-ppt-skills | collection |  |  | 0 | gh:voltagent/awesome-agent-skills |
 | [gh:op7418/youtube-clipper-skill](https://github.com/op7418/Youtube-clipper-skill) | op7418/youtube-clipper-skill | collection |  |  | 0 | gh:voltagent/awesome-agent-skills |
 | [gh:opactorai/claudable](https://github.com/opactorai/Claudable) | opactorai/claudable | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
+| [gh:open-mercato/skills](https://github.com/open-mercato/skills) | open-mercato/skills | collection |  |  | 0 | web:skills.sh |
 | [gh:open-salesblink/skill](https://github.com/open-salesblink/skill) | open-salesblink/skill | collection |  |  | 0 | gh:voltagent/awesome-agent-skills |
 | [gh:openaccountants/openaccountants](https://github.com/openaccountants/openaccountants) | openaccountants/openaccountants | collection |  |  | 0 | gh:voltagent/awesome-agent-skills; gh:piebald-ai/awesome-gemini-cli |
 | [gh:openai/codex](https://github.com/openai/codex) | openai/codex | project |  |  | 0 | web:claudeskills.info; gh:roggeohta/awesome-codex-cli |
@@ -2342,6 +2467,7 @@ Nothing queued.
 | [gh:openai/codex-universal](https://github.com/openai/codex-universal) | openai/codex-universal | collection |  |  | 0 | gh:roggeohta/awesome-codex-cli |
 | [gh:openclaw/openclaw](https://github.com/openclaw/openclaw) | openclaw/openclaw | project |  |  | 0 | web:claudeskills.info |
 | [gh:opencoredev/social-sdk](https://github.com/opencoredev/social-sdk) | opencoredev/social-sdk | collection |  |  | 0 | web:geminicli.com/extensions |
+| [gh:openmontageinc/openmontage](https://github.com/openmontageinc/openmontage) | openmontageinc/openmontage | collection |  |  | 0 | web:skills.sh |
 | [gh:openraiser/nanoresearch](https://github.com/openraiser/nanoresearch) | openraiser/nanoresearch | collection |  |  | 0 | web:skillagent.dev |
 | [gh:opensensenova/sensenova-skills](https://github.com/opensensenova/sensenova-skills) | opensensenova/sensenova-skills | collection |  |  | 0 | web:skillagent.dev |
 | [gh:opentech-dev/tesseract-claude-plugin](https://github.com/opentech-dev/tesseract-claude-plugin) | opentech-dev/tesseract-claude-plugin | collection |  |  | [1](catalog/sources/gh/opentech-dev/tesseract-claude-plugin.md) | gh:github/awesome-copilot |
@@ -2379,6 +2505,7 @@ Nothing queued.
 | [gh:owloops/claude-powerline](https://github.com/Owloops/claude-powerline) | owloops/claude-powerline | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
 | [gh:owner/repo](https://github.com/owner/repo) | owner/repo | collection |  |  | 0 | gh:awesome-opencode/awesome-opencode; gh:heilcheng/awesome-agent-skills; gh:roggeohta/awesome-codex-cli |
 | [gh:owner/repo-name](https://github.com/owner/repo-name) | owner/repo-name | collection |  |  | 0 | gh:awesome-opencode/awesome-opencode |
+| [gh:oxbshw/watch-skill](https://github.com/oxbshw/watch-skill) | oxbshw/watch-skill | collection |  |  | 0 | web:skills.sh |
 | [gh:oxsecurity/megalinter](https://github.com/oxsecurity/megalinter) | oxsecurity/megalinter | collection |  |  | [1](catalog/sources/gh/oxsecurity/megalinter.md) | gh:github/awesome-copilot |
 | [gh:oxylabs/agent-skills](https://github.com/oxylabs/agent-skills) | oxylabs/agent-skills | collection |  |  | 0 | web:skillagent.dev |
 | [gh:oyadotai/oya-browser](https://github.com/OyadotAI/oya-browser) | oyadotai/oya-browser | collection |  |  | 0 | gh:voltagent/awesome-agent-skills |
@@ -2412,6 +2539,9 @@ Nothing queued.
 | [gh:patchorbit/domscribe](https://github.com/patchorbit/domscribe) | patchorbit/domscribe | collection |  |  | 0 | web:geminicli.com/extensions |
 | [gh:patrickchugh/terravision](https://github.com/patrickchugh/terravision) | patrickchugh/terravision | collection |  |  | 0 | web:geminicli.com/extensions |
 | [gh:pattern-ai-labs/agentcall](https://github.com/pattern-ai-labs/agentcall) | pattern-ai-labs/agentcall | collection |  |  | 0 | gh:voltagent/awesome-agent-skills |
+| [gh:patternsdev/skills](https://github.com/patternsdev/skills) | patternsdev/skills | collection |  |  | 0 | web:skills.sh |
+| [gh:paulnsorensen/easy-cheese](https://github.com/paulnsorensen/easy-cheese) | paulnsorensen/easy-cheese | collection |  |  | 0 | web:skills.sh |
+| [gh:paulrberg/agent-skills](https://github.com/paulrberg/agent-skills) | paulrberg/agent-skills | collection |  |  | 0 | web:skills.sh |
 | [gh:payloadcms/payload](https://github.com/payloadcms/payload) | payloadcms/payload | collection |  |  | 0 | gh:quemsah/awesome-claude-plugins |
 | [gh:paypal/ai-toolkit](https://github.com/paypal/AI-Toolkit) | paypal/ai-toolkit | collection |  |  | [1](catalog/sources/gh/paypal/ai-toolkit.md) | gh:anthropics/claude-plugins-official |
 | [gh:pbakaus/impeccable](https://github.com/pbakaus/impeccable) | pbakaus/impeccable | project |  |  | 0 | web:claudemarketplaces.com; gh:quemsah/awesome-claude-plugins |
@@ -2423,6 +2553,7 @@ Nothing queued.
 | [gh:perso-ai/perso-dubbing-plugin](https://github.com/perso-ai/perso-dubbing-plugin) | perso-ai/perso-dubbing-plugin | collection |  |  | 0 | gh:voltagent/awesome-agent-skills |
 | [gh:petrkindlmann/qa-skills](https://github.com/petrkindlmann/qa-skills) | petrkindlmann/qa-skills | collection |  |  | 0 | search:github '--topic agentskills --sort stars --limit 50' |
 | [gh:petz00711/fair-value-calculator-mcp](https://github.com/petz00711/fair-value-calculator-mcp) | petz00711/fair-value-calculator-mcp | collection |  |  | [1](catalog/sources/gh/petz00711/fair-value-calculator-mcp.md) | gh:davepoon/buildwithclaude; gh:hashgraph-online/awesome-codex-plugins; gh:piebald-ai/awesome-gemini-cli-extensions |
+| [gh:phaserjs/phaser](https://github.com/phaserjs/phaser) | phaserjs/phaser | collection |  |  | 0 | web:skills.sh |
 | [gh:phelan164/codex-howto](https://github.com/Phelan164/codex-howto) | phelan164/codex-howto | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins; gh:heilcheng/awesome-agent-skills |
 | [gh:phiat/claude-esp](https://github.com/phiat/claude-esp) | phiat/claude-esp | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
 | [gh:phished-bv/phished-claude-plugin](https://github.com/phished-bv/phished-claude-plugin) | phished-bv/phished-claude-plugin | collection |  |  | 0 | web:claude.com/plugins |
@@ -2437,17 +2568,22 @@ Nothing queued.
 | [gh:piebald-ai/gemini-cli-desktop](https://github.com/Piebald-AI/gemini-CLI-desktop) | piebald-ai/gemini-cli-desktop | collection |  |  | 0 | gh:piebald-ai/awesome-gemini-cli |
 | [gh:piebald-ai/splitrail](https://github.com/Piebald-AI/splitrail) | piebald-ai/splitrail | collection |  |  | 0 | gh:piebald-ai/awesome-gemini-cli |
 | [gh:piebald-ai/tweakcc](https://github.com/Piebald-AI/tweakcc) | piebald-ai/tweakcc | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
+| [gh:pika-labs/pika-plugins](https://github.com/pika-labs/pika-plugins) | pika-labs/pika-plugins | collection |  |  | 0 | web:skills.sh |
 | [gh:pinecone-io/pinecone-claude-code-plugin](https://github.com/pinecone-io/pinecone-claude-code-plugin) | pinecone-io/pinecone-claude-code-plugin | collection |  |  | [1](catalog/sources/gh/pinecone-io/pinecone-claude-code-plugin.md) | gh:anthropics/claude-plugins-official |
 | [gh:pinlyx/pinlyx-agent-kit](https://github.com/Pinlyx/pinlyx-agent-kit) | pinlyx/pinlyx-agent-kit | collection |  |  | 0 | gh:piebald-ai/awesome-gemini-cli |
+| [gh:pipefy/ai-toolkit](https://github.com/pipefy/ai-toolkit) | pipefy/ai-toolkit | collection |  |  | 0 | web:skills.sh |
 | [gh:pixeltable/pixeltable-skill](https://github.com/pixeltable/pixeltable-skill) | pixeltable/pixeltable-skill | collection |  |  | [1](catalog/sources/gh/pixeltable/pixeltable-skill.md) | gh:anthropics/claude-plugins-official; gh:anthropics/knowledge-work-plugins; gh:hashgraph-online/awesome-codex-plugins |
+| [gh:pixijs/pixijs-skills](https://github.com/pixijs/pixijs-skills) | pixijs/pixijs-skills | collection |  |  | 0 | web:skills.sh |
 | [gh:pjt222/agent-almanac](https://github.com/pjt222/agent-almanac) | pjt222/agent-almanac | collection |  |  | 0 | gh:behisecc/awesome-claude-skills |
 | [gh:plaipin/rosclaw](https://github.com/plaipin/rosclaw) | plaipin/rosclaw | collection |  |  | 0 | web:skillagent.dev |
 | [gh:planetscale/claude-plugin](https://github.com/planetscale/claude-plugin) | planetscale/claude-plugin | collection |  |  | [1](catalog/sources/gh/planetscale/claude-plugin.md) | gh:anthropics/claude-plugins-official; gh:anthropics/knowledge-work-plugins |
+| [gh:planetscale/skills](https://github.com/planetscale/skills) | planetscale/skills | collection |  |  | 0 | web:skills.sh |
 | [gh:plannotator/effective-html](https://github.com/plannotator/effective-html) | plannotator/effective-html | collection |  |  | 0 | web:skillagent.dev |
 | [gh:plasma-ai/fractal](https://github.com/plasma-ai/fractal) | plasma-ai/fractal | collection |  |  | 0 | gh:voltagent/awesome-agent-skills |
 | [gh:plasma-ai/wiki](https://github.com/plasma-ai/wiki) | plasma-ai/wiki | collection |  |  | 0 | gh:behisecc/awesome-claude-skills; gh:piebald-ai/awesome-gemini-cli |
 | [gh:plastic-labs/codex-honcho](https://github.com/plastic-labs/codex-honcho) | plastic-labs/codex-honcho | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
 | [gh:plastic-labs/opencode-honcho](https://github.com/plastic-labs/opencode-honcho) | plastic-labs/opencode-honcho | collection |  |  | 0 | gh:awesome-opencode/awesome-opencode |
+| [gh:playableintelligence/game-creator](https://github.com/playableintelligence/game-creator) | playableintelligence/game-creator | collection |  |  | 0 | web:skills.sh |
 | [gh:pleaseprompto/ductor](https://github.com/PleasePrompto/ductor) | pleaseprompto/ductor | collection |  |  | 0 | gh:roggeohta/awesome-codex-cli |
 | [gh:pleaseprompto/notebooklm-mcp](https://github.com/PleasePrompto/notebooklm-mcp) | pleaseprompto/notebooklm-mcp | collection |  |  | 0 | gh:roggeohta/awesome-codex-cli |
 | [gh:pleaseprompto/notebooklm-skill](https://github.com/PleasePrompto/notebooklm-skill) | pleaseprompto/notebooklm-skill | collection |  |  | 0 | gh:voltagent/awesome-agent-skills |
@@ -2469,7 +2605,9 @@ Nothing queued.
 | [gh:postman-devrel/orbit-claudecode-plugin](https://github.com/postman-devrel/orbit-claudecode-plugin) | postman-devrel/orbit-claudecode-plugin | collection |  |  | 0 | web:claude.com/plugins |
 | [gh:postman-devrel/postman-claude-code-plugin](https://github.com/postman-devrel/postman-claude-code-plugin) | postman-devrel/postman-claude-code-plugin | collection |  |  | 0 | web:claude.com/plugins |
 | [gh:postmanlabs/postman-plugin](https://github.com/postmanlabs/postman-plugin) | postmanlabs/postman-plugin | collection |  |  | [2](catalog/sources/gh/postmanlabs/postman-plugin.md) | gh:anthropics/claude-plugins-official; gh:github/awesome-copilot |
+| [gh:postplusai/postplus-skills](https://github.com/postplusai/postplus-skills) | postplusai/postplus-skills | collection |  |  | 0 | web:skills.sh |
 | [gh:powerline-dev/codex-powerline-cli](https://github.com/powerline-dev/codex-powerline-cli) | powerline-dev/codex-powerline-cli | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
+| [gh:pproenca/dot-skills](https://github.com/pproenca/dot-skills) | pproenca/dot-skills | collection |  |  | 0 | web:skills.sh |
 | [gh:prajapatimehul/aws-cost-saver](https://github.com/prajapatimehul/aws-cost-saver) | prajapatimehul/aws-cost-saver | collection |  |  | 0 | gh:composio-community/awesome-claude-plugins |
 | [gh:praneybehl/llm-wiki-plugin](https://github.com/praneybehl/llm-wiki-plugin) | praneybehl/llm-wiki-plugin | collection |  |  | 0 | gh:behisecc/awesome-claude-skills |
 | [gh:prassanna-ravishankar/repowire](https://github.com/prassanna-ravishankar/repowire) | prassanna-ravishankar/repowire | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
@@ -2484,7 +2622,9 @@ Nothing queued.
 | [gh:pricedotwin/pricewin-agent-plugin](https://github.com/PriceDotWin/pricewin-agent-plugin) | pricedotwin/pricewin-agent-plugin | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
 | [gh:prime-skills/runcomfy-agent-skills](https://github.com/prime-skills/runcomfy-agent-skills) | prime-skills/runcomfy-agent-skills | collection |  |  | 0 | web:skills.sh |
 | [gh:primefoldtools/andon](https://github.com/PrimeFoldTools/Andon) | primefoldtools/andon | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
+| [gh:prisma-labs-dev/apple-skills](https://github.com/prisma-labs-dev/apple-skills) | prisma-labs-dev/apple-skills | collection |  |  | 0 | web:skills.sh |
 | [gh:prisma/claude-plugin](https://github.com/prisma/claude-plugin) | prisma/claude-plugin | collection |  |  | [1](catalog/sources/gh/prisma/claude-plugin.md) | gh:anthropics/claude-plugins-official; gh:anthropics/knowledge-work-plugins |
+| [gh:prisma/prisma-next](https://github.com/prisma/prisma-next) | prisma/prisma-next | collection |  |  | 0 | web:skills.sh |
 | [gh:prisma/skills](https://github.com/prisma/skills) | prisma/skills | collection |  |  | 0 | web:skills.sh; gh:voltagent/awesome-agent-skills |
 | [gh:privco/privco-claude-plugin](https://github.com/privco/privco-claude-plugin) | privco/privco-claude-plugin | collection |  |  | 0 | web:claude.com/plugins |
 | [gh:product-on-purpose/pm-skills](https://github.com/product-on-purpose/pm-skills) | product-on-purpose/pm-skills | collection |  |  | 0 | gh:behisecc/awesome-claude-skills; gh:heilcheng/awesome-agent-skills |
@@ -2506,12 +2646,15 @@ Nothing queued.
 | [gh:punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | punkpeye/awesome-mcp-servers | collection |  |  | 0 | gh:heilcheng/awesome-agent-skills |
 | [gh:pushary/gemini-cli-extension](https://github.com/Pushary/gemini-cli-extension) | pushary/gemini-cli-extension | collection |  |  | 0 | gh:piebald-ai/awesome-gemini-cli; gh:piebald-ai/awesome-gemini-cli-extensions |
 | [gh:pushary/pushary-skill](https://github.com/Pushary/pushary-skill) | pushary/pushary-skill | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
+| [gh:pwguler/skills](https://github.com/pwguler/skills) | pwguler/skills | collection |  |  | 0 | web:skills.sh |
 | [gh:pydantic/skills](https://github.com/pydantic/skills) | pydantic/skills | collection |  |  | [2](catalog/sources/gh/pydantic/skills.md) | gh:anthropics/claude-plugins-official; web:claude.com/plugins |
 | [gh:pymodel/designer-skill](https://github.com/PyModel/designer-skill) | pymodel/designer-skill | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
+| [gh:pymodel/react-frontend-skills](https://github.com/pymodel/react-frontend-skills) | pymodel/react-frontend-skills | collection |  |  | 0 | web:skills.sh |
 | [gh:q00/ouroboros](https://github.com/q00/ouroboros) | q00/ouroboros | collection |  |  | 0 | web:skillagent.dev |
 | [gh:qabbout/stacked-prs-skill](https://github.com/Qabbout/stacked-prs-skill) | qabbout/stacked-prs-skill | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
 | [gh:qase-tms/qase-quality-supervisor](https://github.com/qase-tms/qase-quality-supervisor) | qase-tms/qase-quality-supervisor | collection |  |  | 0 | web:claude.com/plugins |
 | [gh:qdrant/skills](https://github.com/qdrant/skills) | qdrant/skills | collection |  |  | [1](catalog/sources/gh/qdrant/skills.md) | gh:anthropics/claude-plugins-official; gh:anthropics/knowledge-work-plugins; gh:voltagent/awesome-agent-skills; gh:behi… |
+| [gh:qianwen-ai/qianwen-ai](https://github.com/qianwen-ai/qianwen-ai) | qianwen-ai/qianwen-ai | collection |  |  | 0 | web:skills.sh |
 | [gh:qingsongcui/contextcore](https://github.com/qingsongcui/ContextCore) | qingsongcui/contextcore | collection |  |  | 0 | gh:voltagent/awesome-agent-skills |
 | [gh:qingyuna/answer-me-with-html](https://github.com/QingYunA/answer-me-with-html) | qingyuna/answer-me-with-html | collection |  |  | 0 | gh:voltagent/awesome-agent-skills; gh:heilcheng/awesome-agent-skills |
 | [gh:qiudai0627/agy-usage](https://github.com/qiudai0627/agy-usage) | qiudai0627/agy-usage | collection |  |  | 0 | gh:piebald-ai/awesome-gemini-cli |
@@ -2531,6 +2674,7 @@ Nothing queued.
 | [gh:questionpunk/codex-plugin](https://github.com/questionpunk/codex-plugin) | questionpunk/codex-plugin | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
 | [gh:questionpunk/research-skills](https://github.com/questionpunk/research-skills) | questionpunk/research-skills | collection |  |  | [1](catalog/sources/gh/questionpunk/research-skills.md) | gh:davepoon/buildwithclaude |
 | [gh:quinnod345/ponder](https://github.com/Quinnod345/ponder) | quinnod345/ponder | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins; gh:piebald-ai/awesome-gemini-cli; gh:piebald-ai/awesome-gemini-cli-extensions |
+| [gh:quodsoler/unreal-engine-skills](https://github.com/quodsoler/unreal-engine-skills) | quodsoler/unreal-engine-skills | collection |  |  | 0 | web:skills.sh |
 | [gh:quotemem/quotemem](https://github.com/QuoteMem/QuoteMem) | quotemem/quotemem | collection |  |  | 0 | gh:piebald-ai/awesome-gemini-cli; gh:piebald-ai/awesome-gemini-cli-extensions |
 | [gh:qverisai/qveris-agent-toolkit](https://github.com/qverisai/qveris-agent-toolkit) | qverisai/qveris-agent-toolkit | collection |  |  | 0 | web:geminicli.com/extensions |
 | [gh:qwenaudio/qwen-audio-agent](https://github.com/QwenAudio/qwen-audio-agent) | qwenaudio/qwen-audio-agent | collection |  |  | 0 | gh:awesome-opencode/awesome-opencode |
@@ -2567,6 +2711,10 @@ Nothing queued.
 | [gh:react/react](https://github.com/react/react) | react/react | project |  |  | 0 | web:claudeskills.info |
 | [gh:realjustawall/perfect-ai](https://github.com/realjustawall/perfect-ai) | realjustawall/perfect-ai | collection |  |  | 0 | web:skillagent.dev |
 | [gh:realkimbarrett/advertising-skills](https://github.com/realkimbarrett/advertising-skills) | realkimbarrett/advertising-skills | collection |  |  | 0 | gh:voltagent/awesome-agent-skills |
+| [gh:reason-machines/data-skills](https://github.com/reason-machines/data-skills) | reason-machines/data-skills | collection |  |  | 0 | web:skills.sh |
+| [gh:reason-machines/marketing-skills](https://github.com/reason-machines/marketing-skills) | reason-machines/marketing-skills | collection |  |  | 0 | web:skills.sh |
+| [gh:reason-machines/security-skills](https://github.com/reason-machines/security-skills) | reason-machines/security-skills | collection |  |  | 0 | web:skills.sh |
+| [gh:reason-machines/trending-skills](https://github.com/reason-machines/trending-skills) | reason-machines/trending-skills | collection |  |  | 0 | web:skills.sh |
 | [gh:rebelytics/one-skill-to-rule-them-all](https://github.com/rebelytics/one-skill-to-rule-them-all) | rebelytics/one-skill-to-rule-them-all | collection |  |  | 0 | gh:voltagent/awesome-agent-skills; gh:behisecc/awesome-claude-skills |
 | [gh:recolabs/reco-mcp-plugins](https://github.com/recolabs/reco-mcp-plugins) | recolabs/reco-mcp-plugins | collection |  |  | 0 | web:claude.com/plugins |
 | [gh:redfox-data/redfox-agent-plugins](https://github.com/redfox-data/redfox-agent-plugins) | redfox-data/redfox-agent-plugins | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
@@ -2585,6 +2733,7 @@ Nothing queued.
 | [gh:remorses/kimaki](https://github.com/remorses/kimaki) | remorses/kimaki | collection |  |  | 0 | gh:awesome-opencode/awesome-opencode |
 | [gh:remoteoss/remote-for-ai](https://github.com/remoteoss/remote-for-ai) | remoteoss/remote-for-ai | collection |  |  | 0 | web:claude.com/plugins |
 | [gh:remotion-dev/cursor-plugin](https://github.com/remotion-dev/cursor-plugin) | remotion-dev/cursor-plugin | collection |  |  | [1](catalog/sources/gh/remotion-dev/cursor-plugin.md) | gh:github/awesome-copilot |
+| [gh:remotion-dev/remotion](https://github.com/remotion-dev/remotion) | remotion-dev/remotion | collection |  |  | 0 | web:skills.sh |
 | [gh:render-oss/render-plugin-claude-code](https://github.com/render-oss/render-plugin-claude-code) | render-oss/render-plugin-claude-code | collection |  |  | [1](catalog/sources/gh/render-oss/render-plugin-claude-code.md) | gh:anthropics/claude-plugins-official; gh:anthropics/knowledge-work-plugins |
 | [gh:renezander030/capcut-cli](https://github.com/renezander030/capcut-cli) | renezander030/capcut-cli | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code; gh:voltagent/awesome-agent-skills |
 | [gh:reolink/reolink-cli](https://github.com/reolink/reolink-cli) | reolink/reolink-cli | collection |  |  | 0 | web:geminicli.com/extensions |
@@ -2600,14 +2749,18 @@ Nothing queued.
 | [gh:revenuecat/rc-claude-code-plugin](https://github.com/RevenueCat/rc-claude-code-plugin) | revenuecat/rc-claude-code-plugin | collection |  |  | [1](catalog/sources/gh/revenuecat/rc-claude-code-plugin.md) | gh:anthropics/claude-plugins-official |
 | [gh:revertcreations/agency-continuity-audit](https://github.com/revertcreations/agency-continuity-audit) | revertcreations/agency-continuity-audit | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
 | [gh:revfactory/harness](https://github.com/revfactory/harness) | revfactory/harness | project |  |  | 0 | search:github '--topic claude-code-plugin --sort stars --limit 50'; gh:hesreallyhim/awesome-claude-code |
+| [gh:revnu-app/revnu-plugin](https://github.com/revnu-app/revnu-plugin) | revnu-app/revnu-plugin | collection |  |  | 0 | web:skills.sh |
 | [gh:reware-labs/securitycards](https://github.com/Reware-Labs/securitycards) | reware-labs/securitycards | collection |  |  | 0 | gh:heilcheng/awesome-agent-skills |
 | [gh:rezored/cubicle-crew](https://github.com/rezored/cubicle-crew) | rezored/cubicle-crew | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
 | [gh:rhiever/evident-charts](https://github.com/rhiever/evident-charts) | rhiever/evident-charts | collection |  |  | [1](catalog/sources/gh/rhiever/evident-charts.md) | gh:github/awesome-copilot; gh:voltagent/awesome-agent-skills; gh:heilcheng/awesome-agent-skills |
 | [gh:riasistemas/claude-channel-instagram](https://github.com/riasistemas/claude-channel-instagram) | riasistemas/claude-channel-instagram | collection |  |  | 0 | web:claude.com/plugins |
+| [gh:riba2534/feishu-cli](https://github.com/riba2534/feishu-cli) | riba2534/feishu-cli | collection |  |  | 0 | web:skills.sh |
 | [gh:rich627/whatsapp-claude-plugin](https://github.com/Rich627/whatsapp-claude-plugin) | rich627/whatsapp-claude-plugin | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
 | [gh:rickygao/specrate](https://github.com/rickygao/specrate) | rickygao/specrate | collection |  |  | 0 | gh:heilcheng/awesome-agent-skills |
 | [gh:ridelink0/claude-code-usage-limits](https://github.com/ridelink0/claude-code-usage-limits) | ridelink0/claude-code-usage-limits | collection |  |  | [1](catalog/sources/gh/ridelink0/claude-code-usage-limits.md) | gh:davepoon/buildwithclaude |
 | [gh:ridelink0/claude-computer-use](https://github.com/ridelink0/claude-computer-use) | ridelink0/claude-computer-use | collection |  |  | [1](catalog/sources/gh/ridelink0/claude-computer-use.md) | gh:davepoon/buildwithclaude |
+| [gh:riekelt/principal-engineer](https://github.com/riekelt/principal-engineer) | riekelt/principal-engineer | collection |  |  | 0 | web:skills.sh |
+| [gh:riekelt/technical-writer](https://github.com/riekelt/technical-writer) | riekelt/technical-writer | collection |  |  | 0 | web:skills.sh |
 | [gh:rikinshah787/dotpals](https://github.com/Rikinshah787/dotpals) | rikinshah787/dotpals | collection |  |  | 0 | gh:awesome-opencode/awesome-opencode |
 | [gh:rilldata/agent-skills](https://github.com/rilldata/agent-skills) | rilldata/agent-skills | collection |  |  | [1](catalog/sources/gh/rilldata/agent-skills.md) | gh:anthropics/claude-plugins-official |
 | [gh:ringcentral/ringex-claude-plugin](https://github.com/ringcentral/ringex-claude-plugin) | ringcentral/ringex-claude-plugin | collection |  |  | 0 | web:claude.com/plugins |
@@ -2615,6 +2768,7 @@ Nothing queued.
 | [gh:riothegreat-ai/agentfund-skill](https://github.com/RioTheGreat-ai/agentfund-skill) | riothegreat-ai/agentfund-skill | collection |  |  | 0 | gh:heilcheng/awesome-agent-skills |
 | [gh:riskified/beacon-agent](https://github.com/riskified/beacon-agent) | riskified/beacon-agent | collection |  |  | 0 | web:claude.com/plugins |
 | [gh:riversidefm/riverside-mcp-public](https://github.com/riversidefm/riverside-mcp-public) | riversidefm/riverside-mcp-public | collection |  |  | 0 | web:claude.com/plugins |
+| [gh:rivet-dev/skills](https://github.com/rivet-dev/skills) | rivet-dev/skills | collection |  |  | 0 | web:skills.sh |
 | [gh:rixinhahaha/snip](https://github.com/rixinhahaha/snip) | rixinhahaha/snip | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
 | [gh:rkiding/awesome-finance-skills](https://github.com/RKiding/Awesome-finance-skills) | RKiding/Awesome-finance-skills | collection |  |  | 0 | search:github 'awesome agent skills --sort stars --limit 50' |
 | [gh:rlaope/oh-my-hermes](https://github.com/rlaope/oh-my-hermes) | rlaope/oh-my-hermes | collection |  |  | 0 | gh:voltagent/awesome-agent-skills |
@@ -2625,11 +2779,13 @@ Nothing queued.
 | [gh:robhunter/agentdeals](https://github.com/robhunter/agentdeals) | robhunter/agentdeals | collection |  |  | 0 | gh:awesome-opencode/awesome-opencode |
 | [gh:robinfaraj/postel-mcp](https://github.com/robinfaraj/postel-mcp) | robinfaraj/postel-mcp | collection |  |  | [1](catalog/sources/gh/robinfaraj/postel-mcp.md) | gh:davepoon/buildwithclaude |
 | [gh:robium-ai/robium](https://github.com/robium-ai/robium) | robium-ai/robium | collection |  |  | 0 | web:geminicli.com/extensions |
+| [gh:roble3/cc-blender-skill](https://github.com/roble3/cc-blender-skill) | roble3/cc-blender-skill | collection |  |  | 0 | web:skills.sh |
 | [gh:robzolkos/skill-rails-upgrade](https://github.com/robzolkos/skill-rails-upgrade) | robzolkos/skill-rails-upgrade | collection |  |  | 0 | gh:voltagent/awesome-agent-skills |
 | [gh:rockdesk-io/rockdesk-skill](https://github.com/rockdesk-io/rockdesk-skill) | rockdesk-io/rockdesk-skill | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins; gh:piebald-ai/awesome-gemini-cli; gh:piebald-ai/awesome-gemini-cli-extensions |
 | [gh:rocketreach/rocketreach-mcp-plugin](https://github.com/rocketreach/rocketreach-mcp-plugin) | rocketreach/rocketreach-mcp-plugin | collection |  |  | 0 | web:claude.com/plugins |
 | [gh:roedyrustam/vibes-plug](https://github.com/roedyrustam/vibes-plug) | roedyrustam/vibes-plug | collection |  |  | 0 | web:geminicli.com/extensions |
 | [gh:rohitg00/agentmemory](https://github.com/rohitg00/agentmemory) | rohitg00/agentmemory | collection |  |  | 0 | gh:quemsah/awesome-claude-plugins |
+| [gh:rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) | rohitg00/ai-engineering-from-scratch | collection |  |  | 0 | web:skills.sh |
 | [gh:rohitg00/awesome-claude-code-toolkit](https://github.com/rohitg00/awesome-claude-code-toolkit) | rohitg00/awesome-claude-code-toolkit | collection |  |  | 0 | search:github 'awesome claude code --sort stars --limit 50'; gh:hesreallyhim/awesome-claude-code |
 | [gh:rohitg00/pro-workflow](https://github.com/rohitg00/pro-workflow) | rohitg00/pro-workflow | collection |  |  | 0 | web:skillagent.dev |
 | [gh:rohitg00/skillkit](https://github.com/rohitg00/skillkit) | rohitg00/skillkit | collection |  |  | 0 | web:skillagent.dev |
@@ -2654,6 +2810,7 @@ Nothing queued.
 | [gh:rullerzhou-afk/clawd-on-desk](https://github.com/rullerzhou-afk/clawd-on-desk) | rullerzhou-afk/clawd-on-desk | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
 | [gh:runapi-ai/mcp](https://github.com/runapi-ai/mcp) | runapi-ai/mcp | collection |  |  | 0 | gh:awesome-opencode/awesome-opencode; gh:piebald-ai/awesome-gemini-cli; gh:piebald-ai/awesome-gemini-cli-extensions |
 | [gh:runceel/markdstage](https://github.com/runceel/MarkdStage) | runceel/markdstage | collection |  |  | [1](catalog/sources/gh/runceel/markdstage.md) | gh:github/awesome-copilot |
+| [gh:runcomfy-com/skills](https://github.com/runcomfy-com/skills) | runcomfy-com/skills | collection |  |  | 0 | web:skills.sh |
 | [gh:rune-kit/rune](https://github.com/rune-kit/rune) | rune-kit/rune | collection |  |  | 0 | web:geminicli.com/extensions |
 | [gh:runkids/skillshare](https://github.com/runkids/skillshare) | runkids/skillshare | collection |  |  | 0 | gh:roggeohta/awesome-codex-cli |
 | [gh:runlater-app/runlater-plugin](https://github.com/runlater-app/runlater-plugin) | runlater-app/runlater-plugin | collection |  |  | [1](catalog/sources/gh/runlater-app/runlater-plugin.md) | gh:davepoon/buildwithclaude; gh:hashgraph-online/awesome-codex-plugins |
@@ -2698,6 +2855,9 @@ Nothing queued.
 | [gh:salparadi-labs/brain](https://github.com/salparadi-labs/brain) | salparadi-labs/brain | collection |  |  | 0 | gh:roggeohta/awesome-codex-cli |
 | [gh:salty-flower/codex-patch-overlay](https://github.com/salty-flower/codex-patch-overlay) | salty-flower/codex-patch-overlay | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
 | [gh:samber/cc-skills](https://github.com/samber/cc-skills) | samber/cc-skills | collection |  |  | 0 | web:geminicli.com/extensions |
+| [gh:samber/dev-event-organizer-skills](https://github.com/samber/dev-event-organizer-skills) | samber/dev-event-organizer-skills | collection |  |  | 0 | web:skills.sh |
+| [gh:samber/developer-platform-skills](https://github.com/samber/developer-platform-skills) | samber/developer-platform-skills | collection |  |  | 0 | web:skills.sh |
+| [gh:samber/developer-relations-skills](https://github.com/samber/developer-relations-skills) | samber/developer-relations-skills | collection |  |  | 0 | web:skills.sh |
 | [gh:sametbrr/llm-wiki-manager](https://github.com/sametbrr/llm-wiki-manager) | sametbrr/llm-wiki-manager | collection |  |  | 0 | gh:voltagent/awesome-agent-skills |
 | [gh:sametcelikbicak/coverage-guard](https://github.com/sametcelikbicak/coverage-guard) | sametcelikbicak/coverage-guard | collection |  |  | 0 | gh:heilcheng/awesome-agent-skills |
 | [gh:sametcelikbicak/flaky-test-detector](https://github.com/sametcelikbicak/flaky-test-detector) | sametcelikbicak/flaky-test-detector | collection |  |  | 0 | gh:heilcheng/awesome-agent-skills |
@@ -2750,6 +2910,7 @@ Nothing queued.
 | [gh:searchfit/searchfit-seo](https://github.com/searchfit/searchfit-seo) | searchfit/searchfit-seo | collection |  |  | [1](catalog/sources/gh/searchfit/searchfit-seo.md) | gh:anthropics/knowledge-work-plugins |
 | [gh:sebaskauf/agentic-os](https://github.com/sebaskauf/agentic-os) | Agentic OS (Obsidian) | project |  |  | 0 | search:github 'agentic os claude code' |
 | [gh:secondsky/claude-skills](https://github.com/secondsky/claude-skills) | secondsky/claude-skills | collection |  |  | 0 | search:github '--topic claude-code-plugins --sort stars --limit 50' |
+| [gh:secondsky/sap-skills](https://github.com/secondsky/sap-skills) | secondsky/sap-skills | collection |  |  | 0 | web:skills.sh |
 | [gh:seemseam/claude_codex_bridge](https://github.com/SeemSeam/claude_codex_bridge) | seemseam/claude_codex_bridge | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code; gh:roggeohta/awesome-codex-cli |
 | [gh:sehoon787/my-codex](https://github.com/sehoon787/my-codex) | sehoon787/my-codex | collection |  |  | 0 | gh:roggeohta/awesome-codex-cli |
 | [gh:seifbenayed/claude-code-sdk](https://github.com/SeifBenayed/claude-code-sdk) | seifbenayed/claude-code-sdk | collection |  |  | 0 | gh:behisecc/awesome-claude-skills |
@@ -2761,6 +2922,7 @@ Nothing queued.
 | [gh:sendbird/sendbird-client-plugin](https://github.com/sendbird/sendbird-client-plugin) | sendbird/sendbird-client-plugin | collection |  |  | [1](catalog/sources/gh/sendbird/sendbird-client-plugin.md) | gh:davepoon/buildwithclaude |
 | [gh:sendmux/skills](https://github.com/Sendmux/skills) | sendmux/skills | collection |  |  | 0 | gh:voltagent/awesome-agent-skills |
 | [gh:sentdm/sent-plugin](https://github.com/sentdm/sent-plugin) | sentdm/sent-plugin | collection |  |  | 0 | web:claude.com/plugins |
+| [gh:sentimony/skills](https://github.com/sentimony/skills) | sentimony/skills | collection |  |  | 0 | web:skills.sh |
 | [gh:sentry01/agentcouncil](https://github.com/Sentry01/AgentCouncil) | sentry01/agentcouncil | collection |  |  | [1](catalog/sources/gh/sentry01/agentcouncil.md) | gh:github/awesome-copilot |
 | [gh:sentry01/jira-workbench](https://github.com/Sentry01/jira-workbench) | sentry01/jira-workbench | collection |  |  | [1](catalog/sources/gh/sentry01/jira-workbench.md) | gh:github/awesome-copilot |
 | [gh:seonix-ai/mcp](https://github.com/seonix-ai/mcp) | seonix-ai/mcp | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
@@ -2776,6 +2938,7 @@ Nothing queued.
 | [gh:serhiikorniienko/bullshit-detector](https://github.com/SerhiiKorniienko/bullshit-detector) | serhiikorniienko/bullshit-detector | collection |  |  | 0 | gh:behisecc/awesome-claude-skills |
 | [gh:serpapi/serpapi-cli](https://github.com/serpapi/serpapi-cli) | serpapi/serpapi-cli | collection |  |  | 0 | gh:voltagent/awesome-agent-skills |
 | [gh:serpapi/serpapi-search-tools-python](https://github.com/serpapi/serpapi-search-tools-python) | serpapi/serpapi-search-tools-python | collection |  |  | 0 | gh:voltagent/awesome-agent-skills |
+| [gh:serpdownloaders/skills](https://github.com/serpdownloaders/skills) | serpdownloaders/skills | collection |  |  | 0 | web:skills.sh |
 | [gh:serply-inc/skills](https://github.com/serply-inc/skills) | serply-inc/skills | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
 | [gh:serpro69/capy](https://github.com/serpro69/capy) | serpro69/capy | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
 | [gh:serpro69/claude-toolbox](https://github.com/serpro69/claude-toolbox) | serpro69/claude-toolbox | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code; gh:behisecc/awesome-claude-skills |
@@ -2845,6 +3008,7 @@ Nothing queued.
 | [gh:sitemd-cc/sitemd](https://github.com/sitemd-cc/sitemd) | sitemd-cc/sitemd | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
 | [gh:sjnims/gen-alpha-output-style](https://github.com/sjnims/gen-alpha-output-style) | sjnims/gen-alpha-output-style | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
 | [gh:skillmatic-ai/awesome-agent-skills](https://github.com/skillmatic-ai/awesome-agent-skills) | skillmatic-ai/awesome-agent-skills | awesome-list |  |  | 0 | search:github 'awesome agent skills --sort stars --limit 50'; gh:roggeohta/awesome-codex-cli |
+| [gh:skills-101/superpowers](https://github.com/skills-101/superpowers) | skills-101/superpowers | collection |  |  | 0 | web:skills.sh |
 | [gh:skills-directory/skill-codex](https://github.com/skills-directory/skill-codex) | skills-directory/skill-codex | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
 | [gh:skills-lock/skil-lock](https://github.com/skills-lock/skil-lock) | skills-lock/skil-lock | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
 | [gh:skills-shell/superpowers](https://github.com/skills-shell/superpowers) | skills-shell/superpowers | collection |  |  | 0 | web:skills.sh |
@@ -2857,6 +3021,7 @@ Nothing queued.
 | [gh:skymanbp/cc-tree](https://github.com/skymanbp/cc-tree) | skymanbp/cc-tree | collection |  |  | 0 | gh:voltagent/awesome-agent-skills |
 | [gh:skyworkai/skywork-skills](https://github.com/SkyworkAI/Skywork-Skills) | skyworkai/skywork-skills | collection |  |  | 0 | gh:roggeohta/awesome-codex-cli |
 | [gh:slackapi/slack-mcp-plugin](https://github.com/slackapi/slack-mcp-plugin) | slackapi/slack-mcp-plugin | collection |  |  | [1](catalog/sources/gh/slackapi/slack-mcp-plugin.md) | gh:anthropics/claude-plugins-official |
+| [gh:slavingia/skills](https://github.com/slavingia/skills) | slavingia/skills | collection |  |  | 0 | web:skills.sh |
 | [gh:slidevjs/slidev](https://github.com/slidevjs/slidev) | slidevjs/slidev | collection |  |  | 0 | gh:quemsah/awesome-claude-plugins |
 | [gh:slideworks-io/slideworks-plugin](https://github.com/slideworks-io/slideworks-plugin) | slideworks-io/slideworks-plugin | collection |  |  | 0 | web:claude.com/plugins |
 | [gh:slint-ui/ai-plugins](https://github.com/slint-ui/ai-plugins) | slint-ui/ai-plugins | collection |  |  | 0 | web:claude.com/plugins |
@@ -2925,8 +3090,10 @@ Nothing queued.
 | [gh:stalkc/stalkchain-plugin](https://github.com/StalkC/stalkchain-plugin) | stalkc/stalkchain-plugin | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
 | [gh:standardagents/dmux](https://github.com/standardagents/dmux) | standardagents/dmux | collection |  |  | 0 | gh:roggeohta/awesome-codex-cli |
 | [gh:starburstlabs/wealthbox-plugin](https://github.com/starburstlabs/wealthbox-plugin) | starburstlabs/wealthbox-plugin | collection |  |  | 0 | web:claude.com/plugins |
+| [gh:starchild-ai-agent/official-skills](https://github.com/starchild-ai-agent/official-skills) | starchild-ai-agent/official-skills | collection |  |  | 0 | web:skills.sh |
 | [gh:stardawnai/german-grocery-plugins](https://github.com/StardawnAI/german-grocery-plugins) | stardawnai/german-grocery-plugins | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
 | [gh:starfield17/rhost](https://github.com/starfield17/rhost) | starfield17/rhost | collection |  |  | [1](catalog/sources/gh/starfield17/rhost.md) | gh:github/awesome-copilot |
+| [gh:stark-ai-de/agent-skills](https://github.com/stark-ai-de/agent-skills) | stark-ai-de/agent-skills | collection |  |  | 0 | web:skills.sh |
 | [gh:staruhub/claudeskills](https://github.com/staruhub/claudeskills) | staruhub/claudeskills | collection |  |  | 0 | web:skillagent.dev |
 | [gh:staskh/trading_skills](https://github.com/staskh/trading_skills) | staskh/trading_skills | collection |  |  | 0 | web:skillagent.dev |
 | [gh:steadybit/ai-plugin-claude](https://github.com/steadybit/ai-plugin-claude) | steadybit/ai-plugin-claude | collection |  |  | 0 | web:claude.com/plugins |
@@ -2955,9 +3122,11 @@ Nothing queued.
 | [gh:summerengine/summer](https://github.com/summerengine/summer) | summerengine/summer | collection |  |  | 0 | web:geminicli.com/extensions |
 | [gh:summerriversound/review-inbox](https://github.com/SummerRiversound/review-inbox) | summerriversound/review-inbox | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
 | [gh:sumologic/sumologic-ai-plugins](https://github.com/SumoLogic/sumologic-ai-plugins) | sumologic/sumologic-ai-plugins | collection |  |  | [1](catalog/sources/gh/sumologic/sumologic-ai-plugins.md) | gh:github/awesome-copilot |
+| [gh:sumsub/agent-skills](https://github.com/sumsub/agent-skills) | sumsub/agent-skills | collection |  |  | 0 | web:skills.sh |
 | [gh:sumup/sumup-skills](https://github.com/sumup/sumup-skills) | sumup/sumup-skills | collection |  |  | [1](catalog/sources/gh/sumup/sumup-skills.md) | gh:anthropics/claude-plugins-official |
 | [gh:sun-praise/opencode-review](https://github.com/sun-praise/opencode-review) | sun-praise/opencode-review | collection |  |  | 0 | gh:awesome-opencode/awesome-opencode |
 | [gh:sunchaokun/ppt-design-skill](https://github.com/sunchaokun/PPT-Design-Skill) | sunchaokun/ppt-design-skill | collection |  |  | 0 | gh:awesome-opencode/awesome-opencode |
+| [gh:sundial-org/awesome-openclaw-skills](https://github.com/sundial-org/awesome-openclaw-skills) | sundial-org/awesome-openclaw-skills | collection |  |  | 0 | web:skills.sh |
 | [gh:supabase-community/supabase-plugin](https://github.com/supabase-community/supabase-plugin) | supabase-community/supabase-plugin | collection |  |  | [1](catalog/sources/gh/supabase-community/supabase-plugin.md) | gh:anthropics/claude-plugins-official |
 | [gh:supabase/agent-skills](https://github.com/supabase/agent-skills) | supabase/agent-skills | vendor |  |  | 0 | known; gh:heilcheng/awesome-agent-skills |
 | [gh:supercmohq/supercmo-skills](https://github.com/SupercmoHQ/superCMO-skills) | supercmohq/supercmo-skills | collection |  |  | 0 | gh:voltagent/awesome-agent-skills |
@@ -2979,6 +3148,7 @@ Nothing queued.
 | [gh:suresofttechnologies/statica-plugin](https://github.com/SuresoftTechnologies/statica-plugin) | suresofttechnologies/statica-plugin | collection |  |  | 0 | gh:piebald-ai/awesome-gemini-cli-extensions |
 | [gh:sushegaad/claude-skills-governance-risk-and-compliance](https://github.com/Sushegaad/Claude-Skills-Governance-Risk-and-Compliance) | Sushegaad/Claude-Skills-Governance-Risk-and-Compl… | collection |  |  | 0 | search:github 'skills claude in:name --sort stars --limit 50' |
 | [gh:suvadadepolo-blip/codex-reset-mcp](https://github.com/suvadadepolo-blip/codex-reset-mcp) | suvadadepolo-blip/codex-reset-mcp | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
+| [gh:suzheng/k2f](https://github.com/suzheng/k2f) | suzheng/k2f | collection |  |  | 0 | web:skills.sh |
 | [gh:sv-number/mcp-server](https://github.com/sv-number/mcp-server) | sv-number/mcp-server | collection |  |  | 0 | web:geminicli.com/extensions |
 | [gh:sverrirsig/claude-control](https://github.com/sverrirsig/claude-control) | sverrirsig/claude-control | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
 | [gh:swapwallet/swapwallet-mcp](https://github.com/SwapWallet/swapwallet-mcp) | swapwallet/swapwallet-mcp | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins; gh:piebald-ai/awesome-gemini-cli-extensions |
@@ -2991,6 +3161,7 @@ Nothing queued.
 | [gh:swiftner/factory-floor](https://github.com/Swiftner/Factory-Floor) | swiftner/factory-floor | collection |  |  | 0 | gh:behisecc/awesome-claude-skills |
 | [gh:syahiidkamil/software-engineer-ai-agent-atlas](https://github.com/syahiidkamil/software-engineer-ai-agent-atlas) | syahiidkamil/software-engineer-ai-agent-atlas | collection |  |  | 0 | web:skillagent.dev |
 | [gh:symbioza/claude-plugin](https://github.com/symbioza/claude-plugin) | symbioza/claude-plugin | collection |  |  | [1](catalog/sources/gh/symbioza/claude-plugin.md) | gh:davepoon/buildwithclaude |
+| [gh:syncfusion/react-ui-components-skills](https://github.com/syncfusion/react-ui-components-skills) | syncfusion/react-ui-components-skills | collection |  |  | 0 | web:skills.sh |
 | [gh:synchronicity-labs/skills](https://github.com/synchronicity-labs/skills) | synchronicity-labs/skills | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
 | [gh:synta-ai/n8n-mcp-codex-plugin-synta](https://github.com/Synta-ai/n8n-mcp-codex-plugin-synta) | synta-ai/n8n-mcp-codex-plugin-synta | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
 | [gh:synthenova/infiknit-mcp](https://github.com/Synthenova/infiknit-mcp) | synthenova/infiknit-mcp | collection |  |  | 0 | gh:piebald-ai/awesome-gemini-cli-extensions |
@@ -2999,6 +3170,7 @@ Nothing queued.
 | [gh:szymdzum/browser-debugger-cli](https://github.com/szymdzum/browser-debugger-cli) | szymdzum/browser-debugger-cli | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
 | [gh:t3dotgg/tstack](https://github.com/t3dotgg/tstack) | t3dotgg/tstack | collection |  |  | 0 | web:aitmpl.com |
 | [gh:tableau/tableau-plugin](https://github.com/tableau/tableau-plugin) | tableau/tableau-plugin | collection |  |  | 0 | web:claude.com/plugins |
+| [gh:tabooharmony/roblox-brain](https://github.com/tabooharmony/roblox-brain) | tabooharmony/roblox-brain | collection |  |  | 0 | web:skills.sh |
 | [gh:taboola/realize-claude-plugin](https://github.com/taboola/realize-claude-plugin) | taboola/realize-claude-plugin | collection |  |  | 0 | web:claude.com/plugins |
 | [gh:taiizor/agents-md-cookbook](https://github.com/Taiizor/agents-md-cookbook) | taiizor/agents-md-cookbook | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
 | [gh:taisly/agent](https://github.com/taisly/agent) | taisly/agent | collection |  |  | 0 | gh:voltagent/awesome-agent-skills; gh:composio-community/awesome-claude-plugins; gh:hashgraph-online/awesome-codex-plug… |
@@ -3010,6 +3182,7 @@ Nothing queued.
 | [gh:talkstream/ru-text](https://github.com/talkstream/ru-text) | talkstream/ru-text | collection |  |  | 0 | gh:voltagent/awesome-agent-skills; gh:behisecc/awesome-claude-skills; gh:hashgraph-online/awesome-codex-plugins; gh:hei… |
 | [gh:tanbirramim/show-receipts](https://github.com/TanbirRamim/show-receipts) | tanbirramim/show-receipts | collection |  |  | [1](catalog/sources/gh/tanbirramim/show-receipts.md) | gh:davepoon/buildwithclaude |
 | [gh:tancoai/tangke-skillhub](https://github.com/tancoai/tangke-skillhub) | tancoai/tangke-skillhub | collection |  |  | 0 | gh:roggeohta/awesome-codex-cli |
+| [gh:tanstack-skills/tanstack-skills](https://github.com/tanstack-skills/tanstack-skills) | tanstack-skills/tanstack-skills | collection |  |  | 0 | web:skills.sh |
 | [gh:tanweai/pua](https://github.com/tanweai/pua) | tanweai/pua | collection |  |  | 0 | gh:behisecc/awesome-claude-skills |
 | [gh:taosdata/agent-skills](https://github.com/taosdata/agent-skills) | taosdata/agent-skills | collection |  |  | [1](catalog/sources/gh/taosdata/agent-skills.md) | gh:anthropics/claude-plugins-official |
 | [gh:tapetide-hq/nse-bse-indian-stock-market-data-mcp](https://github.com/Tapetide-hq/nse-bse-indian-stock-market-data-mcp) | tapetide-hq/nse-bse-indian-stock-market-data-mcp | collection |  |  | 0 | gh:awesome-opencode/awesome-opencode; gh:piebald-ai/awesome-gemini-cli; gh:piebald-ai/awesome-gemini-cli-extensions |
@@ -3043,6 +3216,7 @@ Nothing queued.
 | [gh:telemetry-dev/telemetry](https://github.com/telemetry-dev/telemetry) | telemetry-dev/telemetry | collection |  |  | 0 | gh:awesome-opencode/awesome-opencode |
 | [gh:tencent/ai-infra-guard](https://github.com/Tencent/AI-Infra-Guard) | tencent/ai-infra-guard | collection |  |  | 0 | gh:voltagent/awesome-agent-skills; gh:heilcheng/awesome-agent-skills |
 | [gh:tencentcloudbase/cloudbase-ai-toolkit](https://github.com/tencentcloudbase/cloudbase-ai-toolkit) | tencentcloudbase/cloudbase-ai-toolkit | collection |  |  | 0 | web:skillagent.dev |
+| [gh:tencentcloudbase/skills](https://github.com/tencentcloudbase/skills) | tencentcloudbase/skills | collection |  |  | 0 | web:skills.sh |
 | [gh:termalinapp/termalin-plugin](https://github.com/termalinapp/termalin-plugin) | termalinapp/termalin-plugin | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins; gh:piebald-ai/awesome-gemini-cli; gh:piebald-ai/awesome-gemini-cli-extensions |
 | [gh:terminallylazy/tree-ring-memory](https://github.com/TerminallyLazy/Tree-Ring-Memory) | terminallylazy/tree-ring-memory | collection |  |  | 0 | gh:heilcheng/awesome-agent-skills |
 | [gh:terminallylazy/tree-ring-memory-codex-plugin](https://github.com/TerminallyLazy/tree-ring-memory-codex-plugin) | terminallylazy/tree-ring-memory-codex-plugin | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
@@ -3065,6 +3239,7 @@ Nothing queued.
 | [gh:theblazehen/p4oc](https://github.com/theblazehen/P4OC) | theblazehen/p4oc | collection |  |  | 0 | gh:awesome-opencode/awesome-opencode |
 | [gh:thedaviddias/front-end-checklist](https://github.com/thedaviddias/Front-End-Checklist) | thedaviddias/front-end-checklist | collection |  |  | 0 | gh:quemsah/awesome-claude-plugins |
 | [gh:thedesignproject/agent-skills](https://github.com/thedesignproject/agent-skills) | thedesignproject/agent-skills | collection |  |  | 0 | gh:voltagent/awesome-agent-skills; gh:heilcheng/awesome-agent-skills |
+| [gh:thedivergentai/game-dev-agentic-skills](https://github.com/thedivergentai/game-dev-agentic-skills) | thedivergentai/game-dev-agentic-skills | collection |  |  | 0 | web:skills.sh |
 | [gh:thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | thedotmack/claude-mem | project |  |  | 0 | search:github '--topic claude-skills --sort stars --limit 50'; web:claudemarketplaces.com; gh:voltagent/awesome-agent-s… |
 | [gh:theluckystrike/ai-usage-meter-vscode](https://github.com/theluckystrike/ai-usage-meter-vscode) | theluckystrike/ai-usage-meter-vscode | collection |  |  | 0 | gh:piebald-ai/awesome-gemini-cli |
 | [gh:themis128/cloudless.gr](https://github.com/themis128/cloudless.gr) | themis128/cloudless.gr | collection |  |  | 0 | web:skillagent.dev |
@@ -3075,6 +3250,7 @@ Nothing queued.
 | [gh:thiagoxikota/figma-maxxing](https://github.com/thiagoxikota/figma-maxxing) | thiagoxikota/figma-maxxing | collection |  |  | [1](catalog/sources/gh/thiagoxikota/figma-maxxing.md) | gh:davepoon/buildwithclaude; gh:hashgraph-online/awesome-codex-plugins; gh:piebald-ai/awesome-gemini-cli |
 | [gh:thibautmelen/agentic-workflow-patterns](https://github.com/ThibautMelen/agentic-workflow-patterns) | thibautmelen/agentic-workflow-patterns | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
 | [gh:thinkinaixyz/deepchat](https://github.com/thinkinaixyz/deepchat) | thinkinaixyz/deepchat | collection |  |  | 0 | web:skillagent.dev |
+| [gh:thinkingaiagenticengine/ae-cli](https://github.com/thinkingaiagenticengine/ae-cli) | thinkingaiagenticengine/ae-cli | collection |  |  | 0 | web:skills.sh |
 | [gh:this-hw/hiway-kit](https://github.com/This-HW/hiway-kit) | this-hw/hiway-kit | collection |  |  | [1](catalog/sources/gh/this-hw/hiway-kit.md) | gh:davepoon/buildwithclaude; gh:hashgraph-online/awesome-codex-plugins |
 | [gh:thomasoclegg/gmail-to-agent](https://github.com/thomasoclegg/gmail-to-agent) | thomasoclegg/gmail-to-agent | collection |  |  | 0 | gh:piebald-ai/awesome-gemini-cli |
 | [gh:thoreinstein/gemini-obsidian](https://github.com/thoreinstein/gemini-obsidian) | thoreinstein/gemini-obsidian | collection |  |  | 0 | gh:piebald-ai/awesome-gemini-cli-extensions |
@@ -3089,6 +3265,8 @@ Nothing queued.
 | [gh:timchosen/freeaitokens](https://github.com/timchosen/freeaitokens) | timchosen/freeaitokens | collection |  |  | 0 | gh:piebald-ai/awesome-gemini-cli |
 | [gh:timescale/pg-aiguide](https://github.com/timescale/pg-aiguide) | timescale/pg-aiguide | vendor |  |  | 0 | search:github '--topic claude-code-plugins --sort stars --limit 50' |
 | [gh:timevelyer/skill-combo-bench](https://github.com/Timevelyer/skill-combo-bench) | timevelyer/skill-combo-bench | collection |  |  | [1](catalog/sources/gh/timevelyer/skill-combo-bench.md) | gh:davepoon/buildwithclaude |
+| [gh:timschoch/mattpocock-skills](https://github.com/timschoch/mattpocock-skills) | timschoch/mattpocock-skills | collection |  |  | 0 | web:skills.sh |
+| [gh:timschoch/skilly](https://github.com/timschoch/skilly) | timschoch/skilly | collection |  |  | 0 | web:skills.sh |
 | [gh:tinqiao-oss/engramory](https://github.com/tinqiao-oss/engramory) | tinqiao-oss/engramory | collection |  |  | 0 | gh:voltagent/awesome-agent-skills |
 | [gh:tinybirdco/tinybird-agent-skills](https://github.com/tinybirdco/tinybird-agent-skills) | tinybirdco/tinybird-agent-skills | collection |  |  | 0 | gh:heilcheng/awesome-agent-skills |
 | [gh:tinyfish-io/tinyfish-web-agent-integrations](https://github.com/tinyfish-io/tinyfish-web-agent-integrations) | tinyfish-io/tinyfish-web-agent-integrations | collection |  |  | [1](catalog/sources/gh/tinyfish-io/tinyfish-web-agent-integrations.md) | gh:anthropics/knowledge-work-plugins |
@@ -3159,10 +3337,12 @@ Nothing queued.
 | [gh:tunnckocore/skills](https://github.com/tunnckocore/skills) | tunnckocore/skills | collection |  |  | 0 | web:skillagent.dev |
 | [gh:tuo-lei/vibe-replay](https://github.com/tuo-lei/vibe-replay) | tuo-lei/vibe-replay | collection |  |  | 0 | gh:behisecc/awesome-claude-skills |
 | [gh:tura-ai/tura](https://github.com/Tura-AI/tura) | tura-ai/tura | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
+| [gh:tursodatabase/turso](https://github.com/tursodatabase/turso) | tursodatabase/turso | collection |  |  | 0 | web:skills.sh |
 | [gh:turtle-hwan/im-ai-copyeditor](https://github.com/turtle-hwan/im-ai-copyeditor) | turtle-hwan/im-ai-copyeditor | collection |  |  | 0 | web:geminicli.com/extensions |
 | [gh:tushaarmehtaa/tushar-skills](https://github.com/tushaarmehtaa/tushar-skills) | tushaarmehtaa/tushar-skills | collection |  |  | 0 | gh:voltagent/awesome-agent-skills |
 | [gh:tw93/mole](https://github.com/tw93/Mole) | tw93/Mole | project |  |  | 0 | web:geminicli.com/extensions; gh:voltagent/awesome-agent-skills; gh:heilcheng/awesome-agent-skills; gh:quemsah/awesome-… |
 | [gh:tw93/pake](https://github.com/tw93/Pake) | tw93/pake | collection |  |  | 0 | gh:quemsah/awesome-claude-plugins |
+| [gh:twbs/bootstrap](https://github.com/twbs/bootstrap) | twbs/bootstrap | collection |  |  | 0 | web:skills.sh |
 | [gh:tweetapi/agent-skill](https://github.com/tweetapi/agent-skill) | tweetapi/agent-skill | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
 | [gh:twelvelabs-io/twelve-labs-claude-code-plugin](https://github.com/twelvelabs-io/twelve-labs-claude-code-plugin) | twelvelabs-io/twelve-labs-claude-code-plugin | collection |  |  | 0 | web:claude.com/plugins |
 | [gh:twilio/ai](https://github.com/twilio/ai) | twilio/ai | collection |  |  | [1](catalog/sources/gh/twilio/ai.md) | gh:anthropics/claude-plugins-official; gh:anthropics/knowledge-work-plugins |
@@ -3186,7 +3366,9 @@ Nothing queued.
 | [gh:unbounce/agent-plugins](https://github.com/unbounce/agent-plugins) | unbounce/agent-plugins | collection |  |  | 0 | web:claude.com/plugins |
 | [gh:unbrowse-ai/unbrowse](https://github.com/unbrowse-ai/unbrowse) | unbrowse-ai/unbrowse | collection |  |  | 0 | gh:voltagent/awesome-agent-skills; gh:behisecc/awesome-claude-skills; gh:heilcheng/awesome-agent-skills |
 | [gh:undeadlist/claude-code-agents](https://github.com/undeadlist/claude-code-agents) | undeadlist/claude-code-agents | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
+| [gh:uniswap/uniswap-ai](https://github.com/uniswap/uniswap-ai) | uniswap/uniswap-ai | collection |  |  | 0 | web:skills.sh |
 | [gh:unitedideas/bringyour-mcp](https://github.com/unitedideas/bringyour-mcp) | unitedideas/bringyour-mcp | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
+| [gh:unity-technologies/skills](https://github.com/unity-technologies/skills) | unity-technologies/skills | collection |  |  | 0 | web:skills.sh |
 | [gh:unity-technologies/unity-agent-plugin](https://github.com/Unity-Technologies/unity-agent-plugin) | unity-technologies/unity-agent-plugin | collection |  |  | [1](catalog/sources/gh/unity-technologies/unity-agent-plugin.md) | gh:anthropics/claude-plugins-official; gh:anthropics/knowledge-work-plugins |
 | [gh:unleash/unleash-claude-skills](https://github.com/unleash/unleash-claude-skills) | unleash/unleash-claude-skills | collection |  |  | 0 | web:claude.com/plugins |
 | [gh:unstructured-io/unstructured-foundation-marketplace](https://github.com/Unstructured-IO/unstructured-foundation-marketplace) | unstructured-io/unstructured-foundation-marketpla… | collection |  |  | [1](catalog/sources/gh/unstructured-io/unstructured-foundation-marketplace.md) | gh:anthropics/knowledge-work-plugins |
@@ -3195,11 +3377,13 @@ Nothing queued.
 | [gh:uphiago/recon-skills](https://github.com/uphiago/recon-skills) | uphiago/recon-skills | collection |  |  | 0 | web:skillagent.dev |
 | [gh:upload-post/upload-post-skill](https://github.com/Upload-Post/upload-post-skill) | upload-post/upload-post-skill | collection |  |  | 0 | gh:voltagent/awesome-agent-skills; gh:behisecc/awesome-claude-skills |
 | [gh:upstash/context7](https://github.com/upstash/context7) | upstash/context7 | project |  |  | 0 | web:geminicli.com/extensions; gh:quemsah/awesome-claude-plugins |
+| [gh:upstash/skills](https://github.com/upstash/skills) | upstash/skills | collection |  |  | 0 | web:skills.sh |
 | [gh:useapi/google-flow-api](https://github.com/useapi/google-flow-api) | useapi/google-flow-api | collection |  |  | 0 | web:geminicli.com/extensions |
 | [gh:usedeepmark/watch-for-me](https://github.com/usedeepmark/watch-for-me) | usedeepmark/watch-for-me | collection |  |  | [1](catalog/sources/gh/usedeepmark/watch-for-me.md) | gh:davepoon/buildwithclaude |
 | [gh:useorgx/orgx-codex-plugin](https://github.com/useorgx/orgx-codex-plugin) | useorgx/orgx-codex-plugin | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
 | [gh:useorgx/orgx-opencode-plugin](https://github.com/useorgx/orgx-opencode-plugin) | useorgx/orgx-opencode-plugin | collection |  |  | 0 | gh:awesome-opencode/awesome-opencode |
 | [gh:useorpheus/orpheus-statusline](https://github.com/useorpheus/orpheus-statusline) | useorpheus/orpheus-statusline | collection |  |  | [1](catalog/sources/gh/useorpheus/orpheus-statusline.md) | gh:davepoon/buildwithclaude |
+| [gh:useosint/skills](https://github.com/useosint/skills) | useosint/skills | collection |  |  | 0 | web:skills.sh |
 | [gh:user-attachments/assets](https://github.com/user-attachments/assets) | user-attachments/assets | collection |  |  | 0 | gh:voltagent/awesome-agent-skills; gh:awesome-opencode/awesome-opencode; gh:hashgraph-online/awesome-codex-plugins |
 | [gh:user/my-extension](https://github.com/user/my-extension) | user/my-extension | collection |  |  | 0 | gh:awesome-opencode/awesome-opencode |
 | [gh:user/repo](https://github.com/user/repo) | user/repo | collection |  |  | 0 | gh:awesome-opencode/awesome-opencode |
@@ -3231,6 +3415,7 @@ Nothing queued.
 | [gh:ventuss-ovo/cc-costline](https://github.com/Ventuss-OvO/cc-costline) | ventuss-ovo/cc-costline | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
 | [gh:veraticus/cc-tools](https://github.com/Veraticus/cc-tools) | veraticus/cc-tools | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
 | [gh:vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) | vercel-labs/agent-browser | project |  |  | 0 | web:skills.sh; gh:quemsah/awesome-claude-plugins |
+| [gh:vercel-labs/json-render](https://github.com/vercel-labs/json-render) | vercel-labs/json-render | collection |  |  | 0 | web:skills.sh |
 | [gh:vercel-labs/skills](https://github.com/vercel-labs/skills) | vercel-labs/skills | project |  |  | 0 | gh:heilcheng/awesome-agent-skills; web:skills.sh |
 | [gh:vercel/ai](https://github.com/vercel/ai) | vercel/ai | collection |  |  | 0 | web:skillagent.dev |
 | [gh:vercel/next.js](https://github.com/vercel/next.js) | vercel/next.js | project |  |  | 0 | web:claudemarketplaces.com; gh:heilcheng/awesome-agent-skills; gh:quemsah/awesome-claude-plugins |
@@ -3283,19 +3468,23 @@ Nothing queued.
 | [gh:vshulcz/deja-vu](https://github.com/vshulcz/deja-vu) | vshulcz/deja-vu | collection |  |  | [1](catalog/sources/gh/vshulcz/deja-vu.md) | gh:wshobson/agents; gh:voltagent/awesome-agent-skills; gh:awesome-opencode/awesome-opencode; gh:davepoon/buildwithclaud… |
 | [gh:vtemian/micode](https://github.com/vtemian/micode) | vtemian/micode | collection |  |  | 0 | gh:awesome-opencode/awesome-opencode |
 | [gh:vtemian/octto](https://github.com/vtemian/octto) | vtemian/octto | collection |  |  | 0 | gh:awesome-opencode/awesome-opencode |
+| [gh:vtex/skills](https://github.com/vtex/skills) | vtex/skills | collection |  |  | 0 | web:skills.sh |
 | [gh:vybestack/llxprt-code](https://github.com/vybestack/llxprt-code) | vybestack/llxprt-code | collection |  |  | 0 | gh:piebald-ai/awesome-gemini-cli |
 | [gh:wainmann/agent-manager](https://github.com/wainmann/agent-manager) | wainmann/agent-manager | collection |  |  | 0 | gh:piebald-ai/awesome-gemini-cli |
 | [gh:waltstephen/argusbot](https://github.com/waltstephen/ArgusBot) | waltstephen/argusbot | collection |  |  | 0 | gh:roggeohta/awesome-codex-cli |
 | [gh:wannabehero/charles-proxy-extract-skill](https://github.com/wannabehero/charles-proxy-extract-skill) | wannabehero/charles-proxy-extract-skill | collection |  |  | 0 | gh:behisecc/awesome-claude-skills |
 | [gh:warmerlyapp/gemini-extension](https://github.com/WarmerlyApp/gemini-extension) | warmerlyapp/gemini-extension | collection |  |  | 0 | gh:piebald-ai/awesome-gemini-cli-extensions |
+| [gh:warpdotdev/common-skills](https://github.com/warpdotdev/common-skills) | warpdotdev/common-skills | collection |  |  | 0 | web:skills.sh |
 | [gh:waskosky/agent-cli-farm](https://github.com/waskosky/agent-cli-farm) | waskosky/agent-cli-farm | collection |  |  | 0 | gh:roggeohta/awesome-codex-cli |
 | [gh:wassim-azi/agy-powerline](https://github.com/wassim-azi/agy-powerline) | wassim-azi/agy-powerline | collection |  |  | 0 | gh:piebald-ai/awesome-gemini-cli |
 | [gh:waterdolphinkiller/slimepulse](https://github.com/waterdolphinkiller/slimepulse) | waterdolphinkiller/slimepulse | collection |  |  | [1](catalog/sources/gh/waterdolphinkiller/slimepulse.md) | gh:davepoon/buildwithclaude; gh:piebald-ai/awesome-gemini-cli |
 | [gh:wavegrain/wavegrain-mcp](https://github.com/wavegrain/wavegrain-mcp) | wavegrain/wavegrain-mcp | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins; gh:piebald-ai/awesome-gemini-cli; gh:piebald-ai/awesome-gemini-cli-extensions |
 | [gh:wavespeedai/codex-plugins](https://github.com/WaveSpeedAI/codex-plugins) | wavespeedai/codex-plugins | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
 | [gh:wavespeedai/wavespeed-gemini-extension](https://github.com/WaveSpeedAI/wavespeed-gemini-extension) | wavespeedai/wavespeed-gemini-extension | collection |  |  | 0 | gh:piebald-ai/awesome-gemini-cli |
+| [gh:waynesutton/builder-skills](https://github.com/waynesutton/builder-skills) | waynesutton/builder-skills | collection |  |  | 0 | web:skills.sh |
 | [gh:wbh604/uzi-skill](https://github.com/wbh604/uzi-skill) | wbh604/uzi-skill | collection |  |  | 0 | web:geminicli.com/extensions |
 | [gh:webly-ai/webly-plugin](https://github.com/Webly-AI/webly-plugin) | webly-ai/webly-plugin | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
+| [gh:wecomteam/wecom-cli](https://github.com/wecomteam/wecom-cli) | wecomteam/wecom-cli | collection |  |  | 0 | web:skills.sh |
 | [gh:wei18/upkeep](https://github.com/wei18/Upkeep) | wei18/upkeep | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
 | [gh:wellwelwel/lagune](https://github.com/wellwelwel/lagune) | wellwelwel/lagune | collection |  |  | 0 | web:geminicli.com/extensions |
 | [gh:wendylabsinc/claude-skills](https://github.com/wendylabsinc/claude-skills) | wendylabsinc/claude-skills | collection |  |  | 0 | gh:voltagent/awesome-agent-skills |
@@ -3308,10 +3497,12 @@ Nothing queued.
 | [gh:whit3rabbit/clean-room-skill](https://github.com/whit3rabbit/clean-room-skill) | whit3rabbit/clean-room-skill | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
 | [gh:white0dew/xiaohongshuskills](https://github.com/white0dew/XiaohongshuSkills) | white0dew/xiaohongshuskills | collection |  |  | 0 | gh:roggeohta/awesome-codex-cli |
 | [gh:whitebite/dejavu-gates](https://github.com/WhiteBite/dejavu-gates) | whitebite/dejavu-gates | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins; gh:piebald-ai/awesome-gemini-cli; gh:piebald-ai/awesome-gemini-cli-extensions |
+| [gh:whytryharder/superpowers](https://github.com/whytryharder/superpowers) | whytryharder/superpowers | collection |  |  | 0 | web:skills.sh |
 | [gh:wildcard-official/deepcontext-mcp](https://github.com/Wildcard-Official/deepcontext-mcp) | wildcard-official/deepcontext-mcp | collection |  |  | 0 | gh:roggeohta/awesome-codex-cli |
 | [gh:wiltodelta/remove-ai-watermarks](https://github.com/wiltodelta/remove-ai-watermarks) | wiltodelta/remove-ai-watermarks | collection |  |  | 0 | gh:voltagent/awesome-agent-skills; gh:hashgraph-online/awesome-codex-plugins |
 | [gh:wilu222/unpolish-ai-writing](https://github.com/wilu222/unpolish-ai-writing) | wilu222/unpolish-ai-writing | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
 | [gh:win4r/chrome-devtools-codex-plugin](https://github.com/win4r/chrome-devtools-codex-plugin) | win4r/chrome-devtools-codex-plugin | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
+| [gh:wind-alice/alicemarket](https://github.com/wind-alice/alicemarket) | wind-alice/alicemarket | collection |  |  | 0 | web:skills.sh |
 | [gh:windsor-ai/claude-windsor-ai-plugin](https://github.com/windsor-ai/claude-windsor-ai-plugin) | windsor-ai/claude-windsor-ai-plugin | collection |  |  | [1](catalog/sources/gh/windsor-ai/claude-windsor-ai-plugin.md) | gh:anthropics/claude-plugins-official |
 | [gh:windy3f3f3f3f/claude-code-from-scratch](https://github.com/Windy3f3f3f3f/claude-code-from-scratch) | windy3f3f3f3f/claude-code-from-scratch | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
 | [gh:windy3f3f3f3f/how-claude-code-works](https://github.com/Windy3f3f3f3f/how-claude-code-works) | windy3f3f3f3f/how-claude-code-works | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
@@ -3350,6 +3541,7 @@ Nothing queued.
 | [gh:xiaolai/codex-octopus](https://github.com/xiaolai/codex-octopus) | xiaolai/codex-octopus | collection |  |  | 0 | gh:roggeohta/awesome-codex-cli |
 | [gh:xiehuan123/dsh-deepread](https://github.com/xiehuan123/dsh-deepread) | xiehuan123/dsh-deepread | collection |  |  | 0 | gh:behisecc/awesome-claude-skills |
 | [gh:xintaofei/codeg](https://github.com/xintaofei/codeg) | xintaofei/codeg | collection |  |  | 0 | gh:roggeohta/awesome-codex-cli |
+| [gh:xixu-me/skills](https://github.com/xixu-me/skills) | xixu-me/skills | collection |  |  | 0 | web:skills.sh |
 | [gh:xmm/codex-bmad-skills](https://github.com/xmm/codex-bmad-skills) | xmm/codex-bmad-skills | collection |  |  | 0 | gh:roggeohta/awesome-codex-cli |
 | [gh:xposedornot/xposedornot-api](https://github.com/xposedornot/xposedornot-api) | xposedornot/xposedornot-api | collection |  |  | 0 | web:geminicli.com/extensions |
 | [gh:xquik-dev/hermes-tweet](https://github.com/Xquik-dev/hermes-tweet) | xquik-dev/hermes-tweet | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
@@ -3381,8 +3573,10 @@ Nothing queued.
 | [gh:ykdojo/claude-code-tips](https://github.com/ykdojo/claude-code-tips) | ykdojo/claude-code-tips | collection |  |  | 0 | gh:composiohq/awesome-claude-skills; gh:hesreallyhim/awesome-claude-code; gh:behisecc/awesome-claude-skills |
 | [gh:ykdojo/gh-star-history](https://github.com/ykdojo/gh-star-history) | ykdojo/gh-star-history | collection |  |  | 0 | gh:behisecc/awesome-claude-skills |
 | [gh:ykdojo/paper-search](https://github.com/ykdojo/paper-search) | ykdojo/paper-search | collection |  |  | 0 | gh:behisecc/awesome-claude-skills |
+| [gh:yoanbernabeu/grepai-skills](https://github.com/yoanbernabeu/grepai-skills) | yoanbernabeu/grepai-skills | collection |  |  | 0 | web:skills.sh |
 | [gh:yoanwai/agent-manager](https://github.com/YoanWai/agent-manager) | yoanwai/agent-manager | collection |  |  | 0 | gh:awesome-opencode/awesome-opencode |
 | [gh:yoavf/ai-sessions-mcp](https://github.com/yoavf/ai-sessions-mcp) | yoavf/ai-sessions-mcp | collection |  |  | 0 | gh:roggeohta/awesome-codex-cli |
+| [gh:yonatangross/orchestkit](https://github.com/yonatangross/orchestkit) | yonatangross/orchestkit | collection |  |  | 0 | web:skills.sh |
 | [gh:youdotcom-oss/agent-skills](https://github.com/youdotcom-oss/agent-skills) | youdotcom-oss/agent-skills | collection |  |  | [1](catalog/sources/gh/youdotcom-oss/agent-skills.md) | gh:anthropics/claude-plugins-official |
 | [gh:your-username/awesome-opencode](https://github.com/YOUR-USERNAME/awesome-opencode) | your-username/awesome-opencode | collection |  |  | 0 | gh:awesome-opencode/awesome-opencode |
 | [gh:yourbit-network/notibuddy](https://github.com/yourbit-network/notibuddy) | yourbit-network/notibuddy | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
@@ -3425,6 +3619,7 @@ Nothing queued.
 | [gh:zarazhangrui/codebase-to-course](https://github.com/zarazhangrui/codebase-to-course) | zarazhangrui/codebase-to-course | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
 | [gh:zarazhangrui/frontend-slides](https://github.com/zarazhangrui/frontend-slides) | zarazhangrui/frontend-slides | collection |  |  | 0 | search:github '--topic claude-skill --sort stars --limit 50'; gh:voltagent/awesome-agent-skills; gh:quemsah/awesome-cla… |
 | [gh:zaxbysauce/opencode-swarm](https://github.com/zaxbysauce/opencode-swarm) | zaxbysauce/opencode-swarm | collection |  |  | 0 | gh:awesome-opencode/awesome-opencode |
+| [gh:zc277584121/marketing-skills](https://github.com/zc277584121/marketing-skills) | zc277584121/marketing-skills | collection |  |  | 0 | web:skills.sh |
 | [gh:zcoldwater/omniforge-codex-plugin](https://github.com/zColdWater/omniforge-codex-plugin) | zcoldwater/omniforge-codex-plugin | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
 | [gh:zebbern/claude-code-guide](https://github.com/zebbern/claude-code-guide) | zebbern/claude-code-guide | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
 | [gh:zekainie/universal-examprep-skill](https://github.com/ZeKaiNie/universal-examprep-skill) | zekainie/universal-examprep-skill | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code; gh:voltagent/awesome-agent-skills; gh:behisecc/awesome-claude-skills; gh:piebald-a… |
@@ -3444,6 +3639,9 @@ Nothing queued.
 | [gh:zfinix/another](https://github.com/zfinix/another) | zfinix/another | collection |  |  | 0 | web:geminicli.com/extensions |
 | [gh:zhanggangyi1224/legwise](https://github.com/zhanggangyi1224/legwise) | zhanggangyi1224/legwise | collection |  |  | [1](catalog/sources/gh/zhanggangyi1224/legwise.md) | gh:davepoon/buildwithclaude |
 | [gh:zhanghandong/makepad-skills](https://github.com/ZhangHanDong/makepad-skills) | zhanghandong/makepad-skills | collection |  |  | 0 | gh:voltagent/awesome-agent-skills |
+| [gh:zhaono1/agent-playbook](https://github.com/zhaono1/agent-playbook) | zhaono1/agent-playbook | collection |  |  | 0 | web:skills.sh |
+| [gh:zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) | zhaoxuya520/reverse-skill | collection |  |  | 0 | web:skills.sh |
+| [gh:zhinkgit/embeddedskills](https://github.com/zhinkgit/embeddedskills) | zhinkgit/embeddedskills | collection |  |  | 0 | web:skills.sh |
 | [gh:zhu1090093659/codeconductor](https://github.com/zhu1090093659/CodeConductor) | zhu1090093659/codeconductor | collection |  |  | 0 | gh:roggeohta/awesome-codex-cli |
 | [gh:zhulinsen/alphasift](https://github.com/ZhuLinsen/alphasift) | zhulinsen/alphasift | collection |  |  | 0 | gh:voltagent/awesome-agent-skills |
 | [gh:zhulinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | ZhuLinsen/daily_stock_analysis | project |  |  | 0 | web:claudemarketplaces.com; gh:quemsah/awesome-claude-plugins |
@@ -3458,6 +3656,7 @@ Nothing queued.
 | [gh:zilliztech/milvus-skill](https://github.com/zilliztech/milvus-skill) | zilliztech/milvus-skill | collection |  |  | 0 | gh:voltagent/awesome-agent-skills |
 | [gh:zilliztech/zilliz-plugin](https://github.com/zilliztech/zilliz-plugin) | zilliztech/zilliz-plugin | collection |  |  | [1](catalog/sources/gh/zilliztech/zilliz-plugin.md) | gh:anthropics/claude-plugins-official |
 | [gh:zincio/skills](https://github.com/zincio/skills) | zincio/skills | collection |  |  | 0 | gh:voltagent/awesome-agent-skills |
+| [gh:ziniao-open/skills](https://github.com/ziniao-open/skills) | ziniao-open/skills | collection |  |  | 0 | web:skills.sh |
 | [gh:zippoxer/recall](https://github.com/zippoxer/recall) | zippoxer/recall | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
 | [gh:zircote/workflows-plugin](https://github.com/zircote/workflows-plugin) | zircote/workflows-plugin | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
 | [gh:zlanqing/codex-claude-academic-skills](https://github.com/zlanqing/codex-claude-academic-skills) | zlanqing/codex-claude-academic-skills | collection |  |  | 0 | web:skillagent.dev |
@@ -3475,6 +3674,7 @@ Nothing queued.
 | [gh:zscott/pane](https://github.com/zscott/pane) | zscott/pane | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
 | [gh:zstmfhy/claude-code](https://github.com/zstmfhy/Claude-code) | zstmfhy/claude-code | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
 | [gh:zubair-trabzada/ai-marketing-claude](https://github.com/zubair-trabzada/ai-marketing-claude) | zubair-trabzada/ai-marketing-claude | collection |  |  | [1](catalog/sources/gh/zubair-trabzada/ai-marketing-claude.md) | search:github 'subagents in:name,description --sort stars --limit 50'; search:github 'subagents claude code --stars=&gt;50… |
+| [gh:zubair-trabzada/geo-seo-claude](https://github.com/zubair-trabzada/geo-seo-claude) | zubair-trabzada/geo-seo-claude | collection |  |  | 0 | web:skills.sh |
 | [gh:zuplo/docs](https://github.com/zuplo/docs) | zuplo/docs | collection |  |  | 0 | gh:hesreallyhim/awesome-claude-code |
 | [gh:zxkane/aws-skills](https://github.com/zxkane/aws-skills) | zxkane/aws-skills | collection |  |  | 0 | gh:voltagent/awesome-agent-skills; gh:behisecc/awesome-claude-skills; gh:heilcheng/awesome-agent-skills |
 | [gh:zxy1240/read-image](https://github.com/ZXY1240/read-image) | zxy1240/read-image | collection |  |  | 0 | gh:hashgraph-online/awesome-codex-plugins |
@@ -3500,7 +3700,7 @@ Nothing queued.
 | [web:tokrepo.com](https://tokrepo.com) | TokRepo | registry | 2026-12-06 | 0 | 0 | checked live today: landing page, llms.txt/robots/sitemap and entry points |
 | [web:yourchatgptguide.gumroad.com](https://yourchatgptguide.gumroad.com/l/ClaudeOS) | Ziks - Your AI Guy (Gumroad) | marketplace | 2026-12-06 | 1 | [1](catalog/sources/web/yourchatgptguide.gumroad.com.md) | one product page read; 40 ratings, 4.9 |
 
-## harvested (122)
+## harvested (123)
 
 | Source | Name | Type | Last scan | Found | Ingredients | Note |
 |---|---|---|---|---|---|---|
@@ -3622,6 +3822,7 @@ Nothing queued.
 | [web:n8n.io](https://n8n.io/workflows/) | n8n workflow templates | marketplace | 2026-12-06 | 9438 | [9438](catalog/sources/web/n8n.io.md) | 9438 listed, 9438 taken, 9438 items hosted by the site, 0 seeds (origin not harvested), 0 matched to harvested ingredie… |
 | [web:payhip.com/b-chkzp](https://payhip.com/b/Chkzp) | AI Agent Business Kit (Payhip) | marketplace | 2026-12-06 | 1 | [1](catalog/sources/web/payhip.com--b-chkzp.md) | the one product of this Payhip page (AI Agent Business Kit) is in the registry from ingredient import |
 | [web:skillagent.dev](https://skillagent.dev) | SkillAgent | aggregator | 2026-12-06 | 10082 | [10082](catalog/sources/web/skillagent.dev.md) | 13314 listed, 13312 taken, 10082 seeds (origin not harvested), 3230 matched to harvested ingredients, 200 origin reposi… |
+| [web:skills.sh](https://skills.sh) | skills.sh (The Agent Skills Directory, Vercel Lab… | registry | 2026-12-06 | 16148 | [16148](catalog/sources/web/skills.sh.md) | 19985 listed, 19982 taken, 16148 seeds (origin not harvested), 3833 matched to harvested ingredients, 200 origin reposi… |
 | [web:stan.store/smartandeasy](https://stan.store/smartandeasy/p/ai-business-os-bjd61ipx?lang=en) | Smart & Easy - AI Business OS (Stan Store) | marketplace | 2026-12-06 | 1 | [1](catalog/sources/web/stan.store--smartandeasy.md) | the store's agentic product (AI Business OS for Claude Code) is in the registry from ingredient import |
 | [web:verabadias.gumroad.com](https://verabadias.gumroad.com/l/thzpk) | Miguel Vera (verabadias, Gumroad) | marketplace | 2026-12-06 | 3 | [3](catalog/sources/web/verabadias.gumroad.com.md) | 3 team products read and recorded as ingredients; remaining 6+ products listed only by name |
 | [web:whop.com/elias-stack-synax-operating-system](https://whop.com/elias-stack/synax-operating-system/) | Synax Operating System (Whop) | marketplace | 2026-12-06 | 1 | [1](catalog/sources/web/whop.com--elias-stack-synax-operating-system.md) | the one product (Synax Operating System) is in the registry from ingredient import |
@@ -3648,7 +3849,7 @@ Nothing queued.
 | [web:everydev.ai](https://www.everydev.ai/tools/claude-code-marketplaces) | EveryDev.ai - Claude Code marketplaces | aggregator | 2026-12-06 | 0 | 0 | profile page of claudemarketplaces.com (2,900+ marketplaces, 5+ stars filter, daily GitHub discovery, open source); no… |
 | [web:skillsmp.com](https://skillsmp.com) | SkillsMP (Agent Skills Marketplace) | aggregator | 2026-12-06 | 0 | 0 | top repositories checked against the registry: nearly all already known; 3 new leads recorded |
 
-## partial (23)
+## partial (22)
 
 | Source | Name | Type | Last scan | Found | Ingredients | Note |
 |---|---|---|---|---|---|---|
@@ -3674,7 +3875,6 @@ Nothing queued.
 | [web:clawhub.ai](https://clawhub.ai) | ClawHub (OpenClaw registry) | registry | 2026-12-06 | 1190 | [1190](catalog/sources/web/clawhub.ai.md) | community packages: /api/ is disallowed by robots.txt - only the verified-publisher feeds were read |
 | [web:contra.com](https://contra.com/products/KI9BgjVI-the-ai-agency-pack-claude-codex-gemini) | Contra (products) | marketplace | 2026-12-06 | 1 | [1](catalog/sources/web/contra.com.md) | one product imported by hand; Contra's product catalogue not browsed (shop: no adapter by design) |
 | [web:gumroad.com](https://gumroad.com/discover?query=claude%20code%20agents) | Gumroad | marketplace | 2026-12-06 | 0 | 0 | discover search is JS-rendered and returned no listings to fetch; only seller pages found through web search are record… |
-| [web:skills.sh](https://skills.sh) | skills.sh (The Agent Skills Directory, Vercel Lab… | registry | 2026-12-06 | 2570 | [2570](catalog/sources/web/skills.sh.md) | https://www.skills.sh/api/git/vip-test-plan: disallowed by robots.txt |
 
 ## skipped (34)
 
