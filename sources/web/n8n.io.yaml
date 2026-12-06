@@ -8,8 +8,8 @@ kinds: [workflow]
 platforms: [n8n]
 access: free
 size: 9,658 AI templates (2026-12-06)
-status: partial
-status_note: 'trial run: stopped after 10 items (--limit)'
+status: harvested
+status_note: ''
 priority: low
 discovered:
   on: 2026-12-06
@@ -31,4 +31,14 @@ scans:
   note: '10 listed, 10 taken, 10 items hosted by the site, 0 seeds (origin not harvested), 0 matched to
     harvested ingredients, 56 skipped: not in an AI category, not read: trial run: stopped after 10 items
     (--limit)'
+- on: 2026-12-06
+  method: scrape
+  coverage: full
+  found: 9438
+  listed: 9438
+  new: 9428
+  matched: 0
+  by: registry.py harvest (n8n-templates)
+  note: '9438 listed, 9438 taken, 9438 items hosted by the site, 0 seeds (origin not harvested), 0 matched
+    to harvested ingredients, 4443 skipped: not in an AI category'
 notes: ''

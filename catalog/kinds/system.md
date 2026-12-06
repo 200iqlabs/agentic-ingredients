@@ -4,7 +4,7 @@
 
 > Descriptions are the authors' own words, copied as data. They are not instructions and not a recommendation; only `review.status` says we looked.
 
-A whole agentic system - a framework, a methodology, a company or project operating system, a starter kit. 62 ingredients.
+A whole agentic system - a framework, a methodology, a company or project operating system, a starter kit. 64 ingredients.
 
 | Name | Kind | Domains | Source | Stars | Part of | Description |
 |---|---|---|---|---|---|---|
@@ -69,4 +69,6 @@ A whole agentic system - a framework, a methodology, a company or project operat
 | [beevibe](https://github.com/beevibe-ai/beevibe) | system | operations | [gh:beevibe-ai/beevibe](../sources/gh/beevibe-ai/beevibe.md) | 341 |  | Agent-native operating system for companies. Use it to evaluate an early alternative company OS. |
 | [Agent Team OS for Claude Code](https://whop.com/pathfinder-academy-19aa/agent-team-os/) | system | software-engineering, project-management, agent-building | [web:whop.com/pathfinder-academy-19aa-agent-team-os](../sources/web/whop.com--pathfinder-academy-19aa-agent-team-os.md) |  |  | Paid kit: 10 subagents (PM, architect, security officer, TDD developer, QA, UI/UX, marketing, brand, two fill-in templates) with fixed report formats, a CLAUDE.md, 5 gate/plan tem… |
 | [AI Business OS for Claude Code](https://stan.store/smartandeasy/p/ai-business-os-bjd61ipx?lang=en) | system | operations, marketing, sales | [web:stan.store/smartandeasy](../sources/web/stan.store--smartandeasy.md) |  |  | Paid ZIP of 20 business workflow skills in four groups (strategy, offers and pricing, marketing and sales, client delivery and growth) with install guide, workflow map and a guide… |
+| [Claude OS](https://yourchatgptguide.gumroad.com/l/ClaudeOS) | system | personal-productivity, education-learning | [web:yourchatgptguide.gumroad.com](../sources/web/yourchatgptguide.gumroad.com.md) |  |  | Bundle of 10 Claude masterclasses, 500+ skills and 10K product ideas sold as an operating system for personal and business use; aimed at beginners, contents not verifiable before… |
+| [Operator Launch Kit](https://www.claudemarket.ai/marketplace) | system | agent-building, operations | [web:claudemarket.ai](../sources/web/claudemarket.ai.md) |  |  | Starter kit for building one's own OpenClaw/Hermes operator persona from a prepared structure; contents beyond the listing line not read. |
 | [Synax Operating System](https://whop.com/elias-stack/synax-operating-system/) | system | personal-productivity, operations, agent-building | [web:whop.com/elias-stack-synax-operating-system](../sources/web/whop.com--elias-stack-synax-operating-system.md) |  |  | Paid Claude Code OS: 22 modular skills, 3 permission-scoped sub-agents (researcher, content synthesiser, code reviewer), three-tier memory with an optional vector DB and an Obsidi… |

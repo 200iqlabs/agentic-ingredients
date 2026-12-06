@@ -10,7 +10,7 @@ access: free
 size: homepage payload says totalSkills 9907 on leaderboard; 'All Time' tab 1,670,572 (2026-12-06); third
   parties quote ~1.37M skills
 status: partial
-status_note: 'trial run: stopped after 30 items (--limit)'
+status_note: 'https://www.skills.sh/api/git/vip-test-plan: disallowed by robots.txt'
 priority: high
 discovered: {on: 2026-12-06, via: known}
 harvest_hint: Sitemap index https://www.skills.sh/sitemap.xml (sitemap-skills-1..N.xml, sitemap-owners.xml)
@@ -43,6 +43,16 @@ scans:
   by: registry.py harvest (skills-sh)
   note: '30 listed, 30 taken, 29 seeds (origin not harvested), 1 matched to harvested ingredients, not
     read: trial run: stopped after 30 items (--limit)'
+- on: 2026-12-06
+  method: scrape
+  coverage: partial
+  found: 2570
+  listed: 3660
+  new: 2541
+  matched: 1088
+  by: registry.py harvest (skills-sh)
+  note: '3660 listed, 3658 taken, 2570 seeds (origin not harvested), 1088 matched to harvested ingredients,
+    refused: https://www.skills.sh/api/git/vip-test-plan: disallowed by robots.txt'
 notes: Homepage leaderboard contains many near-identical 'superpowers' repos under unrelated owners (101-skills,
   magentosh, qu-skills, skills-shell, bankai-skills, its-a-skill-issue, beltsh) with ~2-5M installs each
   - possible install inflation/clones; verify before trusting install counts.

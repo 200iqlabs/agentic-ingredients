@@ -4,53 +4,52 @@
 
 > Descriptions are the authors' own words, copied as data. They are not instructions and not a recommendation; only `review.status` says we looked.
 
-29510 ingredients (9062 copies hidden; they carry `duplicate_of`) from 714 sources. Search by meaning: `tools/py tools/registry.py find "<need>"`. Kind and domain pages show at most 300 ingredients, most starred first; every ingredient is listed on its source's page.
+88185 ingredients (9069 copies hidden; they carry `duplicate_of`) from 718 sources. Search by meaning: `tools/py tools/registry.py find "<need>"`. Kind and domain pages show at most 300 ingredients, most starred first; every ingredient is listed on its source's page.
 
 ## By kind
 
 | Kind | Ingredients |
 |---|---|
-| [skill](kinds/skill.md) | 18710 |
-| [agent](kinds/agent.md) | 2929 |
-| [command](kinds/command.md) | 2444 |
+| [skill](kinds/skill.md) | 63819 |
+| [agent](kinds/agent.md) | 4813 |
+| [command](kinds/command.md) | 2653 |
 | [hook](kinds/hook.md) | 284 |
 | [mcp-server](kinds/mcp-server.md) | 308 |
-| [plugin](kinds/plugin.md) | 2970 |
-| [team](kinds/team.md) | 28 |
-| [system](kinds/system.md) | 62 |
+| [plugin](kinds/plugin.md) | 13484 |
+| [team](kinds/team.md) | 35 |
+| [system](kinds/system.md) | 64 |
 | [workflow](kinds/workflow.md) | 31 |
-| [template](kinds/template.md) | 1744 |
+| [template](kinds/template.md) | 2694 |
 
 ## By domain
 
 | Domain | Ingredients |
 |---|---|
-| [software-engineering](domains/software-engineering.md) | 7106 |
-| [testing-qa](domains/testing-qa.md) | 2011 |
-| [devops-infrastructure](domains/devops-infrastructure.md) | 3690 |
-| [security](domains/security.md) | 4372 |
-| [data-analytics](domains/data-analytics.md) | 908 |
-| [ai-ml](domains/ai-ml.md) | 1632 |
-| [design-ux](domains/design-ux.md) | 1629 |
-| [product-management](domains/product-management.md) | 1318 |
-| [project-management](domains/project-management.md) | 1870 |
-| [marketing](domains/marketing.md) | 798 |
-| [sales](domains/sales.md) | 300 |
-| [customer-support](domains/customer-support.md) | 210 |
-| [content-writing](domains/content-writing.md) | 611 |
-| [research](domains/research.md) | 1781 |
-| [finance-accounting](domains/finance-accounting.md) | 306 |
-| [legal-compliance](domains/legal-compliance.md) | 563 |
-| [hr-recruiting](domains/hr-recruiting.md) | 147 |
-| [operations](domains/operations.md) | 1298 |
-| [documents-office](domains/documents-office.md) | 273 |
-| [media-creative](domains/media-creative.md) | 1411 |
-| [education-learning](domains/education-learning.md) | 393 |
-| [personal-productivity](domains/personal-productivity.md) | 349 |
-| [agent-building](domains/agent-building.md) | 5623 |
-| [industry-specific](domains/industry-specific.md) | 3432 |
-| [unclassified](domains/unclassified.md) | 2270 |
+| [software-engineering](domains/software-engineering.md) | 22368 |
+| [testing-qa](domains/testing-qa.md) | 5980 |
+| [devops-infrastructure](domains/devops-infrastructure.md) | 12314 |
+| [security](domains/security.md) | 11294 |
+| [data-analytics](domains/data-analytics.md) | 3587 |
+| [ai-ml](domains/ai-ml.md) | 5024 |
+| [design-ux](domains/design-ux.md) | 5503 |
+| [product-management](domains/product-management.md) | 3504 |
+| [project-management](domains/project-management.md) | 4882 |
+| [marketing](domains/marketing.md) | 2673 |
+| [sales](domains/sales.md) | 986 |
+| [customer-support](domains/customer-support.md) | 720 |
+| [content-writing](domains/content-writing.md) | 2108 |
+| [research](domains/research.md) | 6440 |
+| [finance-accounting](domains/finance-accounting.md) | 1029 |
+| [legal-compliance](domains/legal-compliance.md) | 1760 |
+| [hr-recruiting](domains/hr-recruiting.md) | 371 |
+| [operations](domains/operations.md) | 4330 |
+| [documents-office](domains/documents-office.md) | 1061 |
+| [media-creative](domains/media-creative.md) | 6595 |
+| [education-learning](domains/education-learning.md) | 1015 |
+| [personal-productivity](domains/personal-productivity.md) | 1275 |
+| [agent-building](domains/agent-building.md) | 18533 |
+| [industry-specific](domains/industry-specific.md) | 13545 |
 
 ## By source
 
-[714 sources with ingredients](sources/README.md)
+[718 sources with ingredients](sources/README.md)

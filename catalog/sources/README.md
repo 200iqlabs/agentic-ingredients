@@ -4,7 +4,10 @@
 
 | Source | Name | Ingredients | Stars |
 |---|---|---|---|
+| [web:claudeskills.info](web/claudeskills.info.md) | Claude Skills Hub (claudeskills.info) | 42898 |  |
 | [gh:sickn33/agentic-awesome-skills](gh/sickn33/agentic-awesome-skills.md) | sickn33/agentic-awesome-skills | 10738 | 50908 |
+| [web:skillagent.dev](web/skillagent.dev.md) | SkillAgent | 10082 |  |
+| [web:geminicli.com/extensions](web/geminicli.com--extensions.md) | Gemini CLI Extensions gallery (official) | 6148 |  |
 | [gh:hashgraph-online/awesome-codex-plugins](gh/hashgraph-online/awesome-codex-plugins.md) | hashgraph-online/awesome-codex-plugins | 5038 | 1650 |
 | [gh:davila7/claude-code-templates](gh/davila7/claude-code-templates.md) | davila7/claude-code-templates | 1852 | 34833 |
 | [gh:davepoon/buildwithclaude](gh/davepoon/buildwithclaude.md) | davepoon/buildwithclaude | 1408 | 3834 |
@@ -32,7 +35,6 @@
 | [gh:gotalab/cc-sdd](gh/gotalab/cc-sdd.md) | cc-sdd | 254 | 3794 |
 | [gh:google/skills](gh/google/skills.md) | google/skills | 239 | 25640 |
 | [gh:deanpeters/product-manager-skills](gh/deanpeters/product-manager-skills.md) | deanpeters/Product-Manager-Skills | 228 | 8277 |
-| [web:claudeskills.info](web/claudeskills.info.md) | Claude Skills Hub (claudeskills.info) | 227 |  |
 | [gh:wondelai/skills](gh/wondelai/skills.md) | wondelai/skills | 222 | 3046 |
 | [gh:anthropics/claude-plugins-official](gh/anthropics/claude-plugins-official.md) | Claude Code official plugin directory | 220 | 49254 |
 | [gh:wanshuiyin/auto-claude-code-research-in-sleep](gh/wanshuiyin/auto-claude-code-research-in-sleep.md) | wanshuiyin/Auto-claude-code-research-in-sleep | 202 | 20483 |
@@ -45,7 +47,6 @@
 | [gh:voltagent/awesome-claude-code-subagents](gh/voltagent/awesome-claude-code-subagents.md) | VoltAgent/awesome-claude-code-subagents | 176 | 26966 |
 | [gh:voltagent/awesome-codex-subagents](gh/voltagent/awesome-codex-subagents.md) | VoltAgent/awesome-codex-subagents | 176 | 6595 |
 | [gh:tradermonty/claude-trading-skills](gh/tradermonty/claude-trading-skills.md) | tradermonty/claude-trading-skills | 175 | 9967 |
-| [web:geminicli.com/extensions](web/geminicli.com--extensions.md) | Gemini CLI Extensions gallery (official) | 173 |  |
 | [gh:0xfurai/claude-code-subagents](gh/0xfurai/claude-code-subagents.md) | 0xfurai/claude-code-subagents | 139 | 1032 |
 | [gh:daymade/claude-code-skills](gh/daymade/claude-code-skills.md) | daymade/claude-code-skills | 135 | 1564 |
 | [gh:phuryn/pm-skills](gh/phuryn/pm-skills.md) | phuryn/pm-skills | 123 | 28557 |
@@ -68,7 +69,6 @@
 | [gh:markfulton/ai-employees](gh/markfulton/ai-employees.md) | AI Employees | 63 | 958 |
 | [gh:omnigent-ai/omnigent](gh/omnigent-ai/omnigent.md) | Omnigent | 62 | 11692 |
 | [gh:bmad-code-org/bmad-method](gh/bmad-code-org/bmad-method.md) | BMad Method | 61 | 56248 |
-| [web:skillagent.dev](web/skillagent.dev.md) | SkillAgent | 55 |  |
 | [gh:coreyhaines31/marketingskills](gh/coreyhaines31/marketingskills.md) | coreyhaines31/marketingskills | 54 | 64623 |
 | [gh:eugeniughelbur/obsidian-second-brain](gh/eugeniughelbur/obsidian-second-brain.md) | obsidian-second-brain | 52 | 5575 |
 | [gh:karanb192/claude-code-hooks](gh/karanb192/claude-code-hooks.md) | karanb192/claude-code-hooks | 52 | 593 |
@@ -127,6 +127,7 @@
 | [gh:inhotel-io/govisit-toolkit](gh/inhotel-io/govisit-toolkit.md) | inhotel-io/govisit-toolkit | 4 |  |
 | [gh:openbmb/chatdev](gh/openbmb/chatdev.md) | ChatDev 2.0 (DevAll) | 4 | 34929 |
 | [gh:uxkin/agent](gh/uxkin/agent.md) | uxkin/agent | 4 |  |
+| [web:claudemarket.ai](web/claudemarket.ai.md) | Claude Market | 4 |  |
 | [gh:carta/plugins](gh/carta/plugins.md) | carta/plugins | 3 | 16 |
 | [gh:dotnet/skills](gh/dotnet/skills.md) | dotnet/skills | 3 |  |
 | [gh:grafana/ai-marketplace](gh/grafana/ai-marketplace.md) | grafana/ai-marketplace | 3 | 21 |
@@ -135,6 +136,7 @@
 | [gh:oracle/netsuite-suitecloud-sdk](gh/oracle/netsuite-suitecloud-sdk.md) | oracle/netsuite-suitecloud-sdk | 3 | 389 |
 | [gh:snarktank/ralph](gh/snarktank/ralph.md) | Ralph | 3 | 22414 |
 | [gh:ui5/plugins-coding-agents](gh/ui5/plugins-coding-agents.md) | ui5/plugins-coding-agents | 3 | 48 |
+| [web:verabadias.gumroad.com](web/verabadias.gumroad.com.md) | Miguel Vera (verabadias, Gumroad) | 3 |  |
 | [gh:andymik90/aperant](gh/andymik90/aperant.md) | Aperant (formerly Auto Claude) | 2 | 14627 |
 | [gh:atoll92/agent-standup](gh/atoll92/agent-standup.md) | atoll92/agent-standup | 2 |  |
 | [gh:automazeio/ccpm](gh/automazeio/ccpm.md) | CCPM | 2 | 8486 |
@@ -715,6 +717,8 @@
 | [web:agensi.io](web/agensi.io.md) | Agensi | 1 |  |
 | [web:contra.com](web/contra.com.md) | Contra (products) | 1 |  |
 | [web:payhip.com/b-chkzp](web/payhip.com--b-chkzp.md) | AI Agent Business Kit (Payhip) | 1 |  |
+| [web:septimlabs-hq.pages.dev](web/septimlabs-hq.pages.dev.md) | Septim Labs (Cloudflare Pages host) | 1 |  |
 | [web:stan.store/smartandeasy](web/stan.store--smartandeasy.md) | Smart & Easy - AI Business OS (Stan Store) | 1 |  |
 | [web:whop.com/elias-stack-synax-operating-system](web/whop.com--elias-stack-synax-operating-system.md) | Synax Operating System (Whop) | 1 |  |
 | [web:whop.com/pathfinder-academy-19aa-agent-team-os](web/whop.com--pathfinder-academy-19aa-agent-team-os.md) | Agent Team OS for Claude Code (Whop) | 1 |  |
+| [web:yourchatgptguide.gumroad.com](web/yourchatgptguide.gumroad.com.md) | Ziks - Your AI Guy (Gumroad) | 1 |  |

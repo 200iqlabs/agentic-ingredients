@@ -10,59 +10,59 @@ Independent directory of Claude Code plugin marketplaces, plugins, skills and MC
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [agent-browser](https://github.com/vercel-labs/agent-browser) |  |  |  | Browser automation CLI for AI agents. Use when the user needs to interact with websites, including navigating pages, filling forms, clicking buttons, taking screenshots, extractin… |
-| [ai-avatar-video](https://github.com/inference-sh/skills) |  |  |  | Create AI avatar and talking head videos via inference.sh CLI. Recommended: P-Video-Avatar (fastest, cheapest, built-in TTS). Also: OmniHuman, Fabric, PixVerse. Audio: Inworld TTS… |
-| [ai-image-generation](https://github.com/inference-sh/skills) |  |  |  | Generate AI images with GPT-Image-2, FLUX, Gemini, Grok, Seedream, Reve and 50+ models via inference.sh CLI. Models: GPT-Image-2, FLUX Dev LoRA, FLUX.2 Klein LoRA, Gemini 3 Pro Im… |
-| [ai-video-generation](https://github.com/inference-sh/skills) |  |  |  | Generate AI videos with Google Veo, Seedance 2.0, HappyHorse, Wan, Grok and 40+ models via inference.sh CLI. Models: Veo 3.1, Veo 3, Seedance 2.0, HappyHorse 1.0, Wan 2.5, Grok Im… |
-| [caveman](https://github.com/juliusbrussee/caveman) |  |  |  | Ultra-compressed communication mode. Cuts output tokens 65% (measured) by speaking like caveman while keeping full technical accuracy. Supports intensity levels: lite, full (defau… |
-| [code-review](https://github.com/mattpocock/skills) |  |  |  | Review the changes since a fixed point (commit, branch, tag, or merge-base) along two axes — Standards (does the code follow this repo's documented coding standards?) and Spec (do… |
-| [codebase-design](https://github.com/mattpocock/skills) |  |  |  | Shared vocabulary for designing deep modules. Use when the user wants to design or improve a module's interface, find deepening opportunities, decide where a seam goes, make code… |
-| [diagnosing-bugs](https://github.com/mattpocock/skills) |  |  |  | Diagnosis loop for hard bugs and performance regressions. Use when the user says "diagnose"/"debug this", or reports something broken/throwing/failing/slow. |
-| [domain-modeling](https://github.com/mattpocock/skills) |  |  |  | Build and sharpen a project's domain model. Use when the user wants to pin down domain terminology or a ubiquitous language, record an architectural decision, or when another skil… |
-| [find-skills](https://github.com/vercel-labs/skills) |  |  |  | Helps users discover and install agent skills when they ask questions like "how do I do X", "find a skill for X", "is there a skill that can...", or express interest in extending… |
-| [grill-me](https://github.com/mattpocock/skills) |  |  |  | A relentless interview to sharpen a plan or design. |
-| [grill-with-docs](https://github.com/mattpocock/skills) |  |  |  | A relentless interview to sharpen a plan or design, which also creates docs (ADR's and glossary) as we go. |
-| [grilling](https://github.com/mattpocock/skills) |  |  |  | Grill the user relentlessly about a plan, decision, or idea. Use when the user wants to stress-test their thinking, or uses any 'grill' trigger phrases. |
-| [handoff](https://github.com/mattpocock/skills) |  |  |  | Compact the current conversation into a handoff document for another agent to pick up. |
-| [hyperframes](https://github.com/heygen-com/hyperframes) |  |  |  | Mandatory entry point: read this first for any request to make, create, edit, animate, or render a video, animation, or motion graphic, including a promo, explainer, captioned cli… |
-| [hyperframes-animation](https://github.com/heygen-com/hyperframes) |  |  |  | All animation knowledge for HyperFrames — atomic motion rules, multi-phase scene blueprints, scene transitions, broader motion-design techniques, AND the seven runtime adapters (G… |
-| [hyperframes-cli](https://github.com/heygen-com/hyperframes) |  |  |  | Use the HyperFrames CLI development loop: init, add, catalog, capture, lint, check, snapshot, compare, grade-compare, preview, play, present, beats, keyframes, single or batch ren… |
-| [hyperframes-registry](https://github.com/heygen-com/hyperframes) |  |  |  | Install, discover, and wire registry blocks and components into HyperFrames compositions. Use when running hyperframes add or hyperframes catalog, installing one item or every blo… |
-| [improve](https://github.com/shadcn/improve) |  |  |  | Survey any codebase as a senior advisor and produce prioritized, self-contained implementation plans for OTHER models/agents to execute. Strictly read-only on source code — never… |
-| [improve-codebase-architecture](https://github.com/mattpocock/skills) |  |  |  | Scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through whichever one you pick. |
-| [media-use](https://github.com/heygen-com/hyperframes) |  |  |  | Agent Media OS, the single skill for every media need in a HyperFrames project. Resolve BGM, SFX, image, icon, brand logo, voice, color grade, or LUT into a frozen local file or p… |
-| [prototype](https://github.com/mattpocock/skills) |  |  |  | Build a throwaway prototype to answer a design question. Use when the user wants to sanity-check whether a state model or logic feels right, or explore what a UI should look like. |
-| [remotion-render](https://github.com/inference-sh/skills) |  |  |  | Render videos from React/Remotion component code via inference.sh. Pass TSX code, get MP4. Supports all Remotion APIs: useCurrentFrame, useVideoConfig, spring, interpolate, Absolu… |
-| [setup-matt-pocock-skills](https://github.com/mattpocock/skills) |  |  |  | Configure this repo for the engineering skills — set up its issue tracker, triage label vocabulary, and domain doc layout. Run once before first use of the other engineering skill… |
-| [systematic-debugging](https://github.com/obra/superpowers) |  |  |  | Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes |
-| [tdd](https://github.com/mattpocock/skills) |  |  |  | Test-driven development. Use when the user wants to build features or fix bugs test-first, mentions "red-green-refactor", or wants integration tests. |
-| [teach](https://github.com/mattpocock/skills) |  |  |  | Teach the user a new skill or concept, within this workspace. |
-| [triage](https://github.com/mattpocock/skills) |  |  |  | Move issues and external PRs through a state machine of triage roles — categorise, verify, grill if needed, and write agent-ready briefs. |
-| [twitter-automation](https://github.com/inference-sh/skills) |  |  |  | Automate Twitter/X with posting, engagement, and user management via inference.sh CLI. Apps: x/post-tweet, x/post-create (with media), x/post-like, x/post-retweet, x/dm-send, x/us… |
+| [agent-browser](https://github.com/vercel-labs/agent-browser) | agent-building |  |  | Browser automation CLI for AI agents. Use when the user needs to interact with websites, including navigating pages, filling forms, clicking buttons, taking screenshots, extractin… |
+| [ai-avatar-video](https://github.com/inference-sh/skills) | media-creative |  |  | Create AI avatar and talking head videos via inference.sh CLI. Recommended: P-Video-Avatar (fastest, cheapest, built-in TTS). Also: OmniHuman, Fabric, PixVerse. Audio: Inworld TTS… |
+| [ai-image-generation](https://github.com/inference-sh/skills) | media-creative |  |  | Generate AI images with GPT-Image-2, FLUX, Gemini, Grok, Seedream, Reve and 50+ models via inference.sh CLI. Models: GPT-Image-2, FLUX Dev LoRA, FLUX.2 Klein LoRA, Gemini 3 Pro Im… |
+| [ai-video-generation](https://github.com/inference-sh/skills) | media-creative |  |  | Generate AI videos with Google Veo, Seedance 2.0, HappyHorse, Wan, Grok and 40+ models via inference.sh CLI. Models: Veo 3.1, Veo 3, Seedance 2.0, HappyHorse 1.0, Wan 2.5, Grok Im… |
+| [caveman](https://github.com/juliusbrussee/caveman) | media-creative |  |  | Ultra-compressed communication mode. Cuts output tokens 65% (measured) by speaking like caveman while keeping full technical accuracy. Supports intensity levels: lite, full (defau… |
+| [code-review](https://github.com/mattpocock/skills) | software-engineering |  |  | Review the changes since a fixed point (commit, branch, tag, or merge-base) along two axes — Standards (does the code follow this repo's documented coding standards?) and Spec (do… |
+| [codebase-design](https://github.com/mattpocock/skills) | software-engineering |  |  | Shared vocabulary for designing deep modules. Use when the user wants to design or improve a module's interface, find deepening opportunities, decide where a seam goes, make code… |
+| [diagnosing-bugs](https://github.com/mattpocock/skills) | testing-qa, software-engineering |  |  | Diagnosis loop for hard bugs and performance regressions. Use when the user says "diagnose"/"debug this", or reports something broken/throwing/failing/slow. |
+| [domain-modeling](https://github.com/mattpocock/skills) | product-management |  |  | Build and sharpen a project's domain model. Use when the user wants to pin down domain terminology or a ubiquitous language, record an architectural decision, or when another skil… |
+| [find-skills](https://github.com/vercel-labs/skills) | agent-building |  |  | Helps users discover and install agent skills when they ask questions like "how do I do X", "find a skill for X", "is there a skill that can...", or express interest in extending… |
+| [grill-me](https://github.com/mattpocock/skills) | hr-recruiting |  |  | A relentless interview to sharpen a plan or design. |
+| [grill-with-docs](https://github.com/mattpocock/skills) | software-engineering, content-writing, product-management |  |  | A relentless interview to sharpen a plan or design, which also creates docs (ADR's and glossary) as we go. |
+| [grilling](https://github.com/mattpocock/skills) | media-creative, design-ux, agent-building |  |  | Grill the user relentlessly about a plan, decision, or idea. Use when the user wants to stress-test their thinking, or uses any 'grill' trigger phrases. |
+| [handoff](https://github.com/mattpocock/skills) | agent-building |  |  | Compact the current conversation into a handoff document for another agent to pick up. |
+| [hyperframes](https://github.com/heygen-com/hyperframes) | media-creative |  |  | Mandatory entry point: read this first for any request to make, create, edit, animate, or render a video, animation, or motion graphic, including a promo, explainer, captioned cli… |
+| [hyperframes-animation](https://github.com/heygen-com/hyperframes) | software-engineering, media-creative, agent-building |  |  | All animation knowledge for HyperFrames — atomic motion rules, multi-phase scene blueprints, scene transitions, broader motion-design techniques, AND the seven runtime adapters (G… |
+| [hyperframes-cli](https://github.com/heygen-com/hyperframes) | software-engineering, media-creative |  |  | Use the HyperFrames CLI development loop: init, add, catalog, capture, lint, check, snapshot, compare, grade-compare, preview, play, present, beats, keyframes, single or batch ren… |
+| [hyperframes-registry](https://github.com/heygen-com/hyperframes) | media-creative, software-engineering, design-ux |  |  | Install, discover, and wire registry blocks and components into HyperFrames compositions. Use when running hyperframes add or hyperframes catalog, installing one item or every blo… |
+| [improve](https://github.com/shadcn/improve) | software-engineering |  |  | Survey any codebase as a senior advisor and produce prioritized, self-contained implementation plans for OTHER models/agents to execute. Strictly read-only on source code — never… |
+| [improve-codebase-architecture](https://github.com/mattpocock/skills) | software-engineering |  |  | Scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through whichever one you pick. |
+| [media-use](https://github.com/heygen-com/hyperframes) | agent-building, media-creative |  |  | Agent Media OS, the single skill for every media need in a HyperFrames project. Resolve BGM, SFX, image, icon, brand logo, voice, color grade, or LUT into a frozen local file or p… |
+| [prototype](https://github.com/mattpocock/skills) | design-ux |  |  | Build a throwaway prototype to answer a design question. Use when the user wants to sanity-check whether a state model or logic feels right, or explore what a UI should look like. |
+| [remotion-render](https://github.com/inference-sh/skills) | software-engineering, media-creative |  |  | Render videos from React/Remotion component code via inference.sh. Pass TSX code, get MP4. Supports all Remotion APIs: useCurrentFrame, useVideoConfig, spring, interpolate, Absolu… |
+| [setup-matt-pocock-skills](https://github.com/mattpocock/skills) | agent-building |  |  | Configure this repo for the engineering skills — set up its issue tracker, triage label vocabulary, and domain doc layout. Run once before first use of the other engineering skill… |
+| [systematic-debugging](https://github.com/obra/superpowers) | testing-qa |  |  | Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes |
+| [tdd](https://github.com/mattpocock/skills) | testing-qa |  |  | Test-driven development. Use when the user wants to build features or fix bugs test-first, mentions "red-green-refactor", or wants integration tests. |
+| [teach](https://github.com/mattpocock/skills) | education-learning |  |  | Teach the user a new skill or concept, within this workspace. |
+| [triage](https://github.com/mattpocock/skills) | project-management |  |  | Move issues and external PRs through a state machine of triage roles — categorise, verify, grill if needed, and write agent-ready briefs. |
+| [twitter-automation](https://github.com/inference-sh/skills) | agent-building, devops-infrastructure |  |  | Automate Twitter/X with posting, engagement, and user management via inference.sh CLI. Apps: x/post-tweet, x/post-create (with media), x/post-like, x/post-retweet, x/dm-send, x/us… |
 
 ## plugin (22)
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [caveman](https://github.com/JuliusBrussee/caveman) |  |  |  | Ultra-compressed communication mode. Shortens prose while preserving technical terms, code, commands, and exact errors. |
-| [claude-code](https://github.com/anthropics/claude-code) |  |  |  | Anthropic's Claude Code plugins, installed from the claude-plugins-official repository |
-| [claude-mem](https://github.com/thedotmack/claude-mem) |  |  |  | Plugins by Alex Newman (thedotmack) |
-| [daily-stock-analysis](https://github.com/ZhuLinsen/daily_stock_analysis) |  |  |  | Daily Stock Analysis agent plugin: stock_analyzer skill for multi-market stock analysis. |
-| [diagram-design](https://github.com/cathrynlavery/diagram-design) |  |  |  | Editorial diagrams in your brand, as self-contained HTML and SVG. Architecture, flowcharts, sequence, state machines, ER and database schemas, timelines, swimlanes, org charts, Ga… |
-| [ecc](https://github.com/affaan-m/everything-claude-code) |  |  |  | Harness-native ECC skills, hooks, rules, MCP conventions, and operator workflows |
-| [graphify](https://github.com/Graphify-Labs/graphify) |  |  |  | Knowledge graph and codebase architecture intelligence for AI coding assistants |
-| [headroom](https://github.com/headroomlabs-ai/headroom) |  |  |  | Headroom marketplace for Claude Code and GitHub Copilot CLI plugins. |
-| [humanizer](https://github.com/blader/humanizer) |  |  |  | Install Humanizer as a Claude plugin. |
-| [impeccable](https://github.com/pbakaus/impeccable) |  |  |  | Design fluency for AI harnesses. 1 skill, 24 commands, and curated anti-patterns for impeccable frontend design. |
-| [mole](https://github.com/tw93/Mole) |  |  |  | Agent skill for the Mole CLI on macOS and Windows. |
-| [n8n](https://github.com/n8n-io/n8n) |  |  |  | Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. |
-| [nextjs](https://github.com/vercel/next.js) |  |  |  | Official Claude Code plugin marketplace for Next.js, serving the skills that ship in the vercel/next.js repository. |
-| [ppt-master](https://github.com/hugohe3/ppt-master) |  |  |  | PPT Master skill — AI generates natively editable PPTX from any document |
-| [prompts.chat](https://github.com/f/prompts.chat) |  |  |  | Official prompts.chat marketplace - AI prompts, skills, and tools for Claude Code |
-| [rea](https://github.com/morluto/rea) |  |  |  | Reverse engineer anything with agents, from app behavior down to native binaries. |
-| [RuView](https://github.com/ruvnet/RuView) |  |  |  | RuView Marketplace: Claude Code + Codex plugins for WiFi sensing — configuration, applications, model training, and onboarding, from practical to advanced |
-| [skills](https://github.com/anthropics/skills) |  |  |  | Anthropic example skills |
-| [storybook](https://github.com/storybookjs/storybook) |  |  |  | Storybook plugins for Claude Code. |
-| [taste-skill](https://github.com/Leonxlnx/taste-skill) |  |  |  | tasteskill 2.5.1: professional company websites at the figma.com and x.ai level, checked in a real browser. |
-| [ui-ux-pro-max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) |  |  |  | UI/UX design intelligence skill with 80 styles, 194 palettes, 74 font pairings, 25 charts, and 22 stack guidelines |
-| [understand-anything](https://github.com/Egonex-AI/Understand-Anything) |  |  |  | LLM-powered codebase analysis producing interactive knowledge graphs, guided tours, and deep-dive explanations |
+| [caveman](https://github.com/JuliusBrussee/caveman) | content-writing |  |  | Ultra-compressed communication mode. Shortens prose while preserving technical terms, code, commands, and exact errors. |
+| [claude-code](https://github.com/anthropics/claude-code) | agent-building |  |  | Anthropic's Claude Code plugins, installed from the claude-plugins-official repository |
+| [claude-mem](https://github.com/thedotmack/claude-mem) | agent-building |  |  | Plugins by Alex Newman (thedotmack) |
+| [daily-stock-analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | agent-building |  |  | Daily Stock Analysis agent plugin: stock_analyzer skill for multi-market stock analysis. |
+| [diagram-design](https://github.com/cathrynlavery/diagram-design) | design-ux, software-engineering, industry-specific |  |  | Editorial diagrams in your brand, as self-contained HTML and SVG. Architecture, flowcharts, sequence, state machines, ER and database schemas, timelines, swimlanes, org charts, Ga… |
+| [ecc](https://github.com/affaan-m/everything-claude-code) | agent-building |  |  | Harness-native ECC skills, hooks, rules, MCP conventions, and operator workflows |
+| [graphify](https://github.com/Graphify-Labs/graphify) | software-engineering |  |  | Knowledge graph and codebase architecture intelligence for AI coding assistants |
+| [headroom](https://github.com/headroomlabs-ai/headroom) | agent-building, devops-infrastructure, industry-specific |  |  | Headroom marketplace for Claude Code and GitHub Copilot CLI plugins. |
+| [humanizer](https://github.com/blader/humanizer) | agent-building |  |  | Install Humanizer as a Claude plugin. |
+| [impeccable](https://github.com/pbakaus/impeccable) | design-ux, agent-building |  |  | Design fluency for AI harnesses. 1 skill, 24 commands, and curated anti-patterns for impeccable frontend design. |
+| [mole](https://github.com/tw93/Mole) | agent-building |  |  | Agent skill for the Mole CLI on macOS and Windows. |
+| [n8n](https://github.com/n8n-io/n8n) | devops-infrastructure, operations, software-engineering |  |  | Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. |
+| [nextjs](https://github.com/vercel/next.js) | agent-building |  |  | Official Claude Code plugin marketplace for Next.js, serving the skills that ship in the vercel/next.js repository. |
+| [ppt-master](https://github.com/hugohe3/ppt-master) | documents-office |  |  | PPT Master skill — AI generates natively editable PPTX from any document |
+| [prompts.chat](https://github.com/f/prompts.chat) | agent-building |  |  | Official prompts.chat marketplace - AI prompts, skills, and tools for Claude Code |
+| [rea](https://github.com/morluto/rea) | agent-building |  |  | Reverse engineer anything with agents, from app behavior down to native binaries. |
+| [RuView](https://github.com/ruvnet/RuView) | software-engineering, agent-building, security |  |  | RuView Marketplace: Claude Code + Codex plugins for WiFi sensing — configuration, applications, model training, and onboarding, from practical to advanced |
+| [skills](https://github.com/anthropics/skills) | agent-building |  |  | Anthropic example skills |
+| [storybook](https://github.com/storybookjs/storybook) | software-engineering, agent-building |  |  | Storybook plugins for Claude Code. |
+| [taste-skill](https://github.com/Leonxlnx/taste-skill) | design-ux |  |  | tasteskill 2.5.1: professional company websites at the figma.com and x.ai level, checked in a real browser. |
+| [ui-ux-pro-max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | design-ux |  |  | UI/UX design intelligence skill with 80 styles, 194 palettes, 74 font pairings, 25 charts, and 22 stack guidelines |
+| [understand-anything](https://github.com/Egonex-AI/Understand-Anything) | ai-ml, software-engineering |  |  | LLM-powered codebase analysis producing interactive knowledge graphs, guided tours, and deep-dive explanations |
