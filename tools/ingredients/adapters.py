@@ -420,6 +420,13 @@ def skills_sh(ctx: Ctx) -> Iterator[Item]:
             except NotFound:
                 ctx.skip("page gone (404)")
                 continue
+            except Refused as exc:
+                # robots.txt closes /api/, and an owner named "api" has skill pages under it: that one page is
+                # left unread, the rest of the site is still allowed. Any other refusal ends the run.
+                if "robots.txt" not in exc.reason:
+                    raise
+                ctx.skip("page disallowed by robots.txt")
+                continue
             o, r, skill = segs
             repo = d.get("repo") or f"{o}/{r}"
             name = (d.get("title") or "").split(" — ")[0].strip() or skill
