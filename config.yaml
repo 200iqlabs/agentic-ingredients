@@ -18,11 +18,14 @@ embedding:
   max_text_chars: 2000
 
 classify:
-  # Domains are embedded as documents, an ingredient as a classification query.
-  domain_template: "title: {domain} | text: {definition} Keywords: {keywords}."
-  item_template: "task: classification | query: {name}. {kind}. {text}"
+  # A domain is embedded as a search query, an ingredient as a document: "which ingredients answer
+  # this domain". The kind is left out of the item text: "agent." pulled agents into agent-building.
+  # Measured 2026-12-06 on 31 hand-labelled ingredients: 28/31 right first domain (with the kind 27/31,
+  # domain as document + item as classification query 25/31).
+  domain_template: "task: search result | query: {definition} Keywords: {keywords}."
+  item_template: "title: {name} | text: {text}"
   # A second and third domain are kept only when their score is within this margin of the first.
-  secondary_margin: 0.03
+  secondary_margin: 0.015
 
 paths:
   sources: sources
