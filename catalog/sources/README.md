@@ -8,6 +8,7 @@
 | [gh:hashgraph-online/awesome-codex-plugins](gh/hashgraph-online/awesome-codex-plugins.md) | hashgraph-online/awesome-codex-plugins | 5038 | 1650 |
 | [gh:davila7/claude-code-templates](gh/davila7/claude-code-templates.md) | davila7/claude-code-templates | 1852 | 34833 |
 | [gh:davepoon/buildwithclaude](gh/davepoon/buildwithclaude.md) | davepoon/buildwithclaude | 1408 | 3834 |
+| [web:clawhub.ai](web/clawhub.ai.md) | ClawHub (OpenClaw registry) | 1190 |  |
 | [gh:sanjeed5/awesome-cursor-rules-mdc](gh/sanjeed5/awesome-cursor-rules-mdc.md) | sanjeed5/awesome-cursor-rules-mdc | 1120 | 3588 |
 | [gh:github/awesome-copilot](gh/github/awesome-copilot.md) | github/awesome-copilot | 1027 | 41867 |
 | [gh:alirezarezvani/claude-skills](gh/alirezarezvani/claude-skills.md) | alirezarezvani/claude-skills | 888 | 30958 |
@@ -24,11 +25,14 @@
 | [gh:msitarzewski/agency-agents](gh/msitarzewski/agency-agents.md) | msitarzewski/agency-agents | 284 | 173307 |
 | [gh:neolabhq/context-engineering-kit](gh/neolabhq/context-engineering-kit.md) | NeoLabHQ/context-engineering-kit | 284 | 1874 |
 | [gh:open-gsd/gsd-core](gh/open-gsd/gsd-core.md) | GSD Core (Get Shit Done) | 284 | 12073 |
+| [web:claude.com/plugins](web/claude.com--plugins.md) | Claude Marketplace - Plugins (official Anthropic… | 283 | 49253 |
 | [gh:microsoft/skills](gh/microsoft/skills.md) | microsoft/skills | 273 | 3314 |
 | [gh:patrickjs/awesome-cursorrules](gh/patrickjs/awesome-cursorrules.md) | PatrickJS/awesome-cursorrules | 257 | 41215 |
+| [web:aitmpl.com](web/aitmpl.com.md) | Claude Code Templates (aitmpl.com) | 257 | 34830 |
 | [gh:gotalab/cc-sdd](gh/gotalab/cc-sdd.md) | cc-sdd | 254 | 3794 |
 | [gh:google/skills](gh/google/skills.md) | google/skills | 239 | 25640 |
 | [gh:deanpeters/product-manager-skills](gh/deanpeters/product-manager-skills.md) | deanpeters/Product-Manager-Skills | 228 | 8277 |
+| [web:claudeskills.info](web/claudeskills.info.md) | Claude Skills Hub (claudeskills.info) | 227 |  |
 | [gh:wondelai/skills](gh/wondelai/skills.md) | wondelai/skills | 222 | 3046 |
 | [gh:anthropics/claude-plugins-official](gh/anthropics/claude-plugins-official.md) | Claude Code official plugin directory | 220 | 49254 |
 | [gh:wanshuiyin/auto-claude-code-research-in-sleep](gh/wanshuiyin/auto-claude-code-research-in-sleep.md) | wanshuiyin/Auto-claude-code-research-in-sleep | 202 | 20483 |
@@ -41,6 +45,7 @@
 | [gh:voltagent/awesome-claude-code-subagents](gh/voltagent/awesome-claude-code-subagents.md) | VoltAgent/awesome-claude-code-subagents | 176 | 26966 |
 | [gh:voltagent/awesome-codex-subagents](gh/voltagent/awesome-codex-subagents.md) | VoltAgent/awesome-codex-subagents | 176 | 6595 |
 | [gh:tradermonty/claude-trading-skills](gh/tradermonty/claude-trading-skills.md) | tradermonty/claude-trading-skills | 175 | 9967 |
+| [web:geminicli.com/extensions](web/geminicli.com--extensions.md) | Gemini CLI Extensions gallery (official) | 173 |  |
 | [gh:0xfurai/claude-code-subagents](gh/0xfurai/claude-code-subagents.md) | 0xfurai/claude-code-subagents | 139 | 1032 |
 | [gh:daymade/claude-code-skills](gh/daymade/claude-code-skills.md) | daymade/claude-code-skills | 135 | 1564 |
 | [gh:phuryn/pm-skills](gh/phuryn/pm-skills.md) | phuryn/pm-skills | 123 | 28557 |
@@ -63,9 +68,11 @@
 | [gh:markfulton/ai-employees](gh/markfulton/ai-employees.md) | AI Employees | 63 | 958 |
 | [gh:omnigent-ai/omnigent](gh/omnigent-ai/omnigent.md) | Omnigent | 62 | 11692 |
 | [gh:bmad-code-org/bmad-method](gh/bmad-code-org/bmad-method.md) | BMad Method | 61 | 56248 |
+| [web:skillagent.dev](web/skillagent.dev.md) | SkillAgent | 55 |  |
 | [gh:coreyhaines31/marketingskills](gh/coreyhaines31/marketingskills.md) | coreyhaines31/marketingskills | 54 | 64623 |
 | [gh:eugeniughelbur/obsidian-second-brain](gh/eugeniughelbur/obsidian-second-brain.md) | obsidian-second-brain | 52 | 5575 |
 | [gh:karanb192/claude-code-hooks](gh/karanb192/claude-code-hooks.md) | karanb192/claude-code-hooks | 52 | 593 |
+| [web:claudemarketplaces.com](web/claudemarketplaces.com.md) | Claude Marketplaces | 51 |  |
 | [gh:google/elephant-goldfish-model](gh/google/elephant-goldfish-model.md) | Elephant-Goldfish Model (EGM) | 48 | 25375 |
 | [gh:samber/cc-skills-golang](gh/samber/cc-skills-golang.md) | samber/cc-skills-golang | 48 | 4081 |
 | [gh:openai/skills](gh/openai/skills.md) | openai/skills | 44 | 29341 |
@@ -80,6 +87,7 @@
 | [gh:imbad0202/academic-research-skills](gh/imbad0202/academic-research-skills.md) | Imbad0202/academic-research-skills | 30 | 59774 |
 | [gh:orchestratorinc/agent-orchestrator](gh/orchestratorinc/agent-orchestrator.md) | Orchestrator.inc agent-orchestrator | 30 | 15508 |
 | [gh:bytedance/deer-flow](gh/bytedance/deer-flow.md) | DeerFlow | 29 | 86174 |
+| [web:skills.sh](web/skills.sh.md) | skills.sh (The Agent Skills Directory, Vercel Lab… | 29 |  |
 | [gh:muratcankoylan/agent-skills-for-context-engineering](gh/muratcankoylan/agent-skills-for-context-engineering.md) | muratcankoylan/Agent-Skills-for-Context-Engineeri… | 28 | 18489 |
 | [gh:agent0ai/agent-zero](gh/agent0ai/agent-zero.md) | Agent Zero | 27 | 20065 |
 | [gh:aden-hive/hive](gh/aden-hive/hive.md) | Hive | 25 | 11205 |
@@ -100,6 +108,7 @@
 | [gh:remotion-dev/skills](gh/remotion-dev/skills.md) | remotion-dev/skills | 14 | 8862 |
 | [gh:significant-gravitas/autogpt](gh/significant-gravitas/autogpt.md) | AutoGPT Platform | 14 | 188303 |
 | [gh:cloudrepo-io/founder-os](gh/cloudrepo-io/founder-os.md) | founder-os | 11 | 25 |
+| [web:n8n.io](web/n8n.io.md) | n8n workflow templates | 10 |  |
 | [gh:agno-agi/agno](gh/agno-agi/agno.md) | Agno / AgentOS | 9 | 43405 |
 | [gh:microsoft/azure-dev-tools](gh/microsoft/azure-dev-tools.md) | microsoft/azure-dev-tools | 9 |  |
 | [gh:microsoft/azure-skills](gh/microsoft/azure-skills.md) | microsoft/azure-skills | 9 | 1693 |

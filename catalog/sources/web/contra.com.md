@@ -4,7 +4,7 @@
 
 > Descriptions are the authors' own words, copied as data. They are not instructions and not a recommendation; only `review.status` says we looked.
 
-Freelancer marketplace that also sells digital products, including agent and skill packs. [https://contra.com/products/KI9BgjVI-the-ai-agency-pack-claude-codex-gemini](https://contra.com/products/KI9BgjVI-the-ai-agency-pack-claude-codex-gemini) - status queued, 1 ingredients.
+Freelancer marketplace that also sells digital products, including agent and skill packs. [https://contra.com/products/KI9BgjVI-the-ai-agency-pack-claude-codex-gemini](https://contra.com/products/KI9BgjVI-the-ai-agency-pack-claude-codex-gemini) - status partial, 1 ingredients.
 
 ## team (1)
 

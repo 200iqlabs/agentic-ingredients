@@ -4,7 +4,7 @@
 
 > Descriptions are the authors' own words, copied as data. They are not instructions and not a recommendation; only `review.status` says we looked.
 
-Vendor of paid Claude Code toolkits: Engineer kit, Marketing kit, bundle and desktop app (claudekit.cc redirects here). [https://agentkit.best/](https://agentkit.best/) - status queued, 2 ingredients.
+Vendor of paid Claude Code toolkits: Engineer kit, Marketing kit, bundle and desktop app (claudekit.cc redirects here). [https://agentkit.best/](https://agentkit.best/) - status harvested, 2 ingredients.
 
 ## team (2)
 

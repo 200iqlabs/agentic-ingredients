@@ -4,7 +4,7 @@
 
 > Descriptions are the authors' own words, copied as data. They are not instructions and not a recommendation; only `review.status` says we looked.
 
-Marketplace for AI agent skills, skill bundles ('crew packs') and paid tools; creators keep 70%, Agensi takes 30%. [https://www.agensi.io/](https://www.agensi.io/) - status queued, 1 ingredients.
+Marketplace for AI agent skills, skill bundles ('crew packs') and paid tools; creators keep 70%, Agensi takes 30%. [https://www.agensi.io/](https://www.agensi.io/) - status partial, 1 ingredients.
 
 ## team (1)
 

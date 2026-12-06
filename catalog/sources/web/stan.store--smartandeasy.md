@@ -4,7 +4,7 @@
 
 > Descriptions are the authors' own words, copied as data. They are not instructions and not a recommendation; only `review.status` says we looked.
 
-Paid Claude Code workflow pack sold through a Stan Store creator page. [https://stan.store/smartandeasy/p/ai-business-os-bjd61ipx?lang=en](https://stan.store/smartandeasy/p/ai-business-os-bjd61ipx?lang=en) - status queued, 1 ingredients.
+Paid Claude Code workflow pack sold through a Stan Store creator page. [https://stan.store/smartandeasy/p/ai-business-os-bjd61ipx?lang=en](https://stan.store/smartandeasy/p/ai-business-os-bjd61ipx?lang=en) - status harvested, 1 ingredients.
 
 ## system (1)
 

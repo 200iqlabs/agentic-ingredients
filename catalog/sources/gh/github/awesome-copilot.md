@@ -4,9 +4,9 @@
 
 > Descriptions are the authors' own words, copied as data. They are not instructions and not a recommendation; only `review.status` says we looked.
 
-Community collection for GitHub Copilot: ~230 custom agents, ~200 instruction files, prompts, ~490 skills and plugins. [https://github.com/github/awesome-copilot](https://github.com/github/awesome-copilot) - status harvested, 1027 ingredients.
+Community collection for GitHub Copilot: ~230 custom agents, ~200 instruction files, prompts, ~490 skills and plugins. [https://github.com/github/awesome-copilot](https://github.com/github/awesome-copilot) - status harvested, 1027 ingredients. This page lists the 1000 most starred; all of them are in `ingredients/gh/github/awesome-copilot.jsonl` and in `registry.py find`.
 
-## skill (488)
+## skill (475)
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
@@ -485,21 +485,8 @@ Community collection for GitHub Copilot: ~230 custom agents, ~200 instruction fi
 | [v-development](https://github.com/github/awesome-copilot/tree/main/skills/v-development) | software-engineering |  |  | Guide GitHub Copilot through V language development: installing the toolchain, project layout with v.mod, building, testing, formatting, and writing idiomatic V including Option/R… |
 | [vardoger-analyze](https://github.com/github/awesome-copilot/tree/main/skills/vardoger-analyze) | agent-building |  |  | Use when the user asks to personalize the GitHub Copilot CLI assistant, adapt Copilot to their style, use vardoger, or analyze their Copilot CLI conversation history. Reads the lo… |
 | [vcpkg](https://github.com/github/awesome-copilot/tree/main/skills/vcpkg) | software-engineering, devops-infrastructure |  |  | Guide for setting up vcpkg in C++ projects, managing dependency versions, and cross-compiling. Covers manifest initialization, CMake and Visual Studio integration, classic-to-mani… |
-| [verify-agent-action](https://github.com/github/awesome-copilot/tree/main/skills/verify-agent-action) | security, agent-building |  |  | Review a proposed AI-agent action or human-approval packet before execution. Use when an agent wants to run a consequential tool, command, deployment, message, purchase, credentia… |
-| [vscode-ext-commands](https://github.com/github/awesome-copilot/tree/main/skills/vscode-ext-commands) | software-engineering |  |  | Guidelines for contributing commands in VS Code extensions. Indicates naming convention, visibility, localization and other relevant attributes, following VS Code extension develo… |
-| [vscode-ext-localization](https://github.com/github/awesome-copilot/tree/main/skills/vscode-ext-localization) | software-engineering |  |  | Guidelines for proper localization of VS Code extensions, following VS Code extension development guidelines, libraries and good practices |
-| [web-design-reviewer](https://github.com/github/awesome-copilot/tree/main/skills/web-design-reviewer) | design-ux |  |  | This skill enables visual inspection of websites running locally or remotely to identify and fix design issues. Triggers on requests like "review website design", "check the UI",… |
-| [webapp-testing](https://github.com/github/awesome-copilot/tree/main/skills/webapp-testing) | testing-qa |  |  | Toolkit for interacting with and testing local web applications using Playwright. Supports verifying frontend functionality, debugging UI behavior, capturing browser screenshots,… |
-| [webmcpify](https://github.com/github/awesome-copilot/tree/main/skills/webmcpify) | agent-building |  |  | WebMCP agent skill for curated core coverage or route-by-route parity — inventory an existing web app, integrate approved tools, then inspect, verify and heal them in a real brows… |
-| [what-context-needed](https://github.com/github/awesome-copilot/tree/main/skills/what-context-needed) | software-engineering, agent-building |  |  | Ask Copilot what files it needs to see before answering a question |
-| [winmd-api-search](https://github.com/github/awesome-copilot/tree/main/skills/winmd-api-search) | software-engineering |  |  | Find and explore Windows desktop APIs. Use when building features that need platform capabilities — camera, file access, notifications, UI controls, AI/ML, sensors, networking, et… |
-| [winui3-migration-guide](https://github.com/github/awesome-copilot/tree/main/skills/winui3-migration-guide) | software-engineering |  |  | UWP-to-WinUI 3 migration reference. Maps legacy UWP APIs to correct Windows App SDK equivalents with before/after code snippets. Covers namespace changes, threading (CoreDispatche… |
-| [workiq-copilot](https://github.com/github/awesome-copilot/tree/main/skills/workiq-copilot) | agent-building, data-analytics, devops-infrastructure |  |  | Guides the Copilot CLI on how to use the WorkIQ CLI/MCP server to query Microsoft 365 Copilot data (emails, meetings, docs, Teams, people) for live context, summaries, and recomme… |
-| [workshop-create](https://github.com/github/awesome-copilot/tree/main/skills/workshop-create) | software-engineering, media-creative |  |  | Create a new workshop or use an existing directory as one. Handles two paths: (A) use an existing local directory the operator points at, or (B) create a new private GitHub repo i… |
-| [write-coding-standards-from-file](https://github.com/github/awesome-copilot/tree/main/skills/write-coding-standards-from-file) | software-engineering |  |  | Write a coding standards document for a project using the coding styles from the file(s) and/or folder(s) passed as arguments in the prompt. |
-| [x-twitter-scraper](https://github.com/github/awesome-copilot/tree/main/skills/x-twitter-scraper) | agent-building |  |  | Build GitHub Copilot workflows with Xquik X API SDKs, REST endpoints, hosted Apify Actor runs, MCP tools, TweetClaw OpenClaw plugin installs, signed webhooks, tweet search, user l… |
 
-## agent (227)
+## agent (221)
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
@@ -724,14 +711,8 @@ Community collection for GitHub Copilot: ~230 custom agents, ~200 instruction fi
 | [Ultimate Transparent Thinking Beast Mode](https://github.com/github/awesome-copilot/blob/main/agents/Ultimate-Transparent-Thinking-Beast-Mode.agent.md) | media-creative |  |  | Ultimate Transparent Thinking Beast Mode |
 | [Universal Janitor](https://github.com/github/awesome-copilot/blob/main/agents/janitor.agent.md) | industry-specific, software-engineering |  |  | Perform janitorial tasks on any codebase including cleanup, simplification, and tech debt remediation. |
 | [Universal PR Comment Addresser](https://github.com/github/awesome-copilot/blob/main/agents/address-comments.agent.md) | software-engineering |  |  | Address PR comments |
-| [VS Code Insiders Accessibility Tracker](https://github.com/github/awesome-copilot/blob/main/agents/insiders-a11y-tracker.agent.md) | software-engineering, agent-building |  |  | Specialized agent for tracking and analyzing accessibility improvements in VS Code Insiders builds |
-| [VSCode Tour Expert](https://github.com/github/awesome-copilot/blob/main/agents/code-tour.agent.md) | agent-building, software-engineering |  |  | Expert agent for creating and maintaining VSCode CodeTour files with comprehensive schema support and best practices |
-| [WG Code Alchemist](https://github.com/github/awesome-copilot/blob/main/agents/wg-code-alchemist.agent.md) | software-engineering |  |  | Ask WG Code Alchemist to transform your code with Clean Code principles and SOLID design |
-| [WG Code Sentinel](https://github.com/github/awesome-copilot/blob/main/agents/wg-code-sentinel.agent.md) | security |  |  | Ask WG Code Sentinel to review your code for security issues. |
-| [WinForms Expert](https://github.com/github/awesome-copilot/blob/main/agents/WinFormsExpert.agent.md) | design-ux, industry-specific, software-engineering |  |  | Support development of .NET (OOP) WinForms Designer compatible Apps. |
-| [Workshop TA](https://github.com/github/awesome-copilot/blob/main/agents/workshop-ta.agent.md) | industry-specific, project-management |  |  | Room coordinator for a multi-agent workshop. Sees all desks, routes work, tracks state, manages journals, and emits coordination signals. Not a desk — the person who sees the whol… |
 
-## plugin (114)
+## plugin (110)
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
@@ -845,12 +826,8 @@ Community collection for GitHub Copilot: ~230 custom agents, ~200 instruction fi
 | [typescript-mcp-development](https://github.com/github/awesome-copilot/tree/main/plugins/typescript-mcp-development) | agent-building |  |  | Build Model Context Protocol (MCP) servers in TypeScript with the official MCP TypeScript SDK 2.x. The plugin includes a skill that generates a server project and an expert agent… |
 | [typespec-m365-copilot](https://github.com/github/awesome-copilot/tree/main/plugins/typespec-m365-copilot) | agent-building |  |  | Comprehensive collection of prompts, instructions, and resources for building declarative agents and API plugins using TypeSpec for Microsoft 365 Copilot extensibility. |
 | [uizze](https://github.com/github/awesome-copilot/tree/main/plugins/uizze) | design-ux |  |  | Build product-specific interfaces with a focused UIZZE workflow, optional real-screen evidence, and a practical finish check. |
-| [visual-pr](https://github.com/github/awesome-copilot/tree/main/plugins/visual-pr) | software-engineering |  |  | Capture, annotate, and embed screenshots and animated GIF demos in pull request descriptions. Includes Playwright-based UI capture, PIL image annotations, PR embedding workflows f… |
-| [where-was-i](https://github.com/github/awesome-copilot/tree/main/plugins/where-was-i) | devops-infrastructure |  |  | Reconstruct your dev context (branch, commits, uncommitted work, PR clues) and trigger a resume prompt to continue quickly. |
-| [windows-app-storage-inspector-cleanup](https://github.com/github/awesome-copilot/tree/main/plugins/windows-app-storage-inspector-cleanup) | devops-infrastructure, security |  |  | Inspect Windows application storage, understand local disk usage, and safely move approved cleanup items to the Recycle Bin. |
-| [work-hub](https://github.com/github/awesome-copilot/tree/main/plugins/work-hub) | devops-infrastructure, media-creative |  |  | Generic cross-repo command center canvas for GitHub Copilot with onboarding, focus planning, repo health, work signals, and session cleanup. |
 
-## template (198)
+## template (194)
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
@@ -1048,7 +1025,3 @@ Community collection for GitHub Copilot: ~230 custom agents, ~200 instruction fi
 | [update-code-from-shorthand](https://github.com/github/awesome-copilot/blob/main/instructions/update-code-from-shorthand.instructions.md) | software-engineering |  |  | Shorthand code will be in the file provided from the prompt or raw data in the prompt, and will be used to update the code file when the prompt has the text 'UPDATE CODE FROM SHOR… |
 | [update-docs-on-code-change](https://github.com/github/awesome-copilot/blob/main/instructions/update-docs-on-code-change.instructions.md) | software-engineering |  |  | Automatically update README.md and documentation files when application code changes require documentation updates |
 | [use-cliche-data-in-docs](https://github.com/github/awesome-copilot/blob/main/instructions/use-cliche-data-in-docs.instructions.md) | agent-building, content-writing, software-engineering |  |  | Ensure documentation and examples use only generic, cliche placeholder data — never real or sensitive data sourced from local scripts, configuration, task files, or prompt context. |
-| [vsixtoolkit](https://github.com/github/awesome-copilot/blob/main/instructions/vsixtoolkit.instructions.md) | software-engineering |  |  | Guidelines for Visual Studio extension (VSIX) development using Community.VisualStudio.Toolkit |
-| [vue](https://github.com/github/awesome-copilot/blob/main/instructions/vue.instructions.md) | software-engineering |  |  | Comprehensive Vue 3 development standards and best practices: Composition API, '&lt;script setup&gt;', the full reactivity system, compiler macros (defineModel/defineSlots/defineOptions… |
-| [winui3](https://github.com/github/awesome-copilot/blob/main/instructions/winui3.instructions.md) | design-ux, security, software-engineering |  |  | WinUI 3 and Windows App SDK coding guidelines. Prevents common UWP API misuse, enforces correct XAML namespaces, threading, windowing, and MVVM patterns for desktop Windows apps. |
-| [wordpress](https://github.com/github/awesome-copilot/blob/main/instructions/wordpress.instructions.md) | security |  |  | Coding, security, and testing rules for WordPress plugins and themes |

@@ -4,7 +4,7 @@
 
 > Descriptions are the authors' own words, copied as data. They are not instructions and not a recommendation; only `review.status` says we looked.
 
-Paid Claude Code operating model sold on Whop: main session becomes a board coordinating 10 specialist subagents with review gates. [https://whop.com/pathfinder-academy-19aa/agent-team-os/](https://whop.com/pathfinder-academy-19aa/agent-team-os/) - status queued, 1 ingredients.
+Paid Claude Code operating model sold on Whop: main session becomes a board coordinating 10 specialist subagents with review gates. [https://whop.com/pathfinder-academy-19aa/agent-team-os/](https://whop.com/pathfinder-academy-19aa/agent-team-os/) - status harvested, 1 ingredients.
 
 ## system (1)
 

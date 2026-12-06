@@ -4,22 +4,22 @@
 
 > Descriptions are the authors' own words, copied as data. They are not instructions and not a recommendation; only `review.status` says we looked.
 
-27240 ingredients (9057 copies hidden; they carry `duplicate_of`) from 705 sources. Search by meaning: `tools/py tools/registry.py find "<need>"`. Kind and domain pages show at most 300 ingredients, most starred first; every ingredient is listed on its source's page.
+29510 ingredients (9062 copies hidden; they carry `duplicate_of`) from 714 sources. Search by meaning: `tools/py tools/registry.py find "<need>"`. Kind and domain pages show at most 300 ingredients, most starred first; every ingredient is listed on its source's page.
 
 ## By kind
 
 | Kind | Ingredients |
 |---|---|
-| [skill](kinds/skill.md) | 17345 |
-| [agent](kinds/agent.md) | 2914 |
+| [skill](kinds/skill.md) | 18710 |
+| [agent](kinds/agent.md) | 2929 |
 | [command](kinds/command.md) | 2444 |
-| [hook](kinds/hook.md) | 219 |
+| [hook](kinds/hook.md) | 284 |
 | [mcp-server](kinds/mcp-server.md) | 308 |
-| [plugin](kinds/plugin.md) | 2285 |
+| [plugin](kinds/plugin.md) | 2970 |
 | [team](kinds/team.md) | 28 |
 | [system](kinds/system.md) | 62 |
-| [workflow](kinds/workflow.md) | 3 |
-| [template](kinds/template.md) | 1632 |
+| [workflow](kinds/workflow.md) | 31 |
+| [template](kinds/template.md) | 1744 |
 
 ## By domain
 
@@ -49,7 +49,8 @@
 | [personal-productivity](domains/personal-productivity.md) | 349 |
 | [agent-building](domains/agent-building.md) | 5623 |
 | [industry-specific](domains/industry-specific.md) | 3432 |
+| [unclassified](domains/unclassified.md) | 2270 |
 
 ## By source
 
-[705 sources with ingredients](sources/README.md)
+[714 sources with ingredients](sources/README.md)

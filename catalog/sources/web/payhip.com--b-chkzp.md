@@ -4,7 +4,7 @@
 
 > Descriptions are the authors' own words, copied as data. They are not instructions and not a recommendation; only `review.status` says we looked.
 
-Paid folder of five 'AI employees' for marketing and sales running in Claude Code or Claude Desktop. [https://payhip.com/b/Chkzp](https://payhip.com/b/Chkzp) - status queued, 1 ingredients.
+Paid folder of five 'AI employees' for marketing and sales running in Claude Code or Claude Desktop. [https://payhip.com/b/Chkzp](https://payhip.com/b/Chkzp) - status harvested, 1 ingredients.
 
 ## team (1)
 

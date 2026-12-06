@@ -4,7 +4,7 @@
 
 > Descriptions are the authors' own words, copied as data. They are not instructions and not a recommendation; only `review.status` says we looked.
 
-Paid multi-agent 'AI operating system' for Claude Code with skills, sub-agents, memory and an Obsidian-compatible second brain. [https://whop.com/elias-stack/synax-operating-system/](https://whop.com/elias-stack/synax-operating-system/) - status queued, 1 ingredients.
+Paid multi-agent 'AI operating system' for Claude Code with skills, sub-agents, memory and an Obsidian-compatible second brain. [https://whop.com/elias-stack/synax-operating-system/](https://whop.com/elias-stack/synax-operating-system/) - status harvested, 1 ingredients.
 
 ## system (1)
 
