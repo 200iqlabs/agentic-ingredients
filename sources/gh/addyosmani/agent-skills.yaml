@@ -1,0 +1,20 @@
+id: gh:addyosmani/agent-skills
+name: addyosmani/agent-skills
+url: https://github.com/addyosmani/agent-skills
+type: collection
+description: Production-grade engineering skills for coding agents (accessibility, API design, performance,
+  testing) with agents and commands.
+kinds: [skill, agent, command, plugin]
+platforms: [agent-skills, claude-code, gemini-cli]
+access: free
+size: ~26 SKILL.md, ~5 agent files, ~10 command files, ~3 plugin manifests, ~20 TOML commands (2026-12-06)
+popularity: {stars: 122937, as_of: 2026-12-06}
+license: MIT
+status: queued
+status_note: ''
+priority: high
+discovered:
+  on: 2026-12-06
+  via: search:github '--topic agent-skills --sort stars --limit 50'; web:skills.sh
+harvest_hint: skills/*/SKILL.md, agents/, .claude/commands, .gemini/commands/*.toml
+notes: last push 2026-12-03

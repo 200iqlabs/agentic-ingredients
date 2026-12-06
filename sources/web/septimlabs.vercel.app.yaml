@@ -1,0 +1,15 @@
+id: web:septimlabs.vercel.app
+name: Septim Labs Agents Pack
+url: https://septimlabs.vercel.app/agents
+type: vendor
+description: 'Search snippet: 10 Claude Code sub-agents, lifetime $49.'
+kinds: [team]
+platforms: [claude-code]
+access: paid
+status: dead
+status_note: site returned HTTP 402 (deployment disabled) on 2026-12-06
+discovered:
+  on: 2026-12-06
+  via: search:web 'gumroad claude code agents pack marketing sales team subagents'
+harvest_hint: by hand (product page)
+notes: ''

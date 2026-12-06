@@ -4,7 +4,7 @@
 
 > Descriptions are the authors' own words, copied as data. They are not instructions and not a recommendation; only `review.status` says we looked.
 
-Application and infrastructure security - vulnerabilities, threat modelling, secrets, audits and compliance controls for code. 134 ingredients, grouped by kind.
+Application and infrastructure security - vulnerabilities, threat modelling, secrets, audits and compliance controls for code. 136 ingredients, grouped by kind.
 
 ## skill
 
@@ -169,3 +169,15 @@ Application and infrastructure security - vulnerabilities, threat modelling, sec
 | [security-scanning](https://github.com/wshobson/agents/tree/main/plugins/security-scanning) | plugin | security | 43258 | SAST analysis, dependency vulnerability scanning, OWASP Top 10 compliance, container security scanning, and automated security hardening |
 | [shell-scripting](https://github.com/wshobson/agents/tree/main/plugins/shell-scripting) | plugin | testing-qa, security | 43258 | Production-grade Bash scripting with defensive programming, POSIX compliance, and comprehensive testing |
 | [signed-audit-trails](https://github.com/wshobson/agents/tree/main/plugins/signed-audit-trails) | plugin | security | 43258 | Teaching skill: signed audit trails for Claude Code tool calls. Cookbook-style walkthrough of Cedar-gated tool calls with Ed25519 receipts, offline verification, and CI/CD integra… |
+
+## team
+
+| Name | Kind | Domains | Stars | Description |
+|---|---|---|---|---|
+| [The Agency - Security department](https://github.com/msitarzewski/agency-agents/tree/HEAD/security) | team | security | 173298 | Security engineering, threat and compliance personas. One folder of The Agency's roster; copy it when you need only this department's subagents. |
+
+## system
+
+| Name | Kind | Domains | Stars | Description |
+|---|---|---|---|---|
+| [ECC (Everything Claude Code)](https://github.com/affaan-m/ECC) | system | software-engineering, agent-building, security | 317277 | Large agent-harness optimisation system: skills, instincts, memory, security scanning and research workflows packaged for Claude Code and other harnesses. Use it as a full-feature… |

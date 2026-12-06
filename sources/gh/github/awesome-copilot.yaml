@@ -1,0 +1,19 @@
+id: gh:github/awesome-copilot
+name: github/awesome-copilot
+url: https://github.com/github/awesome-copilot
+type: collection
+description: 'Community collection for GitHub Copilot: ~230 custom agents, ~200 instruction files, prompts,
+  ~490 skills and plugins.'
+kinds: [agent, skill, template, plugin, hook]
+platforms: [copilot, agent-skills]
+access: free
+size: ~488 SKILL.md, ~230 agent files, ~114 plugin manifests, ~197 Copilot instruction files (2026-12-06)
+popularity: {stars: 41867, as_of: 2026-12-06}
+license: MIT
+status: queued
+status_note: ''
+priority: high
+discovered: {on: 2026-12-06, via: known}
+harvest_hint: agents/*.agent.md, instructions/*.instructions.md, prompts/*.prompt.md, skills/*/SKILL.md,
+  plugins/; Copilot suffix-based file kinds
+notes: last push 2026-12-05

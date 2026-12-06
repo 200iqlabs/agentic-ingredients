@@ -1,0 +1,19 @@
+id: gh:ananddtyagi/cc-marketplace
+name: ananddtyagi/cc-marketplace
+url: https://github.com/ananddtyagi/cc-marketplace
+type: collection
+description: Community marketplace repo of ~120 Claude Code plugins.
+kinds: [plugin, agent, command, skill]
+platforms: [claude-code]
+access: free
+size: ~14 SKILL.md, ~91 agent files, ~45 command files, ~119 plugin manifests (2026-12-06)
+popularity: {stars: 690, as_of: 2026-12-06}
+license: unknown
+status: discovered
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github 'plugin marketplace claude --sort stars --limit 50'
+harvest_hint: plugins/<plugin>/
+notes: last push 2026-01-18

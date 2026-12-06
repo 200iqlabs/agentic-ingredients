@@ -1,0 +1,17 @@
+id: gh:graphify-labs/graphify
+name: Graphify-Labs/graphify
+url: https://github.com/Graphify-Labs/graphify
+type: project
+description: 'Listed by web:claudemarketplaces.com. Repository description (author''s text): Turn any
+  codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify
+  skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained,
+  no vector store.'
+kinds: [plugin, skill]
+access: free
+popularity: {stars: 157514, as_of: 2026-12-06}
+license: Apache-2.0
+status: discovered
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'web:claudemarketplaces.com'}
+notes: last push 2026-12-05T17:45:45Z; also listed by web:claudeskills.info

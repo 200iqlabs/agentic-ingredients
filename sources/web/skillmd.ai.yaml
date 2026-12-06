@@ -1,0 +1,24 @@
+id: web:skillmd.ai
+name: SkillMD.ai
+url: https://skillmd.ai
+type: aggregator
+description: Directory of SKILL.md skills collected from GitHub, with published Codex sandbox test runs
+  for selected skills and rankings by downloads.
+kinds: [skill]
+platforms: [agent-skills, codex]
+access: mixed
+status: discovered
+status_note: ''
+priority: low
+discovered:
+  on: 2026-12-06
+  via: search:web 'agent skills SKILL.md registry search Codex Cursor Gemini CLI'
+harvest_hint: llms.txt and sitemap https://skillmd.ai/sitemap.xml; pages /skills/, /tested/, /rankings/.
+  No API found. Count not shown on homepage.
+scans:
+- on: 2026-12-06
+  method: manual
+  coverage: sample
+  found: 0
+  by: aggregators-track agent
+  note: 'checked live today: landing page, llms.txt/robots/sitemap and entry points'

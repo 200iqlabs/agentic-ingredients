@@ -1,0 +1,19 @@
+id: gh:davila7/claude-code-templates
+name: davila7/claude-code-templates
+url: https://github.com/davila7/claude-code-templates
+type: collection
+description: 'Registry and CLI for Claude Code components: ~930 skills, ~430 agents, ~350 commands, hooks,
+  settings and MCP configs.'
+kinds: [skill, agent, command, hook, plugin, mcp-server]
+platforms: [claude-code]
+access: free
+size: ~933 SKILL.md, ~451 agent files, ~391 command files, ~56 plugin manifests (2026-12-06)
+popularity: {stars: 34830, as_of: 2026-12-06}
+license: MIT
+status: queued
+status_note: ''
+priority: high
+discovered: {on: 2026-12-06, via: known}
+harvest_hint: cli-tool/components/{skills,agents,commands,hooks,settings,mcps}/<category>/...; many components
+  copied from upstream repos
+notes: last push 2026-12-06

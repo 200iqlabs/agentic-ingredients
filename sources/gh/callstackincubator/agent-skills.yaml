@@ -1,0 +1,17 @@
+id: gh:callstackincubator/agent-skills
+name: callstackincubator/agent-skills
+url: https://github.com/callstackincubator/agent-skills
+type: vendor
+description: Callstack's React Native agent skills.
+kinds: [skill, plugin]
+platforms: [agent-skills]
+access: free
+size: ~13 SKILL.md, ~6 plugin manifests, ~2 Cursor .mdc rules (2026-12-06)
+popularity: {stars: 1724, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: known}
+harvest_hint: skills/, plugins/vendored
+notes: last push 2026-10-08

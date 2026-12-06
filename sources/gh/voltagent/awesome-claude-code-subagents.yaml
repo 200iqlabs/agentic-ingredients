@@ -1,0 +1,18 @@
+id: gh:voltagent/awesome-claude-code-subagents
+name: VoltAgent/awesome-claude-code-subagents
+url: https://github.com/VoltAgent/awesome-claude-code-subagents
+type: collection
+description: Collection of 100+ specialised Claude Code subagents grouped into ten categories, installable
+  as plugins.
+kinds: [agent, plugin]
+platforms: [claude-code]
+access: free
+size: ~166 agents, ~10 plugin manifests (2026-12-06)
+popularity: {stars: 26965, as_of: 2026-12-06}
+license: MIT
+status: queued
+status_note: ''
+priority: high
+discovered: {on: 2026-12-06, via: known}
+harvest_hint: categories/NN-<category>/*.md (not under agents/); category plugin.json files
+notes: last push 2026-11-02

@@ -1,0 +1,20 @@
+id: gh:gtmagents/gtm-agents
+name: gtmagents/gtm-agents
+url: https://github.com/gtmagents/gtm-agents
+type: collection
+description: Go-to-market agents and skills as ~200 plugins.
+kinds: [agent, skill, command, plugin]
+platforms: [claude-code]
+access: free
+size: ~244 SKILL.md, ~204 agent files, ~204 command files (2026-12-06)
+popularity: {stars: 466, as_of: 2026-12-06}
+license: Apache-2.0
+status: discovered
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github 'agents collection claude --sort stars --limit 50'; search:web 'gumroad claude code
+    agents pack marketing sales team subagents'
+harvest_hint: plugins/<plugin>/{agents,skills,commands}
+notes: last push 2026-04-03

@@ -1,0 +1,15 @@
+id: gh:lllllllama/rigorpilot-skills
+name: lllllllama/RigorPilot-Skills
+url: https://github.com/lllllllama/RigorPilot-Skills
+type: collection
+description: 'Listed by web:skills.sh. Repository description (author''s text): README-first research
+  reproduction skills with bounded execution, auditable evidence, and byte-preserving README annotations.'
+kinds: [skill]
+access: free
+popularity: {stars: 491, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'web:skills.sh'}
+notes: last push 2026-11-20T16:26:17Z

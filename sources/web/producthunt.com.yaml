@@ -1,0 +1,14 @@
+id: web:producthunt.com
+name: Product Hunt
+url: https://www.producthunt.com/
+type: community
+description: Launch site where agent teams and Claude Code kits are announced (e.g. Company in a Box,
+  GTM Agents, Claude Code Agent Packs Bundle).
+kinds: [team, system]
+platforms: [generic]
+access: free
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'search:web ''"AI company in a box" agents open source'''}
+harvest_hint: search by hand; each launch links to its repo or shop
+notes: lead source only

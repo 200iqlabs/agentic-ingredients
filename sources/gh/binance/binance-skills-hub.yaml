@@ -1,0 +1,17 @@
+id: gh:binance/binance-skills-hub
+name: binance/binance-skills-hub
+url: https://github.com/binance/binance-skills-hub
+type: vendor
+description: Binance's skills for exchange and Web3 APIs.
+kinds: [skill]
+platforms: [agent-skills]
+access: free
+size: ~21 SKILL.md (2026-12-06)
+popularity: {stars: 1240, as_of: 2026-12-06}
+license: unknown
+status: discovered
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'search:github ''skills marketplace --sort stars --limit 50'''}
+harvest_hint: skills/<product>/*/SKILL.md
+notes: finance/crypto - read only; last push 2026-12-04

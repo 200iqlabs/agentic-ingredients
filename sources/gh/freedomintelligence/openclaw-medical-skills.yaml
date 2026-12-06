@@ -1,0 +1,19 @@
+id: gh:freedomintelligence/openclaw-medical-skills
+name: FreedomIntelligence/OpenClaw-Medical-Skills
+url: https://github.com/FreedomIntelligence/OpenClaw-Medical-Skills
+type: collection
+description: ~900 medical and biomedical skills (genomics, clinical) for OpenClaw-style agents.
+kinds: [skill]
+platforms: [agent-skills]
+access: free
+size: ~896 SKILL.md, ~1 plugin manifests (2026-12-06)
+popularity: {stars: 3134, as_of: 2026-12-06}
+license: unknown
+status: discovered
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github '--topic openclaw-skills --sort stars --limit 50'
+harvest_hint: skills/<area>/*/SKILL.md
+notes: OpenClaw platform outside vocabulary; SKILL.md format is portable; last push 2026-07-21

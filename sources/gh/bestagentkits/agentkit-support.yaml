@@ -1,0 +1,16 @@
+id: gh:bestagentkits/agentkit-support
+name: AgentKit support hub
+url: https://github.com/bestagentkits/agentkit-support
+type: community
+description: Support hub for AgentKit — file bug reports & feature requests (Issues) and ask questions
+  (Discussions) for the ak CLI, AgentKit Desktop App, Engineer Kit & Marketing Kit.
+kinds: [system]
+platforms: [claude-code]
+access: free
+popularity: {stars: 4, as_of: 2026-12-06}
+license: unknown
+status: out-of-scope
+status_note: issue tracker for the paid AgentKit/ClaudeKit; product itself recorded as web:agentkit.best
+discovered: {on: 2026-12-06, via: 'search:github ''agentkits marketing'''}
+harvest_hint: git clone (shallow); whole-repository ingredient written by ingredient import
+notes: no license file detected by GitHub; last push 2026-07-14

@@ -1,0 +1,19 @@
+id: web:agentkit.best
+name: AgentKit (formerly ClaudeKit)
+url: https://agentkit.best/
+type: vendor
+description: 'Vendor of paid Claude Code toolkits: Engineer kit, Marketing kit, bundle and desktop app
+  (claudekit.cc redirects here).'
+kinds: [team, skill, command]
+platforms: [claude-code]
+access: paid
+size: 2 kits + bundle (2026-12-06)
+status: queued
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:web 'gumroad claude code agents pack marketing sales team subagents'
+harvest_hint: by hand (product page)
+notes: counts differ between agentkit.best and the third-party page agentkit-web.pages.dev; take counts
+  from agentkit.best when harvesting

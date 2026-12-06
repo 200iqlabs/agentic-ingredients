@@ -1,0 +1,22 @@
+id: gh:skillmatic-ai/awesome-agent-skills
+name: skillmatic-ai/awesome-agent-skills
+url: https://github.com/skillmatic-ai/awesome-agent-skills
+type: awesome-list
+description: Resource list for agent skills.
+kinds: [skill]
+platforms: [agent-skills]
+access: free
+size: 5 files, no recognised ingredient files (README list) (2026-12-06)
+popularity: {stars: 702, as_of: 2026-12-06}
+license: CC0-1.0
+status: discovered
+status_note: ''
+priority: low
+discovered:
+  on: 2026-12-06
+  via: search:github 'awesome agent skills --sort stars --limit 50'
+harvest_hint: README.md
+leads_to: ['gh:anthropics/skills', 'gh:google/skills', 'gh:huggingface/skills', 'gh:microsoft/skills',
+  'gh:muratcankoylan/agent-skills-for-context-engineering', 'gh:openai/skills', 'gh:orchestra-research/ai-research-skills',
+  'gh:phuryn/pm-skills', 'gh:supabase/agent-skills']
+notes: last push 2026-05-14

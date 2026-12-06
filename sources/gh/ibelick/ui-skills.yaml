@@ -1,0 +1,18 @@
+id: gh:ibelick/ui-skills
+name: ibelick/ui-skills
+url: https://github.com/ibelick/ui-skills
+type: project
+description: Website and CLI distributing UI skills for design engineers; skill text lives inside the
+  app sources.
+kinds: [skill]
+platforms: [agent-skills]
+access: free
+size: 364 files, no recognised ingredient files (README list) (2026-12-06)
+popularity: {stars: 11751, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'search:github ''--topic skills --sort stars --limit 50'''}
+harvest_hint: no SKILL.md in tree; content under src/ - not harvestable by layout
+notes: web app rather than a file collection; last push 2026-12-05

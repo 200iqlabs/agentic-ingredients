@@ -1,0 +1,19 @@
+id: gh:mvanhorn/last30days-skill
+name: mvanhorn/last30days-skill
+url: https://github.com/mvanhorn/last30days-skill
+type: collection
+description: Single research skill that searches recent social discussion on a topic.
+kinds: [skill]
+platforms: [agent-skills]
+access: free
+size: ~1 SKILL.md, ~3 plugin manifests, 1 gemini-extension.json (2026-12-06)
+popularity: {stars: 81175, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github '--topic agent-skills --sort stars --limit 50'; web:geminicli.com/extensions
+harvest_hint: skills/last30days/SKILL.md
+notes: single-skill repository; last push 2026-12-06

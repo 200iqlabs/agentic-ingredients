@@ -1,0 +1,17 @@
+id: gh:worldflowai/everything-claude-code
+name: WorldFlowAI/everything-claude-code
+url: https://github.com/WorldFlowAI/everything-claude-code
+type: collection
+description: Claude Code toolkit with agents, commands, skills, rules and hooks; same name as ECC.
+kinds: [skill, agent, command, hook]
+platforms: [claude-code]
+access: free
+size: ~11 SKILL.md, ~9 agent files, ~15 command files, ~1 plugin manifests (2026-12-06)
+popularity: {stars: 7151, as_of: 2026-12-06}
+license: unknown
+status: skipped
+status_note: appears to be an early copy of gh:affaan-m/ecc; inactive since 2026-01
+priority: low
+discovered: {on: 2026-12-06, via: 'search:github ''claude code hooks --sort stars --limit 50'''}
+harvest_hint: skills/, agents/, commands/
+notes: appears to be an early copy of gh:affaan-m/ecc; inactive since 2026-01; last push 2026-01-23

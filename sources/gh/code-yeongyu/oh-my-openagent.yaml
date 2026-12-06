@@ -1,0 +1,20 @@
+id: gh:code-yeongyu/oh-my-openagent
+name: code-yeongyu/oh-my-openagent
+url: https://github.com/code-yeongyu/oh-my-openagent
+type: project
+description: OmO agent harness for OpenCode.
+kinds: [system]
+platforms: [opencode]
+access: free
+size: ~61 SKILL.md, ~6 agent files, ~1 command files, ~2 plugin manifests (2026-12-06)
+popularity: {stars: 71335, as_of: 2026-12-06}
+license: unknown
+status: discovered
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github '--topic claude-skills --sort stars --limit 50'; search:github '--topic=claude-code'
+harvest_hint: packages/
+notes: system - other track; license file present but not recognised by GitHub (NOASSERTION); last push
+  2026-12-06

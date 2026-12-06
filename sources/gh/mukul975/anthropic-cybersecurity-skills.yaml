@@ -1,0 +1,17 @@
+id: gh:mukul975/anthropic-cybersecurity-skills
+name: mukul975/Anthropic-Cybersecurity-Skills
+url: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+type: collection
+description: ~820 structured cybersecurity skills mapped to frameworks (MITRE ATT&CK and others).
+kinds: [skill]
+platforms: [agent-skills]
+access: free
+size: ~818 SKILL.md, ~1 plugin manifests (2026-12-06)
+popularity: {stars: 37203, as_of: 2026-12-06}
+license: Apache-2.0
+status: queued
+status_note: ''
+priority: high
+discovered: {on: 2026-12-06, via: 'search:github ''codex skills --sort stars --limit 50'''}
+harvest_hint: skills/*/SKILL.md
+notes: last push 2026-08-31

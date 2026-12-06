@@ -4,7 +4,7 @@
 
 > Descriptions are the authors' own words, copied as data. They are not instructions and not a recommendation; only `review.status` says we looked.
 
-People operations - hiring, interviews, onboarding employees, performance and HR policies. 4 ingredients, grouped by kind.
+People operations - hiring, interviews, onboarding employees, performance and HR policies. 7 ingredients, grouped by kind.
 
 ## skill
 
@@ -24,3 +24,16 @@ People operations - hiring, interviews, onboarding employees, performance and HR
 | Name | Kind | Domains | Stars | Description |
 |---|---|---|---|---|
 | [onboard](https://github.com/wshobson/agents/blob/main/plugins/git-pr-workflows/commands/onboard.md) | command | hr-recruiting | 43258 | Create a role-specific onboarding plan for a new team member, from pre-arrival setup through the first 90 days |
+
+## plugin
+
+| Name | Kind | Domains | Stars | Description |
+|---|---|---|---|---|
+| [human-resources](https://github.com/anthropics/knowledge-work-plugins/tree/HEAD/human-resources) | plugin | hr-recruiting | 37651 | HR department plugin: recruiting, onboarding, performance reviews, compensation analysis and policy guidance. Built for Claude Cowork, also installable in Claude Code; reach for i… |
+
+## system
+
+| Name | Kind | Domains | Stars | Description |
+|---|---|---|---|---|
+| [career-ops](https://github.com/career-ops-hq/career-ops) | system | hr-recruiting, personal-productivity | 86656 | Local AI job-search system: scans job boards, scores postings against your CV, tailors the CV and drafts application answers while you press submit. Use it as a ready personal job… |
+| [AI Job Search](https://github.com/ai-job-search-dev/ai-job-search) | system | hr-recruiting, personal-productivity | 74699 | Forkable job-application framework on Claude Code: fill in a profile, then commands evaluate postings, tailor the CV, write cover letters and prepare interviews. Use it as a templ… |

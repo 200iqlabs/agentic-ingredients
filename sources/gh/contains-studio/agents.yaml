@@ -1,0 +1,17 @@
+id: gh:contains-studio/agents
+name: contains-studio/agents
+url: https://github.com/contains-studio/agents
+type: collection
+description: Studio set of ~40 Claude Code agents by department.
+kinds: [agent]
+platforms: [claude-code]
+access: free
+size: ~37 agents (2026-12-06)
+popularity: {stars: 12425, as_of: 2026-12-06}
+license: unknown
+status: discovered
+status_note: ''
+priority: low
+discovered: {on: 2026-12-06, via: known}
+harvest_hint: <department>/*.md at top level
+notes: inactive since 2025-07; last push 2025-07-28

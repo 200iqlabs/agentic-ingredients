@@ -1,0 +1,19 @@
+id: gh:microsoft/win-dev-skills
+name: microsoft/win-dev-skills
+url: https://github.com/microsoft/win-dev-skills
+type: vendor
+description: Microsoft skills for Windows development (WinDbg and others).
+kinds: [skill, agent, plugin]
+platforms: [copilot, claude-code, agent-skills]
+access: free
+size: ~12 SKILL.md, ~2 agent files, ~4 plugin manifests (2026-12-06)
+popularity: {stars: 523, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github 'copilot skills plugins --sort stars --limit 50'
+harvest_hint: plugins/<name>/skills
+notes: last push 2026-12-01

@@ -1,0 +1,17 @@
+id: gh:steipete/agent-rules
+name: steipete/agent-rules
+url: https://github.com/steipete/agent-rules
+type: collection
+description: Rules and knowledge for Claude Code and Cursor.
+kinds: [template, command]
+platforms: [cursor, claude-code]
+access: free
+size: ~32 Cursor .mdc rules (2026-12-06)
+popularity: {stars: 5661, as_of: 2026-12-06}
+license: MIT
+status: skipped
+status_note: archived
+priority: low
+discovered: {on: 2026-12-06, via: known}
+harvest_hint: '*.mdc'
+notes: archived; last push 2026-05-03

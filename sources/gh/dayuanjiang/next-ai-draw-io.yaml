@@ -1,0 +1,16 @@
+id: gh:dayuanjiang/next-ai-draw-io
+name: DayuanJiang/next-ai-draw-io
+url: https://github.com/DayuanJiang/next-ai-draw-io
+type: project
+description: 'Listed by web:geminicli.com/extensions. Repository description (author''s text): Draw and
+  edit draw.io diagrams by chatting with an AI. Web app, desktop app, and an MCP server for Claude Code,
+  Cursor, Codex and VS Code.'
+kinds: [plugin]
+access: free
+popularity: {stars: 37371, as_of: 2026-12-06}
+license: Apache-2.0
+status: discovered
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'web:geminicli.com/extensions'}
+notes: last push 2026-12-05T07:13:59Z

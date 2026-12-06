@@ -1,0 +1,17 @@
+id: gh:vijaythecoder/awesome-claude-agents
+name: vijaythecoder/awesome-claude-agents
+url: https://github.com/vijaythecoder/awesome-claude-agents
+type: project
+description: Orchestrated subagent dev team for Claude Code.
+kinds: [team, agent]
+platforms: [claude-code]
+access: free
+size: ~33 agent files (2026-12-06)
+popularity: {stars: 4414, as_of: 2026-12-06}
+license: MIT
+status: skipped
+status_note: inactive since 2025-10; one team system
+priority: low
+discovered: {on: 2026-12-06, via: 'search:github ''awesome claude code --sort stars --limit 50'''}
+harvest_hint: agents/<group>/*.md
+notes: inactive since 2025-10; one team system; last push 2025-10-30

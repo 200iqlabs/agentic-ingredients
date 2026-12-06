@@ -1,0 +1,19 @@
+id: gh:flyeric0212/cursor-rules
+name: flyeric0212/cursor-rules
+url: https://github.com/flyeric0212/cursor-rules
+type: collection
+description: Collected Cursor rule files for many languages and frameworks (Chinese).
+kinds: [template]
+platforms: [cursor]
+access: free
+size: ~42 Cursor .mdc rules (2026-12-06)
+popularity: {stars: 1884, as_of: 2026-12-06}
+license: unknown
+status: discovered
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github '--topic cursor-rules --sort stars --limit 50'
+harvest_hint: '*.mdc in category folders'
+notes: last push 2026-01-25

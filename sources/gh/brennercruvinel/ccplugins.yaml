@@ -1,0 +1,19 @@
+id: gh:brennercruvinel/ccplugins
+name: brennercruvinel/CCPlugins
+url: https://github.com/brennercruvinel/CCPlugins
+type: collection
+description: 24 Claude Code slash commands.
+kinds: [command]
+platforms: [claude-code]
+access: free
+size: ~24 command files (2026-12-06)
+popularity: {stars: 2772, as_of: 2026-12-06}
+license: MIT
+status: skipped
+status_note: archived
+priority: low
+discovered:
+  on: 2026-12-06
+  via: search:github 'claude code commands collection --sort stars --limit 50'
+harvest_hint: commands/*.md
+notes: archived; last push 2026-09-11

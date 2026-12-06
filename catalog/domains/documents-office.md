@@ -4,7 +4,7 @@
 
 > Descriptions are the authors' own words, copied as data. They are not instructions and not a recommendation; only `review.status` says we looked.
 
-Office documents and files - PDF, Word, Excel, PowerPoint, forms, spreadsheets and presentations. 14 ingredients, grouped by kind.
+Office documents and files - PDF, Word, Excel, PowerPoint, forms, spreadsheets and presentations. 15 ingredients, grouped by kind.
 
 ## skill
 
@@ -34,3 +34,4 @@ Office documents and files - PDF, Word, Excel, PowerPoint, forms, spreadsheets a
 | [document-skills](https://github.com/anthropics/skills/blob/main/.claude-plugin/marketplace.json) | plugin | documents-office | 204886 | Collection of document processing suite including Excel, Word, PowerPoint, and PDF capabilities |
 | [file-conversion](https://github.com/wshobson/agents/tree/main/plugins/file-conversion) | plugin | documents-office | 43258 | Convert common image, audio, video, document, and data formats with installed local tools while preserving originals. |
 | [pptx-deck-creation](https://github.com/wshobson/agents/tree/main/plugins/pptx-deck-creation) | plugin | documents-office, media-creative | 43258 | Create production-ready, editable PowerPoint decks through a spec-first, coordinate-explicit workflow with read-only reference analysis and quality gates. |
+| [enterprise-search](https://github.com/anthropics/knowledge-work-plugins/tree/HEAD/enterprise-search) | plugin | documents-office, research | 37651 | Cross-tool search plugin: find information across email, chat, documents and wikis through connectors. Built for Claude Cowork, also installable in Claude Code; reach for it to gi… |

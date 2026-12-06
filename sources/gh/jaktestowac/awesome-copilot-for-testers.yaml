@@ -1,0 +1,19 @@
+id: gh:jaktestowac/awesome-copilot-for-testers
+name: jaktestowac/awesome-copilot-for-testers
+url: https://github.com/jaktestowac/awesome-copilot-for-testers
+type: collection
+description: GitHub Copilot instructions, prompts, agents and skills for testers.
+kinds: [agent, skill, template, plugin]
+platforms: [copilot]
+access: free
+size: ~104 SKILL.md, ~17 agent files, ~50 plugin manifests, ~12 Copilot instruction files (2026-12-06)
+popularity: {stars: 124, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: low
+discovered:
+  on: 2026-12-06
+  via: search:github '--topic copilot-instructions --sort stars --limit 50'
+harvest_hint: plugins/, agents/, prompts/
+notes: last push 2026-08-26

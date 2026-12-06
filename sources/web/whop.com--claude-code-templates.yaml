@@ -1,0 +1,15 @@
+id: web:whop.com/claude-code-templates
+name: Claude Code Blueprints (WhopFlow)
+url: https://whop.com/claude-code-templates
+type: marketplace
+description: Subscription database of business ideas with PRDs, roadmaps and agent files.
+kinds: [template]
+platforms: [claude-code]
+access: paid
+status: skipped
+status_note: $99/month idea database; contents and counts not stated - not a system
+discovered:
+  on: 2026-12-06
+  via: search:web '"AI operating system" Claude Code template for business whop OR lemonsqueezy'
+harvest_hint: by hand (product page)
+notes: ''

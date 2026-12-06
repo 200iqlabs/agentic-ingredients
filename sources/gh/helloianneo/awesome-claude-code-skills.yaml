@@ -1,0 +1,22 @@
+id: gh:helloianneo/awesome-claude-code-skills
+name: helloianneo/awesome-claude-code-skills
+url: https://github.com/helloianneo/awesome-claude-code-skills
+type: awesome-list
+description: Chinese curated list of 50+ Claude Code skills, agents and plugins.
+kinds: [skill, agent, plugin]
+platforms: [claude-code]
+access: free
+size: 4 files, no recognised ingredient files (README list) (2026-12-06)
+popularity: {stars: 539, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: low
+discovered:
+  on: 2026-12-06
+  via: search:github 'skills claude in:name --sort stars --limit 50'
+harvest_hint: README.md
+leads_to: ['gh:anthropics/claude-code', 'gh:coreyhaines31/marketingskills', 'gh:google-labs-code/stitch-skills',
+  'gh:hesreallyhim/awesome-claude-code', 'gh:obra/superpowers', 'gh:remotion-dev/skills', 'gh:rohitg00/awesome-claude-code-toolkit',
+  'gh:vercel-labs/agent-skills', 'gh:voltagent/awesome-agent-skills']
+notes: last push 2026-10-27

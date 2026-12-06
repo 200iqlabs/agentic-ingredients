@@ -1,0 +1,19 @@
+id: gh:rkiding/awesome-finance-skills
+name: RKiding/Awesome-finance-skills
+url: https://github.com/RKiding/Awesome-finance-skills
+type: collection
+description: Finance agent skills.
+kinds: [skill]
+platforms: [agent-skills]
+access: free
+size: ~10 SKILL.md (2026-12-06)
+popularity: {stars: 3151, as_of: 2026-12-06}
+license: Apache-2.0
+status: discovered
+status_note: ''
+priority: low
+discovered:
+  on: 2026-12-06
+  via: search:github 'awesome agent skills --sort stars --limit 50'
+harvest_hint: skills/*/SKILL.md
+notes: last push 2026-03-29

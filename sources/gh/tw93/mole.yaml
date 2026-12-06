@@ -1,0 +1,16 @@
+id: gh:tw93/mole
+name: tw93/Mole
+url: https://github.com/tw93/Mole
+type: project
+description: 'Listed by web:geminicli.com/extensions. Repository description (author''s text): 🐹 Open-source
+  Mac and PC cleaner. Keep your machine clean, light, and running like new. Fast CLI, plus native Mac
+  and Windows apps.'
+kinds: [plugin]
+access: free
+popularity: {stars: 77314, as_of: 2026-12-06}
+license: GPL-3.0
+status: discovered
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'web:geminicli.com/extensions'}
+notes: last push 2026-12-06T07:07:55Z; also listed by web:claudemarketplaces.com

@@ -1,0 +1,15 @@
+id: gh:endorphin-ai/claude-code-teams
+name: claude-code-teams (One Pizza Team)
+url: https://github.com/endorphin-ai/claude-code-teams
+type: project
+description: 🍕 One Pizza Team  [AI Agents Team ] | Claude Code Agent Squads
+kinds: [team]
+platforms: [claude-code]
+access: free
+popularity: {stars: 3, as_of: 2026-12-06}
+license: unknown
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'search:github ''ai agent team claude code'''}
+harvest_hint: git clone (shallow); whole-repository ingredient written by ingredient import
+notes: no license file detected by GitHub; last push 2026-02-25; 16 agents in squads; 3 stars, no licence

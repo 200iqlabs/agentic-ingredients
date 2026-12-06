@@ -1,0 +1,23 @@
+id: web:agent.ai
+name: agent.ai
+url: https://agent.ai
+type: marketplace
+description: Agent network/marketplace named in 2026 round-ups.
+kinds: [agent]
+platforms: [generic]
+access: free
+status: out-of-scope
+status_note: On 2026-12-06 agent.ai redirects to builderpack.com (HubSpot Agent Builder actions) - hosted
+  actions, not installable ingredients.
+priority: low
+discovered:
+  on: 2026-12-06
+  via: search:web 'AI agent marketplace directory prompts agents skills 2026'
+harvest_hint: None.
+scans:
+- on: 2026-12-06
+  method: manual
+  coverage: sample
+  found: 0
+  by: aggregators-track agent
+  note: 'checked live today: landing page, llms.txt/robots/sitemap and entry points'

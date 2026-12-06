@@ -1,0 +1,19 @@
+id: gh:jamditis/claude-skills-journalism
+name: jamditis/claude-skills-journalism
+url: https://github.com/jamditis/claude-skills-journalism
+type: collection
+description: 'Claude Code skills for journalism, media and academia: verification, FOIA, data.'
+kinds: [skill, agent, command, plugin]
+platforms: [claude-code]
+access: free
+size: ~77 SKILL.md, ~1 agent files, ~22 command files, ~14 plugin manifests (2026-12-06)
+popularity: {stars: 473, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github 'skills claude in:name --sort stars --limit 50'
+harvest_hint: <plugin>/skills/*/SKILL.md
+notes: last push 2026-12-02

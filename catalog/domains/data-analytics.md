@@ -4,7 +4,7 @@
 
 > Descriptions are the authors' own words, copied as data. They are not instructions and not a recommendation; only `review.status` says we looked.
 
-Working with data - SQL, analysis, dashboards, data pipelines and data engineering. 31 ingredients, grouped by kind.
+Working with data - SQL, analysis, dashboards, data pipelines and data engineering. 34 ingredients, grouped by kind.
 
 ## skill
 
@@ -56,3 +56,6 @@ Working with data - SQL, analysis, dashboards, data pipelines and data engineeri
 | [database-cloud-optimization](https://github.com/wshobson/agents/tree/main/plugins/database-cloud-optimization) | plugin | data-analytics, industry-specific | 43258 | Database query optimization, cloud cost optimization, and scalability improvements |
 | [database-design](https://github.com/wshobson/agents/tree/main/plugins/database-design) | plugin | data-analytics | 43258 | Database architecture, schema design, and SQL optimization for production systems |
 | [database-migrations](https://github.com/wshobson/agents/tree/main/plugins/database-migrations) | plugin | devops-infrastructure, data-analytics, industry-specific | 43258 | Database migration automation, observability, and cross-database migration strategies |
+| [financial-analysis](https://github.com/anthropics/financial-services/tree/HEAD/plugins/vertical-plugins/financial-analysis) | plugin | finance-accounting, data-analytics | 41697 | Financial-services vertical plugin 'financial-analysis': Core financial modeling and analysis tools: DCF, comps, LBO, 3-statement models, competitive analysis, and deck QC. Bundle… |
+| [model-builder](https://github.com/anthropics/financial-services/tree/HEAD/plugins/agent-plugins/model-builder) | plugin | finance-accounting, data-analytics | 41697 | Financial-services reference agent plugin 'model-builder': DCF, LBO, 3-statement, comps - live in Excel. Ships one agent plus its skills, deployable in Cowork or via the Managed A… |
+| [data](https://github.com/anthropics/knowledge-work-plugins/tree/HEAD/data) | plugin | data-analytics | 37651 | Data department plugin: SQL writing, dataset exploration, visualisations, dashboards and stakeholder stories. Built for Claude Cowork, also installable in Claude Code; reach for i… |

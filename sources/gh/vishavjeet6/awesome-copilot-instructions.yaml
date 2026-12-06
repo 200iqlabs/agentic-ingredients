@@ -1,0 +1,17 @@
+id: gh:vishavjeet6/awesome-copilot-instructions
+name: Vishavjeet6/awesome-copilot-instructions
+url: https://github.com/Vishavjeet6/awesome-copilot-instructions
+type: collection
+description: ~125 copilot-instructions.md files per framework.
+kinds: [template]
+platforms: [copilot]
+access: free
+size: ~126 instruction files (2026-12-06)
+popularity: {stars: 281, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: low
+discovered: {on: 2026-12-06, via: 'search:github ''awesome copilot --sort stars --limit 50'''}
+harvest_hint: rules-copilot-instructions/<name>/copilot-instructions.md
+notes: last push 2026-06-21

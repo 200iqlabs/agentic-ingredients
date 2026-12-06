@@ -1,0 +1,15 @@
+id: gh:vercel-labs/agent-browser
+name: vercel-labs/agent-browser
+url: https://github.com/vercel-labs/agent-browser
+type: project
+description: 'Listed by web:skills.sh. Repository description (author''s text): Browser automation CLI
+  for AI agents'
+kinds: [skill]
+access: free
+popularity: {stars: 55684, as_of: 2026-12-06}
+license: Apache-2.0
+status: discovered
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'web:skills.sh'}
+notes: last push 2026-12-06T07:55:17Z

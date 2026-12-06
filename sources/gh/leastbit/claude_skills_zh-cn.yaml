@@ -1,0 +1,19 @@
+id: gh:leastbit/claude_skills_zh-cn
+name: LeastBit/Claude_skills_zh-CN
+url: https://github.com/LeastBit/Claude_skills_zh-CN
+type: collection
+description: Chinese study copy of anthropics/skills.
+kinds: [skill]
+platforms: [agent-skills]
+access: free
+size: ~20 SKILL.md, ~3 agent files (2026-12-06)
+popularity: {stars: 629, as_of: 2026-12-06}
+license: unknown
+status: skipped
+status_note: copy of gh:anthropics/skills
+priority: low
+discovered:
+  on: 2026-12-06
+  via: search:github 'skills claude in:name --sort stars --limit 50'
+harvest_hint: skills/
+notes: copy of gh:anthropics/skills; last push 2026-12-02

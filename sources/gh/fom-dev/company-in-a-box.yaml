@@ -1,0 +1,16 @@
+id: gh:fom-dev/company-in-a-box
+name: Company in a Box (AI Company OS)
+url: https://github.com/fom-dev/company-in-a-box
+type: project
+description: 'A complete AI-powered organizational structure: 42 agents, 10 playbooks, one company.'
+kinds: [team]
+platforms: [generic]
+access: free
+popularity: {stars: 47, as_of: 2026-12-06}
+license: Apache-2.0
+status: queued
+status_note: ''
+priority: low
+discovered: {on: 2026-12-06, via: 'web:producthunt.com'}
+harvest_hint: git clone (shallow); whole-repository ingredient written by ingredient import
+notes: last push 2026-01-05; agents are Markdown role files, not in agents/ folders; counts from author

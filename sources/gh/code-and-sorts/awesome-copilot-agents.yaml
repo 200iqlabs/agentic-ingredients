@@ -1,0 +1,20 @@
+id: gh:code-and-sorts/awesome-copilot-agents
+name: Code-and-Sorts/awesome-copilot-agents
+url: https://github.com/Code-and-Sorts/awesome-copilot-agents
+type: awesome-list
+description: Curated list and examples of GitHub Copilot instructions, prompts, skills and agents.
+kinds: [agent, template, skill]
+platforms: [copilot]
+access: free
+size: ~4 SKILL.md, ~4 agent files, ~23 Copilot instruction files (2026-12-06)
+popularity: {stars: 602, as_of: 2026-12-06}
+license: CC0-1.0
+status: discovered
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github '--topic copilot-instructions --sort stars --limit 50'
+harvest_hint: README.md + instructions/, agents/
+leads_to: ['gh:anthropics/skills']
+notes: last push 2026-04-29

@@ -1,0 +1,17 @@
+id: gh:jarrodwatts/claude-code-config
+name: jarrodwatts/claude-code-config
+url: https://github.com/jarrodwatts/claude-code-config
+type: collection
+description: 'Personal Claude Code configuration: rules, hooks, agents, skills.'
+kinds: [template, skill, agent, hook]
+platforms: [claude-code]
+access: free
+size: ~5 SKILL.md, ~4 agent files, ~1 command files (2026-12-06)
+popularity: {stars: 1064, as_of: 2026-12-06}
+license: unknown
+status: discovered
+status_note: ''
+priority: low
+discovered: {on: 2026-12-06, via: 'search:github ''claude code hooks --sort stars --limit 50'''}
+harvest_hint: skills/, agents/, hooks/
+notes: last push 2026-01-21

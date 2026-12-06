@@ -1,0 +1,19 @@
+id: gh:blader/humanizer
+name: blader/humanizer
+url: https://github.com/blader/humanizer
+type: collection
+description: Single skill that removes signs of AI-generated writing.
+kinds: [skill]
+platforms: [agent-skills]
+access: free
+size: ~1 SKILL.md, ~2 plugin manifests (2026-12-06)
+popularity: {stars: 77472, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github '--topic agent-skills --sort stars --limit 50'; web:claudemarketplaces.com
+harvest_hint: SKILL.md at root
+notes: single-skill repository; last push 2026-11-19

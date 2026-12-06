@@ -1,0 +1,19 @@
+id: gh:mrgoonie/claudekit-skills
+name: mrgoonie/claudekit-skills
+url: https://github.com/mrgoonie/claudekit-skills
+type: collection
+description: Skills from ClaudeKit.cc.
+kinds: [skill, agent, command, plugin]
+platforms: [claude-code]
+access: free
+size: ~45 SKILL.md, ~2 agent files, ~6 command files, ~12 plugin manifests (2026-12-06)
+popularity: {stars: 2247, as_of: 2026-12-06}
+license: unknown
+status: discovered
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github 'skills claude in:name --sort stars --limit 50'
+harvest_hint: all under .claude/skills/, .claude/agents/, .claude/commands/
+notes: last push 2026-04-03

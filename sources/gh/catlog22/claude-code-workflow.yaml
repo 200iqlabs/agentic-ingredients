@@ -1,0 +1,16 @@
+id: gh:catlog22/claude-code-workflow
+name: Claude-Code-Workflow
+url: https://github.com/catlog22/Claude-Code-Workflow
+type: project
+description: ' JSON-driven multi-agent  cadence-team development framework with   intelligent CLI orchestration
+  (Gemini/Qwen/Codex),   context-first architecture, and automated workflow   execution'
+kinds: [system]
+platforms: [claude-code]
+access: free
+popularity: {stars: 2110, as_of: 2026-12-06}
+license: MIT
+status: dead
+status_note: archived; continued as gh:catlog22/maestro-flow
+discovered: {on: 2026-12-06, via: 'search:github ''claude code framework --stars=>1000'''}
+harvest_hint: git clone (shallow); whole-repository ingredient written by ingredient import
+notes: archived on GitHub; last push 2026-06-18

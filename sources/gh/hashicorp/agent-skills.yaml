@@ -1,0 +1,19 @@
+id: gh:hashicorp/agent-skills
+name: hashicorp/agent-skills
+url: https://github.com/hashicorp/agent-skills
+type: vendor
+description: HashiCorp's official agent skills and plugins for Terraform and Packer.
+kinds: [skill, plugin]
+platforms: [agent-skills, claude-code]
+access: free
+size: ~20 SKILL.md, ~6 plugin manifests (2026-12-06)
+popularity: {stars: 950, as_of: 2026-12-06}
+license: MPL-2.0
+status: queued
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github 'agents collection claude --sort stars --limit 50'
+harvest_hint: plugins/<product>/skills/*/SKILL.md
+notes: last push 2026-11-04

@@ -1,0 +1,19 @@
+id: gh:travisvn/awesome-claude-skills
+name: travisvn/awesome-claude-skills
+url: https://github.com/travisvn/awesome-claude-skills
+type: awesome-list
+description: Curated list of Claude Skills, resources and tools.
+kinds: [skill]
+platforms: [agent-skills]
+access: free
+size: 3 files, no recognised ingredient files (README list) (2026-12-06)
+popularity: {stars: 16018, as_of: 2026-12-06}
+license: unknown
+status: queued
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: known}
+harvest_hint: README.md only
+leads_to: ['gh:anthropics/skills', 'gh:expo/skills', 'gh:gsd-build/get-shit-done', 'gh:lackeyjb/playwright-skill',
+  'gh:obra/superpowers', 'gh:trailofbits/skills', 'gh:zarazhangrui/frontend-slides']
+notes: last push 2026-04-28

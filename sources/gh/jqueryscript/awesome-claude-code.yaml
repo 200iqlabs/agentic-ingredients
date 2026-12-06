@@ -1,0 +1,46 @@
+id: gh:jqueryscript/awesome-claude-code
+name: jqueryscript/awesome-claude-code
+url: https://github.com/jqueryscript/awesome-claude-code
+type: awesome-list
+description: Large curated list of Claude Code tools, integrations and frameworks (~800 links).
+kinds: [skill, agent, plugin]
+platforms: [claude-code]
+access: free
+size: 3 files, no recognised ingredient files (README list) (2026-12-06)
+popularity: {stars: 566, as_of: 2026-12-06}
+license: CC0-1.0
+status: discovered
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'search:github ''awesome claude code --sort stars --limit 50'''}
+harvest_hint: README.md
+leads_to: ['gh:0xfurai/claude-code-subagents', 'gh:addyosmani/agent-skills', 'gh:affaan-m/ecc', 'gh:agricidaniel/claude-seo',
+  'gh:alirezarezvani/claude-code-tresor', 'gh:alirezarezvani/claude-skills', 'gh:anthropics/claude-code',
+  'gh:anthropics/claude-plugins-official', 'gh:anthropics/knowledge-work-plugins', 'gh:anthropics/skills',
+  'gh:bergside/awesome-design-skills', 'gh:blader/humanizer', 'gh:brennercruvinel/ccplugins', 'gh:callstackincubator/agent-skills',
+  'gh:chriswiles/claude-code-showcase', 'gh:ciembor/agent-rules-books', 'gh:cloudai-x/claude-workflow-v2',
+  'gh:cloudai-x/threejs-skills', 'gh:conardli/garden-skills', 'gh:contains-studio/agents', 'gh:coreyhaines31/marketingskills',
+  'gh:czlonkowski/n8n-skills', 'gh:davila7/claude-code-templates', 'gh:daymade/claude-code-skills', 'gh:deanpeters/product-manager-skills',
+  'gh:disler/claude-code-hooks-mastery', 'gh:donchitos/claude-code-game-studios', 'gh:dpearson2699/swift-ios-skills',
+  'gh:elastic/agent-skills', 'gh:elementalsouls/claude-bughunter', 'gh:emilkowalski/skills', 'gh:epicgames/unreal-engine-skills-for-claude-code-plugin',
+  'gh:everyinc/compound-engineering-plugin', 'gh:expo/skills', 'gh:feiskyer/claude-code-settings', 'gh:gamedev-skills/awesome-gamedev-agent-skills',
+  'gh:garrytan/gstack', 'gh:getsentry/skills', 'gh:google-gemini/gemini-skills', 'gh:google-labs-code/stitch-skills',
+  'gh:google/skills', 'gh:hoangnguyen0403/agent-skills-standard', 'gh:huggingface/skills', 'gh:iannuttall/claude-agents',
+  'gh:ibelick/ui-skills', 'gh:imbad0202/academic-research-skills', 'gh:jeffallan/claude-skills', 'gh:jimliu/baoyu-skills',
+  'gh:juliusbrussee/caveman', 'gh:k-dense-ai/scientific-agent-skills', 'gh:karanb192/claude-code-hooks',
+  'gh:lackeyjb/playwright-skill', 'gh:leonxlnx/taste-skill', 'gh:levnikolaevich/claude-code-skills', 'gh:ljagiello/ctf-skills',
+  'gh:lst97/claude-code-sub-agents', 'gh:mattpocock/skills', 'gh:microsoft/skills', 'gh:mksglu/context-mode',
+  'gh:mohitagw15856/pm-claude-skills', 'gh:mukul975/anthropic-cybersecurity-skills', 'gh:muratcankoylan/agent-skills-for-context-engineering',
+  'gh:mvanhorn/last30days-skill', 'gh:neolabhq/context-engineering-kit', 'gh:nextlevelbuilder/ui-ux-pro-max-skill',
+  'gh:numman-ali/n-skills', 'gh:nvidia/skills', 'gh:obra/superpowers', 'gh:obsidianmd/obsidian-skills',
+  'gh:orchestra-research/ai-research-skills', 'gh:othmanadi/planning-with-files', 'gh:paramchoudhary/resumeskills',
+  'gh:qdhenry/claude-command-suite', 'gh:remotion-dev/skills', 'gh:revfactory/harness', 'gh:rohitg00/awesome-claude-code-toolkit',
+  'gh:samber/cc-skills-golang', 'gh:sangrokjung/claude-forge', 'gh:scrapecreators/social-media-research-skills',
+  'gh:sergebulaev/linkedin-skills', 'gh:severity1/claude-code-prompt-improver', 'gh:shanraisshan/claude-code-best-practice',
+  'gh:sickn33/agentic-awesome-skills', 'gh:snailsploit/claude-red', 'gh:softaworks/agent-toolkit', 'gh:steipete/agent-rules',
+  'gh:supabase/agent-skills', 'gh:tfriedel/claude-office-skills', 'gh:thedotmack/claude-mem', 'gh:timescale/pg-aiguide',
+  'gh:tradermonty/claude-trading-skills', 'gh:trailofbits/skills', 'gh:vercel-labs/agent-skills', 'gh:vijaythecoder/awesome-claude-agents',
+  'gh:wanshuiyin/auto-claude-code-research-in-sleep', 'gh:wondelai/skills', 'gh:worldflowai/everything-claude-code',
+  'gh:wshobson/agents', 'gh:wshobson/commands', 'gh:yaklang/hack-skills', 'gh:yeachan-heo/oh-my-claudecode',
+  'gh:ykdojo/claude-code-tips', 'gh:zarazhangrui/frontend-slides', 'gh:zubair-trabzada/ai-marketing-claude']
+notes: last push 2026-11-30

@@ -1,0 +1,20 @@
+id: gh:kortix-ai/companyos
+name: kortix-ai/CompanyOS
+url: https://github.com/kortix-ai/CompanyOS
+type: project
+description: 'Kortix CompanyOS: open-source operating system for an AI-native company.'
+kinds: [system]
+platforms: [generic]
+access: free
+size: ~111 SKILL.md, ~11 agent files (2026-12-06)
+popularity: {stars: 20864, as_of: 2026-12-06}
+license: unknown
+status: discovered
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github 'ai-agents skills --sort stars --limit 50'; search:github '--topic=multi-agent --stars=>3000'
+harvest_hint: packages/starter
+notes: system - other track; license file present but not recognised by GitHub (NOASSERTION); last push
+  2026-12-06

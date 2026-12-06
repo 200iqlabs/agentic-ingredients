@@ -1,0 +1,17 @@
+id: gh:sangrokjung/claude-forge
+name: sangrokjung/claude-forge
+url: https://github.com/sangrokjung/claude-forge
+type: collection
+description: 'Claude Code framework: 16 agents, 35 commands, 32 skills, safety hooks.'
+kinds: [agent, command, skill, hook]
+platforms: [claude-code]
+access: free
+size: ~33 SKILL.md, ~17 agent files, ~39 command files, ~1 plugin manifests (2026-12-06)
+popularity: {stars: 890, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'search:github ''claude code hooks --sort stars --limit 50'''}
+harvest_hint: agents/, commands/, skills/, hooks/
+notes: last push 2026-09-03

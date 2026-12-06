@@ -1,0 +1,25 @@
+id: web:claudepluginhub.com
+name: Claude Plugin Hub
+url: https://www.claudepluginhub.com
+type: aggregator
+description: Directory of Claude Code plugin marketplaces and plugins grouped by GitHub owner/repo, installable
+  with npx claudepluginhub owner/repo.
+kinds: [plugin, skill, agent]
+platforms: [claude-code]
+access: free
+status: discovered
+status_note: Cloudflare challenge (HTTP 403) on 2026-12-06; description from search snippets.
+priority: normal
+discovered: {on: 2026-12-06, via: 'search:web ''claudepluginhub.com plugins directory'''}
+harvest_hint: robots.txt advertises https://www.claudepluginhub.com/sitemap-index.xml and llms.txt returns
+  200 (content blocked behind challenge for HTML). Pages /marketplaces/<owner>-<repo>, /plugins/<owner>-<plugin>.
+  Needs a real-browser fetcher.
+scans:
+- on: 2026-12-06
+  method: manual
+  coverage: sample
+  found: 0
+  by: aggregators-track agent
+  note: 'checked live today: landing page, llms.txt/robots/sitemap and entry points'
+notes: Search results show many forks of claude-plugins-official listed as separate marketplaces - expect
+  heavy duplication.

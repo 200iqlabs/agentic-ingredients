@@ -1,0 +1,23 @@
+id: web:skills.pub
+name: SKILLS.pub (Claude Skills Marketplace)
+url: https://skills.pub
+type: aggregator
+description: Directory of Claude skills browsable by repository or topic with install commands; also exposed
+  as an MCP server.
+kinds: [skill]
+platforms: [claude-code, codex, cursor]
+access: free
+size: 8,390 skills indexed (llms.txt, 2026-12-06)
+status: discovered
+status_note: ''
+priority: low
+discovered: {on: 2026-12-06, via: 'search:web ''Claude 技能 市场 skills 目录 网站 skillhub'''}
+harvest_hint: llms.txt documents an API section and a read-only MCP endpoint https://skills.pub/api/mcp
+  (200 calls/client/day); sitemap https://skills.pub/sitemap.xml; well-known catalog https://skills.pub/.well-known/ai-catalog.json.
+scans:
+- on: 2026-12-06
+  method: manual
+  coverage: sample
+  found: 0
+  by: aggregators-track agent
+  note: 'checked live today: landing page, llms.txt/robots/sitemap and entry points'

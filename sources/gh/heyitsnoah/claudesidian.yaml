@@ -1,0 +1,16 @@
+id: gh:heyitsnoah/claudesidian
+name: Claudesidian
+url: https://github.com/heyitsnoah/claudesidian
+type: project
+description: Claudesidian
+kinds: [system]
+platforms: [claude-code]
+access: free
+popularity: {stars: 2619, as_of: 2026-12-06}
+license: MIT
+status: queued
+status_note: ''
+priority: high
+discovered: {on: 2026-12-06, via: 'search:web ''second brain Claude Code Obsidian starter kit'''}
+harvest_hint: git clone (shallow); whole-repository ingredient written by ingredient import
+notes: last push 2026-04-11

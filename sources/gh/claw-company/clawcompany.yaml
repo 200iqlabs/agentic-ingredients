@@ -1,0 +1,17 @@
+id: gh:claw-company/clawcompany
+name: ClawCompany
+url: https://github.com/Claw-Company/clawcompany
+type: project
+description: Open source AI company OS. 38 roles, 6 templates,  4-layer memory. Your AI company remembers
+  everything — locally.  npx clawcompany
+kinds: [system]
+platforms: [generic]
+access: free
+popularity: {stars: 489, as_of: 2026-12-06}
+license: MIT
+status: queued
+status_note: ''
+priority: low
+discovered: {on: 2026-12-06, via: 'search:github ''company os agents --stars=>200'''}
+harvest_hint: git clone (shallow); whole-repository ingredient written by ingredient import
+notes: last push 2026-04-25; role count from author

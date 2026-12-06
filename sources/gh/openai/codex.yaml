@@ -1,0 +1,15 @@
+id: gh:openai/codex
+name: openai/codex
+url: https://github.com/openai/codex
+type: project
+description: 'Listed by web:claudeskills.info. Repository description (author''s text): Lightweight coding
+  agent that runs in your terminal'
+kinds: [skill]
+access: free
+popularity: {stars: 137436, as_of: 2026-12-06}
+license: Apache-2.0
+status: discovered
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'web:claudeskills.info'}
+notes: last push 2026-12-06T07:46:26Z

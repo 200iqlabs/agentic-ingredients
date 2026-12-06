@@ -1,0 +1,19 @@
+id: gh:trailofbits/skills-curated
+name: trailofbits/skills-curated
+url: https://github.com/trailofbits/skills-curated
+type: collection
+description: Curated, community-vetted Claude Code plugin marketplace from Trail of Bits.
+kinds: [skill, agent, command, plugin]
+platforms: [claude-code]
+access: free
+size: ~31 SKILL.md, ~1 agent files, ~4 command files, ~29 plugin manifests (2026-12-06)
+popularity: {stars: 550, as_of: 2026-12-06}
+license: CC-BY-SA-4.0
+status: queued
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github 'plugin marketplace claude --sort stars --limit 50'
+harvest_hint: plugins/<plugin>/; some are vetted copies of third-party skills
+notes: last push 2026-07-14

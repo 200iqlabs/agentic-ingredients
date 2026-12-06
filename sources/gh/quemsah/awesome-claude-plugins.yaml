@@ -1,0 +1,19 @@
+id: gh:quemsah/awesome-claude-plugins
+name: quemsah/awesome-claude-plugins
+url: https://github.com/quemsah/awesome-claude-plugins
+type: awesome-list
+description: Automated index of Claude Code plugins with adoption metrics across GitHub.
+kinds: [plugin]
+platforms: [claude-code]
+access: free
+size: ~1 SKILL.md (2026-12-06)
+popularity: {stars: 1748, as_of: 2026-12-06}
+license: unknown
+status: queued
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github '--topic claude-code-plugins --sort stars --limit 50'
+harvest_hint: awesomeclaudeplugins.com/ site sources; data rather than README links
+notes: overlaps with the aggregator track; last push 2026-12-06

@@ -8,7 +8,13 @@ description: Repository of plugin chrome-devtools-mcp listed in gh:anthropics/cl
   with Puppeteer.
 kinds: [plugin]
 access: free
+popularity: {stars: 61104, as_of: 2026-12-06}
+license: Apache-2.0
 status: discovered
 status_note: ''
-discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: gh:anthropics/claude-plugins-official; web:geminicli.com/extensions
 harvest_hint: git clone; listed as a plugin in a marketplace.json
+notes: last push 2026-12-03T15:55:33Z

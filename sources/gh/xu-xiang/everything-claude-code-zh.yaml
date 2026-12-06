@@ -1,0 +1,17 @@
+id: gh:xu-xiang/everything-claude-code-zh
+name: xu-xiang/everything-claude-code-zh
+url: https://github.com/xu-xiang/everything-claude-code-zh
+type: collection
+description: Chinese translation of everything-claude-code.
+kinds: [skill, agent, command]
+platforms: [claude-code]
+access: free
+size: ~185 SKILL.md, ~56 agent files, ~143 command files, ~1 plugin manifests (2026-12-06)
+popularity: {stars: 2054, as_of: 2026-12-06}
+license: MIT
+status: skipped
+status_note: translation of gh:affaan-m/ecc
+priority: low
+discovered: {on: 2026-12-06, via: 'search:github ''claude code hooks --sort stars --limit 50'''}
+harvest_hint: docs/zh-CN
+notes: translation of gh:affaan-m/ecc; last push 2026-03-05

@@ -1,0 +1,17 @@
+id: gh:google/adk-python
+name: Agent Development Kit (ADK)
+url: https://github.com/google/adk-python
+type: project
+description: An open-source, code-first Python toolkit for building, evaluating, and deploying sophisticated
+  AI agents with flexibility and control.
+kinds: [system]
+platforms: [generic]
+access: free
+popularity: {stars: 22565, as_of: 2026-12-06}
+license: Apache-2.0
+status: queued
+status_note: ''
+priority: low
+discovered: {on: 2026-12-06, via: known}
+harvest_hint: git clone (shallow); whole-repository ingredient written by ingredient import
+notes: last push 2026-12-04

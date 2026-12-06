@@ -1,0 +1,19 @@
+id: gh:hoangnguyen0403/agent-skills-standard
+name: HoangNguyen0403/agent-skills-standard
+url: https://github.com/HoangNguyen0403/agent-skills-standard
+type: collection
+description: Skills and best-practice rules for programming languages, mirrored for each harness.
+kinds: [skill, agent, command, template]
+platforms: [agent-skills, claude-code, codex, copilot]
+access: free
+size: ~823 SKILL.md, ~42 agent files, ~36 command files, ~22 Copilot instruction files (2026-12-06)
+popularity: {stars: 597, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github '--topic cursor-rules --sort stars --limit 50'
+harvest_hint: .codex/skills, .agents/skills, .claude/ hold mirrored copies; ~820 SKILL.md
+notes: heavy internal duplication; last push 2026-12-05

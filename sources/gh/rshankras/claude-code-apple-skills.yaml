@@ -1,0 +1,19 @@
+id: gh:rshankras/claude-code-apple-skills
+name: rshankras/claude-code-apple-skills
+url: https://github.com/rshankras/claude-code-apple-skills
+type: collection
+description: ~180 skills for Apple-platform development, generators and product work.
+kinds: [skill]
+platforms: [agent-skills]
+access: free
+size: ~184 SKILL.md, ~1 plugin manifests (2026-12-06)
+popularity: {stars: 929, as_of: 2026-12-06}
+license: MIT
+status: queued
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github 'skills claude in:name --sort stars --limit 50'
+harvest_hint: skills/<area>/*/SKILL.md
+notes: last push 2026-12-06

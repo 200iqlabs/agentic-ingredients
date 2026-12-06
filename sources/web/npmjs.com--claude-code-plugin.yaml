@@ -1,0 +1,22 @@
+id: web:npmjs.com/claude-code-plugin
+name: npm registry - keyword claude-code-plugin
+url: https://www.npmjs.com/search?q=keywords:claude-code-plugin
+type: registry
+description: npm packages tagged with the keyword claude-code-plugin (installers and packaged plugins/skills).
+kinds: [plugin, skill, hook]
+platforms: [claude-code]
+access: free
+size: 849 packages (npm search API total, 2026-12-06)
+status: discovered
+status_note: ''
+priority: low
+discovered: {on: 2026-12-06, via: 'search:npm ''keywords:claude-code-plugin'''}
+harvest_hint: 'Public npm search API: https://registry.npmjs.org/-/v1/search?text=keywords:claude-code-plugin&size=250&from=N
+  (package name, description, links.repository, score). Repository links lead to GitHub origins.'
+scans:
+- on: 2026-12-06
+  method: manual
+  coverage: sample
+  found: 0
+  by: aggregators-track agent
+  note: 'checked live today: landing page, llms.txt/robots/sitemap and entry points'

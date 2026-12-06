@@ -1,0 +1,18 @@
+id: gh:andyrewlee/awesome-agent-orchestrators
+name: andyrewlee/awesome-agent-orchestrators
+url: https://github.com/andyrewlee/awesome-agent-orchestrators
+type: awesome-list
+description: List of agent orchestrators.
+kinds: [system]
+platforms: [generic]
+access: free
+size: 6 files, no recognised ingredient files (README list) (2026-12-06)
+popularity: {stars: 2546, as_of: 2026-12-06}
+license: CC0-1.0
+status: discovered
+status_note: ''
+priority: low
+discovered: {on: 2026-12-06, via: 'search:github ''awesome opencode --sort stars --limit 50'''}
+harvest_hint: README.md
+leads_to: ['gh:paperclipai/paperclip']
+notes: lists systems - other track; last push 2026-12-06

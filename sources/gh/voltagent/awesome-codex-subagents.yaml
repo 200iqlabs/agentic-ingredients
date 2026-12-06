@@ -1,0 +1,17 @@
+id: gh:voltagent/awesome-codex-subagents
+name: VoltAgent/awesome-codex-subagents
+url: https://github.com/VoltAgent/awesome-codex-subagents
+type: collection
+description: Collection of 130+ specialised Codex subagents across categories, defined as TOML files.
+kinds: [agent]
+platforms: [codex]
+access: free
+size: ~176 agents (2026-12-06)
+popularity: {stars: 6595, as_of: 2026-12-06}
+license: MIT
+status: queued
+status_note: ''
+priority: high
+discovered: {on: 2026-12-06, via: 'search:github ''--topic subagents --sort stars --limit 50'''}
+harvest_hint: categories/NN-<category>/*.toml - Codex agent definitions in TOML, not Markdown
+notes: last push 2026-11-02

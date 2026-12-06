@@ -1,0 +1,19 @@
+id: gh:leonxlnx/taste-skill
+name: Leonxlnx/taste-skill
+url: https://github.com/Leonxlnx/taste-skill
+type: collection
+description: Single design-taste skill for coding agents.
+kinds: [skill]
+platforms: [agent-skills]
+access: free
+size: ~1 SKILL.md, ~1 plugin manifests (2026-12-06)
+popularity: {stars: 126107, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github '--topic agent-skills --sort stars --limit 50'; web:skills.sh
+harvest_hint: skills/taste-skill/SKILL.md
+notes: single-skill repository; last push 2026-12-04

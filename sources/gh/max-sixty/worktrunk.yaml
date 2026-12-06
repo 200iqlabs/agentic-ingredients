@@ -1,0 +1,15 @@
+id: gh:max-sixty/worktrunk
+name: max-sixty/worktrunk
+url: https://github.com/max-sixty/worktrunk
+type: project
+description: 'Listed by web:geminicli.com/extensions. Repository description (author''s text): Worktrunk
+  is a CLI for Git worktree management, designed for parallel AI agent workflows'
+kinds: [plugin]
+access: free
+popularity: {stars: 12954, as_of: 2026-12-06}
+license: Apache-2.0
+status: discovered
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'web:geminicli.com/extensions'}
+notes: last push 2026-12-06T07:19:45Z

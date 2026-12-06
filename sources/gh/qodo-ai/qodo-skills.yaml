@@ -6,7 +6,13 @@ description: Repository of plugin qodo, qodo-standards listed in gh:anthropics/c
   Bring Qodo's codebase intelligence, coding standards, and code review into your coding agent.
 kinds: [plugin]
 access: free
+popularity: {stars: 60, as_of: 2026-12-06}
+license: MIT
 status: discovered
 status_note: ''
-discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: gh:anthropics/claude-plugins-official; web:claude.com/plugins
 harvest_hint: git clone; listed as a plugin in a marketplace.json
+notes: last push 2026-12-05T11:59:17Z

@@ -1,0 +1,16 @@
+id: gh:humanlayer/humanlayer
+name: HumanLayer
+url: https://github.com/humanlayer/humanlayer
+type: project
+description: multiplayer coding agent workspace
+kinds: [system]
+platforms: [claude-code, codex, opencode]
+access: free
+popularity: {stars: 13006, as_of: 2026-12-06}
+license: Apache-2.0
+status: queued
+status_note: ''
+priority: low
+discovered: {on: 2026-12-06, via: known}
+harvest_hint: git clone (shallow); whole-repository ingredient written by ingredient import
+notes: last push 2026-12-06

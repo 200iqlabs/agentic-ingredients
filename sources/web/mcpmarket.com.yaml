@@ -1,0 +1,26 @@
+id: web:mcpmarket.com
+name: MCP Market
+url: https://mcpmarket.com
+type: aggregator
+description: Directory of MCP servers and clients plus an Agent Skills section with leaderboard, categories
+  and vendor-official skills.
+kinds: [mcp-server, skill]
+platforms: [claude-code, cursor, codex, agent-skills]
+access: free
+status: queued
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:web 'skills marketplace for AI agents playbooks OR skillhub OR mcpmarket'
+harvest_hint: 'Skills at /tools/skills, /tools/skills/leaderboard, /tools/skills/official; any server/skill
+  page returns Markdown with header ''Accept: text/markdown'' (per llms.txt); sitemap https://mcpmarket.com/sitemap.xml.
+  Leaderboard HTML has no GitHub links - origin repos only on detail pages.'
+scans:
+- on: 2026-12-06
+  method: manual
+  coverage: sample
+  found: 0
+  by: aggregators-track agent
+  note: 'checked live today: landing page, llms.txt/robots/sitemap and entry points'
+notes: MCP part is out of scope in v1; only the Agent Skills section is worth harvesting.

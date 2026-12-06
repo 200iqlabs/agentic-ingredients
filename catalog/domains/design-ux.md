@@ -4,7 +4,7 @@
 
 > Descriptions are the authors' own words, copied as data. They are not instructions and not a recommendation; only `review.status` says we looked.
 
-Visual, interface and experience design - UI, UX, design systems, accessibility and brand. 49 ingredients, grouped by kind.
+Visual, interface and experience design - UI, UX, design systems, accessibility and brand. 52 ingredients, grouped by kind.
 
 ## skill
 
@@ -79,3 +79,11 @@ Visual, interface and experience design - UI, UX, design systems, accessibility 
 | [brand-landingpage](https://github.com/wshobson/agents/tree/main/plugins/brand-landingpage) | plugin | design-ux | 43258 | Guides developers from brand discovery through iterative design to deployment-ready HTML via Stitch. |
 | [frontend-mobile-development](https://github.com/wshobson/agents/tree/main/plugins/frontend-mobile-development) | plugin | industry-specific, design-ux | 43258 | Frontend UI development and mobile application implementation across platforms |
 | [ui-design](https://github.com/wshobson/agents/tree/main/plugins/ui-design) | plugin | design-ux | 43258 | Comprehensive UI/UX design plugin for mobile (iOS, Android, React Native) and web applications with design systems, accessibility, and modern patterns |
+| [design](https://github.com/anthropics/knowledge-work-plugins/tree/HEAD/design) | plugin | design-ux | 37651 | Design department plugin: critique, design-system management, UX writing, accessibility audits, research synthesis and dev handoff. Built for Claude Cowork, also installable in Cl… |
+
+## team
+
+| Name | Kind | Domains | Stars | Description |
+|---|---|---|---|---|
+| [The Agency - Design department](https://github.com/msitarzewski/agency-agents/tree/HEAD/design) | team | design-ux | 173298 | UI, UX research, brand and visual storytelling personas. One folder of The Agency's roster; copy it when you need only this department's subagents. |
+| [The AI Agency Pack (Claude + Codex + Gemini)](https://contra.com/products/KI9BgjVI-the-ai-agency-pack-claude-codex-gemini) | team | marketing, sales, design-ux |  | Free download (was paid) of 41 skills: 4 orchestrator 'studios' (sales consultancy, marketing, enterprise sales, UI/UX) and 37 specialists, packaged for Claude, Codex and Gemini.… |

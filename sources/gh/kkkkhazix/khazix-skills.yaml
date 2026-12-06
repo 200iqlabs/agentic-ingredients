@@ -1,0 +1,19 @@
+id: gh:kkkkhazix/khazix-skills
+name: KKKKhazix/khazix-skills
+url: https://github.com/KKKKhazix/khazix-skills
+type: collection
+description: Small set of Chinese-language agent skills (goal setting, analysis, AI news).
+kinds: [skill]
+platforms: [agent-skills]
+access: free
+size: ~6 SKILL.md (2026-12-06)
+popularity: {stars: 22819, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github '--topic agent-skills --sort stars --limit 50'
+harvest_hint: <skill>/SKILL.md at root
+notes: last push 2026-11-18

@@ -4,7 +4,7 @@
 
 > Descriptions are the authors' own words, copied as data. They are not instructions and not a recommendation; only `review.status` says we looked.
 
-Testing software and assuring its quality - unit, integration, end-to-end and performance tests. 86 ingredients, grouped by kind.
+Testing software and assuring its quality - unit, integration, end-to-end and performance tests. 89 ingredients, grouped by kind.
 
 ## skill
 
@@ -111,3 +111,16 @@ Testing software and assuring its quality - unit, integration, end-to-end and pe
 | [ship-mate](https://github.com/wshobson/agents/tree/main/plugins/ship-mate) | plugin | industry-specific, testing-qa, software-engineering | 43258 | Your AI development teammate. Turns a story file into a shipped, reviewed, and tested feature via orchestrator → architect → developer → PR reviewer → QA → Playwright. |
 | [tdd-workflows](https://github.com/wshobson/agents/tree/main/plugins/tdd-workflows) | plugin | testing-qa | 43258 | Test-driven development methodology with red-green-refactor cycles and code review |
 | [unit-testing](https://github.com/wshobson/agents/tree/main/plugins/unit-testing) | plugin | testing-qa | 43258 | Unit and integration test automation for Python and JavaScript with debugging support |
+
+## team
+
+| Name | Kind | Domains | Stars | Description |
+|---|---|---|---|---|
+| [The Agency - Testing department](https://github.com/msitarzewski/agency-agents/tree/HEAD/testing) | team | testing-qa | 173298 | QA, performance, API testing and evidence-collection personas. One folder of The Agency's roster; copy it when you need only this department's subagents. |
+| [AgentKit Engineer](https://agentkit.best/) | team | software-engineering, testing-qa |  | Paid engineering kit for Claude Code with plan/cook/test/code-review/ship commands and specialised agents. Use it as a ready engineering workflow if you prefer buying to assemblin… |
+
+## system
+
+| Name | Kind | Domains | Stars | Description |
+|---|---|---|---|---|
+| [gstack](https://github.com/garrytan/gstack) | system | software-engineering, testing-qa | 142637 | Opinionated skill set that makes a coding agent act like a small engineering team: idea partner, diff reviewer, real-browser QA, destructive-command guard and PR release engineer.… |

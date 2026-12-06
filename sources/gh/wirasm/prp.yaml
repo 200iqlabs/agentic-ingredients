@@ -1,0 +1,15 @@
+id: gh:wirasm/prp
+name: PRP (Product Requirement Prompts)
+url: https://github.com/Wirasm/prp
+type: collection
+description: 'Prompts, workflows and more for agentic engineering '
+kinds: [command, agent, skill]
+platforms: [claude-code]
+access: free
+popularity: {stars: 2267, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'known (start: PRPs-agentic-eng, redirected)'}
+harvest_hint: git clone (shallow); whole-repository ingredient written by ingredient import
+notes: last push 2026-10-02; prompt/workflow collection for agentic engineering; collections track

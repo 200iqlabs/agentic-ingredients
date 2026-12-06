@@ -1,0 +1,19 @@
+id: gh:jezweb/claude-skills
+name: jezweb/claude-skills
+url: https://github.com/jezweb/claude-skills
+type: collection
+description: Claude Code skills and commands for Cloudflare, React and Tailwind full-stack work.
+kinds: [skill, command, plugin]
+platforms: [claude-code]
+access: free
+size: ~63 SKILL.md, ~58 command files, ~11 plugin manifests (2026-12-06)
+popularity: {stars: 1134, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github 'skills claude in:name --sort stars --limit 50'
+harvest_hint: plugins/<plugin>/{skills,commands}
+notes: last push 2026-10-09

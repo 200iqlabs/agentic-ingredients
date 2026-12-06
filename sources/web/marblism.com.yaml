@@ -1,0 +1,17 @@
+id: web:marblism.com
+name: Marblism
+url: https://marblism.com/pricing
+type: vendor
+description: Hosted 'superteam of AI employees' (executive assistant, social media, lead gen, website,
+  SEO, receptionist, legal assistant) sold as a subscription.
+kinds: [team]
+platforms: [generic]
+access: paid
+status: out-of-scope
+status_note: hosted SaaS only, nothing to download or self-host; $24/mo yearly or $44/mo monthly for 7
+  AI employees (2026-12-06) - recorded so nobody re-checks
+discovered:
+  on: 2026-12-06
+  via: search:web '"AI employees" platform prebuilt agent team pricing'
+harvest_hint: by hand (product page)
+notes: ''

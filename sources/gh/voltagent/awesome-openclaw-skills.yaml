@@ -1,0 +1,21 @@
+id: gh:voltagent/awesome-openclaw-skills
+name: VoltAgent/awesome-openclaw-skills
+url: https://github.com/VoltAgent/awesome-openclaw-skills
+type: awesome-list
+description: Curated list of 5,400+ OpenClaw skills filtered from the ClawHub registry, by category.
+kinds: [skill]
+platforms: [agent-skills]
+access: free
+size: 39 files, no recognised ingredient files (README list) (2026-12-06)
+popularity: {stars: 54124, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github '--topic agent-skills --sort stars --limit 50'
+harvest_hint: README.md + categories/*.md; links point mostly to clawhub.ai, not GitHub
+leads_to: ['gh:voltagent/awesome-codex-subagents']
+notes: platform OpenClaw is outside the platforms vocabulary; links go to the ClawHub registry (aggregator
+  track); last push 2026-11-29

@@ -1,0 +1,19 @@
+id: gh:0xfurai/claude-code-subagents
+name: 0xfurai/claude-code-subagents
+url: https://github.com/0xfurai/claude-code-subagents
+type: collection
+description: 100+ development subagents for Claude Code.
+kinds: [agent]
+platforms: [claude-code]
+access: free
+size: ~140 agent files (2026-12-06)
+popularity: {stars: 1032, as_of: 2026-12-06}
+license: MIT
+status: queued
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github 'subagents in:name,description --sort stars --limit 50'
+harvest_hint: agents/*.md
+notes: last push 2026-11-07

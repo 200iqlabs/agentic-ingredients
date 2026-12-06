@@ -1,0 +1,20 @@
+id: gh:juliusbrussee/caveman
+name: JuliusBrussee/caveman
+url: https://github.com/JuliusBrussee/caveman
+type: project
+description: Token-saving terse-output skill plus local proxy for coding agents.
+kinds: [skill, plugin, hook]
+platforms: [agent-skills, claude-code, gemini-cli]
+access: free
+size: ~28 SKILL.md, ~6 agent files, ~9 command files, ~4 plugin manifests, ~7 TOML commands, 1 gemini-extension.json
+  (2026-12-06)
+popularity: {stars: 125123, as_of: 2026-12-06}
+license: Apache-2.0
+status: discovered
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github '--topic claude-code --sort stars --limit 50'; web:geminicli.com/extensions
+harvest_hint: plugins/caveman, skills/
+notes: tool with skills; last push 2026-12-05

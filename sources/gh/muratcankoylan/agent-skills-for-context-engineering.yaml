@@ -1,0 +1,17 @@
+id: gh:muratcankoylan/agent-skills-for-context-engineering
+name: muratcankoylan/Agent-Skills-for-Context-Engineering
+url: https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering
+type: collection
+description: Agent skills for context engineering, multi-agent architecture and memory.
+kinds: [skill, agent]
+platforms: [agent-skills]
+access: free
+size: ~26 SKILL.md, ~5 agent files, ~1 plugin manifests (2026-12-06)
+popularity: {stars: 18489, as_of: 2026-12-06}
+license: MIT
+status: queued
+status_note: ''
+priority: high
+discovered: {on: 2026-12-06, via: 'gh:voltagent/awesome-agent-skills'}
+harvest_hint: SKILL.md in topic folders; examples/
+notes: last push 2026-11-27

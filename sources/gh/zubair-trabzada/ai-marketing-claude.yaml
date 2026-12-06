@@ -1,0 +1,20 @@
+id: gh:zubair-trabzada/ai-marketing-claude
+name: zubair-trabzada/ai-marketing-claude
+url: https://github.com/zubair-trabzada/ai-marketing-claude
+type: collection
+description: 'Marketing suite for Claude Code: 15 skills with parallel subagents.'
+kinds: [skill, agent]
+platforms: [claude-code]
+access: free
+size: ~15 SKILL.md, ~5 agent files (2026-12-06)
+popularity: {stars: 2979, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github 'subagents in:name,description --sort stars --limit 50'; search:github 'subagents
+    claude code --stars=>500'
+harvest_hint: skills/*, agents/
+notes: last push 2026-03-02

@@ -1,0 +1,15 @@
+id: gh:magentosh/superpowers
+name: magentosh/superpowers
+url: https://github.com/magentosh/superpowers
+type: project
+description: 'Listed by web:skills.sh. Repository description (author''s text): inference.sh Agent skills
+  for using our API to give your agents access to hundreds of apps and other agents'
+kinds: [skill]
+access: free
+popularity: {stars: 6, as_of: 2026-12-06}
+license: unknown
+status: discovered
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'web:skills.sh'}
+notes: last push 2026-11-26T12:19:03Z

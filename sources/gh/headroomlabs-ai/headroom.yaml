@@ -1,0 +1,16 @@
+id: gh:headroomlabs-ai/headroom
+name: headroomlabs-ai/headroom
+url: https://github.com/headroomlabs-ai/headroom
+type: project
+description: 'Listed by web:claudemarketplaces.com. Repository description (author''s text): Compress
+  tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents,
+  60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.'
+kinds: [plugin]
+access: free
+popularity: {stars: 81586, as_of: 2026-12-06}
+license: Apache-2.0
+status: discovered
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'web:claudemarketplaces.com'}
+notes: last push 2026-12-06T07:51:14Z

@@ -1,0 +1,20 @@
+id: gh:0xnyk/awesome-hermes-agent
+name: 0xNyk/awesome-hermes-agent
+url: https://github.com/0xNyk/awesome-hermes-agent
+type: awesome-list
+description: Directory of skills, plugins and memory providers for Hermes Agent.
+kinds: [skill, plugin]
+platforms: [generic]
+access: free
+size: 28 files, no recognised ingredient files (README list) (2026-12-06)
+popularity: {stars: 6127, as_of: 2026-12-06}
+license: CC-BY-4.0
+status: discovered
+status_note: ''
+priority: low
+discovered:
+  on: 2026-12-06
+  via: search:github 'awesome agent skills --sort stars --limit 50'
+harvest_hint: README.md
+leads_to: ['gh:mukul975/anthropic-cybersecurity-skills', 'gh:sergebulaev/linkedin-skills', 'gh:wondelai/skills']
+notes: Hermes Agent platform outside vocabulary; last push 2026-12-04

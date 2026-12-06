@@ -1,0 +1,19 @@
+id: gh:numman-ali/n-skills
+name: numman-ali/n-skills
+url: https://github.com/numman-ali/n-skills
+type: collection
+description: Curated plugin marketplace of a few skills for Claude Code and Codex.
+kinds: [skill, plugin]
+platforms: [agent-skills, claude-code, codex]
+access: free
+size: ~5 SKILL.md, ~5 plugin manifests (2026-12-06)
+popularity: {stars: 1051, as_of: 2026-12-06}
+license: Apache-2.0
+status: discovered
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github 'plugin marketplace claude --sort stars --limit 50'
+harvest_hint: skills/<group>/<skill>
+notes: last push 2026-09-12

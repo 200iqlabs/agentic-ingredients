@@ -1,0 +1,19 @@
+id: gh:cbrock84/headcount
+name: cbrock84/headcount
+url: https://github.com/cbrock84/headcount
+type: project
+description: 'Agent organisation structured as a company: 15+ departments, 125+ skills.'
+kinds: [team, skill, agent]
+platforms: [claude-code]
+access: free
+size: ~181 SKILL.md, ~21 agent files, ~48 plugin manifests (2026-12-06)
+popularity: {stars: 2594, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github '--topic claude-code-plugin --sort stars --limit 50'
+harvest_hint: plugins/<department>/
+notes: team/system - other track; last push 2026-12-01

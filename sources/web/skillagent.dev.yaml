@@ -1,0 +1,28 @@
+id: web:skillagent.dev
+name: SkillAgent
+url: https://skillagent.dev
+type: aggregator
+description: Searchable directory of SKILL.md skills, rules files (.cursorrules, CLAUDE.md, AGENTS.md,
+  Gemini/Cline/Amazon Q rules) and MCP servers discovered hourly from public GitHub.
+kinds: [skill, template, command, mcp-server]
+platforms: [agent-skills, claude-code, cursor, copilot, windsurf, gemini-cli]
+access: free
+size: '~15,000 entries: skill-md 12,123, mcp-server 1,473, cursor-rules 227, claude-commands 216, claude-md
+  190, gemini-rules 128 ... (llms.txt, 2026-12-06)'
+status: queued
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:web 'agent skills new directory launched site indexes SKILL.md from GitHub'
+harvest_hint: 'Public JSON API: GET https://skillagent.dev/api/skills?q=&format=&category=&platform=&limit=&offset=
+  (owner, repo, format, description, stars, score), /api/trending, /api/ai/search?q=; MCP at https://skillagent.dev/mcp
+  (no auth); sitemap.xml.'
+scans:
+- on: 2026-12-06
+  method: manual
+  coverage: sample
+  found: 0
+  by: aggregators-track agent
+  note: 'checked live today: landing page, llms.txt/robots/sitemap and entry points'
+notes: Good source for rules files / CLAUDE.md templates (kind template), which other directories ignore.

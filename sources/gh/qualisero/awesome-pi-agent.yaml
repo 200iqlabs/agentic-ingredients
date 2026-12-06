@@ -1,0 +1,19 @@
+id: gh:qualisero/awesome-pi-agent
+name: qualisero/awesome-pi-agent
+url: https://github.com/qualisero/awesome-pi-agent
+type: awesome-list
+description: Awesome list for the pi coding agent.
+kinds: [hook, skill]
+platforms: [generic]
+access: free
+size: 19 files, no recognised ingredient files (README list) (2026-12-06)
+popularity: {stars: 1095, as_of: 2026-12-06}
+license: MIT
+status: skipped
+status_note: archived; pi platform outside vocabulary
+priority: low
+discovered:
+  on: 2026-12-06
+  via: search:github 'awesome agent skills --sort stars --limit 50'
+harvest_hint: README.md
+notes: archived; pi platform outside vocabulary; last push 2026-06-03

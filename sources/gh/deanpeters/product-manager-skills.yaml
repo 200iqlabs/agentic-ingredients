@@ -1,0 +1,20 @@
+id: gh:deanpeters/product-manager-skills
+name: deanpeters/Product-Manager-Skills
+url: https://github.com/deanpeters/Product-Manager-Skills
+type: collection
+description: Product management skills framework (~200 skills) organised as plugins.
+kinds: [skill, command, plugin]
+platforms: [claude-code]
+access: free
+size: ~215 SKILL.md, ~6 command files, ~7 plugin manifests (2026-12-06)
+popularity: {stars: 8276, as_of: 2026-12-06}
+license: unknown
+status: queued
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github '--topic claude-skills --sort stars --limit 50'; search:github 'claude code framework
+    --stars=>1000'
+harvest_hint: plugins/pm-*/skills/*/SKILL.md
+notes: license file present but not recognised by GitHub (NOASSERTION); last push 2026-11-13

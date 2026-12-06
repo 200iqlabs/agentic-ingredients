@@ -1,0 +1,17 @@
+id: gh:severity1/claude-code-prompt-improver
+name: severity1/claude-code-prompt-improver
+url: https://github.com/severity1/claude-code-prompt-improver
+type: collection
+description: Prompt-improver hook for Claude Code.
+kinds: [hook, skill, plugin]
+platforms: [claude-code]
+access: free
+size: ~1 SKILL.md, ~1 plugin manifests (2026-12-06)
+popularity: {stars: 1979, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: low
+discovered: {on: 2026-12-06, via: 'search:github ''claude code hooks --sort stars --limit 50'''}
+harvest_hint: hooks/, skills/prompt-improver
+notes: single ingredient; last push 2026-10-01

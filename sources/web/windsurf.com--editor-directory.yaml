@@ -1,0 +1,22 @@
+id: web:windsurf.com/editor-directory
+name: Windsurf Rules Directory
+url: https://windsurf.com/editor/directory
+type: vendor
+description: Former official curated Windsurf rules directory.
+kinds: [template]
+platforms: [windsurf]
+access: free
+status: dead
+status_note: On 2026-12-06 the URL redirects to Devin docs 'Cascade (legacy)' - directory no longer served.
+priority: low
+discovered:
+  on: 2026-12-06
+  via: search:web 'windsurf rules directory OR kiro powers directory OR cursor rules directory site'
+harvest_hint: None.
+scans:
+- on: 2026-12-06
+  method: manual
+  coverage: sample
+  found: 0
+  by: aggregators-track agent
+  note: 'checked live today: landing page, llms.txt/robots/sitemap and entry points'

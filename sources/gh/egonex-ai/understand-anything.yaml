@@ -1,0 +1,16 @@
+id: gh:egonex-ai/understand-anything
+name: Egonex-AI/Understand-Anything
+url: https://github.com/Egonex-AI/Understand-Anything
+type: project
+description: 'Listed by web:claudemarketplaces.com. Repository description (author''s text): Graphs that
+  teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search,
+  and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.'
+kinds: [plugin]
+access: free
+popularity: {stars: 95580, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'web:claudemarketplaces.com'}
+notes: last push 2026-11-25T06:30:57Z

@@ -4,7 +4,7 @@
 
 > Descriptions are the authors' own words, copied as data. They are not instructions and not a recommendation; only `review.status` says we looked.
 
-813 ingredients (12 copies hidden; they carry `duplicate_of`). Search by meaning: `tools/py tools/registry.py find "<need>"`.
+940 ingredients (12 copies hidden; they carry `duplicate_of`). Search by meaning: `tools/py tools/registry.py find "<need>"`.
 
 ## By kind
 
@@ -15,33 +15,36 @@
 | [command](kinds/command.md) | 127 |
 | [hook](kinds/hook.md) | 9 |
 | [mcp-server](kinds/mcp-server.md) | 15 |
-| [plugin](kinds/plugin.md) | 153 |
+| [plugin](kinds/plugin.md) | 187 |
+| [team](kinds/team.md) | 28 |
+| [system](kinds/system.md) | 62 |
+| [workflow](kinds/workflow.md) | 3 |
 
 ## By domain
 
 | Domain | Ingredients |
 |---|---|
-| [software-engineering](domains/software-engineering.md) | 245 |
-| [testing-qa](domains/testing-qa.md) | 86 |
-| [devops-infrastructure](domains/devops-infrastructure.md) | 151 |
-| [security](domains/security.md) | 134 |
-| [data-analytics](domains/data-analytics.md) | 31 |
-| [ai-ml](domains/ai-ml.md) | 51 |
-| [design-ux](domains/design-ux.md) | 49 |
-| [product-management](domains/product-management.md) | 16 |
-| [project-management](domains/project-management.md) | 31 |
-| [marketing](domains/marketing.md) | 7 |
-| [sales](domains/sales.md) | 2 |
-| [customer-support](domains/customer-support.md) | 3 |
-| [content-writing](domains/content-writing.md) | 9 |
-| [research](domains/research.md) | 26 |
-| [finance-accounting](domains/finance-accounting.md) | 4 |
-| [legal-compliance](domains/legal-compliance.md) | 13 |
-| [hr-recruiting](domains/hr-recruiting.md) | 4 |
-| [operations](domains/operations.md) | 36 |
-| [documents-office](domains/documents-office.md) | 14 |
+| [software-engineering](domains/software-engineering.md) | 281 |
+| [testing-qa](domains/testing-qa.md) | 89 |
+| [devops-infrastructure](domains/devops-infrastructure.md) | 153 |
+| [security](domains/security.md) | 136 |
+| [data-analytics](domains/data-analytics.md) | 34 |
+| [ai-ml](domains/ai-ml.md) | 52 |
+| [design-ux](domains/design-ux.md) | 52 |
+| [product-management](domains/product-management.md) | 25 |
+| [project-management](domains/project-management.md) | 40 |
+| [marketing](domains/marketing.md) | 29 |
+| [sales](domains/sales.md) | 16 |
+| [customer-support](domains/customer-support.md) | 6 |
+| [content-writing](domains/content-writing.md) | 15 |
+| [research](domains/research.md) | 39 |
+| [finance-accounting](domains/finance-accounting.md) | 25 |
+| [legal-compliance](domains/legal-compliance.md) | 16 |
+| [hr-recruiting](domains/hr-recruiting.md) | 7 |
+| [operations](domains/operations.md) | 63 |
+| [documents-office](domains/documents-office.md) | 15 |
 | [media-creative](domains/media-creative.md) | 14 |
 | [education-learning](domains/education-learning.md) | 7 |
-| [personal-productivity](domains/personal-productivity.md) | 4 |
-| [agent-building](domains/agent-building.md) | 159 |
-| [industry-specific](domains/industry-specific.md) | 83 |
+| [personal-productivity](domains/personal-productivity.md) | 15 |
+| [agent-building](domains/agent-building.md) | 201 |
+| [industry-specific](domains/industry-specific.md) | 84 |

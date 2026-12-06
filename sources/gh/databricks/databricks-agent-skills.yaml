@@ -6,8 +6,17 @@ description: Repository of plugin databricks listed in gh:anthropics/claude-plug
   skills for the CLI, Apps, Lakebase, Model Serving, Lakeflow Jobs, Spark Declarative Pipelines, Declarative
   Automation Bundles (DABs), and classic-to-serverless migration.
 kinds: [plugin]
+platforms: [agent-skills, claude-code, copilot]
 access: free
+size: ~225 SKILL.md, ~6 command files, ~5 plugin manifests, ~2 Cursor .mdc rules (2026-12-06)
+popularity: {stars: 426, as_of: 2026-12-06}
+license: unknown
 status: discovered
 status_note: ''
-discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: gh:anthropics/claude-plugins-official; search:github 'copilot skills plugins --sort stars --limit
+    50'
 harvest_hint: git clone; listed as a plugin in a marketplace.json
+notes: license file present but not recognised by GitHub (NOASSERTION); last push 2026-12-06

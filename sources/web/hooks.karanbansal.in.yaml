@@ -1,0 +1,24 @@
+id: web:hooks.karanbansal.in
+name: claude-code-hooks catalog site
+url: https://hooks.karanbansal.in
+type: aggregator
+description: 'Catalog site for a guardrail hooks project: 22 Claude Code plugins for safety, automation
+  and observability (one project''s catalog, not a cross-source aggregator).'
+kinds: [hook, plugin]
+platforms: [claude-code, codex]
+access: free
+status: discovered
+status_note: ''
+priority: low
+discovered: {on: 2026-12-06, via: 'search:web ''claude code hooks directory collection website'''}
+harvest_hint: Site for gh:karanb192/claude-code-hooks (redirect from karanb192.github.io/claude-code-hooks);
+  harvest the repo.
+scans:
+- on: 2026-12-06
+  method: manual
+  coverage: sample
+  found: 0
+  by: aggregators-track agent
+  note: 'checked live today: landing page, llms.txt/robots/sitemap and entry points'
+notes: Recorded because hooks have almost no dedicated directories; claudeskills.info (type=hook) and
+  aitmpl (65 hooks) are the better hook sources.

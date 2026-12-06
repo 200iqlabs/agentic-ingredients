@@ -6,7 +6,13 @@ description: Repository of plugin grafana-assistant, grafana-cloud-mcp, grafana-
   Skills and rules for developing and using the Grafana Assistant app and CLI.
 kinds: [plugin]
 access: free
+popularity: {stars: 21, as_of: 2026-12-06}
+license: Apache-2.0
 status: discovered
 status_note: ''
-discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: gh:anthropics/claude-plugins-official; web:claude.com/plugins
 harvest_hint: git clone; listed as a plugin in a marketplace.json
+notes: last push 2026-12-05T04:09:07Z

@@ -1,0 +1,16 @@
+id: gh:rehan-remade/universal-modder
+name: rehan-remade/universal-modder
+url: https://github.com/rehan-remade/universal-modder
+type: project
+description: 'Listed by web:geminicli.com/extensions. Repository description (author''s text): Point Claude
+  at any game. Skills, tools and the fal MCP that let Claude Code mod almost any PC game you own: recon,
+  reverse engineering, fal-generated art/3D/audio, in-game testing, showcase videos.'
+kinds: [plugin]
+access: free
+popularity: {stars: 10069, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'web:geminicli.com/extensions'}
+notes: last push 2026-12-06T06:26:13Z

@@ -1,0 +1,16 @@
+id: web:contra.com
+name: Contra (products)
+url: https://contra.com/products/KI9BgjVI-the-ai-agency-pack-claude-codex-gemini
+type: marketplace
+description: Freelancer marketplace that also sells digital products, including agent and skill packs.
+kinds: [team, skill]
+platforms: [claude-code, codex, gemini-cli]
+access: mixed
+status: queued
+status_note: ''
+priority: low
+discovered:
+  on: 2026-12-06
+  via: search:web 'gumroad claude code agents pack marketing sales team subagents'
+harvest_hint: by hand (product page)
+notes: ''

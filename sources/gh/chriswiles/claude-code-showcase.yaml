@@ -1,0 +1,17 @@
+id: gh:chriswiles/claude-code-showcase
+name: ChrisWiles/claude-code-showcase
+url: https://github.com/ChrisWiles/claude-code-showcase
+type: collection
+description: Example Claude Code project configuration with hooks, skills, agents and commands.
+kinds: [template, skill, agent, command, hook]
+platforms: [claude-code]
+access: free
+size: ~6 SKILL.md, ~2 agent files, ~6 command files (2026-12-06)
+popularity: {stars: 6089, as_of: 2026-12-06}
+license: unknown
+status: discovered
+status_note: ''
+priority: low
+discovered: {on: 2026-12-06, via: 'search:github ''claude code hooks --sort stars --limit 50'''}
+harvest_hint: .claude/
+notes: last push 2026-01-06

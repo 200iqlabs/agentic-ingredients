@@ -1,0 +1,15 @@
+id: gh:pascalorg/editor
+name: pascalorg/editor
+url: https://github.com/pascalorg/editor
+type: project
+description: 'Listed by web:geminicli.com/extensions. Repository description (author''s text): Open-source
+  3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI.'
+kinds: [plugin]
+access: free
+popularity: {stars: 26018, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'web:geminicli.com/extensions'}
+notes: last push 2026-12-05T22:28:20Z

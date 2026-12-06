@@ -4,7 +4,7 @@
 
 > Descriptions are the authors' own words, copied as data. They are not instructions and not a recommendation; only `review.status` says we looked.
 
-Reaching and growing an audience - campaigns, SEO, social media, advertising, brand and growth. 7 ingredients, grouped by kind.
+Reaching and growing an audience - campaigns, SEO, social media, advertising, brand and growth. 29 ingredients, grouped by kind.
 
 ## skill
 
@@ -27,3 +27,35 @@ Reaching and growing an audience - campaigns, SEO, social media, advertising, br
 | Name | Kind | Domains | Stars | Description |
 |---|---|---|---|---|
 | [social-publishing](https://github.com/wshobson/agents/tree/main/plugins/social-publishing) | plugin | marketing | 43258 | Schedule and publish social media posts across 13 platforms (X, LinkedIn Profile + Page, Instagram Business + Standalone, Facebook Pages, TikTok, Discord, Telegram, YouTube, Reddi… |
+| [brand-voice](https://github.com/anthropics/knowledge-work-plugins/tree/HEAD/partner-built/brand-voice) | plugin | marketing, content-writing | 37651 | Partner plugin (Tribe AI) that distils brand materials from Notion, Drive, Confluence, Gong and Slack into enforceable brand-voice guardrails. Built for Claude Cowork, also instal… |
+| [common-room](https://github.com/anthropics/knowledge-work-plugins/tree/HEAD/partner-built/common-room) | plugin | sales, marketing | 37651 | Partner plugin (Common Room) turning signal data into account research, call prep, outreach drafts and account plans. Built for Claude Cowork, also installable in Claude Code; rea… |
+| [marketing](https://github.com/anthropics/knowledge-work-plugins/tree/HEAD/marketing) | plugin | marketing | 37651 | Marketing department plugin: content creation, campaign planning, brand-voice consistency, competitor tracking and performance reports. Built for Claude Cowork, also installable i… |
+| [small-business](https://github.com/anthropics/knowledge-work-plugins/tree/HEAD/small-business) | plugin | operations, finance-accounting, marketing | 37651 | Small-business operations plugin with 44 skills for running and growing a business, with approval on every step touching money or customers. Built for Claude Cowork, also installa… |
+
+## team
+
+| Name | Kind | Domains | Stars | Description |
+|---|---|---|---|---|
+| [The Agency](https://github.com/msitarzewski/agency-agents) | team | marketing, software-engineering, sales | 173298 | Roster of about 300 persona agents grouped into departments (engineering, marketing, sales, product, finance, support, strategy and more), installable into Claude Code, Cursor, Co… |
+| [The Agency - Marketing department](https://github.com/msitarzewski/agency-agents/tree/HEAD/marketing) | team | marketing, content-writing | 173298 | Growth, content, social platform and community personas. One folder of The Agency's roster; copy it when you need only this department's subagents. |
+| [The Agency - Paid media department](https://github.com/msitarzewski/agency-agents/tree/HEAD/paid-media) | team | marketing | 173298 | Paid search, paid social and ad-tracking personas. One folder of The Agency's roster; copy it when you need only this department's subagents. |
+| [agency-agents (Chinese edition)](https://github.com/jnMetaCode/agency-agents-zh) | team | marketing, software-engineering, operations | 22557 | Chinese edition of The Agency with 300+ role agents across 20+ departments, including C-suite roles and agents written for the Chinese market. Use it when you need department agen… |
+| [Contains Studio Agents](https://github.com/contains-studio/agents) | team | software-engineering, marketing, product-management | 12425 | Set of about 37 Claude Code subagents organised as a rapid-development studio: engineering, design, marketing, product, project management, studio operations and testing. Use it t… |
+| [AI Marketing Suite for Claude Code](https://github.com/zubair-trabzada/ai-marketing-claude) | team | marketing, content-writing | 2979 | Marketing team for Claude Code: 15 skills with parallel subagents that audit a website and produce copy, SEO, ads and strategy outputs. Use it for a quick marketing audit and cont… |
+| [AI Employees](https://github.com/markfulton/ai-employees) | team | operations, marketing, sales | 958 | Eight 'AI employee' folders (chief of staff, sales, SEO, social media, ad manager, GTM engineer, customer satisfaction, web dev), each a set of scheduled routines that run on your… |
+| [GTM Agents](https://github.com/gtmagents/gtm-agents) | team | sales, marketing, customer-support | 466 | Go-to-market collection organised as plugins per function (ABM, content, email, enterprise sales, customer success, analytics…), each with agents, commands and skills. Use it to e… |
+| [AI Agency in a Box](https://github.com/z1fex/Agency-in-a-BOX) | team | marketing, sales, research | 35 | Claude Code repository organised as a full-service agency: teams for marketing, sales, research, strategy, content, intelligence, direction and management, plus an Obsidian vault… |
+| [founder-os](https://github.com/cloudrepo-io/founder-os) | team | operations, product-management, marketing | 25 | Markdown-only AI team for running a company in Claude Code: architect, PM, engineer, GTM director, content strategist and other roles set up after a short questionnaire. Use it as… |
+| [AgentKits Marketing (open source)](https://github.com/aitytech/agentkits-marketing) | team | marketing, content-writing | 12 | Marketing agents, skills, commands and workflows for SaaS founders and growth teams: campaign planning, content, SEO, CRO, email sequences and analytics. Use it as a free marketin… |
+| [AgentKit Marketing](https://agentkit.best/) | team | marketing, content-writing |  | Paid marketing kit for Claude Code with research, competitor, campaign, SEO and writing commands and marketing agents. Use it for a bought marketing department in Claude Code. |
+| [AI Agent Business Kit - 5 AI Employees in One Folder](https://payhip.com/b/Chkzp) | team | marketing, sales |  | Paid ZIP kit with five agents (offer, attraction, conversion, delivery, insights), 18 commands/skills and 5 workflows from research to launch, for Claude Code or Claude Desktop. U… |
+| [Marketing Crew Pack](https://www.agensi.io/bundles/marketing-crew-pack) | team | marketing, content-writing |  | Paid bundle of 7 chained marketing skills (ICP positioning, content calendar, landing copy, launch checklist, competitor watch, article-to-thread, changelog marketing) by Signal O… |
+| [The AI Agency Pack (Claude + Codex + Gemini)](https://contra.com/products/KI9BgjVI-the-ai-agency-pack-claude-codex-gemini) | team | marketing, sales, design-ux |  | Free download (was paid) of 41 skills: 4 orchestrator 'studios' (sales consultancy, marketing, enterprise sales, UI/UX) and 37 specialists, packaged for Claude, Codex and Gemini.… |
+
+## system
+
+| Name | Kind | Domains | Stars | Description |
+|---|---|---|---|---|
+| [AutoGPT Platform](https://github.com/Significant-Gravitas/AutoGPT) | system | operations, marketing, sales | 188301 | Platform where a coordinator ('Otto') brings in specialist Experts for content, sales, research and recurring operations work; self-hostable or managed. Use it when you want a hos… |
+| [FounderOS](https://github.com/Bennettxai/FounderOS) | system | operations, finance-accounting, marketing | 1629 | Single Node.js app acting as a command centre for a one-person company: clients, comms, social growth, finances, knowledge and a roster of AI-assisted department agents. Use it as… |
+| [AI Business OS for Claude Code](https://stan.store/smartandeasy/p/ai-business-os-bjd61ipx?lang=en) | system | operations, marketing, sales |  | Paid ZIP of 20 business workflow skills in four groups (strategy, offers and pricing, marketing and sales, client delivery and growth) with install guide, workflow map and a guide… |

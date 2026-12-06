@@ -1,0 +1,20 @@
+id: gh:shanraisshan/claude-code-best-practice
+name: shanraisshan/claude-code-best-practice
+url: https://github.com/shanraisshan/claude-code-best-practice
+type: collection
+description: 'Claude Code best-practice configuration examples: CLAUDE.md, skills, agents, commands and
+  hooks.'
+kinds: [template, skill, agent, command, hook]
+platforms: [claude-code]
+access: free
+size: ~9 SKILL.md, ~20 agent files, ~14 command files (2026-12-06)
+popularity: {stars: 69684, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github '--topic claude-code-skills --sort stars --limit 50'
+harvest_hint: .claude/{skills,agents,commands,hooks}
+notes: mostly documentation; last push 2026-12-06

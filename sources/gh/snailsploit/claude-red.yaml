@@ -1,0 +1,19 @@
+id: gh:snailsploit/claude-red
+name: SnailSploit/Claude-Red
+url: https://github.com/SnailSploit/Claude-Red
+type: collection
+description: Offensive security skills library (web, wireless, AD).
+kinds: [skill]
+platforms: [agent-skills]
+access: free
+size: ~79 SKILL.md (2026-12-06)
+popularity: {stars: 11940, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github '--topic claude-skills --sort stars --limit 50'
+harvest_hint: Skills/<area>/*.md - capitalised folder
+notes: last push 2026-11-17

@@ -1,0 +1,17 @@
+id: web:marketplace.relevanceai.com
+name: Relevance AI Workforce + Marketplace
+url: https://marketplace.relevanceai.com/
+type: marketplace
+description: Hosted no-code platform for multi-agent 'workforces' with a marketplace of cloneable agents,
+  tools and workforces (sales, marketing, research, ops, HR, support).
+kinds: [team, agent, workflow]
+platforms: [generic]
+access: mixed
+status: skipped
+status_note: hosted SaaS - workforces run only inside Relevance AI (Workforce needs Pro plan or higher),
+  not downloadable to run elsewhere; keep as a lead for ideas
+discovered:
+  on: 2026-12-06
+  via: search:web 'multi-agent workflow templates marketplace n8n crewai relevance ai'
+harvest_hint: by hand; listings show clone counts
+notes: ''

@@ -1,0 +1,20 @@
+id: gh:microck/ordinary-claude-skills
+name: Microck/ordinary-claude-skills
+url: https://github.com/Microck/ordinary-claude-skills
+type: collection
+description: Mirror of ~2,100 community Claude skills, categorised.
+kinds: [skill]
+platforms: [agent-skills]
+access: free
+size: ~2148 SKILL.md, ~20 command files, ~10 plugin manifests (2026-12-06)
+popularity: {stars: 419, as_of: 2026-12-06}
+license: unknown
+status: skipped
+status_note: copies of upstream skills, no own content
+priority: low
+discovered:
+  on: 2026-12-06
+  via: search:github 'skills claude in:name --sort stars --limit 50'
+harvest_hint: skills_all/ and skills_categorized/ duplicate each other
+notes: copies of upstream skills, no own content; license file present but not recognised by GitHub (NOASSERTION);
+  last push 2026-09-06

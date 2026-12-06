@@ -1,0 +1,29 @@
+id: gh:abubakarsiddik31/claude-skills-collection
+name: abubakarsiddik31/claude-skills-collection
+url: https://github.com/abubakarsiddik31/claude-skills-collection
+type: awesome-list
+description: Curated list of official and community Claude skills.
+kinds: [skill]
+platforms: [agent-skills]
+access: free
+size: 1 files, no recognised ingredient files (README list) (2026-12-06)
+popularity: {stars: 1147, as_of: 2026-12-06}
+license: unknown
+status: discovered
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github 'skills claude in:name --sort stars --limit 50'
+harvest_hint: README.md only
+leads_to: ['gh:addyosmani/agent-skills', 'gh:anthropics/knowledge-work-plugins', 'gh:anthropics/skills',
+  'gh:blader/humanizer', 'gh:callstackincubator/agent-skills', 'gh:clickhouse/agent-skills', 'gh:cloudflare/skills',
+  'gh:composiohq/awesome-claude-skills', 'gh:coreyhaines31/marketingskills', 'gh:elastic/agent-skills',
+  'gh:emilkowalski/skills', 'gh:everyinc/compound-engineering-plugin', 'gh:expo/skills', 'gh:getsentry/skills',
+  'gh:google-labs-code/stitch-skills', 'gh:hashicorp/agent-skills', 'gh:huggingface/skills', 'gh:imbad0202/academic-research-skills',
+  'gh:lackeyjb/playwright-skill', 'gh:mattpocock/skills', 'gh:mhattingpete/claude-skills-marketplace',
+  'gh:neolabhq/context-engineering-kit', 'gh:nextlevelbuilder/ui-ux-pro-max-skill', 'gh:obra/superpowers',
+  'gh:orchestra-research/ai-research-skills', 'gh:paramchoudhary/resumeskills', 'gh:remotion-dev/skills',
+  'gh:supabase/agent-skills', 'gh:trailofbits/skills', 'gh:vercel-labs/agent-skills', 'gh:vercel-labs/skills',
+  'gh:zarazhangrui/frontend-slides']
+notes: last push 2026-12-02

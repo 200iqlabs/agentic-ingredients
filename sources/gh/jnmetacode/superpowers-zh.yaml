@@ -1,0 +1,16 @@
+id: gh:jnmetacode/superpowers-zh
+name: jnMetaCode/superpowers-zh
+url: https://github.com/jnMetaCode/superpowers-zh
+type: project
+description: 'Listed by web:geminicli.com/extensions. Repository description (author''s text): 🦸 AI 编程超能力
+  · 中文增强版 — superpowers（250k+ ⭐）完整汉化 + 4 个中国原创 skills，让 Claude Code / Copilot CLI / Hermes Agent / Cursor
+  / Windsurf / Kiro / Gemini CLI / Qoder 等 26 款 AI 编程工具真正会干活'
+kinds: [plugin]
+access: free
+popularity: {stars: 8676, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'web:geminicli.com/extensions'}
+notes: last push 2026-12-01T07:03:39Z

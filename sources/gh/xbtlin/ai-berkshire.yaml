@@ -1,0 +1,18 @@
+id: gh:xbtlin/ai-berkshire
+name: AI Berkshire
+url: https://github.com/xbtlin/ai-berkshire
+type: project
+description: 'AI 时代的伯克希尔：基于 Claude Code / Codex 的价值投资研究框架。巴菲特·芒格·段永平·李录四大师方法论 + 多Agent并行研究。| AI-era Berkshire:
+  a value investing research framework built for Claude Code / Codex. 4 masters'' methodologies + multi-agent
+  adversarial analysis.'
+kinds: [system]
+platforms: [claude-code, codex]
+access: free
+popularity: {stars: 17371, as_of: 2026-12-06}
+license: MIT
+status: queued
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'search:github ''claude code framework --stars=>1000'''}
+harvest_hint: git clone (shallow); whole-repository ingredient written by ingredient import
+notes: last push 2026-12-06

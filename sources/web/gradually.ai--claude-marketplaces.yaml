@@ -1,0 +1,22 @@
+id: web:gradually.ai/claude-marketplaces
+name: gradually.ai - Claude Marketplaces list
+url: https://www.gradually.ai/en/claude-marketplaces/
+type: awesome-list
+description: Editorial page listing Claude plugin and skill marketplaces.
+kinds: [plugin, skill]
+platforms: [claude-code]
+access: free
+status: discovered
+status_note: ''
+priority: low
+discovered:
+  on: 2026-12-06
+  via: search:web 'best claude code plugin marketplaces directories 2026'
+harvest_hint: Single static page (sitemap at https://www.gradually.ai/sitemap.xml); read by hand for leads.
+scans:
+- on: 2026-12-06
+  method: manual
+  coverage: sample
+  found: 0
+  by: aggregators-track agent
+  note: 'checked live today: landing page, llms.txt/robots/sitemap and entry points'

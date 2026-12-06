@@ -1,0 +1,19 @@
+id: gh:vanzan01/claude-code-sub-agent-collective
+name: vanzan01/claude-code-sub-agent-collective
+url: https://github.com/vanzan01/claude-code-sub-agent-collective
+type: project
+description: Context-engineering research set of Claude Code agents and commands.
+kinds: [agent, command, hook]
+platforms: [claude-code]
+access: free
+size: ~32 agent files, ~53 command files (2026-12-06)
+popularity: {stars: 526, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: low
+discovered:
+  on: 2026-12-06
+  via: search:github 'agents collection claude --sort stars --limit 50'
+harvest_hint: templates/agents, templates/commands
+notes: last push 2026-04-20

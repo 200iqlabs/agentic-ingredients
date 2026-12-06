@@ -1,0 +1,15 @@
+id: gh:bloom-directory/bloom
+name: bloom-directory/bloom
+url: https://github.com/bloom-directory/bloom
+type: project
+description: 'Listed by web:geminicli.com/extensions. Repository description (author''s text): Agent-native
+  finance starts with your filesystem.'
+kinds: [plugin]
+access: free
+popularity: {stars: 27, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'web:geminicli.com/extensions'}
+notes: last push 2026-12-06T05:40:39Z

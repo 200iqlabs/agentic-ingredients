@@ -1,0 +1,23 @@
+id: web:skillhub.club
+name: SkillHub
+url: https://www.skillhub.club
+type: marketplace
+description: Agent Skills marketplace with previews, ratings and paid seller skills; desktop app and Creator
+  Pro subscription.
+kinds: [skill]
+platforms: [agent-skills, claude-code]
+access: mixed
+size: 3,185 skills (llms.txt, 2026-12-06)
+status: discovered
+status_note: ''
+priority: low
+discovered: {on: 2026-12-06, via: 'search:web ''Claude 技能 市场 skills 目录 网站 skillhub'''}
+harvest_hint: 'REST API documented in llms.txt: GET /api/search?q= (semantic), GET /api/v1/skills/{id},
+  POST /api/v1/skills/recommend; docs /docs/api; sitemap.xml.'
+scans:
+- on: 2026-12-06
+  method: manual
+  coverage: sample
+  found: 0
+  by: aggregators-track agent
+  note: 'checked live today: landing page, llms.txt/robots/sitemap and entry points'

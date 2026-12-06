@@ -1,0 +1,17 @@
+id: gh:getsentry/skills
+name: getsentry/skills
+url: https://github.com/getsentry/skills
+type: vendor
+description: Sentry's engineering skills (AGENTS.md, code review, writing).
+kinds: [skill, agent]
+platforms: [agent-skills]
+access: free
+size: ~31 SKILL.md, ~2 agent files, ~1 plugin manifests (2026-12-06)
+popularity: {stars: 1228, as_of: 2026-12-06}
+license: Apache-2.0
+status: queued
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: known}
+harvest_hint: skills/*/SKILL.md
+notes: last push 2026-11-14

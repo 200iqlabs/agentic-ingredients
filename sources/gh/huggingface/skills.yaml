@@ -5,8 +5,16 @@ type: collection
 description: Repository of plugin huggingface-skills listed in gh:anthropics/claude-plugins-official.
   Build, train, evaluate, and use open source AI models, datasets, and spaces.
 kinds: [plugin]
+platforms: [agent-skills, claude-code, gemini-cli, codex]
 access: free
+size: ~19 SKILL.md, ~2 plugin manifests, 1 gemini-extension.json (2026-12-06)
+popularity: {stars: 11475, as_of: 2026-12-06}
+license: Apache-2.0
 status: discovered
 status_note: ''
-discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+priority: high
+discovered:
+  on: 2026-12-06
+  via: gh:anthropics/claude-plugins-official; known; web:geminicli.com/extensions
 harvest_hint: git clone; listed as a plugin in a marketplace.json
+notes: last push 2026-12-04

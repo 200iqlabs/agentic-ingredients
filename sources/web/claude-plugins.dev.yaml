@@ -1,0 +1,20 @@
+id: web:claude-plugins.dev
+name: claude-plugins.dev
+url: https://claude-plugins.dev
+type: aggregator
+description: Former community registry/search of Claude Code plugins and skills.
+kinds: [plugin, skill]
+platforms: [claude-code]
+access: free
+status: dead
+status_note: HTTP 402 'Payment required - DEPLOYMENT_DISABLED' on 2026-12-06; site is offline.
+priority: normal
+discovered: {on: 2026-12-06, via: known}
+harvest_hint: None while the deployment is disabled; re-check later.
+scans:
+- on: 2026-12-06
+  method: manual
+  coverage: sample
+  found: 0
+  by: aggregators-track agent
+  note: 'checked live today: landing page, llms.txt/robots/sitemap and entry points'

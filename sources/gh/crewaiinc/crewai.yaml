@@ -1,0 +1,17 @@
+id: gh:crewaiinc/crewai
+name: CrewAI
+url: https://github.com/crewAIInc/crewAI
+type: project
+description: Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative
+  intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks.
+kinds: [system]
+platforms: [crewai]
+access: free
+popularity: {stars: 61556, as_of: 2026-12-06}
+license: MIT
+status: queued
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'search:github ''topic:multi-agent'''}
+harvest_hint: git clone (shallow); whole-repository ingredient written by ingredient import
+notes: last push 2026-12-04

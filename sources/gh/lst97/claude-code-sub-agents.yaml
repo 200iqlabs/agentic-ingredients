@@ -1,0 +1,17 @@
+id: gh:lst97/claude-code-sub-agents
+name: lst97/claude-code-sub-agents
+url: https://github.com/lst97/claude-code-sub-agents
+type: collection
+description: Personal collection of 37 Claude Code subagents.
+kinds: [agent]
+platforms: [claude-code]
+access: free
+size: ~37 agent files (2026-12-06)
+popularity: {stars: 1717, as_of: 2026-12-06}
+license: MIT
+status: skipped
+status_note: inactive since 2025-08
+priority: low
+discovered: {on: 2026-12-06, via: 'search:github ''--topic subagents --sort stars --limit 50'''}
+harvest_hint: agents/<group>/*.md
+notes: inactive since 2025-08; last push 2025-08-15

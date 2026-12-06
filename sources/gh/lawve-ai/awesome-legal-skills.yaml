@@ -1,0 +1,19 @@
+id: gh:lawve-ai/awesome-legal-skills
+name: lawve-ai/awesome-legal-skills
+url: https://github.com/lawve-ai/awesome-legal-skills
+type: collection
+description: ~280 legal skills contributed by named authors.
+kinds: [skill, agent]
+platforms: [agent-skills]
+access: free
+size: ~281 SKILL.md, ~20 agent files, ~1 command files (2026-12-06)
+popularity: {stars: 1001, as_of: 2026-12-06}
+license: unknown
+status: discovered
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github 'awesome agent skills --sort stars --limit 50'
+harvest_hint: skills/<skill>-<author>/SKILL.md
+notes: license file present but not recognised by GitHub (NOASSERTION); last push 2026-10-19

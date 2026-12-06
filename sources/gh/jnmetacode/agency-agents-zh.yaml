@@ -1,0 +1,20 @@
+id: gh:jnmetacode/agency-agents-zh
+name: jnMetaCode/agency-agents-zh
+url: https://github.com/jnMetaCode/agency-agents-zh
+type: collection
+description: 'Chinese translation and extension of agency-agents: ~280 expert agent personas.'
+kinds: [agent]
+platforms: [claude-code, cursor, copilot]
+access: free
+size: ~316 agents (2026-12-06)
+popularity: {stars: 22557, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: low
+discovered:
+  on: 2026-12-06
+  via: search:github '--topic cursor-rules --sort stars --limit 50'; search:github '--topic=multi-agent
+    --stars=>3000'
+harvest_hint: <division>/*.md top-level folders
+notes: translation of gh:msitarzewski/agency-agents with added divisions; last push 2026-12-02

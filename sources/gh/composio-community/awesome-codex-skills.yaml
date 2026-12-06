@@ -1,0 +1,19 @@
+id: gh:composio-community/awesome-codex-skills
+name: composio-community/awesome-codex-skills
+url: https://github.com/composio-community/awesome-codex-skills
+type: collection
+description: Practical Codex skills (~880 SKILL.md), largely app automations.
+kinds: [skill]
+platforms: [agent-skills, codex]
+access: free
+size: ~880 SKILL.md (2026-12-06)
+popularity: {stars: 17524, as_of: 2026-12-06}
+license: unknown
+status: queued
+status_note: ''
+priority: high
+discovered:
+  on: 2026-12-06
+  via: search:github '--topic codex-skills --sort stars --limit 50'
+harvest_hint: <skill>/SKILL.md at root
+notes: last push 2026-07-26

@@ -1,0 +1,15 @@
+id: web:agentexchange.salesforce.com
+name: Salesforce AgentExchange
+url: https://agentexchange.salesforce.com/
+type: marketplace
+description: Salesforce marketplace of agents, apps and capabilities for Agentforce.
+kinds: [agent, team]
+platforms: [generic]
+access: mixed
+status: out-of-scope
+status_note: agents run only inside Salesforce Agentforce; page is JS-rendered and unreadable by fetch
+discovered:
+  on: 2026-12-06
+  via: search:web 'AI agent marketplace buy pre-built agent teams 2026'
+harvest_hint: by hand (product page)
+notes: ''

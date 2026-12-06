@@ -1,0 +1,19 @@
+id: gh:tfriedel/claude-office-skills
+name: tfriedel/claude-office-skills
+url: https://github.com/tfriedel/claude-office-skills
+type: collection
+description: Office document skills (pptx, docx, xlsx, pdf) adapted from Anthropic's.
+kinds: [skill]
+platforms: [agent-skills]
+access: free
+size: ~4 SKILL.md (2026-12-06)
+popularity: {stars: 853, as_of: 2026-12-06}
+license: unknown
+status: skipped
+status_note: copy of anthropics/skills document skills
+priority: low
+discovered:
+  on: 2026-12-06
+  via: search:github 'skills claude in:name --sort stars --limit 50'
+harvest_hint: public/*/SKILL.md
+notes: copy of anthropics/skills document skills; last push 2026-04-01

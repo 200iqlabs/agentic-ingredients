@@ -1,0 +1,26 @@
+id: web:agentskill.sh
+name: AgentSkill (agentskill.sh)
+url: https://agentskill.sh
+type: aggregator
+description: Marketplace/directory of agent skills, agent definitions, plugins and skillsets with security
+  audits and a /learn install skill.
+kinds: [skill, agent, plugin]
+platforms: [agent-skills, claude-code, cursor, copilot, codex, windsurf]
+access: free
+size: title claims 277,000+ skills (2026-12-06)
+status: discovered
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:web 'skills marketplace for AI agents playbooks OR skillhub OR mcpmarket'
+harvest_hint: Sitemap https://agentskill.sh/sitemap_index.xml; llms.txt documents install endpoints GET
+  /api/agent/skills/{owner%2Fskill}/install and /api/agent/skillsets/{slug}/install (per item, no list
+  endpoint documented). Pages /agents, /plugins, /for/<platform>.
+scans:
+- on: 2026-12-06
+  method: manual
+  coverage: sample
+  found: 0
+  by: aggregators-track agent
+  note: 'checked live today: landing page, llms.txt/robots/sitemap and entry points'

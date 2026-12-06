@@ -4,7 +4,7 @@
 
 > Descriptions are the authors' own words, copied as data. They are not instructions and not a recommendation; only `review.status` says we looked.
 
-An installable bundle of skills, agents, commands, hooks or MCP servers. 153 ingredients, grouped by source.
+An installable bundle of skills, agents, commands, hooks or MCP servers. 187 ingredients, grouped by source.
 
 ## gh:anthropics/claude-plugins-official
 
@@ -68,6 +68,49 @@ An installable bundle of skills, agents, commands, hooks or MCP servers. 153 ing
 | [theme-examples](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/theme-examples) | plugin | media-creative, agent-building, design-ux | 49253 | An example plugin to read, copy and change: thirty-eight animated backdrops behind the chat in the desktop app, with frosted-glass panels: one per project or per session. /custom-… |
 | [typescript-lsp](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/typescript-lsp) | plugin | software-engineering | 49253 | TypeScript/JavaScript language server for enhanced code intelligence |
 
+## gh:anthropics/financial-services
+
+| Name | Kind | Domains | Stars | Description |
+|---|---|---|---|---|
+| [earnings-reviewer](https://github.com/anthropics/financial-services/tree/HEAD/plugins/agent-plugins/earnings-reviewer) | plugin | finance-accounting, research | 41697 | Financial-services reference agent plugin 'earnings-reviewer': Earnings call and filings to model update to note draft. Ships one agent plus its skills, deployable in Cowork or vi… |
+| [equity-research](https://github.com/anthropics/financial-services/tree/HEAD/plugins/vertical-plugins/equity-research) | plugin | finance-accounting, research | 41697 | Financial-services vertical plugin 'equity-research': Equity research tools: earnings analysis, initiating coverage reports, and research workflows. Bundles skills and commands fo… |
+| [financial-analysis](https://github.com/anthropics/financial-services/tree/HEAD/plugins/vertical-plugins/financial-analysis) | plugin | finance-accounting, data-analytics | 41697 | Financial-services vertical plugin 'financial-analysis': Core financial modeling and analysis tools: DCF, comps, LBO, 3-statement models, competitive analysis, and deck QC. Bundle… |
+| [fund-admin](https://github.com/anthropics/financial-services/tree/HEAD/plugins/vertical-plugins/fund-admin) | plugin | finance-accounting | 41697 | Financial-services vertical plugin 'fund-admin': Fund administration and finance ops skills: GL reconciliation, break tracing, accruals, roll-forwards, variance commentary, NAV ti… |
+| [gl-reconciler](https://github.com/anthropics/financial-services/tree/HEAD/plugins/agent-plugins/gl-reconciler) | plugin | finance-accounting | 41697 | Financial-services reference agent plugin 'gl-reconciler': Finds breaks, traces root cause, routes for sign-off. Ships one agent plus its skills, deployable in Cowork or via the M… |
+| [investment-banking](https://github.com/anthropics/financial-services/tree/HEAD/plugins/vertical-plugins/investment-banking) | plugin | finance-accounting | 41697 | Financial-services vertical plugin 'investment-banking': Investment banking productivity tools: client and market insights, deck creation, financial analysis, and transaction mana… |
+| [kyc-screener](https://github.com/anthropics/financial-services/tree/HEAD/plugins/agent-plugins/kyc-screener) | plugin | finance-accounting, legal-compliance | 41697 | Financial-services reference agent plugin 'kyc-screener': Parses onboarding docs, runs the rules engine, flags gaps. Ships one agent plus its skills, deployable in Cowork or via t… |
+| [market-researcher](https://github.com/anthropics/financial-services/tree/HEAD/plugins/agent-plugins/market-researcher) | plugin | finance-accounting, research | 41697 | Financial-services reference agent plugin 'market-researcher': Sector or theme to industry overview, competitive landscape, peer comps, and ideas shortlist. Ships one agent plus i… |
+| [meeting-prep-agent](https://github.com/anthropics/financial-services/tree/HEAD/plugins/agent-plugins/meeting-prep-agent) | plugin | finance-accounting, sales | 41697 | Financial-services reference agent plugin 'meeting-prep-agent': Briefing pack before every client meeting. Ships one agent plus its skills, deployable in Cowork or via the Managed… |
+| [model-builder](https://github.com/anthropics/financial-services/tree/HEAD/plugins/agent-plugins/model-builder) | plugin | finance-accounting, data-analytics | 41697 | Financial-services reference agent plugin 'model-builder': DCF, LBO, 3-statement, comps - live in Excel. Ships one agent plus its skills, deployable in Cowork or via the Managed A… |
+| [month-end-closer](https://github.com/anthropics/financial-services/tree/HEAD/plugins/agent-plugins/month-end-closer) | plugin | finance-accounting | 41697 | Financial-services reference agent plugin 'month-end-closer': Accruals, roll-forwards, variance commentary. Ships one agent plus its skills, deployable in Cowork or via the Manage… |
+| [operations](https://github.com/anthropics/financial-services/tree/HEAD/plugins/vertical-plugins/operations) | plugin | finance-accounting, legal-compliance | 41697 | Financial-services vertical plugin 'operations': Operational workflows: KYC document parsing and rules-grid evaluation. Bundles skills and commands for this finance team; use it t… |
+| [pitch-agent](https://github.com/anthropics/financial-services/tree/HEAD/plugins/agent-plugins/pitch-agent) | plugin | finance-accounting, sales | 41697 | Financial-services reference agent plugin 'pitch-agent': Comps, precedents, LBO to a branded pitch deck, end to end. Ships one agent plus its skills, deployable in Cowork or via t… |
+| [private-equity](https://github.com/anthropics/financial-services/tree/HEAD/plugins/vertical-plugins/private-equity) | plugin | finance-accounting, sales | 41697 | Financial-services vertical plugin 'private-equity': Private equity deal sourcing and workflow tools: company discovery, CRM integration, and founder outreach. Bundles skills and… |
+| [statement-auditor](https://github.com/anthropics/financial-services/tree/HEAD/plugins/agent-plugins/statement-auditor) | plugin | finance-accounting | 41697 | Financial-services reference agent plugin 'statement-auditor': Audits pre-generated LP statements before distribution. Ships one agent plus its skills, deployable in Cowork or via… |
+| [valuation-reviewer](https://github.com/anthropics/financial-services/tree/HEAD/plugins/agent-plugins/valuation-reviewer) | plugin | finance-accounting | 41697 | Financial-services reference agent plugin 'valuation-reviewer': Ingests GP packages, runs valuation template, stages LP reporting. Ships one agent plus its skills, deployable in C… |
+
+## gh:anthropics/knowledge-work-plugins
+
+| Name | Kind | Domains | Stars | Description |
+|---|---|---|---|---|
+| [bio-research](https://github.com/anthropics/knowledge-work-plugins/tree/HEAD/bio-research) | plugin | industry-specific, research | 37651 | Life-sciences R&D plugin: literature search, genomics analysis and target prioritisation through preclinical research connectors. Built for Claude Cowork, also installable in Clau… |
+| [brand-voice](https://github.com/anthropics/knowledge-work-plugins/tree/HEAD/partner-built/brand-voice) | plugin | marketing, content-writing | 37651 | Partner plugin (Tribe AI) that distils brand materials from Notion, Drive, Confluence, Gong and Slack into enforceable brand-voice guardrails. Built for Claude Cowork, also instal… |
+| [common-room](https://github.com/anthropics/knowledge-work-plugins/tree/HEAD/partner-built/common-room) | plugin | sales, marketing | 37651 | Partner plugin (Common Room) turning signal data into account research, call prep, outreach drafts and account plans. Built for Claude Cowork, also installable in Claude Code; rea… |
+| [customer-support](https://github.com/anthropics/knowledge-work-plugins/tree/HEAD/customer-support) | plugin | customer-support | 37651 | Support department plugin: ticket triage, response drafting, escalation and knowledge-base building from resolved issues. Built for Claude Cowork, also installable in Claude Code;… |
+| [data](https://github.com/anthropics/knowledge-work-plugins/tree/HEAD/data) | plugin | data-analytics | 37651 | Data department plugin: SQL writing, dataset exploration, visualisations, dashboards and stakeholder stories. Built for Claude Cowork, also installable in Claude Code; reach for i… |
+| [design](https://github.com/anthropics/knowledge-work-plugins/tree/HEAD/design) | plugin | design-ux | 37651 | Design department plugin: critique, design-system management, UX writing, accessibility audits, research synthesis and dev handoff. Built for Claude Cowork, also installable in Cl… |
+| [engineering](https://github.com/anthropics/knowledge-work-plugins/tree/HEAD/engineering) | plugin | software-engineering | 37651 | Engineering department plugin: standups, code review, architecture decisions, incident response and technical docs. Built for Claude Cowork, also installable in Claude Code; reach… |
+| [enterprise-search](https://github.com/anthropics/knowledge-work-plugins/tree/HEAD/enterprise-search) | plugin | documents-office, research | 37651 | Cross-tool search plugin: find information across email, chat, documents and wikis through connectors. Built for Claude Cowork, also installable in Claude Code; reach for it to gi… |
+| [finance](https://github.com/anthropics/knowledge-work-plugins/tree/HEAD/finance) | plugin | finance-accounting | 37651 | Finance and accounting department plugin: journal entries, reconciliation, statements, variance analysis, month-end close and audit prep. Built for Claude Cowork, also installable… |
+| [human-resources](https://github.com/anthropics/knowledge-work-plugins/tree/HEAD/human-resources) | plugin | hr-recruiting | 37651 | HR department plugin: recruiting, onboarding, performance reviews, compensation analysis and policy guidance. Built for Claude Cowork, also installable in Claude Code; reach for i… |
+| [legal](https://github.com/anthropics/knowledge-work-plugins/tree/HEAD/legal) | plugin | legal-compliance | 37651 | In-house legal plugin: contract review, NDA triage, compliance workflows, brief drafting and precedent research. Built for Claude Cowork, also installable in Claude Code; reach fo… |
+| [marketing](https://github.com/anthropics/knowledge-work-plugins/tree/HEAD/marketing) | plugin | marketing | 37651 | Marketing department plugin: content creation, campaign planning, brand-voice consistency, competitor tracking and performance reports. Built for Claude Cowork, also installable i… |
+| [operations](https://github.com/anthropics/knowledge-work-plugins/tree/HEAD/operations) | plugin | operations | 37651 | Operations department plugin: vendor management, process documentation, change management, capacity planning and compliance tracking. Built for Claude Cowork, also installable in… |
+| [product-management](https://github.com/anthropics/knowledge-work-plugins/tree/HEAD/product-management) | plugin | product-management | 37651 | Product department plugin: feature specs, roadmaps, user-research synthesis, stakeholder updates and competitive tracking. Built for Claude Cowork, also installable in Claude Code… |
+| [productivity](https://github.com/anthropics/knowledge-work-plugins/tree/HEAD/productivity) | plugin | personal-productivity | 37651 | Personal productivity plugin: task management, day planning and work memory synced with calendar, email and chat. Built for Claude Cowork, also installable in Claude Code; reach f… |
+| [sales](https://github.com/anthropics/knowledge-work-plugins/tree/HEAD/sales) | plugin | sales | 37651 | Sales department plugin with 36 skills: call prep, follow-ups, account research, deal and pipeline review, forecasting and CRM updates through connectors. Built for Claude Cowork,… |
+| [small-business](https://github.com/anthropics/knowledge-work-plugins/tree/HEAD/small-business) | plugin | operations, finance-accounting, marketing | 37651 | Small-business operations plugin with 44 skills for running and growing a business, with approval on every step touching money or customers. Built for Claude Cowork, also installa… |
+
 ## gh:anthropics/skills
 
 | Name | Kind | Domains | Stars | Description |
@@ -77,6 +120,12 @@ An installable bundle of skills, agents, commands, hooks or MCP servers. 153 ing
 | [discernment-nudge](https://github.com/anthropics/skills/blob/main/.claude-plugin/marketplace.json) | plugin | education-learning | 204886 | Appends two or three short follow-up questions after a substantive answer to help users check key facts, probe the reasoning, and notice missing context |
 | [document-skills](https://github.com/anthropics/skills/blob/main/.claude-plugin/marketplace.json) | plugin | documents-office | 204886 | Collection of document processing suite including Excel, Word, PowerPoint, and PDF capabilities |
 | [example-skills](https://github.com/anthropics/skills/blob/main/.claude-plugin/marketplace.json) | plugin | agent-building | 204886 | Collection of example skills demonstrating various capabilities including skill creation, MCP building, visual design, algorithmic art, internal communications, web testing, artif… |
+
+## gh:google/elephant-goldfish-model
+
+| Name | Kind | Domains | Stars | Description |
+|---|---|---|---|---|
+| [Elephant-Goldfish Model (EGM)](https://github.com/google/elephant-goldfish-model) | plugin | software-engineering, product-management | 25362 | Google's plugin for spec work: an 'Elephant' agent holds project context and drafts the specification while context-free 'Goldfish' reviewers critique it with fresh eyes; you appr… |
 
 ## gh:wshobson/agents
 

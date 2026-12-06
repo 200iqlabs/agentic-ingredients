@@ -1,0 +1,19 @@
+id: gh:fivetaku/gptaku_plugins
+name: fivetaku/gptaku_plugins
+url: https://github.com/fivetaku/gptaku_plugins
+type: collection
+description: Claude Code plugin marketplace for AI-native users (Korean).
+kinds: [plugin, hook]
+platforms: [claude-code]
+access: free
+size: ~1 SKILL.md, ~1 plugin manifests (2026-12-06)
+popularity: {stars: 1343, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: low
+discovered:
+  on: 2026-12-06
+  via: search:github 'plugin marketplace claude --sort stars --limit 50'
+harvest_hint: plugins/*
+notes: last push 2026-12-05

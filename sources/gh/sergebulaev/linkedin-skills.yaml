@@ -1,0 +1,19 @@
+id: gh:sergebulaev/linkedin-skills
+name: sergebulaev/linkedin-skills
+url: https://github.com/sergebulaev/linkedin-skills
+type: collection
+description: 12 LinkedIn writing skills for Claude Code and Codex.
+kinds: [skill, plugin]
+platforms: [agent-skills, claude-code, codex]
+access: free
+size: ~26 SKILL.md, ~3 plugin manifests (2026-12-06)
+popularity: {stars: 6437, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github '--topic claude-skills --sort stars --limit 50'
+harvest_hint: SKILL.md copies under .codex-marketplace/
+notes: last push 2026-12-04

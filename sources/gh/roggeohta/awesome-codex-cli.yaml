@@ -1,0 +1,24 @@
+id: gh:roggeohta/awesome-codex-cli
+name: RoggeOhta/awesome-codex-cli
+url: https://github.com/RoggeOhta/awesome-codex-cli
+type: awesome-list
+description: Curated list of 150+ Codex CLI tools, skills, subagents and plugins.
+kinds: [skill, agent, plugin]
+platforms: [codex]
+access: free
+size: 8 files, no recognised ingredient files (README list) (2026-12-06)
+popularity: {stars: 598, as_of: 2026-12-06}
+license: CC0-1.0
+status: queued
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'search:github ''--topic subagents --sort stars --limit 50'''}
+harvest_hint: README.md
+leads_to: ['gh:affaan-m/ecc', 'gh:aiskillstore/marketplace', 'gh:alirezarezvani/claude-skills', 'gh:callstackincubator/agent-skills',
+  'gh:composio-community/awesome-codex-skills', 'gh:deanpeters/product-manager-skills', 'gh:dpearson2699/swift-ios-skills',
+  'gh:everyinc/compound-engineering-plugin', 'gh:fcakyon/claude-codex-settings', 'gh:hashgraph-online/awesome-codex-plugins',
+  'gh:heilcheng/awesome-agent-skills', 'gh:jimliu/baoyu-skills', 'gh:ljagiello/ctf-skills', 'gh:mukul975/anthropic-cybersecurity-skills',
+  'gh:mxyhi/ok-skills', 'gh:openai/skills', 'gh:prat011/awesome-llm-skills', 'gh:sickn33/agentic-awesome-skills',
+  'gh:skillmatic-ai/awesome-agent-skills', 'gh:voltagent/awesome-agent-skills', 'gh:voltagent/awesome-codex-subagents',
+  'gh:wanshuiyin/auto-claude-code-research-in-sleep']
+notes: last push 2026-09-06

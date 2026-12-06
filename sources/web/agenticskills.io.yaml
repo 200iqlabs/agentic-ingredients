@@ -1,0 +1,25 @@
+id: web:agenticskills.io
+name: AgenticSkills
+url: https://agenticskills.io
+type: aggregator
+description: Small curated directory of agent skills and official MCP servers, plus a reference page comparing
+  skills directories.
+kinds: [skill, mcp-server]
+platforms: [claude-code, codex, cursor]
+access: free
+size: 201 skills, 178 MCP servers (homepage, 2026-12-06)
+status: discovered
+status_note: ''
+priority: low
+discovered:
+  on: 2026-12-06
+  via: search:web 'skills directory site for agent skills claudeskills OR skillhub'
+harvest_hint: Sitemap https://agenticskills.io/sitemap.xml; no API or llms.txt. Its page /ai-skills-directories
+  (verified 2026-09-04) is a useful meta-list of directories.
+scans:
+- on: 2026-12-06
+  method: manual
+  coverage: sample
+  found: 0
+  by: aggregators-track agent
+  note: 'checked live today: landing page, llms.txt/robots/sitemap and entry points'

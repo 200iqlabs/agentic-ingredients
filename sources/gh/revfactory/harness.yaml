@@ -1,0 +1,19 @@
+id: gh:revfactory/harness
+name: revfactory/harness
+url: https://github.com/revfactory/harness
+type: project
+description: Meta-skill that designs domain-specific agent teams.
+kinds: [skill]
+platforms: [claude-code]
+access: free
+size: ~2 SKILL.md, ~1 plugin manifests (2026-12-06)
+popularity: {stars: 9432, as_of: 2026-12-06}
+license: Apache-2.0
+status: discovered
+status_note: ''
+priority: low
+discovered:
+  on: 2026-12-06
+  via: search:github '--topic claude-code-plugin --sort stars --limit 50'
+harvest_hint: skills/
+notes: single meta-skill; last push 2026-09-28

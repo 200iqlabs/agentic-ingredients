@@ -1,0 +1,19 @@
+id: gh:shanraisshan/claude-code-hooks
+name: shanraisshan/claude-code-hooks
+url: https://github.com/shanraisshan/claude-code-hooks
+type: collection
+description: Claude Code hooks adding voice feedback per event.
+kinds: [hook]
+platforms: [claude-code]
+access: free
+size: ~3 agent files, ~3 command files (2026-12-06)
+popularity: {stars: 576, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: low
+discovered:
+  on: 2026-12-06
+  via: search:github '--topic claude-code-commands --sort stars --limit 50'
+harvest_hint: .claude/hooks/
+notes: last push 2026-06-04

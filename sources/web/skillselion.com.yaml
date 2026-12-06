@@ -1,0 +1,23 @@
+id: web:skillselion.com
+name: Skillselion
+url: https://skillselion.com
+type: aggregator
+description: Automatically updated directory of skills (ranked by skills.sh installs), MCP servers, plugin
+  marketplaces and workflows, with research datasets.
+kinds: [skill, mcp-server, plugin, workflow]
+platforms: [claude-code, codex, cursor, agent-skills]
+access: free
+status: queued
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'search:web ''Claude 技能 市场 skills 目录 网站 skillhub'''}
+harvest_hint: 'No-key JSON API: GET https://skillselion.com/api/v1/listings?q=&type=skill&limit=, /api/v1/listings/{id};
+  remote MCP https://mcp.skillselion.com/mcp; sitemap.xml; llms.txt (updated 2026-12-05) mentions free
+  research datasets.'
+scans:
+- on: 2026-12-06
+  method: manual
+  coverage: sample
+  found: 0
+  by: aggregators-track agent
+  note: 'checked live today: landing page, llms.txt/robots/sitemap and entry points'

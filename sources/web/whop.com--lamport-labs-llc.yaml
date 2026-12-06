@@ -1,0 +1,15 @@
+id: web:whop.com/lamport-labs-llc
+name: AI Business OS (Lamport Labs, Whop)
+url: https://whop.com/lamport-labs-llc/ai-business-os-31/
+type: marketplace
+description: Search result described a $79 Claude Code folder with rules, memory and review.
+kinds: [system]
+platforms: [claude-code]
+access: paid
+status: dead
+status_note: product page returned HTTP 404 on 2026-12-06
+discovered:
+  on: 2026-12-06
+  via: search:web '"AI operating system" Claude Code template for business whop OR lemonsqueezy'
+harvest_hint: by hand (product page)
+notes: ''

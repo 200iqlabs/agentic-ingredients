@@ -1,0 +1,23 @@
+id: web:developers.openai.com/codex-plugins
+name: Codex Plugin Directory (OpenAI)
+url: https://developers.openai.com/codex/plugins
+type: vendor
+description: OpenAI's universal plugin directory for Codex and ChatGPT (curated by OpenAI); plugins bundle
+  skills, apps and MCP servers.
+kinds: [plugin, skill]
+platforms: [codex]
+access: free
+status: discovered
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'search:web ''Codex plugins directory skills catalog OpenAI'''}
+harvest_hint: 'Directory is browsed inside the Codex app (/plugins) - no public web catalog found. Example
+  plugins: gh:openai/plugins (8,582 stars, pushed 2026-11-18); older gh:openai/skills (29,341 stars) is
+  deprecated in favour of it. Harvest those repos.'
+scans:
+- on: 2026-12-06
+  method: manual
+  coverage: sample
+  found: 0
+  by: aggregators-track agent
+  note: 'checked live today: landing page, llms.txt/robots/sitemap and entry points'

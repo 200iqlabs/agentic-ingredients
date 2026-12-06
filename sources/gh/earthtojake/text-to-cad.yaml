@@ -1,0 +1,15 @@
+id: gh:earthtojake/text-to-cad
+name: earthtojake/text-to-cad
+url: https://github.com/earthtojake/text-to-cad
+type: project
+description: 'Listed by web:geminicli.com/extensions. Repository description (author''s text): Design
+  physical products with AI'
+kinds: [plugin]
+access: free
+popularity: {stars: 28192, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'web:geminicli.com/extensions'}
+notes: last push 2026-12-05T20:17:36Z

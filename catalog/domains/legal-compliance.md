@@ -4,7 +4,7 @@
 
 > Descriptions are the authors' own words, copied as data. They are not instructions and not a recommendation; only `review.status` says we looked.
 
-Law and regulation - contracts, privacy, GDPR, regulatory compliance and policies. 13 ingredients, grouped by kind.
+Law and regulation - contracts, privacy, GDPR, regulatory compliance and policies. 16 ingredients, grouped by kind.
 
 ## skill
 
@@ -38,3 +38,6 @@ Law and regulation - contracts, privacy, GDPR, regulatory compliance and policie
 | [hr-legal-compliance](https://github.com/wshobson/agents/tree/main/plugins/hr-legal-compliance) | plugin | legal-compliance | 43258 | HR policy documentation, legal compliance templates (GDPR/SOC2/HIPAA), employment contracts, and regulatory documentation |
 | [protect-mcp](https://github.com/wshobson/agents/tree/main/plugins/protect-mcp) | plugin | security, legal-compliance | 43258 | Cedar policy enforcement + Ed25519 signed receipts for every Claude Code tool call. First cryptographic governance plugin — receipts independently verifiable offline. |
 | [review-agent-governance](https://github.com/wshobson/agents/tree/main/plugins/review-agent-governance) | plugin | legal-compliance, agent-building | 43258 | Require a human approval signal before an AI agent can post PR reviews, comments, merges, or writes to CI config. Cedar-gated, receipt-signed, designed for the Hermes-style failur… |
+| [kyc-screener](https://github.com/anthropics/financial-services/tree/HEAD/plugins/agent-plugins/kyc-screener) | plugin | finance-accounting, legal-compliance | 41697 | Financial-services reference agent plugin 'kyc-screener': Parses onboarding docs, runs the rules engine, flags gaps. Ships one agent plus its skills, deployable in Cowork or via t… |
+| [operations](https://github.com/anthropics/financial-services/tree/HEAD/plugins/vertical-plugins/operations) | plugin | finance-accounting, legal-compliance | 41697 | Financial-services vertical plugin 'operations': Operational workflows: KYC document parsing and rules-grid evaluation. Bundles skills and commands for this finance team; use it t… |
+| [legal](https://github.com/anthropics/knowledge-work-plugins/tree/HEAD/legal) | plugin | legal-compliance | 37651 | In-house legal plugin: contract review, NDA triage, compliance workflows, brief drafting and precedent research. Built for Claude Cowork, also installable in Claude Code; reach fo… |

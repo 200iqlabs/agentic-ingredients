@@ -1,0 +1,19 @@
+id: gh:alirezarezvani/claude-code-tresor
+name: alirezarezvani/claude-code-tresor
+url: https://github.com/alirezarezvani/claude-code-tresor
+type: collection
+description: 'Claude Code utilities: skills, agents and workflow commands.'
+kinds: [skill, agent, command]
+platforms: [claude-code]
+access: free
+size: ~8 SKILL.md, ~25 agent files, ~39 command files (2026-12-06)
+popularity: {stars: 790, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github 'agents collection claude --sort stars --limit 50'
+harvest_hint: skills/<area>/*, agents/, commands/<area>/
+notes: last push 2026-11-10

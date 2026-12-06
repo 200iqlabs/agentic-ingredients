@@ -1,0 +1,20 @@
+id: gh:piebald-ai/awesome-gemini-cli-extensions
+name: Piebald-AI/awesome-gemini-cli-extensions
+url: https://github.com/Piebald-AI/awesome-gemini-cli-extensions
+type: awesome-list
+description: Curated list of Gemini CLI extensions.
+kinds: [plugin]
+platforms: [gemini-cli]
+access: free
+size: 9 files, no recognised ingredient files (README list) (2026-12-06)
+popularity: {stars: 152, as_of: 2026-12-06}
+license: CC0-1.0
+status: queued
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github 'gemini cli extensions --sort stars --limit 50'
+harvest_hint: README.md
+leads_to: ['gh:piebald-ai/awesome-gemini-cli']
+notes: last push 2026-12-05

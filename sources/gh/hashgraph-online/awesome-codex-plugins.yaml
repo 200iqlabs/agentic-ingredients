@@ -1,0 +1,20 @@
+id: gh:hashgraph-online/awesome-codex-plugins
+name: hashgraph-online/awesome-codex-plugins
+url: https://github.com/hashgraph-online/awesome-codex-plugins
+type: awesome-list
+description: Curated list of Codex plugins and skills that also vendors copies under plugins/<owner>/.
+kinds: [plugin, skill]
+platforms: [codex]
+access: free
+size: ~4232 SKILL.md, ~85 agent files, ~60 command files, ~716 plugin manifests, 1 gemini-extension.json
+  (2026-12-06)
+popularity: {stars: 1650, as_of: 2026-12-06}
+license: Apache-2.0
+status: queued
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github '--topic codex-skills --sort stars --limit 50'
+harvest_hint: plugins/<owner>/<plugin>/ copies; 169 marketplace.json
+notes: harvest leads, not the copies; last push 2026-12-04

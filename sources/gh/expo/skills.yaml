@@ -7,8 +7,14 @@ description: Repository of plugin expo listed in gh:anthropics/claude-plugins-of
   with Expo Router, SwiftUI and Jetpack Compose components, Tailwind CSS setup, API routes, data fetching,
   CI/CD workflows, App Store and Play Store deployment, SDK upgrades, DOM components, and dev clien…
 kinds: [plugin]
+platforms: [agent-skills]
 access: free
+size: ~25 SKILL.md, ~5 plugin manifests (2026-12-06)
+popularity: {stars: 4302, as_of: 2026-12-06}
+license: MIT
 status: discovered
 status_note: ''
-discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+priority: normal
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official; known'}
 harvest_hint: git clone; listed as a plugin in a marketplace.json
+notes: last push 2026-12-04

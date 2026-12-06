@@ -1,0 +1,15 @@
+id: gh:revenuecat/ai-toolkit
+name: RevenueCat/ai-toolkit
+url: https://github.com/RevenueCat/ai-toolkit
+type: collection
+description: 'Listed by web:claude.com/plugins. Repository description (author''s text): Plugin for AI
+  coding agents to set up and integrate RevenueCat and access RevenueCat data.'
+kinds: [plugin]
+access: free
+popularity: {stars: 82, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'web:claude.com/plugins'}
+notes: last push 2026-12-04T14:49:17Z; requested as revenuecat/rc-claude-code-plugin

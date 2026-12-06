@@ -1,0 +1,17 @@
+id: gh:dicklesworthstone/destructive_command_guard
+name: Dicklesworthstone/destructive_command_guard
+url: https://github.com/Dicklesworthstone/destructive_command_guard
+type: project
+description: Rust safety hook blocking destructive shell, git and filesystem commands.
+kinds: [hook]
+platforms: [claude-code]
+access: free
+size: ~1 SKILL.md (2026-12-06)
+popularity: {stars: 6403, as_of: 2026-12-06}
+license: unknown
+status: discovered
+status_note: ''
+priority: low
+discovered: {on: 2026-12-06, via: 'search:github ''claude code hooks --sort stars --limit 50'''}
+harvest_hint: Rust project; one SKILL.md
+notes: single tool; license file present but not recognised by GitHub (NOASSERTION); last push 2026-12-06

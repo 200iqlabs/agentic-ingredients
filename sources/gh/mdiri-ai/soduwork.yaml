@@ -1,0 +1,16 @@
+id: gh:mdiri-ai/soduwork
+name: SoduWork
+url: https://github.com/mdiri-ai/SoduWork
+type: project
+description: The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted.
+kinds: [system]
+platforms: [codex, opencode, generic]
+access: free
+popularity: {stars: 10160, as_of: 2026-12-06}
+license: MIT
+status: queued
+status_note: ''
+priority: low
+discovered: {on: 2026-12-06, via: 'search:github ''--topic=multi-agent --stars=>3000'''}
+harvest_hint: git clone (shallow); whole-repository ingredient written by ingredient import
+notes: last push 2026-12-06

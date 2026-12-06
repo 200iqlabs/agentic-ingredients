@@ -1,0 +1,17 @@
+id: gh:albertcollell-qurrent/pm-copilot-starter
+name: pm-copilot-starter
+url: https://github.com/albertcollell-qurrent/pm-copilot-starter
+type: project
+description: 'Starter kit for running product management as an orchestrator: a markdown second brain +
+  Claude Code agents, commands, and explicit authority rules'
+kinds: [system]
+platforms: [claude-code]
+access: free
+popularity: {stars: 1, as_of: 2026-12-06}
+license: unknown
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'search:github ''second brain claude code'''}
+harvest_hint: git clone (shallow); whole-repository ingredient written by ingredient import
+notes: no license file detected by GitHub; last push 2026-09-30; PM second brain + agents starter; 1 star,
+  no licence

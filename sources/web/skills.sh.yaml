@@ -1,0 +1,37 @@
+id: web:skills.sh
+name: skills.sh (The Agent Skills Directory, Vercel Labs)
+url: https://skills.sh
+type: registry
+description: Vercel Labs' open Agent Skills directory and install channel behind `npx skills add`; skills
+  live in GitHub repos and are ranked by install telemetry from the skills CLI.
+kinds: [skill]
+platforms: [agent-skills, claude-code, codex, cursor, gemini-cli, copilot, opencode]
+access: free
+size: homepage payload says totalSkills 9907 on leaderboard; 'All Time' tab 1,670,572 (2026-12-06); third
+  parties quote ~1.37M skills
+status: queued
+status_note: ''
+priority: high
+discovered: {on: 2026-12-06, via: known}
+harvest_hint: Sitemap index https://www.skills.sh/sitemap.xml (sitemap-skills-1..N.xml, sitemap-owners.xml)
+  lists every skill page. JSON search exists at https://skills.sh/api/search?q=<q> (returns id, source
+  owner/repo, skillId, installs) but robots.txt disallows /api/ and /search - prefer sitemap + page HTML
+  (Next.js RSC payload carries source+installs). Origins are GitHub repos (source = owner/repo).
+leads_to: ['gh:mattpocock/skills', 'gh:microsoft/azure-skills', 'gh:heygen-com/hyperframes', 'gh:larksuite/cli',
+  'gh:prime-skills/runcomfy-agent-skills', 'gh:remotion-dev/skills', 'gh:coreyhaines31/marketingskills',
+  'gh:leonxlnx/taste-skill', 'gh:101-skills/superpowers', 'gh:juliusbrussee/caveman', 'gh:magentosh/superpowers',
+  'gh:vercel-labs/skills', 'gh:lllllllama/rigorpilot-skills', 'gh:skills-shell/superpowers', 'gh:qu-skills/superpowers',
+  'gh:gencraft-labs/skills', 'gh:google/agents-cli', 'gh:emilkowalski/skills', 'gh:prisma/skills', 'gh:obra/superpowers',
+  'gh:anthropics/skills', 'gh:vercel-labs/agent-skills', 'gh:bankai-skills/superpowers', 'gh:its-a-skill-issue/superpowers',
+  'gh:beltsh/superpowers', 'gh:flowkit-labs/skills', 'gh:addyosmani/agent-skills', 'gh:vercel-labs/agent-browser',
+  'gh:firebase/agent-skills', 'gh:designed-by-ai/skills']
+scans:
+- on: 2026-12-06
+  method: scrape
+  coverage: sample
+  found: 30
+  by: aggregators-track agent
+  note: 'checked live today: landing page, llms.txt/robots/sitemap and entry points'
+notes: Homepage leaderboard contains many near-identical 'superpowers' repos under unrelated owners (101-skills,
+  magentosh, qu-skills, skills-shell, bankai-skills, its-a-skill-issue, beltsh) with ~2-5M installs each
+  - possible install inflation/clones; verify before trusting install counts.

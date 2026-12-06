@@ -1,0 +1,15 @@
+id: gh:sebaskauf/agentic-os
+name: Agentic OS (Obsidian)
+url: https://github.com/sebaskauf/agentic-os
+type: project
+description: Agentic OS — Claude Code terminal + dashboard plugin for Obsidian
+kinds: [system, plugin]
+platforms: [claude-code]
+access: free
+popularity: {stars: 5, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'search:github ''agentic os claude code'''}
+harvest_hint: git clone (shallow); whole-repository ingredient written by ingredient import
+notes: last push 2026-12-03; Claude Code terminal + dashboard plugin for Obsidian; 5 stars

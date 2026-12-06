@@ -1,0 +1,17 @@
+id: gh:cloudai-x/claude-workflow-v2
+name: CloudAI-X/claude-workflow-v2
+url: https://github.com/CloudAI-X/claude-workflow-v2
+type: collection
+description: Universal Claude Code workflow plugin with agents, skills, hooks and commands.
+kinds: [agent, command, skill, hook, plugin]
+platforms: [claude-code]
+access: free
+size: ~14 SKILL.md, ~7 agent files, ~26 command files, ~2 plugin manifests (2026-12-06)
+popularity: {stars: 1422, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'search:github ''claude code hooks --sort stars --limit 50'''}
+harvest_hint: agents/, commands/, skills/, hooks/
+notes: last push 2026-10-06

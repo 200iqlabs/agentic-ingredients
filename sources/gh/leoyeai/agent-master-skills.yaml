@@ -1,0 +1,19 @@
+id: gh:leoyeai/agent-master-skills
+name: LeoYeAI/agent-master-skills
+url: https://github.com/LeoYeAI/agent-master-skills
+type: collection
+description: Curated collection of 2,700+ skills gathered from many sources.
+kinds: [skill, agent, plugin]
+platforms: [agent-skills]
+access: free
+size: ~3454 SKILL.md, ~191 agent files, ~20 command files, ~33 plugin manifests (2026-12-06)
+popularity: {stars: 2243, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github 'agents collection claude --sort stars --limit 50'
+harvest_hint: skills/<group>/...; >3,400 SKILL.md, mostly copies
+notes: aggregated copies - low harvest value beyond dedup; last push 2026-12-04

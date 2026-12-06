@@ -1,0 +1,18 @@
+id: gh:omnigent-ai/omnigent
+name: Omnigent
+url: https://github.com/omnigent-ai/omnigent
+type: project
+description: 'Omnigent is an open-source AI agent framework and meta-harness: orchestrate Claude Code,
+  Codex, Cursor, Pi, and custom agents — swap harnesses without rewriting, enforce policies and sandboxing,
+  and collaborate in real time from any device.'
+kinds: [system]
+platforms: [claude-code, codex, cursor, gemini-cli, copilot, opencode, windsurf]
+access: free
+popularity: {stars: 11692, as_of: 2026-12-06}
+license: Apache-2.0
+status: queued
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'search:github ''--topic=multi-agent --stars=>3000'''}
+harvest_hint: git clone (shallow); whole-repository ingredient written by ingredient import
+notes: last push 2026-12-06

@@ -1,0 +1,17 @@
+id: gh:z1fex/agency-in-a-box
+name: AI Agency in a Box
+url: https://github.com/z1fex/Agency-in-a-BOX
+type: project
+description: 'Your full-service AI agency. 8 teams, 113+ agents, 9 workflows. Clone it, open in Claude
+  Code, say "onboard" — zero setup, zero API keys, just results. v2: Research team, credit-saving guide.'
+kinds: [team]
+platforms: [claude-code]
+access: free
+popularity: {stars: 35, as_of: 2026-12-06}
+license: MIT
+status: queued
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'search:web ''"AI company in a box" agents open source'''}
+harvest_hint: git clone (shallow); whole-repository ingredient written by ingredient import
+notes: last push 2026-04-08

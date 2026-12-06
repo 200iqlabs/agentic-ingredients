@@ -1,0 +1,19 @@
+id: gh:eugeniughelbur/obsidian-second-brain
+name: obsidian-second-brain
+url: https://github.com/eugeniughelbur/obsidian-second-brain
+type: project
+description: 'Persistent memory for Claude Code, Codex and 6 other AI agents, stored as plain markdown
+  in your Obsidian vault. New: Crew, one shared logbook so Claude Code, Codex, Cursor and Grok Bot know
+  what each other did. 48 commands: semantic search, self-rewriting notes, key-less research, scheduled
+  agents.'
+kinds: [system]
+platforms: [claude-code, codex, agent-skills]
+access: free
+popularity: {stars: 5575, as_of: 2026-12-06}
+license: MIT
+status: queued
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'search:web ''second brain Claude Code Obsidian starter kit'''}
+harvest_hint: git clone (shallow); whole-repository ingredient written by ingredient import
+notes: last push 2026-12-05

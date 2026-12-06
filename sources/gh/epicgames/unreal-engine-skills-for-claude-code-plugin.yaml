@@ -7,8 +7,17 @@ description: 'Repository of plugin unreal-engine-skills-for-claude-code listed i
   across 30+ toolsets: actors, blueprints, materials, Niagara, Control Rigs, Sequencer, State Trees, widgets,
   Gameplay Ability System, automation testing, and more.'
 kinds: [plugin]
+platforms: [claude-code]
 access: free
+size: ~3 SKILL.md, ~1 plugin manifests (2026-12-06)
+popularity: {stars: 2100, as_of: 2026-12-06}
+license: MIT
 status: discovered
 status_note: ''
-discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: gh:anthropics/claude-plugins-official; search:github 'skills claude in:name --sort stars --limit
+    50'
 harvest_hint: git clone; listed as a plugin in a marketplace.json
+notes: last push 2026-10-27

@@ -1,0 +1,19 @@
+id: gh:tradermonty/claude-trading-skills
+name: tradermonty/claude-trading-skills
+url: https://github.com/tradermonty/claude-trading-skills
+type: collection
+description: 'Claude Code skills for equity investors and traders: market analysis, technicals, portfolio.'
+kinds: [skill, agent, plugin]
+platforms: [claude-code]
+access: free
+size: ~171 SKILL.md, ~8 agent files, ~2 command files, ~8 plugin manifests (2026-12-06)
+popularity: {stars: 9958, as_of: 2026-12-06}
+license: MIT
+status: queued
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github 'skills claude in:name --sort stars --limit 50'
+harvest_hint: plugins/<area>/skills/*/SKILL.md
+notes: last push 2026-12-05

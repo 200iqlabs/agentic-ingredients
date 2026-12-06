@@ -1,0 +1,19 @@
+id: gh:crysple/superteam
+name: superteam
+url: https://github.com/Crysple/superteam
+type: project
+description: General-purpose agent superteam for Claude code - contract-gated verification loops with
+  warm-start local wiki for self-evolving, and structural prevention of premature exits.
+kinds: [team, plugin]
+platforms: [claude-code]
+access: free
+popularity: {stars: 29, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+discovered:
+  on: 2026-12-06
+  via: search:web 'buy Claude Code agent team kit department agents gumroad'
+harvest_hint: git clone (shallow); whole-repository ingredient written by ingredient import
+notes: last push 2026-05-06; general-purpose agent superteam plugin with contract-gated verification loops;
+  29 stars

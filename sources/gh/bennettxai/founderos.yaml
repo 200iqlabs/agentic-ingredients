@@ -1,0 +1,18 @@
+id: gh:bennettxai/founderos
+name: FounderOS
+url: https://github.com/Bennettxai/FounderOS
+type: project
+description: 'An open-source, single-operator business command center: run a one-person operated company
+  as AI-assisted departments (comms, funnel, social, finances, agents, and a knowledge graph) from one
+  live dashboard.'
+kinds: [system]
+platforms: [generic]
+access: free
+popularity: {stars: 1629, as_of: 2026-12-06}
+license: MIT
+status: queued
+status_note: ''
+priority: low
+discovered: {on: 2026-12-06, via: 'search:github ''company os agents --stars=>200'''}
+harvest_hint: git clone (shallow); whole-repository ingredient written by ingredient import
+notes: last push 2026-11-21

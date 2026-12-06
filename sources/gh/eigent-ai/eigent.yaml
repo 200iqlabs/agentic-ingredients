@@ -1,0 +1,17 @@
+id: gh:eigent-ai/eigent
+name: Eigent
+url: https://github.com/eigent-ai/eigent
+type: project
+description: 'Eigent: The Open Source Cowork Desktop - Local and Free Alternative to Claude Cowork and
+  Codex'
+kinds: [system]
+platforms: [generic]
+access: free
+popularity: {stars: 15968, as_of: 2026-12-06}
+license: Apache-2.0
+status: queued
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'search:github ''--topic=agentic-workflow --stars=>1000'''}
+harvest_hint: git clone (shallow); whole-repository ingredient written by ingredient import
+notes: last push 2026-12-06

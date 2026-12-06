@@ -1,0 +1,14 @@
+id: gh:flowkit-labs/skills
+name: flowkit-labs/skills
+url: https://github.com/flowkit-labs/skills
+type: collection
+description: 'Listed by web:skills.sh. Repository description (author''s text): No repository description.'
+kinds: [skill]
+access: free
+popularity: {stars: 52, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'web:skills.sh'}
+notes: last push 2026-11-17T12:40:49Z

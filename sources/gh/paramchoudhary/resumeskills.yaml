@@ -1,0 +1,19 @@
+id: gh:paramchoudhary/resumeskills
+name: Paramchoudhary/ResumeSkills
+url: https://github.com/Paramchoudhary/ResumeSkills
+type: collection
+description: Agent skills for resumes, job applications and interviews.
+kinds: [skill]
+platforms: [agent-skills]
+access: free
+size: ~29 SKILL.md (2026-12-06)
+popularity: {stars: 3472, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github 'agents collection claude --sort stars --limit 50'
+harvest_hint: skills/*/SKILL.md; .agents/skills duplicates
+notes: last push 2026-06-19

@@ -1,0 +1,25 @@
+id: web:skillmd.com
+name: Skill.md - The Open Library of AI Agent Skills
+url: https://skillmd.com
+type: registry
+description: Open registry of SKILL.md skills (search, lint, publish) with a safety-reviewed 'verified'
+  subset; backed by the SkillMD CLI.
+kinds: [skill]
+platforms: [agent-skills, claude-code, codex, cursor]
+access: free
+size: 1,731,395 skills (2,272 verified) from 101,248 authors (llms.txt, 2026-12-06)
+status: queued
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:web 'agent skills SKILL.md registry search Codex Cursor Gemini CLI'
+harvest_hint: 'Paginated JSON: https://api.skillmd.com/v1/skills; RSS of new skills https://api.skillmd.com/feeds/new.xml;
+  sitemap https://skillmd.com/sitemap.xml. CLI repo gh:skillmds/skillmd.'
+scans:
+- on: 2026-12-06
+  method: manual
+  coverage: sample
+  found: 0
+  by: aggregators-track agent
+  note: 'checked live today: landing page, llms.txt/robots/sitemap and entry points'

@@ -1,0 +1,16 @@
+id: gh:koala73/worldmonitor
+name: koala73/worldmonitor
+url: https://github.com/koala73/worldmonitor
+type: project
+description: 'Listed by web:geminicli.com/extensions. Repository description (author''s text): Open-source
+  real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping
+  chokepoints, markets, and country risk.'
+kinds: [plugin]
+access: free
+popularity: {stars: 91534, as_of: 2026-12-06}
+license: AGPL-3.0
+status: discovered
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'web:geminicli.com/extensions'}
+notes: last push 2026-12-06T08:12:27Z

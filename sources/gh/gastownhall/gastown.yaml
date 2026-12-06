@@ -1,0 +1,16 @@
+id: gh:gastownhall/gastown
+name: Gas Town
+url: https://github.com/gastownhall/gastown
+type: project
+description: Gas Town - multi-agent workspace manager
+kinds: [system]
+platforms: [claude-code, copilot, codex, gemini-cli]
+access: free
+popularity: {stars: 19009, as_of: 2026-12-06}
+license: MIT
+status: queued
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'known (start list: steveyegge/gastown, redirected)'}
+harvest_hint: git clone (shallow); whole-repository ingredient written by ingredient import
+notes: last push 2026-11-14; moved from steveyegge/gastown

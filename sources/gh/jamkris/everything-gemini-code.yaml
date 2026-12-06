@@ -1,0 +1,16 @@
+id: gh:jamkris/everything-gemini-code
+name: Jamkris/everything-gemini-code
+url: https://github.com/Jamkris/everything-gemini-code
+type: project
+description: 'Listed by web:geminicli.com/extensions. Repository description (author''s text): [Everything
+  Gemini Code] A harness engineering toolkit for Gemini CLI & Antigravity. Tune the runtime around the
+  model, not the model itself'
+kinds: [plugin]
+access: free
+popularity: {stars: 96, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'web:geminicli.com/extensions'}
+notes: last push 2026-05-26T05:02:20Z

@@ -1,0 +1,16 @@
+id: gh:bwhdx/brain-starter
+name: brain-starter
+url: https://github.com/bwhdx/brain-starter
+type: project
+description: A working personal second brain — Obsidian vault scaffold + Claude Code setup wizard. Markdown
+  + YAML, opinionated where it matters, minimal everywhere else.
+kinds: [system]
+platforms: [claude-code]
+access: free
+popularity: {stars: 0, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'search:web ''second brain Claude Code Obsidian starter kit'''}
+harvest_hint: git clone (shallow); whole-repository ingredient written by ingredient import
+notes: last push 2026-10-24; Obsidian vault scaffold + Claude Code setup wizard (20 skills); 0 stars

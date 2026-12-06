@@ -1,0 +1,19 @@
+id: gh:sushegaad/claude-skills-governance-risk-and-compliance
+name: Sushegaad/Claude-Skills-Governance-Risk-and-Compliance
+url: https://github.com/Sushegaad/Claude-Skills-Governance-Risk-and-Compliance
+type: collection
+description: 36 GRC skills (frameworks such as CCPA, CIS, ISO), one plugin per framework.
+kinds: [skill, plugin]
+platforms: [claude-code]
+access: free
+size: ~36 SKILL.md, ~36 plugin manifests (2026-12-06)
+popularity: {stars: 1138, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github 'skills claude in:name --sort stars --limit 50'
+harvest_hint: plugins/<framework>/skills
+notes: last push 2026-12-06

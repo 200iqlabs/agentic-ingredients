@@ -1,0 +1,18 @@
+id: gh:msitarzewski/agency-agents
+name: msitarzewski/agency-agents
+url: https://github.com/msitarzewski/agency-agents
+type: collection
+description: 'The Agency: ~300 expert agent personas organised by division (engineering, design, marketing,
+  sales, product, testing).'
+kinds: [agent]
+platforms: [claude-code, cursor, copilot, codex, gemini-cli, opencode]
+access: free
+size: ~271 agents (2026-12-06)
+popularity: {stars: 173298, as_of: 2026-12-06}
+license: MIT
+status: queued
+status_note: ''
+priority: high
+discovered: {on: 2026-12-06, via: known}
+harvest_hint: <division>/*.md at top level (no agents/ folder); scripts/ convert to other harnesses
+notes: last push 2026-12-03

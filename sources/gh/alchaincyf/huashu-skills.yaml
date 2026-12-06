@@ -1,0 +1,19 @@
+id: gh:alchaincyf/huashu-skills
+name: alchaincyf/huashu-skills
+url: https://github.com/alchaincyf/huashu-skills
+type: collection
+description: Index and collection of the author's 50+ Chinese agent skills (design, writing, persona skills).
+kinds: [skill]
+platforms: [agent-skills]
+access: free
+size: ~22 SKILL.md (2026-12-06)
+popularity: {stars: 2398, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github '--topic claude-code-skills --sort stars --limit 50'
+harvest_hint: <skill>/SKILL.md at root; many skills live in separate alchaincyf repos
+notes: last push 2026-12-05

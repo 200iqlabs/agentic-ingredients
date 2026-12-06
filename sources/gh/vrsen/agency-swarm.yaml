@@ -1,0 +1,16 @@
+id: gh:vrsen/agency-swarm
+name: Agency Swarm
+url: https://github.com/VRSEN/agency-swarm
+type: project
+description: Reliable Multi-Agent Orchestration Framework
+kinds: [system]
+platforms: [openai-agents-sdk]
+access: free
+popularity: {stars: 4648, as_of: 2026-12-06}
+license: MIT
+status: queued
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'search:web ''multi-agent framework roles'''}
+harvest_hint: git clone (shallow); whole-repository ingredient written by ingredient import
+notes: last push 2026-12-06

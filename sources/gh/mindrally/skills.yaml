@@ -1,0 +1,19 @@
+id: gh:mindrally/skills
+name: Mindrally/skills
+url: https://github.com/Mindrally/skills
+type: collection
+description: ~265 coding skills converted from Cursor rules.
+kinds: [skill]
+platforms: [agent-skills, cursor]
+access: free
+size: ~265 SKILL.md, ~1 plugin manifests (2026-12-06)
+popularity: {stars: 326, as_of: 2026-12-06}
+license: Apache-2.0
+status: discovered
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github '--topic cursor-rules --sort stars --limit 50'
+harvest_hint: <skill>/SKILL.md at root
+notes: likely converted from cursor rules collections - check duplicates; last push 2026-10-08

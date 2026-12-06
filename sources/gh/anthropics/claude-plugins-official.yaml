@@ -85,3 +85,4 @@ scans:
   by: registry.py harvest
   note: 45 agent, 33 command, 8 hook, 15 mcp-server, 57 plugin, 62 skill, 225 leads to other repositories,
     1 non-GitHub entries not followed
+notes: last push 2026-12-06

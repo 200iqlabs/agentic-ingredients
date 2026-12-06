@@ -1,0 +1,23 @@
+id: web:opencode.ai/docs-ecosystem
+name: OpenCode Ecosystem page (official)
+url: https://opencode.ai/docs/ecosystem
+type: vendor
+description: Official OpenCode docs page listing community plugins and agent projects.
+kinds: [plugin, agent]
+platforms: [opencode]
+access: free
+status: discovered
+status_note: ''
+priority: low
+discovered:
+  on: 2026-12-06
+  via: search:web 'opencode agents plugins directory community site'
+harvest_hint: Static docs page (also .md variant https://opencode.ai/v1/docs/ecosystem.md); read by hand
+  for GitHub links.
+scans:
+- on: 2026-12-06
+  method: manual
+  coverage: sample
+  found: 0
+  by: aggregators-track agent
+  note: 'checked live today: landing page, llms.txt/robots/sitemap and entry points'

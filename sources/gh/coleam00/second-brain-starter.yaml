@@ -1,0 +1,17 @@
+id: gh:coleam00/second-brain-starter
+name: second-brain-starter
+url: https://github.com/coleam00/second-brain-starter
+type: project
+description: Build your own AI Second Brain with Claude Code - a skill that generates a personalized PRD
+  for a proactive, persistent AI assistant
+kinds: [skill]
+platforms: [claude-code]
+access: free
+popularity: {stars: 927, as_of: 2026-12-06}
+license: unknown
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'search:web ''second brain Claude Code Obsidian starter kit'''}
+harvest_hint: git clone (shallow); whole-repository ingredient written by ingredient import
+notes: no license file detected by GitHub; last push 2026-06-09; a single skill that writes a PRD for
+  your own second brain, not a ready system; skills track

@@ -1,0 +1,19 @@
+id: gh:nexscope-ai/ecommerce-skills
+name: nexscope-ai/eCommerce-Skills
+url: https://github.com/nexscope-ai/eCommerce-Skills
+type: collection
+description: '~160 e-commerce skills: product research, marketing automation, operations.'
+kinds: [skill]
+platforms: [agent-skills]
+access: free
+size: ~162 SKILL.md (2026-12-06)
+popularity: {stars: 1630, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github '--topic claude-code-skills --sort stars --limit 50'
+harvest_hint: <skill>/SKILL.md at root
+notes: last push 2026-12-04

@@ -1,0 +1,17 @@
+id: gh:petrkindlmann/qa-skills
+name: petrkindlmann/qa-skills
+url: https://github.com/petrkindlmann/qa-skills
+type: collection
+description: 50 QA and testing skills.
+kinds: [skill]
+platforms: [agent-skills]
+access: free
+size: ~50 SKILL.md (2026-12-06)
+popularity: {stars: 324, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'search:github ''--topic agentskills --sort stars --limit 50'''}
+harvest_hint: skills/*/SKILL.md
+notes: last push 2026-11-16

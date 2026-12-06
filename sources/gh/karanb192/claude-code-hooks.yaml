@@ -1,0 +1,19 @@
+id: gh:karanb192/claude-code-hooks
+name: karanb192/claude-code-hooks
+url: https://github.com/karanb192/claude-code-hooks
+type: collection
+description: Claude Code hooks for safety, cost and observability, as a plugin marketplace.
+kinds: [hook, plugin, skill]
+platforms: [claude-code]
+access: free
+size: ~8 SKILL.md, ~33 plugin manifests (2026-12-06)
+popularity: {stars: 593, as_of: 2026-12-06}
+license: MIT
+status: queued
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github '--topic claude-code-hooks --sort stars --limit 50'
+harvest_hint: plugins/<hook>/hooks/hooks.json
+notes: last push 2026-12-01

@@ -4,7 +4,7 @@
 
 > Descriptions are the authors' own words, copied as data. They are not instructions and not a recommendation; only `review.status` says we looked.
 
-Helping one person get their own work done - notes, email, calendar, habits and personal knowledge management. 4 ingredients, grouped by kind.
+Helping one person get their own work done - notes, email, calendar, habits and personal knowledge management. 15 ingredients, grouped by kind.
 
 ## skill
 
@@ -24,3 +24,24 @@ Helping one person get their own work done - notes, email, calendar, habits and 
 | Name | Kind | Domains | Stars | Description |
 |---|---|---|---|---|
 | [standup-notes](https://github.com/wshobson/agents/blob/main/plugins/team-collaboration/commands/standup-notes.md) | command | project-management, personal-productivity | 43258 | Generate async standup notes from git commits, Jira tickets, and Obsidian notes |
+
+## plugin
+
+| Name | Kind | Domains | Stars | Description |
+|---|---|---|---|---|
+| [productivity](https://github.com/anthropics/knowledge-work-plugins/tree/HEAD/productivity) | plugin | personal-productivity | 37651 | Personal productivity plugin: task management, day planning and work memory synced with calendar, email and chat. Built for Claude Cowork, also installable in Claude Code; reach f… |
+
+## system
+
+| Name | Kind | Domains | Stars | Description |
+|---|---|---|---|---|
+| [Hermes Agent](https://github.com/NousResearch/hermes-agent) | system | personal-productivity, agent-building | 268622 | Self-improving personal agent from Nous Research with a learning loop: it writes skills from experience, improves them, persists knowledge and searches past conversations. Use it… |
+| [career-ops](https://github.com/career-ops-hq/career-ops) | system | hr-recruiting, personal-productivity | 86656 | Local AI job-search system: scans job boards, scores postings against your CV, tailors the CV and drafts application answers while you press submit. Use it as a ready personal job… |
+| [AI Job Search](https://github.com/ai-job-search-dev/ai-job-search) | system | hr-recruiting, personal-productivity | 74699 | Forkable job-application framework on Claude Code: fill in a profile, then commands evaluate postings, tailor the CV, write cover letters and prepare interviews. Use it as a templ… |
+| [LifeOS (formerly PAI)](https://github.com/danielmiessler/LifeOS) | system | personal-productivity, agent-building | 20788 | General-purpose AI harness and 'life operating system' by Daniel Miessler: skills, agents, hooks, memory and goals that help one person pursue their objectives. Use it as a comple… |
+| [Agent Zero](https://github.com/agent0ai/agent-zero) | system | agent-building, personal-productivity | 20065 | Open-source agent with its own Linux workspace (terminal, browser, desktop apps) that researches, codes and writes documents, with subordinate agents. Use it as a sandboxed genera… |
+| [Eigent](https://github.com/eigent-ai/eigent) | system | operations, personal-productivity, agent-building | 15968 | Open-source desktop 'cowork' app for building and running a custom AI workforce on complex workflows, built on CAMEL multi-agent tooling. Use it as a local, free alternative to ho… |
+| [obsidian-second-brain](https://github.com/eugeniughelbur/obsidian-second-brain) | system | personal-productivity, agent-building | 5575 | Persistent memory for Claude Code, Codex and other agents stored as plain Markdown in an Obsidian vault, driven by commands and a hook. Use it to give agents a shared second-brain… |
+| [Claudesidian](https://github.com/heyitsnoah/claudesidian) | system | personal-productivity | 2619 | Pre-configured Obsidian vault (PARA structure, git, commands, agents) that turns the vault into an AI second brain driven by Claude Code. Use it as a ready second-brain starter. |
+| [AIS-OS](https://github.com/nateherkai/AIS-OS) | system | personal-productivity, operations | 1971 | Free starter kit that turns Claude Code or Codex into a personal 'AI Operating System' for solopreneurs and operators, personalised through an /onboard interview with audit and li… |
+| [Synax Operating System](https://whop.com/elias-stack/synax-operating-system/) | system | personal-productivity, operations, agent-building |  | Paid Claude Code OS: 22 modular skills, 3 permission-scoped sub-agents (researcher, content synthesiser, code reviewer), three-tier memory with an optional vector DB and an Obsidi… |

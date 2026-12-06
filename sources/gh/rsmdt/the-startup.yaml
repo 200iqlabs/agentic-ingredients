@@ -1,0 +1,19 @@
+id: gh:rsmdt/the-startup
+name: rsmdt/the-startup
+url: https://github.com/rsmdt/the-startup
+type: collection
+description: Claude Code commands, skills and agents for spec-driven delivery.
+kinds: [skill, agent, plugin]
+platforms: [claude-code]
+access: free
+size: ~34 SKILL.md, ~16 agent files, ~2 plugin manifests (2026-12-06)
+popularity: {stars: 589, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github '--topic claude-marketplace --sort stars --limit 50'
+harvest_hint: plugins/{start,team}
+notes: last push 2026-10-26

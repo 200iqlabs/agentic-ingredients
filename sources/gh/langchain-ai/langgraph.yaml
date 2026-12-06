@@ -1,0 +1,16 @@
+id: gh:langchain-ai/langgraph
+name: LangGraph
+url: https://github.com/langchain-ai/langgraph
+type: project
+description: Build resilient agents.
+kinds: [system]
+platforms: [langgraph]
+access: free
+popularity: {stars: 45899, as_of: 2026-12-06}
+license: MIT
+status: queued
+status_note: ''
+priority: low
+discovered: {on: 2026-12-06, via: known}
+harvest_hint: git clone (shallow); whole-repository ingredient written by ingredient import
+notes: last push 2026-12-06

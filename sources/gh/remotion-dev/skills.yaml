@@ -1,0 +1,17 @@
+id: gh:remotion-dev/skills
+name: remotion-dev/skills
+url: https://github.com/remotion-dev/skills
+type: vendor
+description: Remotion's official skills for programmatic video.
+kinds: [skill]
+platforms: [agent-skills]
+access: free
+size: ~14 SKILL.md (2026-12-06)
+popularity: {stars: 8857, as_of: 2026-12-06}
+license: unknown
+status: queued
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'gh:heilcheng/awesome-agent-skills; web:skills.sh'}
+harvest_hint: skills/*/SKILL.md
+notes: last push 2026-12-02

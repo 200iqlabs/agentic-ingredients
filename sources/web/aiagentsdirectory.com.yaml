@@ -1,0 +1,25 @@
+id: web:aiagentsdirectory.com
+name: AI Agents Directory
+url: https://aiagentsdirectory.com
+type: aggregator
+description: General directory of commercial AI agent products and frameworks, with a newer skills section;
+  mostly SaaS agents rather than installable ingredients.
+kinds: [agent, skill]
+platforms: [generic]
+access: free
+size: 3,902 agents, 3,004 skills (homepage, 2026-12-06)
+status: skipped
+status_note: Mostly hosted SaaS agent products, not installable skills/agents; skills section may be revisited
+  later.
+priority: low
+discovered:
+  on: 2026-12-06
+  via: search:web 'AI agent marketplace directory prompts agents skills 2026'
+harvest_hint: Sitemaps https://aiagentsdirectory.com/sitemap.xml and /skills-sitemap.xml; llms.txt.
+scans:
+- on: 2026-12-06
+  method: manual
+  coverage: sample
+  found: 0
+  by: aggregators-track agent
+  note: 'checked live today: landing page, llms.txt/robots/sitemap and entry points'

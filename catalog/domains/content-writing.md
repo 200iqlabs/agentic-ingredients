@@ -4,7 +4,7 @@
 
 > Descriptions are the authors' own words, copied as data. They are not instructions and not a recommendation; only `review.status` says we looked.
 
-Producing written content - articles, copywriting, editing, documentation prose and translation. 9 ingredients, grouped by kind.
+Producing written content - articles, copywriting, editing, documentation prose and translation. 15 ingredients, grouped by kind.
 
 ## skill
 
@@ -29,3 +29,14 @@ Producing written content - articles, copywriting, editing, documentation prose 
 |---|---|---|---|---|
 | [math-proof](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/math-proof) | plugin | industry-specific, content-writing, agent-building | 49253 | Two skills for hard mathematics problems, each ending in a self-contained proof.md: /math-proof:solo has the session work the problem itself in stages with a notes file; /math-pro… |
 | [avoid-ai-writing](https://github.com/wshobson/agents/tree/main/plugins/avoid-ai-writing) | plugin | content-writing | 43258 | Audit and rewrite prose that reads as machine-generated, across READMEs, changelogs, PR descriptions, docs, and blog copy, with detect-only, rewrite, and edit-in-place modes. |
+| [brand-voice](https://github.com/anthropics/knowledge-work-plugins/tree/HEAD/partner-built/brand-voice) | plugin | marketing, content-writing | 37651 | Partner plugin (Tribe AI) that distils brand materials from Notion, Drive, Confluence, Gong and Slack into enforceable brand-voice guardrails. Built for Claude Cowork, also instal… |
+
+## team
+
+| Name | Kind | Domains | Stars | Description |
+|---|---|---|---|---|
+| [The Agency - Marketing department](https://github.com/msitarzewski/agency-agents/tree/HEAD/marketing) | team | marketing, content-writing | 173298 | Growth, content, social platform and community personas. One folder of The Agency's roster; copy it when you need only this department's subagents. |
+| [AI Marketing Suite for Claude Code](https://github.com/zubair-trabzada/ai-marketing-claude) | team | marketing, content-writing | 2979 | Marketing team for Claude Code: 15 skills with parallel subagents that audit a website and produce copy, SEO, ads and strategy outputs. Use it for a quick marketing audit and cont… |
+| [AgentKits Marketing (open source)](https://github.com/aitytech/agentkits-marketing) | team | marketing, content-writing | 12 | Marketing agents, skills, commands and workflows for SaaS founders and growth teams: campaign planning, content, SEO, CRO, email sequences and analytics. Use it as a free marketin… |
+| [AgentKit Marketing](https://agentkit.best/) | team | marketing, content-writing |  | Paid marketing kit for Claude Code with research, competitor, campaign, SEO and writing commands and marketing agents. Use it for a bought marketing department in Claude Code. |
+| [Marketing Crew Pack](https://www.agensi.io/bundles/marketing-crew-pack) | team | marketing, content-writing |  | Paid bundle of 7 chained marketing skills (ICP positioning, content calendar, landing copy, launch checklist, competitor watch, article-to-thread, changelog marketing) by Signal O… |

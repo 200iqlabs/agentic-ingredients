@@ -1,0 +1,23 @@
+id: web:agentskills.io
+name: Agent Skills (open standard)
+url: https://agentskills.io
+type: vendor
+description: Home of the open Agent Skills (SKILL.md) specification - overview, spec and list of compatible
+  agents; not a catalog of skills.
+kinds: [skill]
+platforms: [agent-skills]
+access: free
+popularity: {stars: 27905, as_of: 2026-12-06}
+license: Apache-2.0
+status: out-of-scope
+status_note: Specification site, not an aggregator; useful as reference for the SKILL.md format only.
+priority: low
+discovered: {on: 2026-12-06, via: known}
+harvest_hint: Docs site (redirects to /home); spec repo gh:agentskills/agentskills.
+scans:
+- on: 2026-12-06
+  method: manual
+  coverage: sample
+  found: 0
+  by: aggregators-track agent
+  note: 'checked live today: landing page, llms.txt/robots/sitemap and entry points'

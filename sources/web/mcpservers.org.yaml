@@ -1,0 +1,21 @@
+id: web:mcpservers.org
+name: mcpservers.org
+url: https://mcpservers.org
+type: aggregator
+description: Directory of MCP servers (also lists some skill tools).
+kinds: [mcp-server]
+access: free
+status: out-of-scope
+status_note: 'MCP server registry; individual MCP servers are not harvested in v1 (contract: MCP servers
+  out of scope for mass harvest).'
+priority: low
+discovered: {on: 2026-12-06, via: known}
+harvest_hint: Cloudflare challenge (HTTP 403) on 2026-12-06; sitemap https://mcpservers.org/sitemap.xml
+  advertised in robots.txt.
+scans:
+- on: 2026-12-06
+  method: manual
+  coverage: sample
+  found: 0
+  by: aggregators-track agent
+  note: 'checked live today: landing page, llms.txt/robots/sitemap and entry points'

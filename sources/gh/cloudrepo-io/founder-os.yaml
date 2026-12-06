@@ -1,0 +1,18 @@
+id: gh:cloudrepo-io/founder-os
+name: founder-os
+url: https://github.com/cloudrepo-io/founder-os
+type: project
+description: Run your company with an AI team. No complex tooling—just markdown files and Claude.
+kinds: [team]
+platforms: [claude-code]
+access: free
+popularity: {stars: 25, as_of: 2026-12-06}
+license: MIT
+status: queued
+status_note: ''
+priority: low
+discovered:
+  on: 2026-12-06
+  via: search:web '"Claude Code" "operating system" for founders kit'
+harvest_hint: git clone (shallow); whole-repository ingredient written by ingredient import
+notes: last push 2026-02-05

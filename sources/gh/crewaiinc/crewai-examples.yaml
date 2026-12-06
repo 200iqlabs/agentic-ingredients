@@ -1,0 +1,16 @@
+id: gh:crewaiinc/crewai-examples
+name: CrewAI examples
+url: https://github.com/crewAIInc/crewAI-examples
+type: collection
+description: A collection of examples that show how to use CrewAI framework to automate workflows.
+kinds: [workflow]
+platforms: [crewai]
+access: free
+popularity: {stars: 6165, as_of: 2026-12-06}
+license: unknown
+status: skipped
+status_note: archived on GitHub; examples of crews (marketing, trip planner, etc.) for old crewAI versions
+  - revisit only if crew templates are wanted
+discovered: {on: 2026-12-06, via: known}
+harvest_hint: git clone (shallow); whole-repository ingredient written by ingredient import
+notes: no license file detected by GitHub; archived on GitHub; last push 2026-04-20

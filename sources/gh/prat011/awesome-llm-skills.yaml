@@ -1,0 +1,19 @@
+id: gh:prat011/awesome-llm-skills
+name: Prat011/awesome-llm-skills
+url: https://github.com/Prat011/awesome-llm-skills
+type: awesome-list
+description: List of LLM and agent skills with copies of Anthropic example skills.
+kinds: [skill]
+platforms: [agent-skills]
+access: free
+size: ~31 SKILL.md (2026-12-06)
+popularity: {stars: 1904, as_of: 2026-12-06}
+license: unknown
+status: skipped
+status_note: copies of anthropics/skills
+priority: low
+discovered: {on: 2026-12-06, via: 'search:github ''awesome claude code --sort stars --limit 50'''}
+harvest_hint: <skill>/SKILL.md copies
+leads_to: ['gh:anthropics/skills', 'gh:lackeyjb/playwright-skill', 'gh:mhattingpete/claude-skills-marketplace',
+  'gh:obra/superpowers']
+notes: copies of anthropics/skills; last push 2026-07-14

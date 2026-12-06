@@ -1,0 +1,25 @@
+id: web:skillsmp.com
+name: SkillsMP (Agent Skills Marketplace)
+url: https://skillsmp.com
+type: aggregator
+description: Large directory that auto-indexes SKILL.md skills from public GitHub repos (min. 2 stars)
+  with category, star and freshness filters.
+kinds: [skill]
+platforms: [agent-skills, claude-code, codex]
+access: free
+size: self-reported 2,000,000+ skills (third-party pages, 2026); not verified - site blocked us
+status: discovered
+status_note: Cloudflare challenge (HTTP 403 'Just a moment...') for curl and WebFetch on 2026-12-06; counts
+  come from search snippets only.
+priority: high
+discovered: {on: 2026-12-06, via: known}
+harvest_hint: 'Documented REST API needing a Bearer API key: GET https://skillsmp.com/api/v1/skills/search?q=,
+  /api/v1/skills/ai-search?q= (docs: https://skillsmp.com/docs/api, developer portal /developers). Needs
+  an account/API key (operator decision) or a real browser. Origins are GitHub repos.'
+scans:
+- on: 2026-12-06
+  method: manual
+  coverage: sample
+  found: 0
+  by: aggregators-track agent
+  note: 'checked live today: landing page, llms.txt/robots/sitemap and entry points'

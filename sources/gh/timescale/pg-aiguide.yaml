@@ -1,0 +1,19 @@
+id: gh:timescale/pg-aiguide
+name: timescale/pg-aiguide
+url: https://github.com/timescale/pg-aiguide
+type: vendor
+description: MCP server and Claude plugin with Postgres skills and docs.
+kinds: [skill, plugin, mcp-server]
+platforms: [claude-code]
+access: free
+size: ~11 SKILL.md, ~1 plugin manifests, ~1 Cursor .mdc rules (2026-12-06)
+popularity: {stars: 1892, as_of: 2026-12-06}
+license: Apache-2.0
+status: discovered
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github '--topic claude-code-plugins --sort stars --limit 50'
+harvest_hint: skills/*/SKILL.md
+notes: last push 2026-12-06

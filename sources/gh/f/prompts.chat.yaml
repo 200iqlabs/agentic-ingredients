@@ -1,0 +1,16 @@
+id: gh:f/prompts.chat
+name: f/prompts.chat
+url: https://github.com/f/prompts.chat
+type: project
+description: 'Listed by web:claudemarketplaces.com. Repository description (author''s text): f.k.a. Awesome
+  ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host
+  for your organization with complete privacy.'
+kinds: [plugin, skill]
+access: free
+popularity: {stars: 179338, as_of: 2026-12-06}
+license: unknown
+status: discovered
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'web:claudemarketplaces.com'}
+notes: last push 2026-12-06T07:14:06Z; also listed by web:claudeskills.info

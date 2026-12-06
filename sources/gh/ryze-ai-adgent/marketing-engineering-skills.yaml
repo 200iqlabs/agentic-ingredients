@@ -1,0 +1,19 @@
+id: gh:ryze-ai-adgent/marketing-engineering-skills
+name: Ryze-AI-Adgent/marketing-engineering-skills
+url: https://github.com/Ryze-AI-Adgent/marketing-engineering-skills
+type: collection
+description: 49 marketing skills for ads, analytics and account reviews.
+kinds: [skill, plugin]
+platforms: [agent-skills, claude-code]
+access: free
+size: ~49 SKILL.md, ~1 plugin manifests (2026-12-06)
+popularity: {stars: 9119, as_of: 2026-12-06}
+license: unknown
+status: discovered
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github '--topic claude-skills --sort stars --limit 50'
+harvest_hint: skills/*/SKILL.md
+notes: last push 2026-12-03

@@ -1,0 +1,20 @@
+id: gh:centminmod/my-claude-code-setup
+name: centminmod/my-claude-code-setup
+url: https://github.com/centminmod/my-claude-code-setup
+type: collection
+description: Starter Claude Code configuration with a CLAUDE.md memory bank, commands and agents.
+kinds: [template, skill, agent, command]
+platforms: [claude-code]
+access: free
+size: ~7 SKILL.md, ~6 agent files, ~20 command files (2026-12-06)
+popularity: {stars: 2758, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github '--topic subagents --sort stars --limit 50'; search:github 'subagents claude code
+    --stars=>500'
+harvest_hint: .claude/{skills,agents,commands}
+notes: last push 2026-11-23

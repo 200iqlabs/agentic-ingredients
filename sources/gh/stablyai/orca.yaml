@@ -1,0 +1,16 @@
+id: gh:stablyai/orca
+name: stablyai/orca
+url: https://github.com/stablyai/orca
+type: project
+description: 'Listed by web:claudeskills.info. Repository description (author''s text): Orca lets you
+  run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop,
+  mobile and remote runtime.'
+kinds: [skill]
+access: free
+popularity: {stars: 158879, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'web:claudeskills.info'}
+notes: last push 2026-12-06T08:11:21Z

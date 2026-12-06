@@ -1,0 +1,24 @@
+id: gh:behisecc/awesome-claude-skills
+name: BehiSecc/awesome-claude-skills
+url: https://github.com/BehiSecc/awesome-claude-skills
+type: awesome-list
+description: Curated list of Claude Skills.
+kinds: [skill]
+platforms: [agent-skills]
+access: free
+size: 3 files, no recognised ingredient files (README list) (2026-12-06)
+popularity: {stars: 10534, as_of: 2026-12-06}
+license: unknown
+status: queued
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github 'skills claude in:name --sort stars --limit 50'
+harvest_hint: README.md
+leads_to: ['gh:anthropics/skills', 'gh:borghei/claude-skills', 'gh:cbrock84/headcount', 'gh:composiohq/awesome-claude-skills',
+  'gh:coreyhaines31/marketingskills', 'gh:deanpeters/product-manager-skills', 'gh:gooseworks-ai/goose-skills',
+  'gh:hashicorp/agent-skills', 'gh:jeffallan/claude-skills', 'gh:laolaoshiren/claude-code-skills-zh',
+  'gh:mhattingpete/claude-skills-marketplace', 'gh:mohitagw15856/pm-claude-skills', 'gh:obra/superpowers',
+  'gh:sergebulaev/linkedin-skills', 'gh:trailofbits/skills', 'gh:wondelai/skills', 'gh:ykdojo/claude-code-tips']
+notes: last push 2026-11-02

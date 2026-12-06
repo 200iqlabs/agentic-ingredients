@@ -1,0 +1,16 @@
+id: gh:kajisho5/ffmpeg-skill
+name: kajisho5/ffmpeg-skill
+url: https://github.com/kajisho5/ffmpeg-skill
+type: collection
+description: 'Listed by web:geminicli.com/extensions. Repository description (author''s text): Local video
+  editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude
+  Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.'
+kinds: [plugin]
+access: free
+popularity: {stars: 14578, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'web:geminicli.com/extensions'}
+notes: last push 2026-12-05T21:39:14Z

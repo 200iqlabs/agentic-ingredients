@@ -1,0 +1,18 @@
+id: gh:vercel-labs/agent-skills
+name: vercel-labs/agent-skills
+url: https://github.com/vercel-labs/agent-skills
+type: vendor
+description: Vercel's official agent skills (React/Next.js best practices, composition patterns, deploy
+  to Vercel).
+kinds: [skill]
+platforms: [agent-skills]
+access: free
+size: ~9 SKILL.md (2026-12-06)
+popularity: {stars: 35504, as_of: 2026-12-06}
+license: unknown
+status: queued
+status_note: ''
+priority: high
+discovered: {on: 2026-12-06, via: 'known; web:skills.sh'}
+harvest_hint: skills/*/SKILL.md
+notes: last push 2026-11-20

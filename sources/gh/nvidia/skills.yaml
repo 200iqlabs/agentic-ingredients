@@ -6,8 +6,16 @@ description: Repository of plugin nvidia-skills listed in gh:anthropics/claude-p
   the right NVIDIA skill for GPU acceleration, CUDA, AI agents, data loading, training, inference, robotics,
   Physical AI, Omniverse, simulation, and other NVIDIA-powered workflows.
 kinds: [plugin]
+platforms: [agent-skills, claude-code, codex]
 access: free
+size: ~707 SKILL.md, ~8 agent files, ~2 command files, ~20 plugin manifests (2026-12-06)
+popularity: {stars: 4357, as_of: 2026-12-06}
+license: Apache-2.0
 status: discovered
 status_note: ''
-discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+priority: high
+discovered:
+  on: 2026-12-06
+  via: gh:anthropics/claude-plugins-official; gh:voltagent/awesome-agent-skills
 harvest_hint: git clone; listed as a plugin in a marketplace.json
+notes: last push 2026-12-05

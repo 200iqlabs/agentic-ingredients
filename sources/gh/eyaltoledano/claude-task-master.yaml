@@ -1,0 +1,17 @@
+id: gh:eyaltoledano/claude-task-master
+name: Taskmaster AI
+url: https://github.com/eyaltoledano/claude-task-master
+type: project
+description: An AI-powered task-management system you can drop into Cursor, Lovable, Windsurf, Roo, and
+  others.
+kinds: [system, command, mcp-server]
+platforms: [claude-code, cursor, windsurf, generic]
+access: free
+popularity: {stars: 28597, as_of: 2026-12-06}
+license: unknown
+status: queued
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: known}
+harvest_hint: git clone (shallow); whole-repository ingredient written by ingredient import
+notes: GitHub reports NOASSERTION (custom license text); last push 2026-12-02

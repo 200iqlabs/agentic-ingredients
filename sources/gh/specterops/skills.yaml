@@ -1,0 +1,17 @@
+id: gh:specterops/skills
+name: SpecterOps/skills
+url: https://github.com/SpecterOps/skills
+type: vendor
+description: SpecterOps security skills (BloodHound, reporting) as plugins.
+kinds: [skill, agent, plugin]
+platforms: [claude-code]
+access: free
+size: ~81 SKILL.md, ~3 agent files, ~49 plugin manifests (2026-12-06)
+popularity: {stars: 752, as_of: 2026-12-06}
+license: Apache-2.0
+status: discovered
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'search:github ''skills marketplace --sort stars --limit 50'''}
+harvest_hint: plugins/<plugin>/skills
+notes: last push 2026-12-01

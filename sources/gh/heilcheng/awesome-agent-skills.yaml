@@ -1,0 +1,29 @@
+id: gh:heilcheng/awesome-agent-skills
+name: heilcheng/awesome-agent-skills
+url: https://github.com/heilcheng/awesome-agent-skills
+type: awesome-list
+description: Tutorials, guides and directories for agent skills.
+kinds: [skill]
+platforms: [agent-skills]
+access: free
+size: 93 files, no recognised ingredient files (README list) (2026-12-06)
+popularity: {stars: 6468, as_of: 2026-12-06}
+license: MIT
+status: queued
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github 'awesome agent skills --sort stars --limit 50'
+harvest_hint: README.md
+leads_to: ['gh:agricidaniel/claude-seo', 'gh:anthropics/skills', 'gh:binance/binance-skills-hub', 'gh:callstackincubator/agent-skills',
+  'gh:cbrock84/headcount', 'gh:clickhouse/agent-skills', 'gh:cloudflare/skills', 'gh:coreyhaines31/marketingskills',
+  'gh:deanpeters/product-manager-skills', 'gh:dpearson2699/swift-ios-skills', 'gh:expo/skills', 'gh:garrytan/gstack',
+  'gh:getsentry/skills', 'gh:google-gemini/gemini-skills', 'gh:google-labs-code/stitch-skills', 'gh:gooseworks-ai/goose-skills',
+  'gh:hashicorp/agent-skills', 'gh:hesreallyhim/awesome-claude-code', 'gh:huggingface/skills', 'gh:karanb192/awesome-claude-skills',
+  'gh:kkkkhazix/khazix-skills', 'gh:lackeyjb/playwright-skill', 'gh:laolaoshiren/claude-code-skills-zh',
+  'gh:leonxlnx/taste-skill', 'gh:mhattingpete/claude-skills-marketplace', 'gh:microsoft/skills', 'gh:muratcankoylan/agent-skills-for-context-engineering',
+  'gh:mvanhorn/last30days-skill', 'gh:openai/skills', 'gh:phuryn/pm-skills', 'gh:remotion-dev/skills',
+  'gh:sergebulaev/linkedin-skills', 'gh:supabase/agent-skills', 'gh:trailofbits/skills', 'gh:vercel-labs/agent-skills',
+  'gh:vercel-labs/skills', 'gh:voltagent/awesome-agent-skills', 'gh:voltagent/awesome-openclaw-skills']
+notes: last push 2026-11-30

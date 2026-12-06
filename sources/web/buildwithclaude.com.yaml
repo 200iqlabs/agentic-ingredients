@@ -1,0 +1,26 @@
+id: web:buildwithclaude.com
+name: Build with Claude
+url: https://buildwithclaude.com
+type: aggregator
+description: 'Plugin marketplace and directory for Claude Code by davepoon: own curated subagents, commands
+  and hooks plus a large index of community skills and MCP servers.'
+kinds: [plugin, agent, command, skill, hook, mcp-server]
+platforms: [claude-code]
+access: free
+size: 'homepage: 38.4K skills, 10.4K MCP, 117 subagents, 177 commands (2026-12-06)'
+popularity: {stars: 3834, as_of: 2026-12-06}
+license: MIT
+status: queued
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'search:web ''claude code subagents directory website'''}
+harvest_hint: 'Next.js site, no public API or llms.txt found (llms.txt 404). Curated content lives in
+  gh:davepoon/buildwithclaude (git clone: plugins/, agents, commands, hooks, .claude-plugin/marketplace.json);
+  the large skills/MCP index is scraped from elsewhere - read the repo, not the site.'
+scans:
+- on: 2026-12-06
+  method: manual
+  coverage: sample
+  found: 0
+  by: aggregators-track agent
+  note: 'checked live today: landing page, llms.txt/robots/sitemap and entry points'

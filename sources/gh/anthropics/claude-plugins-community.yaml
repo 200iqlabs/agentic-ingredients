@@ -1,0 +1,21 @@
+id: gh:anthropics/claude-plugins-community
+name: anthropics/claude-plugins-community
+url: https://github.com/anthropics/claude-plugins-community
+type: vendor
+description: Read-only mirror of Anthropic's community plugin marketplace for Claude Cowork and Claude
+  Code.
+kinds: [skill, plugin]
+platforms: [claude-code, claude-apps]
+access: free
+size: ~32 SKILL.md, ~6 plugin manifests (2026-12-06)
+popularity: {stars: 4984, as_of: 2026-12-06}
+license: Apache-2.0
+status: queued
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github 'plugin marketplace claude --sort stars --limit 50'
+harvest_hint: 4 marketplace.json files; most entries point to external repos - follow marketplace sources
+notes: entries are mostly pointers; harvest marketplace entries and record external origins as sources;
+  last push 2026-12-03

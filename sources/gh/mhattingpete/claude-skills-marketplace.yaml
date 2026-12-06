@@ -1,0 +1,19 @@
+id: gh:mhattingpete/claude-skills-marketplace
+name: mhattingpete/claude-skills-marketplace
+url: https://github.com/mhattingpete/claude-skills-marketplace
+type: collection
+description: Small marketplace of software-engineering skills (git, testing, documentation).
+kinds: [skill, agent, command, plugin]
+platforms: [claude-code]
+access: free
+size: ~18 SKILL.md, ~2 agent files, ~1 command files, ~4 plugin manifests (2026-12-06)
+popularity: {stars: 700, as_of: 2026-12-06}
+license: Apache-2.0
+status: discovered
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github 'skills claude in:name --sort stars --limit 50'
+harvest_hint: <plugin>-plugin/skills
+notes: last push 2026-07-25

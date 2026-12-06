@@ -1,0 +1,17 @@
+id: web:gumroad.com
+name: Gumroad
+url: https://gumroad.com/discover?query=claude%20code%20agents
+type: marketplace
+description: Creator shop platform; several Claude Code agent teams and OS kits are sold by individual
+  sellers.
+kinds: [team, system]
+platforms: [claude-code]
+access: mixed
+status: partial
+status_note: discover search is JS-rendered and returned no listings to fetch; only seller pages found
+  through web search are recorded - needs a browser
+discovered:
+  on: 2026-12-06
+  via: search:web 'buy Claude Code agent team kit department agents gumroad'
+harvest_hint: by hand (product page)
+notes: ''

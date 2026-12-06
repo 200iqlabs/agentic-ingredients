@@ -1,0 +1,24 @@
+id: web:cursor.directory
+name: Cursor Directory
+url: https://cursor.directory
+type: aggregator
+description: Community directory of Cursor plugins, rules (.mdc) and MCP servers; data repo moved to cursor/community-plugins.
+kinds: [plugin, template, mcp-server, skill]
+platforms: [cursor, windsurf]
+access: free
+popularity: {stars: 4026, as_of: 2026-12-06}
+status: discovered
+status_note: Vercel Security Checkpoint (HTTP 429) on 2026-12-06 for curl and WebFetch; site content not
+  read.
+priority: normal
+discovered: {on: 2026-12-06, via: known}
+harvest_hint: Data repo gh:cursor/community-plugins (gh:leerob/directories redirects there; 4,026 stars,
+  pushed 2026-12-01) - submissions are via the site, so the repo may not hold all data; check repo layout
+  via gh api. Site itself needs a real-browser fetcher.
+scans:
+- on: 2026-12-06
+  method: manual
+  coverage: sample
+  found: 0
+  by: aggregators-track agent
+  note: 'checked live today: landing page, llms.txt/robots/sitemap and entry points'

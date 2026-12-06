@@ -1,0 +1,19 @@
+id: gh:onewave-ai/claude-skills
+name: OneWave-AI/claude-skills
+url: https://github.com/OneWave-AI/claude-skills
+type: collection
+description: 200+ skills for sales, marketing, design and engineering.
+kinds: [skill]
+platforms: [agent-skills]
+access: free
+size: ~233 SKILL.md, ~3 plugin manifests (2026-12-06)
+popularity: {stars: 459, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github 'skills claude in:name --sort stars --limit 50'
+harvest_hint: <skill>/SKILL.md at root
+notes: last push 2026-12-04

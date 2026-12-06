@@ -1,0 +1,18 @@
+id: gh:bradagi/awesome-cli-coding-agents
+name: bradAGI/awesome-cli-coding-agents
+url: https://github.com/bradAGI/awesome-cli-coding-agents
+type: awesome-list
+description: Directory of terminal coding agents and harnesses.
+kinds: [system]
+platforms: [generic]
+access: free
+size: 7 files, no recognised ingredient files (README list) (2026-12-06)
+popularity: {stars: 1514, as_of: 2026-12-06}
+license: unknown
+status: discovered
+status_note: ''
+priority: low
+discovered: {on: 2026-12-06, via: 'search:github ''awesome claude code --sort stars --limit 50'''}
+harvest_hint: README.md
+leads_to: ['gh:anthropics/claude-code', 'gh:code-yeongyu/oh-my-openagent']
+notes: lists systems - other track; last push 2026-11-30

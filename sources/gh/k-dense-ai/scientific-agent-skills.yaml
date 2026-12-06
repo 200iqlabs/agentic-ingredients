@@ -1,0 +1,18 @@
+id: gh:k-dense-ai/scientific-agent-skills
+name: K-Dense-AI/scientific-agent-skills
+url: https://github.com/K-Dense-AI/scientific-agent-skills
+type: collection
+description: 'Library of ~180 agent skills for scientific research: bioinformatics, chemistry, databases,
+  lab tools and analysis.'
+kinds: [skill]
+platforms: [agent-skills]
+access: free
+size: ~177 SKILL.md, ~1 plugin manifests (2026-12-06)
+popularity: {stars: 59698, as_of: 2026-12-06}
+license: MIT
+status: queued
+status_note: ''
+priority: high
+discovered: {on: 2026-12-06, via: known}
+harvest_hint: skills/*/SKILL.md
+notes: renamed from K-Dense-AI/claude-scientific-skills; last push 2026-11-30

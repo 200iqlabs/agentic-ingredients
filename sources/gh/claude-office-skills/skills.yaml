@@ -1,0 +1,19 @@
+id: gh:claude-office-skills/skills
+name: claude-office-skills/skills
+url: https://github.com/claude-office-skills/skills
+type: collection
+description: ~135 practical skills for office tasks.
+kinds: [skill]
+platforms: [agent-skills]
+access: free
+size: ~137 SKILL.md, ~7 agent files, ~1 Cursor .mdc rules (2026-12-06)
+popularity: {stars: 605, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github 'skills claude in:name --sort stars --limit 50'
+harvest_hint: <skill>/SKILL.md at root
+notes: last push 2026-01-31

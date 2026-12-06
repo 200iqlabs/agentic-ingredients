@@ -1,0 +1,18 @@
+id: web:n8n.io
+name: n8n workflow templates
+url: https://n8n.io/workflows/
+type: marketplace
+description: Community template gallery of n8n automations, 9,658 in the AI category, some multi-agent
+  (coordinator + specialists).
+kinds: [workflow]
+platforms: [n8n]
+access: free
+size: 9,658 AI templates (2026-12-06)
+status: queued
+status_note: ''
+priority: low
+discovered:
+  on: 2026-12-06
+  via: search:web 'multi-agent workflow templates marketplace n8n crewai relevance ai'
+harvest_hint: n8n has a public templates API (api.n8n.io/templates/search) - filter for multi-agent
+notes: ''

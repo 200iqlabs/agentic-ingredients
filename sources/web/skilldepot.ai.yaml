@@ -1,0 +1,21 @@
+id: web:skilldepot.ai
+name: SkillDepot
+url: https://skilldepot.ai
+type: marketplace
+description: Skill marketplace named in a toolpilot listing (3,800+ skills claim).
+kinds: [skill]
+access: free
+status: dead
+status_note: https://skilldepot.ai returned HTTP 404 on 2026-12-06; real domain unknown.
+priority: low
+discovered:
+  on: 2026-12-06
+  via: search:web 'skills marketplace for AI agents playbooks OR skillhub OR mcpmarket'
+harvest_hint: None.
+scans:
+- on: 2026-12-06
+  method: manual
+  coverage: sample
+  found: 0
+  by: aggregators-track agent
+  note: 'checked live today: landing page, llms.txt/robots/sitemap and entry points'

@@ -1,0 +1,15 @@
+id: gh:morluto/rea
+name: morluto/rea
+url: https://github.com/morluto/rea
+type: project
+description: 'Listed by web:claudemarketplaces.com. Repository description (author''s text): Reverse engineer
+  anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools'
+kinds: [plugin]
+access: free
+popularity: {stars: 490767, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'web:claudemarketplaces.com'}
+notes: last push 2026-12-06T08:12:39Z

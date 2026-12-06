@@ -1,0 +1,19 @@
+id: gh:ciembor/agent-rules-books
+name: ciembor/agent-rules-books
+url: https://github.com/ciembor/agent-rules-books
+type: collection
+description: AGENTS.md rules and skills distilled from software-engineering books.
+kinds: [skill, template]
+platforms: [agent-skills, cursor, codex]
+access: free
+size: ~14 SKILL.md (2026-12-06)
+popularity: {stars: 3441, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github '--topic claude-code-skills --sort stars --limit 50'
+harvest_hint: <book>/ folders at root with SKILL.md and rules
+notes: last push 2026-09-10

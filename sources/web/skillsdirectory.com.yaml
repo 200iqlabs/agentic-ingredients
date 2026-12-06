@@ -1,0 +1,26 @@
+id: web:skillsdirectory.com
+name: Skills Directory
+url: https://www.skillsdirectory.com
+type: aggregator
+description: 'Security-first directory of SKILL.md skills: deduplicated index with an automated A-F security
+  grade and public scan report per skill.'
+kinds: [skill]
+platforms: [agent-skills, claude-code, claude-apps, codex, cursor, opencode]
+access: mixed
+size: 832,576 skills from 19,559 authors, all scanned (llms.txt, 2026-12-06)
+status: queued
+status_note: ''
+priority: high
+discovered:
+  on: 2026-12-06
+  via: search:web 'skills directory site for agent skills claudeskills OR skillhub'
+harvest_hint: 'REST API with free key (100 req/day): GET https://www.skillsdirectory.com/api/v1/skills?q=&securityGrade=A;
+  installer endpoint /api/registry/<slug>; docs /api-docs. Sitemap https://www.skillsdirectory.com/sitemap.xml
+  and llms.txt public. Security grade is a useful extra field for curation.'
+scans:
+- on: 2026-12-06
+  method: manual
+  coverage: sample
+  found: 0
+  by: aggregators-track agent
+  note: 'checked live today: landing page, llms.txt/robots/sitemap and entry points'

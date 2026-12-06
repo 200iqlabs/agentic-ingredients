@@ -1,0 +1,19 @@
+id: gh:mksglu/context-mode
+name: mksglu/context-mode
+url: https://github.com/mksglu/context-mode
+type: project
+description: Plugin that keeps tool output out of the agent's context window.
+kinds: [plugin, hook, skill]
+platforms: [claude-code, gemini-cli]
+access: free
+size: ~13 SKILL.md, ~6 plugin manifests, 2 gemini-extension.json (2026-12-06)
+popularity: {stars: 34881, as_of: 2026-12-06}
+license: unknown
+status: discovered
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github '--topic claude-code-plugins --sort stars --limit 50'; web:geminicli.com/extensions
+harvest_hint: plugins/claude-code
+notes: tool; license file present but not recognised by GitHub (NOASSERTION); last push 2026-12-06

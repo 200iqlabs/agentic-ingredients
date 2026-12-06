@@ -1,0 +1,19 @@
+id: gh:iannuttall/claude-agents
+name: iannuttall/claude-agents
+url: https://github.com/iannuttall/claude-agents
+type: collection
+description: Seven custom Claude Code subagents.
+kinds: [agent]
+platforms: [claude-code]
+access: free
+size: ~7 agent files (2026-12-06)
+popularity: {stars: 2038, as_of: 2026-12-06}
+license: MIT
+status: skipped
+status_note: archived
+priority: low
+discovered:
+  on: 2026-12-06
+  via: search:github 'subagents in:name,description --sort stars --limit 50'
+harvest_hint: agents/*.md
+notes: archived; last push 2025-07-25

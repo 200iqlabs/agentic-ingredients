@@ -1,0 +1,19 @@
+id: gh:gudastudio/skills
+name: GuDaStudio/skills
+url: https://github.com/GuDaStudio/skills
+type: collection
+description: Small skills collection whose content lives in git submodules.
+kinds: [skill]
+platforms: [agent-skills]
+access: free
+size: 16 files, no recognised ingredient files (README list) (2026-12-06)
+popularity: {stars: 2004, as_of: 2026-12-06}
+license: MIT
+status: skipped
+status_note: content in submodules; inactive since 2025-12
+priority: low
+discovered:
+  on: 2026-12-06
+  via: search:github 'agents collection claude --sort stars --limit 50'
+harvest_hint: skills are git submodules - tree API shows none
+notes: content in submodules; inactive since 2025-12; last push 2025-12-23

@@ -1,0 +1,22 @@
+id: web:claudemarket.ai
+name: Claude Market
+url: https://claudemarket.ai
+type: aggregator
+description: Claude Code marketplace/directory with blog round-ups of skills directories and marketplaces.
+kinds: [skill, plugin]
+platforms: [claude-code]
+access: free
+status: discovered
+status_note: Vercel Security Checkpoint (HTTP 429) for curl and WebFetch on 2026-12-06; contents not verified.
+priority: low
+discovered:
+  on: 2026-12-06
+  via: search:web 'best claude code plugin marketplaces directories 2026'
+harvest_hint: Unknown - blocked by bot protection; needs a real-browser fetcher.
+scans:
+- on: 2026-12-06
+  method: manual
+  coverage: sample
+  found: 0
+  by: aggregators-track agent
+  note: 'checked live today: landing page, llms.txt/robots/sitemap and entry points'

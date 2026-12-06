@@ -1,0 +1,20 @@
+id: gh:coreyhaines31/marketingskills
+name: coreyhaines31/marketingskills
+url: https://github.com/coreyhaines31/marketingskills
+type: collection
+description: '~50 marketing skills: CRO, copywriting, SEO, analytics, ads, growth.'
+kinds: [skill, plugin]
+platforms: [agent-skills, claude-code]
+access: free
+size: ~53 SKILL.md, ~2 plugin manifests (2026-12-06)
+popularity: {stars: 64619, as_of: 2026-12-06}
+license: MIT
+status: queued
+status_note: ''
+priority: high
+discovered:
+  on: 2026-12-06
+  via: search:github '--topic claude-skills --sort stars --limit 50'; search:github 'claude code framework
+    --stars=>1000'; web:skills.sh
+harvest_hint: skills/*/SKILL.md
+notes: last push 2026-12-05

@@ -1,0 +1,19 @@
+id: gh:ailabs-393/ai-labs-claude-skills
+name: ailabs-393/ai-labs-claude-skills
+url: https://github.com/ailabs-393/ai-labs-claude-skills
+type: collection
+description: npm package of 27 Claude skills.
+kinds: [skill]
+platforms: [agent-skills]
+access: free
+size: ~54 SKILL.md (2026-12-06)
+popularity: {stars: 479, as_of: 2026-12-06}
+license: MIT
+status: skipped
+status_note: inactive since 2025-11
+priority: low
+discovered:
+  on: 2026-12-06
+  via: search:github 'skills claude in:name --sort stars --limit 50'
+harvest_hint: dist/skills and packages/skills duplicate
+notes: inactive since 2025-11; last push 2025-11-11

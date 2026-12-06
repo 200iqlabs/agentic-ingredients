@@ -1,0 +1,19 @@
+id: gh:jeremylongshore/tons-of-skills-marketplace
+name: jeremylongshore/tons-of-skills-marketplace
+url: https://github.com/jeremylongshore/tons-of-skills-marketplace
+type: collection
+description: Very large plugin and skill marketplace (~590 plugins, ~5,700 SKILL.md) including SaaS packs.
+kinds: [skill, agent, command, plugin]
+platforms: [agent-skills, claude-code]
+access: free
+size: ~5738 SKILL.md, ~382 agent files, ~392 command files, ~592 plugin manifests (2026-12-06)
+popularity: {stars: 2975, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github '--topic claude-code-plugins --sort stars --limit 50'
+harvest_hint: plugins/saas-packs/, plugins/<group>/, skills/.curated/ (copies); 15 marketplace.json
+notes: formerly claude-code-plugins-plus-skills; much generated content; last push 2026-12-06

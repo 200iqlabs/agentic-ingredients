@@ -1,0 +1,17 @@
+id: gh:gamedev-skills/awesome-gamedev-agent-skills
+name: gamedev-skills/awesome-gamedev-agent-skills
+url: https://github.com/gamedev-skills/awesome-gamedev-agent-skills
+type: collection
+description: 79 game-development skills with a router for Godot, Unity, Unreal and game disciplines.
+kinds: [skill]
+platforms: [agent-skills]
+access: free
+size: ~80 SKILL.md (2026-12-06)
+popularity: {stars: 13575, as_of: 2026-12-06}
+license: Apache-2.0
+status: queued
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'search:github ''--topic skills --sort stars --limit 50'''}
+harvest_hint: skills/<engine-or-discipline>/*/SKILL.md
+notes: last push 2026-12-04

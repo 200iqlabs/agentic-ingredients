@@ -6,8 +6,16 @@ description: Repository of plugin mattpocock-skills listed in gh:anthropics/clau
   Pocock's agent skills for real engineering — grilling, spec/ticket flows, TDD, code review, domain modelling
   and more. Plug-and-play, not vibe coding.
 kinds: [plugin]
+platforms: [agent-skills]
 access: free
+size: ~40 SKILL.md, ~1 agent files, ~1 plugin manifests (2026-12-06)
+popularity: {stars: 340753, as_of: 2026-12-06}
+license: MIT
 status: discovered
 status_note: ''
-discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+priority: high
+discovered:
+  on: 2026-12-06
+  via: gh:anthropics/claude-plugins-official; gh:voltagent/awesome-agent-skills; web:skills.sh
 harvest_hint: git clone; listed as a plugin in a marketplace.json
+notes: last push 2026-12-05

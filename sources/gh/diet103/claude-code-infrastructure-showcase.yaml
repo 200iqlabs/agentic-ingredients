@@ -1,0 +1,17 @@
+id: gh:diet103/claude-code-infrastructure-showcase
+name: diet103/claude-code-infrastructure-showcase
+url: https://github.com/diet103/claude-code-infrastructure-showcase
+type: collection
+description: 'Claude Code infrastructure examples: skill auto-activation hooks, agents, commands.'
+kinds: [skill, agent, command, hook]
+platforms: [claude-code]
+access: free
+size: ~9 SKILL.md, ~9 agent files, ~4 command files (2026-12-06)
+popularity: {stars: 10060, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'search:github ''claude code hooks --sort stars --limit 50'''}
+harvest_hint: .claude/{skills,agents,commands,hooks}
+notes: last push 2026-07-13

@@ -1,0 +1,19 @@
+id: gh:sno-ai/sno-station-skills
+name: sno-ai/sno-station-skills
+url: https://github.com/sno-ai/sno-station-skills
+type: collection
+description: Skills for senior engineering habits from the Sno project.
+kinds: [skill, plugin]
+platforms: [agent-skills, claude-code]
+access: free
+size: ~52 SKILL.md, ~3 plugin manifests (2026-12-06)
+popularity: {stars: 876, as_of: 2026-12-06}
+license: Apache-2.0
+status: discovered
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github '--topic claude-code-skills --sort stars --limit 50'
+harvest_hint: skills/*, plugins/*
+notes: last push 2026-12-05

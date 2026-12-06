@@ -1,0 +1,19 @@
+id: gh:utkusen/sast-skills
+name: utkusen/sast-skills
+url: https://github.com/utkusen/sast-skills
+type: collection
+description: Agent skills for finding vulnerabilities in web and mobile apps.
+kinds: [skill]
+platforms: [agent-skills, claude-code]
+access: free
+size: ~32 SKILL.md (2026-12-06)
+popularity: {stars: 1402, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github 'agents collection claude --sort stars --limit 50'
+harvest_hint: sast-files/.claude/skills and sast-files/.agents/skills - same skills twice
+notes: last push 2026-10-23

@@ -1,0 +1,19 @@
+id: gh:paperclipai/paperclip
+name: paperclipai/paperclip
+url: https://github.com/paperclipai/paperclip
+type: project
+description: App for managing agents at work, with a skills and teams catalog.
+kinds: [system]
+platforms: [generic]
+access: free
+size: ~88 SKILL.md, ~20 agent files, ~3 plugin manifests, ~16 Cursor .mdc rules (2026-12-06)
+popularity: {stars: 119808, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github '--topic claude-skills --sort stars --limit 50'; known; web:claudeskills.info
+harvest_hint: packages/skills-catalog, packages/teams-catalog
+notes: system - other track; last push 2026-12-06

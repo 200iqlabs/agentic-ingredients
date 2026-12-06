@@ -1,0 +1,19 @@
+id: gh:jeffallan/claude-skills
+name: Jeffallan/claude-skills
+url: https://github.com/Jeffallan/claude-skills
+type: collection
+description: ~70 skills for full-stack developers packaged as one Claude Code plugin.
+kinds: [skill, agent, command, plugin]
+platforms: [claude-code]
+access: free
+size: ~73 SKILL.md, ~8 agent files, ~13 command files, ~1 plugin manifests (2026-12-06)
+popularity: {stars: 12612, as_of: 2026-12-06}
+license: MIT
+status: queued
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github '--topic claude-skills --sort stars --limit 50'
+harvest_hint: plugin/skills/*/SKILL.md, plugin/agents, plugin/commands
+notes: last push 2026-12-05

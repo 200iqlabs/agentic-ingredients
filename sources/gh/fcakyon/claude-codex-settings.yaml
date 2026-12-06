@@ -1,0 +1,19 @@
+id: gh:fcakyon/claude-codex-settings
+name: fcakyon/claude-codex-settings
+url: https://github.com/fcakyon/claude-codex-settings
+type: collection
+description: Claude Code, Codex and Cursor configs, plugins, hooks and skills.
+kinds: [skill, agent, command, plugin]
+platforms: [claude-code, codex, cursor]
+access: free
+size: ~137 SKILL.md, ~4 agent files, ~21 command files, ~177 plugin manifests (2026-12-06)
+popularity: {stars: 1225, as_of: 2026-12-06}
+license: Apache-2.0
+status: discovered
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github '--topic claude-code-plugin --sort stars --limit 50'
+harvest_hint: plugins/<plugin>/
+notes: last push 2026-12-05

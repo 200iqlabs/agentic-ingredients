@@ -1,0 +1,17 @@
+id: web:payhip.com/b-chkzp
+name: AI Agent Business Kit (Payhip)
+url: https://payhip.com/b/Chkzp
+type: marketplace
+description: Paid folder of five 'AI employees' for marketing and sales running in Claude Code or Claude
+  Desktop.
+kinds: [team]
+platforms: [claude-code, claude-apps]
+access: paid
+status: queued
+status_note: ''
+priority: low
+discovered:
+  on: 2026-12-06
+  via: search:web 'buy Claude Code agent team kit department agents gumroad'
+harvest_hint: by hand (product page)
+notes: ''

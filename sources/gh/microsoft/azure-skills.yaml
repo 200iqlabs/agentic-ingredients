@@ -8,7 +8,11 @@ description: 'Repository of plugin azure listed in gh:anthropics/claude-plugins-
   deployments, diagnosing infrastructure issues, and optimizing costs across 50+ Azure services.'
 kinds: [plugin]
 access: free
+popularity: {stars: 1693, as_of: 2026-12-06}
+license: MIT
 status: discovered
 status_note: ''
-discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+priority: normal
+discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official; web:skills.sh'}
 harvest_hint: git clone; listed as a plugin in a marketplace.json
+notes: last push 2026-12-04T16:26:27Z

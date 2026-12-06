@@ -1,0 +1,16 @@
+id: gh:runesleo/quietharness
+name: QuietHarness
+url: https://github.com/runesleo/quietharness
+type: project
+description: QuietHarness — AI 一人公司操作系统（AI One-Person Company OS）：机会研究、产品研发、内容生产、Agent 协作的开源工具与工作流。
+kinds: [system]
+platforms: [claude-code, generic]
+access: free
+popularity: {stars: 716, as_of: 2026-12-06}
+license: MIT
+status: queued
+status_note: ''
+priority: low
+discovered: {on: 2026-12-06, via: 'search:github ''company os agents --stars=>200'''}
+harvest_hint: git clone (shallow); whole-repository ingredient written by ingredient import
+notes: last push 2026-12-04

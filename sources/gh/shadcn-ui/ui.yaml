@@ -1,0 +1,16 @@
+id: gh:shadcn-ui/ui
+name: shadcn-ui/ui
+url: https://github.com/shadcn-ui/ui
+type: project
+description: 'Listed by web:claudeskills.info. Repository description (author''s text): Composable, accessible
+  components with thoughtful defaults. Build your own component library with code you can customize, extend,
+  and make your own.'
+kinds: [skill]
+access: free
+popularity: {stars: 130053, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'web:claudeskills.info'}
+notes: last push 2026-12-05T09:29:38Z

@@ -1,0 +1,17 @@
+id: gh:vanzan01/cursor-memory-bank
+name: Cursor Memory Bank
+url: https://github.com/vanzan01/cursor-memory-bank
+type: project
+description: A modular, documentation-driven framework using Cursor custom modes (VAN, PLAN, CREATIVE,
+  IMPLEMENT) to provide persistent memory and guide AI through a structured development workflow with
+  visual process maps.
+kinds: [system]
+platforms: [cursor]
+access: free
+popularity: {stars: 3058, as_of: 2026-12-06}
+license: unknown
+status: skipped
+status_note: Cursor custom-modes framework, no licence file; low priority for a Claude-first registry
+discovered: {on: 2026-12-06, via: known}
+harvest_hint: git clone (shallow); whole-repository ingredient written by ingredient import
+notes: no license file detected by GitHub; last push 2026-05-26

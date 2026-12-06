@@ -1,0 +1,19 @@
+id: gh:phuryn/product-engineering
+name: phuryn/product-engineering
+url: https://github.com/phuryn/product-engineering
+type: collection
+description: 38 product-engineering skills from shipping live products.
+kinds: [skill, plugin]
+platforms: [claude-code]
+access: free
+size: ~38 SKILL.md, ~6 plugin manifests (2026-12-06)
+popularity: {stars: 965, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github '--topic claude-code-plugins --sort stars --limit 50'
+harvest_hint: <area>/skills/*/SKILL.md
+notes: last push 2026-12-05

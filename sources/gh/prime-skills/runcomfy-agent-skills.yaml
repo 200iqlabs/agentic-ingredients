@@ -1,0 +1,15 @@
+id: gh:prime-skills/runcomfy-agent-skills
+name: prime-skills/runcomfy-agent-skills
+url: https://github.com/prime-skills/runcomfy-agent-skills
+type: collection
+description: 'Listed by web:skills.sh. Repository description (author''s text): RunComfy AI media skills
+  for Claude agents — incremental publish test'
+kinds: [skill]
+access: free
+popularity: {stars: 70, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'web:skills.sh'}
+notes: last push 2026-05-15T10:59:51Z

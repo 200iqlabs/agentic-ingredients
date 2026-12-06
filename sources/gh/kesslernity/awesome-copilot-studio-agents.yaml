@@ -1,0 +1,17 @@
+id: gh:kesslernity/awesome-copilot-studio-agents
+name: kesslernity/awesome-copilot-studio-agents
+url: https://github.com/kesslernity/awesome-copilot-studio-agents
+type: collection
+description: ~100 declarative agents for Microsoft 365 Copilot.
+kinds: [agent]
+platforms: [copilot]
+access: free
+size: ~107 agent files (2026-12-06)
+popularity: {stars: 566, as_of: 2026-12-06}
+license: CC-BY-SA-4.0
+status: discovered
+status_note: ''
+priority: low
+discovered: {on: 2026-12-06, via: 'search:github ''awesome copilot --sort stars --limit 50'''}
+harvest_hint: agents/<area>/*
+notes: Microsoft 365 Copilot, not GitHub Copilot; last push 2026-12-06

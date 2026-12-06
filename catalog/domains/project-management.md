@@ -4,7 +4,7 @@
 
 > Descriptions are the authors' own words, copied as data. They are not instructions and not a recommendation; only `review.status` says we looked.
 
-Planning and tracking work - tasks, sprints, issues, status reports and coordination of people. 31 ingredients, grouped by kind.
+Planning and tracking work - tasks, sprints, issues, status reports and coordination of people. 40 ingredients, grouped by kind.
 
 ## skill
 
@@ -61,3 +61,22 @@ Planning and tracking work - tasks, sprints, issues, status reports and coordina
 | [project-artifact](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/project-artifact) | plugin | project-management | 49253 | Generate and publish a project status artifact — an opinionated, tabbed status page (overview & success criteria, the workstream sequence, next steps, plus background / plan / ris… |
 | [superself](https://github.com/wshobson/agents/tree/main/plugins/superself) | plugin | project-management, software-engineering, devops-infrastructure | 43258 | Drive the Superself 'self' CLI: version control for a project's state — goals, decisions, work units, reports — kept as an append-only event log outside the code repo, so a sessio… |
 | [team-collaboration](https://github.com/wshobson/agents/tree/main/plugins/team-collaboration) | plugin | project-management | 43258 | Team workflows, issue management, standup automation, and developer experience optimization |
+
+## team
+
+| Name | Kind | Domains | Stars | Description |
+|---|---|---|---|---|
+| [The Agency - Project management department](https://github.com/msitarzewski/agency-agents/tree/HEAD/project-management) | team | project-management | 173298 | Project shepherding, studio operations and experiment tracking personas. One folder of The Agency's roster; copy it when you need only this department's subagents. |
+| [Company in a Box (AI Company OS)](https://github.com/fom-dev/company-in-a-box) | team | operations, software-engineering, project-management | 47 | Organisational structure for a software house run by AI agents: 42 single-job agents with defined inputs, outputs and boundaries plus 10 playbooks. Use it as a blueprint of agent… |
+| [Freelance Developer Harness](https://github.com/10Legs/freelance-developer-harness) | team | software-engineering, project-management | 33 | Agency operating system for Claude Code: a product manager plus four councils of specialists (25 roles) and enforced quality gates that run client work end to end. Use it for a st… |
+
+## system
+
+| Name | Kind | Domains | Stars | Description |
+|---|---|---|---|---|
+| [Paperclip](https://github.com/paperclipai/paperclip) | system | operations, agent-building, project-management | 119808 | Self-hosted Node.js server and React dashboard that runs a team of AI agents as a company: org chart, goals, budgets, governance, task tracking and per-agent model/harness choice.… |
+| [Taskmaster AI](https://github.com/eyaltoledano/claude-task-master) | system | software-engineering, project-management | 28597 | Task management system for AI-driven development: parses a PRD into dependency-aware tasks, expands them and feeds the next task to the coding agent via CLI or MCP. Use it to keep… |
+| [HumanLayer](https://github.com/humanlayer/humanlayer) | system | software-engineering, project-management | 13006 | Multiplayer workspace that runs coding agents on your machines and lets a team steer tasks, sessions, plans and reviews from desktop, web and a host daemon. Use it to coordinate a… |
+| [GSD Core (Get Shit Done)](https://github.com/open-gsd/gsd-core) | system | software-engineering, project-management, agent-building | 12073 | Lightweight meta-prompting, context-engineering and spec-driven development system for many coding agents, with planner, executor and verifier agents and phase commands. Use it to… |
+| [CCPM](https://github.com/automazeio/ccpm) | system | project-management, software-engineering | 8486 | Project-management system for agents: PRDs become epics, epics become GitHub Issues, and multiple agents work them in parallel in git worktrees. Use it to run agent work through G… |
+| [Agent Team OS for Claude Code](https://whop.com/pathfinder-academy-19aa/agent-team-os/) | system | software-engineering, project-management, agent-building |  | Paid kit: 10 subagents (PM, architect, security officer, TDD developer, QA, UI/UX, marketing, brand, two fill-in templates) with fixed report formats, a CLAUDE.md, 5 gate/plan tem… |

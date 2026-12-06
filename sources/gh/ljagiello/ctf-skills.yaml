@@ -1,0 +1,19 @@
+id: gh:ljagiello/ctf-skills
+name: ljagiello/ctf-skills
+url: https://github.com/ljagiello/ctf-skills
+type: collection
+description: 'Agent skills for CTF challenges: web, pwn, crypto, forensics, AI/ML.'
+kinds: [skill, agent]
+platforms: [agent-skills, opencode]
+access: free
+size: ~12 SKILL.md, ~9 agent files (2026-12-06)
+popularity: {stars: 3844, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github '--topic claude-code-skills --sort stars --limit 50'
+harvest_hint: ctf-*/SKILL.md at root; .opencode/agents/
+notes: last push 2026-12-05

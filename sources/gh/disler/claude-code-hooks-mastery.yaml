@@ -1,0 +1,17 @@
+id: gh:disler/claude-code-hooks-mastery
+name: disler/claude-code-hooks-mastery
+url: https://github.com/disler/claude-code-hooks-mastery
+type: collection
+description: Reference implementation of every Claude Code hook event with agents and commands.
+kinds: [hook, agent, command]
+platforms: [claude-code]
+access: free
+size: ~19 agent files, ~21 command files (2026-12-06)
+popularity: {stars: 4000, as_of: 2026-12-06}
+license: unknown
+status: discovered
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'search:github ''claude code hooks --sort stars --limit 50'''}
+harvest_hint: .claude/hooks/*.py, .claude/agents, .claude/commands
+notes: last push 2026-03-04

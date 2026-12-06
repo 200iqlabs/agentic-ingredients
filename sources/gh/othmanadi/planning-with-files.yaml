@@ -1,0 +1,19 @@
+id: gh:othmanadi/planning-with-files
+name: OthmanAdi/planning-with-files
+url: https://github.com/OthmanAdi/planning-with-files
+type: collection
+description: File-based planning skill for long-running agent tasks.
+kinds: [skill, command, hook]
+platforms: [agent-skills, claude-code]
+access: free
+size: ~18 SKILL.md, ~17 command files, ~3 plugin manifests (2026-12-06)
+popularity: {stars: 28377, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github '--topic claude-skills --sort stars --limit 50'
+harvest_hint: skills/, commands/
+notes: single-skill repository with variants; last push 2026-12-05

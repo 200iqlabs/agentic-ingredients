@@ -1,0 +1,17 @@
+id: gh:holtwood/awesome-cursorrules-zh
+name: holtwood/awesome-cursorrules-zh
+url: https://github.com/holtwood/awesome-cursorrules-zh
+type: collection
+description: Chinese copy of awesome-cursorrules.
+kinds: [template]
+platforms: [cursor]
+access: free
+size: ~338 Cursor .mdc rules (2026-12-06)
+popularity: {stars: 244, as_of: 2026-12-06}
+license: MIT
+status: skipped
+status_note: translation/copy of gh:patrickjs/awesome-cursorrules
+priority: low
+discovered: {on: 2026-12-06, via: 'search:github ''--topic cursorrules --sort stars --limit 50'''}
+harvest_hint: .cursorrules and .mdc
+notes: translation/copy of gh:patrickjs/awesome-cursorrules; last push 2026-10-19

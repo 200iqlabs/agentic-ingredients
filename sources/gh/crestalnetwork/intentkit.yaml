@@ -1,0 +1,17 @@
+id: gh:crestalnetwork/intentkit
+name: IntentKit
+url: https://github.com/crestalnetwork/intentkit
+type: project
+description: IntentKit is an open-source, self-hosted cloud agent cluster that manages a collaborative
+  team of AI agents for you.
+kinds: [system]
+platforms: [generic]
+access: free
+popularity: {stars: 6511, as_of: 2026-12-06}
+license: MIT
+status: queued
+status_note: ''
+priority: low
+discovered: {on: 2026-12-06, via: 'search:github ''--topic=agent-framework --stars=>3000'''}
+harvest_hint: git clone (shallow); whole-repository ingredient written by ingredient import
+notes: last push 2026-09-16

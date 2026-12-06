@@ -1,0 +1,17 @@
+id: gh:yeachan-heo/oh-my-claudecode
+name: Yeachan-Heo/oh-my-claudecode
+url: https://github.com/Yeachan-Heo/oh-my-claudecode
+type: project
+description: Multi-agent orchestration layer for Claude Code.
+kinds: [system, skill, agent]
+platforms: [claude-code]
+access: free
+size: ~85 SKILL.md, ~23 agent files, ~21 command files, ~1 plugin manifests (2026-12-06)
+popularity: {stars: 41224, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'search:github ''--topic opencode --sort stars --limit 50'''}
+harvest_hint: skills/, agents/
+notes: system - other track; last push 2026-12-06

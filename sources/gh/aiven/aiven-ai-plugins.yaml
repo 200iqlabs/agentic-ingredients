@@ -7,7 +7,13 @@ description: Repository of plugin aiven listed in gh:anthropics/claude-plugins-o
   tier available, up and running in minutes.
 kinds: [plugin]
 access: free
+popularity: {stars: 1, as_of: 2026-12-06}
+license: Apache-2.0
 status: discovered
 status_note: ''
-discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: gh:anthropics/claude-plugins-official; web:claude.com/plugins
 harvest_hint: git clone; listed as a plugin in a marketplace.json
+notes: last push 2026-12-02T12:59:05Z

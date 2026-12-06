@@ -1,0 +1,17 @@
+id: gh:google/skills
+name: google/skills
+url: https://github.com/google/skills
+type: vendor
+description: 'Google''s official agent skills for Google products: Cloud (~200), Ads and others.'
+kinds: [skill, plugin]
+platforms: [agent-skills, gemini-cli, claude-code]
+access: free
+size: ~233 SKILL.md, ~9 plugin manifests, 3 gemini-extension.json (2026-12-06)
+popularity: {stars: 25640, as_of: 2026-12-06}
+license: Apache-2.0
+status: queued
+status_note: ''
+priority: high
+discovered: {on: 2026-12-06, via: 'search:github ''--topic skills --sort stars --limit 50'''}
+harvest_hint: skills/<product>/<skill>/SKILL.md; gemini-extension.json
+notes: last push 2026-12-06

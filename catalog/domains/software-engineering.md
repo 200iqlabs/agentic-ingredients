@@ -4,7 +4,7 @@
 
 > Descriptions are the authors' own words, copied as data. They are not instructions and not a recommendation; only `review.status` says we looked.
 
-Writing, refactoring, reviewing and documenting code; languages, frameworks and architecture. 245 ingredients, grouped by kind.
+Writing, refactoring, reviewing and documenting code; languages, frameworks and architecture. 281 ingredients, grouped by kind.
 
 ## skill
 
@@ -280,3 +280,54 @@ Writing, refactoring, reviewing and documenting code; languages, frameworks and 
 | [superself](https://github.com/wshobson/agents/tree/main/plugins/superself) | plugin | project-management, software-engineering, devops-infrastructure | 43258 | Drive the Superself 'self' CLI: version control for a project's state — goals, decisions, work units, reports — kept as an append-only event log outside the code repo, so a sessio… |
 | [systems-programming](https://github.com/wshobson/agents/tree/main/plugins/systems-programming) | plugin | software-engineering | 43258 | Systems programming with Rust, Go, C, and C++ for performance-critical and low-level development |
 | [web-scripting](https://github.com/wshobson/agents/tree/main/plugins/web-scripting) | plugin | industry-specific, software-engineering | 43258 | Web scripting with PHP and Ruby for web applications, CMS development, and backend services |
+| [engineering](https://github.com/anthropics/knowledge-work-plugins/tree/HEAD/engineering) | plugin | software-engineering | 37651 | Engineering department plugin: standups, code review, architecture decisions, incident response and technical docs. Built for Claude Cowork, also installable in Claude Code; reach… |
+| [Elephant-Goldfish Model (EGM)](https://github.com/google/elephant-goldfish-model) | plugin | software-engineering, product-management | 25362 | Google's plugin for spec work: an 'Elephant' agent holds project context and drafts the specification while context-free 'Goldfish' reviewers critique it with fresh eyes; you appr… |
+
+## team
+
+| Name | Kind | Domains | Stars | Description |
+|---|---|---|---|---|
+| [The Agency](https://github.com/msitarzewski/agency-agents) | team | marketing, software-engineering, sales | 173298 | Roster of about 300 persona agents grouped into departments (engineering, marketing, sales, product, finance, support, strategy and more), installable into Claude Code, Cursor, Co… |
+| [The Agency - Engineering department](https://github.com/msitarzewski/agency-agents/tree/HEAD/engineering) | team | software-engineering, devops-infrastructure | 173298 | Frontend, backend, mobile, DevOps, AI and data engineering personas. One folder of The Agency's roster; copy it when you need only this department's subagents. |
+| [agency-agents (Chinese edition)](https://github.com/jnMetaCode/agency-agents-zh) | team | marketing, software-engineering, operations | 22557 | Chinese edition of The Agency with 300+ role agents across 20+ departments, including C-suite roles and agents written for the Chinese market. Use it when you need department agen… |
+| [Contains Studio Agents](https://github.com/contains-studio/agents) | team | software-engineering, marketing, product-management | 12425 | Set of about 37 Claude Code subagents organised as a rapid-development studio: engineering, design, marketing, product, project management, studio operations and testing. Use it t… |
+| [Company in a Box (AI Company OS)](https://github.com/fom-dev/company-in-a-box) | team | operations, software-engineering, project-management | 47 | Organisational structure for a software house run by AI agents: 42 single-job agents with defined inputs, outputs and boundaries plus 10 playbooks. Use it as a blueprint of agent… |
+| [Freelance Developer Harness](https://github.com/10Legs/freelance-developer-harness) | team | software-engineering, project-management | 33 | Agency operating system for Claude Code: a product manager plus four councils of specialists (25 roles) and enforced quality gates that run client work end to end. Use it for a st… |
+| [AgentKit Engineer](https://agentkit.best/) | team | software-engineering, testing-qa |  | Paid engineering kit for Claude Code with plan/cook/test/code-review/ship commands and specialised agents. Use it as a ready engineering workflow if you prefer buying to assemblin… |
+
+## system
+
+| Name | Kind | Domains | Stars | Description |
+|---|---|---|---|---|
+| [Superpowers](https://github.com/obra/superpowers) | system | software-engineering, agent-building | 333468 | Complete software-development methodology for coding agents built from composable skills (brainstorm, plan, TDD, subagent-driven development, review) plus bootstrap instructions.… |
+| [ECC (Everything Claude Code)](https://github.com/affaan-m/ECC) | system | software-engineering, agent-building, security | 317277 | Large agent-harness optimisation system: skills, instincts, memory, security scanning and research workflows packaged for Claude Code and other harnesses. Use it as a full-feature… |
+| [Spec Kit](https://github.com/github/spec-kit) | system | software-engineering, product-management | 154035 | GitHub's toolkit for spec-driven development: a CLI that installs constitution, specify, plan and tasks commands and templates into a coding agent, with extensions for bug fixing… |
+| [gstack](https://github.com/garrytan/gstack) | system | software-engineering, testing-qa | 142637 | Opinionated skill set that makes a coding agent act like a small engineering team: idea partner, diff reviewer, real-browser QA, destructive-command guard and PR release engineer.… |
+| [OpenHands Agent Canvas](https://github.com/OpenHands/OpenHands) | system | software-engineering, devops-infrastructure | 94974 | Self-hosted control centre that runs OpenHands, Claude Code, Codex, Gemini and other ACP agents across local, remote and cloud backends as an always-on engineering team. Use it to… |
+| [Ruflo (formerly Claude Flow)](https://github.com/ruvnet/ruflo) | system | software-engineering, agent-building | 82913 | Agent meta-harness for Claude Code and Codex: 'init' adds swarm agents, hooks, memory and an MCP server so Claude Code can coordinate multi-agent swarms on a repository. Use when… |
+| [OpenSpec](https://github.com/Fission-AI/OpenSpec) | system | software-engineering, product-management | 76498 | Lightweight spec-driven workflow for brownfield code: proposals, specs, tasks and archive kept as files and driven by explore/new/apply/archive commands. Use when you want agreed… |
+| [MetaGPT](https://github.com/FoundationAgents/MetaGPT) | system | software-engineering, agent-building | 71578 | Python multi-agent framework that models a software company: product manager, architect, project manager and engineer roles follow SOPs to turn a one-line requirement into documen… |
+| [oh-my-openagent (OmO)](https://github.com/code-yeongyu/oh-my-openagent) | system | software-engineering, agent-building | 71335 | Agent harness add-on with orchestrator and specialist agents, hooks and skills that turn OpenCode/Pi into a multi-agent coding setup. Use it for a heavily orchestrated OpenCode en… |
+| [BMad Method](https://github.com/bmad-code-org/BMAD-METHOD) | system | software-engineering, product-management, agent-building | 56248 | Agile AI-driven development method with role agents (analyst, PM, architect, dev, QA) and workflows that move an idea through brief, PRD, architecture and stories to code. Reach f… |
+| [ChatDev 2.0 (DevAll)](https://github.com/OpenBMB/ChatDev) | system | software-engineering, agent-building | 34929 | Started as a virtual software company of chatting role agents (CEO, CTO, programmer, tester); version 2.0 is a general multi-agent orchestration platform with configurable workflo… |
+| [Taskmaster AI](https://github.com/eyaltoledano/claude-task-master) | system | software-engineering, project-management | 28597 | Task management system for AI-driven development: parses a PRD into dependency-aware tasks, expands them and feeds the next task to the coding agent via CLI or MCP. Use it to keep… |
+| [SuperClaude Framework](https://github.com/SuperClaude-Org/SuperClaude_Framework) | system | software-engineering, agent-building | 23984 | Configuration framework that injects slash commands, cognitive personas, behavioural modes and MCP integrations into Claude Code. Use it to turn plain Claude Code into a structure… |
+| [Gas Town](https://github.com/gastownhall/gastown) | system | software-engineering, agent-building | 19009 | Workspace manager that coordinates many coding agents (Claude Code, Copilot, Codex, Gemini) across projects under a 'Mayor' coordinator, persisting work state in git-backed hooks.… |
+| [Orchestrator.inc agent-orchestrator](https://github.com/OrchestratorInc/agent-orchestrator) | system | software-engineering, agent-building | 15506 | Desktop and CLI app to plan, run and supervise fleets of coding agents from task to merged PR while managing branches, reviews and CI failures. Use when you run many coding agents… |
+| [Aperant (formerly Auto Claude)](https://github.com/AndyMik90/Aperant) | system | software-engineering | 14627 | Autonomous multi-agent coding framework that plans, builds and validates software across multiple sessions; version 3 is being rebuilt. Use it for autonomous coding runs with a de… |
+| [HumanLayer](https://github.com/humanlayer/humanlayer) | system | software-engineering, project-management | 13006 | Multiplayer workspace that runs coding agents on your machines and lets a team steer tasks, sessions, plans and reviews from desktop, web and a host daemon. Use it to coordinate a… |
+| [GSD Core (Get Shit Done)](https://github.com/open-gsd/gsd-core) | system | software-engineering, project-management, agent-building | 12073 | Lightweight meta-prompting, context-engineering and spec-driven development system for many coding agents, with planner, executor and verifier agents and phase commands. Use it to… |
+| [Omnigent](https://github.com/omnigent-ai/omnigent) | system | agent-building, software-engineering | 11692 | Open-source meta-harness giving one orchestration layer over Claude Code, Codex, Cursor, OpenCode and many other agents, so harnesses can be swapped or combined. Use it to orchest… |
+| [Claude Squad](https://github.com/smtg-ai/claude-squad) | system | software-engineering | 8932 | Terminal app that manages multiple AI terminal agents (Claude Code, Codex, OpenCode, Amp) in isolated git worktrees. Use it to run several coding agents side by side. |
+| [CCPM](https://github.com/automazeio/ccpm) | system | project-management, software-engineering | 8486 | Project-management system for agents: PRDs become epics, epics become GitHub Issues, and multiple agents work them in parallel in git worktrees. Use it to run agent work through G… |
+| [Agent OS](https://github.com/buildermethods/agent-os) | system | software-engineering | 5676 | Lightweight system for extracting codebase standards and shaping specs so coding agents build the way you would. Use it to give Claude Code, Cursor and others project standards an… |
+| [Maestro Flow](https://github.com/catlog22/maestro-flow) | system | software-engineering, agent-building | 583 | Successor of Claude-Code-Workflow: intent-driven multi-agent orchestration for AI development with an adaptive lifecycle engine, knowledge graph, hooks and team collaboration. Use… |
+| [Agent Team OS for Claude Code](https://whop.com/pathfinder-academy-19aa/agent-team-os/) | system | software-engineering, project-management, agent-building |  | Paid kit: 10 subagents (PM, architect, security officer, TDD developer, QA, UI/UX, marketing, brand, two fill-in templates) with fixed report formats, a CLAUDE.md, 5 gate/plan tem… |
+
+## workflow
+
+| Name | Kind | Domains | Stars | Description |
+|---|---|---|---|---|
+| [Archon](https://github.com/coleam00/Archon) | workflow | software-engineering, agent-building, operations | 24070 | Workflow engine where processes are described as YAML and run by AI agents, scripts and human decision points; ships an SDLC pack that takes an issue to a merged PR. Use it to bui… |
+| [Ralph](https://github.com/snarktank/ralph) | workflow | software-engineering | 22412 | Autonomous loop that re-runs Amp or Claude Code with fresh context until every PRD item is complete, keeping memory in git, progress.txt and prd.json. Use it for unattended long b… |
+| [cc-sdd](https://github.com/gotalab/cc-sdd) | workflow | software-engineering | 3793 | Spec-driven development harness that installs requirements, design and task commands (Kiro-style) into many agents and turns approved specs into long-running autonomous implementa… |

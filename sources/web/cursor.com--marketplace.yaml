@@ -1,0 +1,26 @@
+id: web:cursor.com/marketplace
+name: Cursor Marketplace (official)
+url: https://cursor.com/marketplace
+type: vendor
+description: Cursor's official marketplace of verified plugins bundling skills, subagents, rules, hooks,
+  commands and MCP servers, plus automations.
+kinds: [plugin, skill, agent, command, hook, mcp-server, template]
+platforms: [cursor]
+access: free
+size: sitemap-marketplace.xml lists 4,642 URLs (4,310 publisher/plugin pages) (2026-12-06)
+status: queued
+status_note: ''
+priority: high
+discovered:
+  on: 2026-12-06
+  via: search:web 'agent skills SKILL.md registry search Codex Cursor Gemini CLI'
+harvest_hint: 'Sitemap https://cursor.com/sitemap-marketplace.xml enumerates /marketplace/<publisher>/<slug>;
+  pages show no GitHub links or install counts in fetched HTML - component contents likely need the Cursor
+  app or JS. Note: cursor.com/llms.txt currently serves unrelated xAI docs (verify again).'
+scans:
+- on: 2026-12-06
+  method: manual
+  coverage: sample
+  found: 0
+  by: aggregators-track agent
+  note: 'checked live today: landing page, llms.txt/robots/sitemap and entry points'

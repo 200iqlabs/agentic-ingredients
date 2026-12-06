@@ -1,0 +1,16 @@
+id: gh:smtg-ai/claude-squad
+name: Claude Squad
+url: https://github.com/smtg-ai/claude-squad
+type: project
+description: Manage multiple AI terminal agents like Claude Code, Codex, OpenCode, and Amp.
+kinds: [system]
+platforms: [claude-code, codex, opencode]
+access: free
+popularity: {stars: 8932, as_of: 2026-12-06}
+license: AGPL-3.0
+status: queued
+status_note: ''
+priority: low
+discovered: {on: 2026-12-06, via: known}
+harvest_hint: git clone (shallow); whole-repository ingredient written by ingredient import
+notes: last push 2026-11-13; AGPL-3.0

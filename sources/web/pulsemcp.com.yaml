@@ -1,0 +1,20 @@
+id: web:pulsemcp.com
+name: PulseMCP
+url: https://www.pulsemcp.com
+type: aggregator
+description: MCP server directory and newsletter.
+kinds: [mcp-server]
+access: free
+status: out-of-scope
+status_note: 'MCP server registry; individual MCP servers are not harvested in v1 (contract: MCP servers
+  out of scope for mass harvest).'
+priority: low
+discovered: {on: 2026-12-06, via: known}
+harvest_hint: Cloudflare challenge (HTTP 403) on 2026-12-06; not read.
+scans:
+- on: 2026-12-06
+  method: manual
+  coverage: sample
+  found: 0
+  by: aggregators-track agent
+  note: 'checked live today: landing page, llms.txt/robots/sitemap and entry points'

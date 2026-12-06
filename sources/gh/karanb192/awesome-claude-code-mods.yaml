@@ -1,0 +1,19 @@
+id: gh:karanb192/awesome-claude-code-mods
+name: karanb192/awesome-claude-code-mods
+url: https://github.com/karanb192/awesome-claude-code-mods
+type: awesome-list
+description: Index of 9,500+ Claude Code mods with permission analysis.
+kinds: [plugin, skill, hook]
+platforms: [claude-code]
+access: free
+size: ~2 plugin manifests (2026-12-06)
+popularity: {stars: 1131, as_of: 2026-12-06}
+license: CC0-1.0
+status: discovered
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github '--topic claude-code-plugins --sort stars --limit 50'
+harvest_hint: ~59k files of generated data
+notes: aggregator-like; overlaps with aggregator track; last push 2026-12-06

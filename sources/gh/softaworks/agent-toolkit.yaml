@@ -1,0 +1,19 @@
+id: gh:softaworks/agent-toolkit
+name: softaworks/agent-toolkit
+url: https://github.com/softaworks/agent-toolkit
+type: collection
+description: Curated collection of skills for coding agents with agents and commands.
+kinds: [skill, agent, command, plugin]
+platforms: [claude-code]
+access: free
+size: ~86 SKILL.md, ~12 agent files, ~16 command files (2026-12-06)
+popularity: {stars: 2750, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github 'agents collection claude --sort stars --limit 50'
+harvest_hint: skills/*/SKILL.md; dist/plugins/ holds built copies (exclude)
+notes: last push 2026-03-05

@@ -1,0 +1,17 @@
+id: gh:qdhenry/claude-command-suite
+name: qdhenry/Claude-Command-Suite
+url: https://github.com/qdhenry/Claude-Command-Suite
+type: collection
+description: Large suite of ~230 Claude Code commands and ~130 agents.
+kinds: [command, agent, skill]
+platforms: [claude-code]
+access: free
+size: ~12 SKILL.md, ~131 agent files, ~236 command files (2026-12-06)
+popularity: {stars: 1363, as_of: 2026-12-06}
+license: unknown
+status: queued
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: known}
+harvest_hint: .claude/commands/<group>/, .claude/agents/
+notes: last push 2026-03-01

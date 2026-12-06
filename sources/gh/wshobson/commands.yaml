@@ -1,0 +1,20 @@
+id: gh:wshobson/commands
+name: wshobson/commands
+url: https://github.com/wshobson/commands
+type: collection
+description: Original collection of Claude Code slash commands (tools/ and workflows/), archived and replaced
+  by wshobson/agents.
+kinds: [command]
+platforms: [claude-code]
+access: free
+size: ~57 commands (2026-12-06)
+popularity: {stars: 2639, as_of: 2026-12-06}
+license: MIT
+status: skipped
+status_note: archived; superseded by gh:wshobson/agents
+priority: low
+discovered:
+  on: 2026-12-06
+  via: search:github 'plugin marketplace claude --sort stars --limit 50'
+harvest_hint: tools/*.md and workflows/*.md (not under commands/)
+notes: archived; superseded by gh:wshobson/agents; last push 2026-09-30

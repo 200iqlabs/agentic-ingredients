@@ -1,0 +1,19 @@
+id: gh:ryze-ai-adgent/open-seo-mcp-claude-skills
+name: Ryze-AI-Adgent/open-seo-mcp-claude-skills
+url: https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills
+type: collection
+description: Claude skills for SEO audits, keyword research and rank tracking backed by an MCP server.
+kinds: [skill, plugin]
+platforms: [agent-skills, claude-code]
+access: free
+size: ~8 SKILL.md, ~1 plugin manifests (2026-12-06)
+popularity: {stars: 11562, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github '--topic claude-skills --sort stars --limit 50'
+harvest_hint: skills/*/SKILL.md
+notes: last push 2026-12-03

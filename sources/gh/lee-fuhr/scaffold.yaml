@@ -1,0 +1,15 @@
+id: gh:lee-fuhr/scaffold
+name: scaffold
+url: https://github.com/lee-fuhr/scaffold
+type: project
+description: Starter kit for building a Claude Code operating system — hooks, skills, scripts, LaunchAgents
+kinds: [template]
+platforms: [claude-code]
+access: free
+popularity: {stars: 3, as_of: 2026-12-06}
+license: MIT
+status: skipped
+status_note: archived; 3 stars
+discovered: {on: 2026-12-06, via: 'search:github ''claude code operating system'''}
+harvest_hint: git clone (shallow); whole-repository ingredient written by ingredient import
+notes: archived on GitHub; last push 2026-03-21

@@ -1,0 +1,16 @@
+id: gh:zhulinsen/daily_stock_analysis
+name: ZhuLinsen/daily_stock_analysis
+url: https://github.com/ZhuLinsen/daily_stock_analysis
+type: project
+description: 'Listed by web:claudemarketplaces.com. Repository description (author''s text): LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered
+  multi-market stock analysis system with multi-source market data, real-time news, decision dashboard,
+  automated notifications, and cost-free scheduled runs.'
+kinds: [plugin]
+access: free
+popularity: {stars: 76241, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'web:claudemarketplaces.com'}
+notes: last push 2026-12-06T07:46:30Z

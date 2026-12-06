@@ -1,0 +1,15 @@
+id: web:atoms.dev
+name: Atoms (formerly MGX / MetaGPT X)
+url: https://atoms.dev/pricing
+type: vendor
+description: Hosted product of the MetaGPT team where specialist agents collaborate to build apps, sites
+  and documents; mgx.dev redirects here.
+kinds: [system]
+platforms: [generic]
+access: mixed
+status: out-of-scope
+status_note: hosted SaaS (Free, Pro $20-50/mo, Max $100-500/mo, 2026-12-06); the self-hostable part is
+  gh:foundationagents/metagpt
+discovered: {on: 2026-12-06, via: 'gh:foundationagents/metagpt'}
+harvest_hint: by hand (product page)
+notes: ''

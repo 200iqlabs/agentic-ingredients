@@ -1,0 +1,15 @@
+id: gh:upstash/context7
+name: upstash/context7
+url: https://github.com/upstash/context7
+type: project
+description: 'Listed by web:geminicli.com/extensions. Repository description (author''s text): Context7
+  Platform -- Up-to-date docs for AI agents'
+kinds: [plugin]
+access: free
+popularity: {stars: 65955, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'web:geminicli.com/extensions'}
+notes: last push 2026-12-05T21:48:05Z

@@ -1,0 +1,19 @@
+id: gh:proinsight-io/crewmeld
+name: CrewMeld
+url: https://github.com/proinsight-io/crewmeld
+type: project
+description: CrewMeld — Enterprise AI Digital Workforce Platform. Manage AI employees like real team members.
+  Visual SOP orchestration, 13 LLM providers (including China-native models), 8+ messaging channels(WeCom/DingTalk/Feishu/Telegram),
+  knowledge base with RAG, and full private deployment support. Built with Next.js, React, TypeScript
+  & Bun.
+kinds: [system]
+platforms: [generic]
+access: free
+popularity: {stars: 1186, as_of: 2026-12-06}
+license: unknown
+status: queued
+status_note: ''
+priority: low
+discovered: {on: 2026-12-06, via: 'search:github ''ai employees --stars=>300'''}
+harvest_hint: git clone (shallow); whole-repository ingredient written by ingredient import
+notes: GitHub reports NOASSERTION (custom license text); last push 2026-08-28

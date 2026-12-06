@@ -4,7 +4,7 @@
 
 > Descriptions are the authors' own words, copied as data. They are not instructions and not a recommendation; only `review.status` says we looked.
 
-Building with machine learning and LLMs - models, training, prompting, RAG and evaluation of models (not the agent harness itself). 51 ingredients, grouped by kind.
+Building with machine learning and LLMs - models, training, prompting, RAG and evaluation of models (not the agent harness itself). 52 ingredients, grouped by kind.
 
 ## skill
 
@@ -76,3 +76,9 @@ Building with machine learning and LLMs - models, training, prompting, RAG and e
 | [llm-finetuning](https://github.com/wshobson/agents/tree/main/plugins/llm-finetuning) | plugin | ai-ml | 43258 | Eval-gated LLM fine-tuning lifecycle: LoRA/QLoRA SFT, preference optimization (DPO/ORPO/KTO), GRPO/RLVR, vision SFT, and quantized export — Unsloth-first with TRL fallback, no eva… |
 | [machine-learning-ops](https://github.com/wshobson/agents/tree/main/plugins/machine-learning-ops) | plugin | devops-infrastructure, ai-ml, operations | 43258 | ML model training pipelines, hyperparameter tuning, model deployment automation, experiment tracking, and MLOps workflows |
 | [plugin-eval](https://github.com/wshobson/agents/tree/main/plugins/plugin-eval) | plugin | agent-building, ai-ml | 43258 | Static lint for Claude Code plugins and skills, with experimental LLM scoring for skills |
+
+## system
+
+| Name | Kind | Domains | Stars | Description |
+|---|---|---|---|---|
+| [ARIS (Auto-Research-In-Sleep)](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep) | system | ai-ml, research | 20481 | Markdown-only skill system for autonomous ML research: cross-model review loops, idea discovery and experiment automation running overnight. Use it to run research pipelines with… |

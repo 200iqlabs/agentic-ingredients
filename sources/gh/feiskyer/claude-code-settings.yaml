@@ -1,0 +1,19 @@
+id: gh:feiskyer/claude-code-settings
+name: feiskyer/claude-code-settings
+url: https://github.com/feiskyer/claude-code-settings
+type: collection
+description: Curated skills, subagents and config templates for Claude Code.
+kinds: [skill, agent, plugin, template]
+platforms: [claude-code]
+access: free
+size: ~12 SKILL.md, ~9 agent files, ~4 plugin manifests (2026-12-06)
+popularity: {stars: 1690, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github '--topic claude-code-plugins --sort stars --limit 50'
+harvest_hint: skills/, agents/
+notes: last push 2026-11-05

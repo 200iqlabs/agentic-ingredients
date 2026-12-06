@@ -1,0 +1,19 @@
+id: gh:secondsky/claude-skills
+name: secondsky/claude-skills
+url: https://github.com/secondsky/claude-skills
+type: collection
+description: ~155 skills as ~240 plugins for Bun, Nuxt, Cloudflare and web stacks.
+kinds: [skill, agent, command, plugin]
+platforms: [claude-code]
+access: free
+size: ~155 SKILL.md, ~27 agent files, ~35 command files, ~244 plugin manifests (2026-12-06)
+popularity: {stars: 257, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github '--topic claude-code-plugins --sort stars --limit 50'
+harvest_hint: plugins/<plugin>/skills
+notes: last push 2026-11-30

@@ -1,0 +1,17 @@
+id: web:whop.com/elias-stack-synax-operating-system
+name: Synax Operating System (Whop)
+url: https://whop.com/elias-stack/synax-operating-system/
+type: marketplace
+description: Paid multi-agent 'AI operating system' for Claude Code with skills, sub-agents, memory and
+  an Obsidian-compatible second brain.
+kinds: [system]
+platforms: [claude-code]
+access: paid
+status: queued
+status_note: ''
+priority: low
+discovered:
+  on: 2026-12-06
+  via: search:web '"AI operating system" Claude Code template for business whop OR lemonsqueezy'
+harvest_hint: by hand (product page)
+notes: ''

@@ -4,7 +4,7 @@
 
 > Descriptions are the authors' own words, copied as data. They are not instructions and not a recommendation; only `review.status` says we looked.
 
-Running a business - processes, operations, procurement, logistics, internal tooling and business automation. 36 ingredients, grouped by kind.
+Running a business - processes, operations, procurement, logistics, internal tooling and business automation. 63 ingredients, grouped by kind.
 
 ## skill
 
@@ -61,3 +61,45 @@ Running a business - processes, operations, procurement, logistics, internal too
 | [error-diagnostics](https://github.com/wshobson/agents/tree/main/plugins/error-diagnostics) | plugin | security, testing-qa, operations | 43258 | Error tracing, root cause analysis, and smart debugging for production systems |
 | [machine-learning-ops](https://github.com/wshobson/agents/tree/main/plugins/machine-learning-ops) | plugin | devops-infrastructure, ai-ml, operations | 43258 | ML model training pipelines, hyperparameter tuning, model deployment automation, experiment tracking, and MLOps workflows |
 | [payment-processing](https://github.com/wshobson/agents/tree/main/plugins/payment-processing) | plugin | industry-specific, operations | 43258 | Payment gateway integration with Stripe, PayPal, checkout flow implementation, subscription billing, and PCI compliance |
+| [operations](https://github.com/anthropics/knowledge-work-plugins/tree/HEAD/operations) | plugin | operations | 37651 | Operations department plugin: vendor management, process documentation, change management, capacity planning and compliance tracking. Built for Claude Cowork, also installable in… |
+| [small-business](https://github.com/anthropics/knowledge-work-plugins/tree/HEAD/small-business) | plugin | operations, finance-accounting, marketing | 37651 | Small-business operations plugin with 44 skills for running and growing a business, with approval on every step touching money or customers. Built for Claude Cowork, also installa… |
+
+## team
+
+| Name | Kind | Domains | Stars | Description |
+|---|---|---|---|---|
+| [The Agency - Strategy department](https://github.com/msitarzewski/agency-agents/tree/HEAD/strategy) | team | operations, research | 173298 | Strategy, executive and business-planning personas. One folder of The Agency's roster; copy it when you need only this department's subagents. |
+| [The Agency - Support department](https://github.com/msitarzewski/agency-agents/tree/HEAD/support) | team | customer-support, operations | 173298 | Customer support, analytics reporting, legal-compliance and infrastructure maintenance personas. One folder of The Agency's roster; copy it when you need only this department's su… |
+| [agency-agents (Chinese edition)](https://github.com/jnMetaCode/agency-agents-zh) | team | marketing, software-engineering, operations | 22557 | Chinese edition of The Agency with 300+ role agents across 20+ departments, including C-suite roles and agents written for the Chinese market. Use it when you need department agen… |
+| [AI Employees](https://github.com/markfulton/ai-employees) | team | operations, marketing, sales | 958 | Eight 'AI employee' folders (chief of staff, sales, SEO, social media, ad manager, GTM engineer, customer satisfaction, web dev), each a set of scheduled routines that run on your… |
+| [Company in a Box (AI Company OS)](https://github.com/fom-dev/company-in-a-box) | team | operations, software-engineering, project-management | 47 | Organisational structure for a software house run by AI agents: 42 single-job agents with defined inputs, outputs and boundaries plus 10 playbooks. Use it as a blueprint of agent… |
+| [founder-os](https://github.com/cloudrepo-io/founder-os) | team | operations, product-management, marketing | 25 | Markdown-only AI team for running a company in Claude Code: architect, PM, engineer, GTM director, content strategist and other roles set up after a short questionnaire. Use it as… |
+
+## system
+
+| Name | Kind | Domains | Stars | Description |
+|---|---|---|---|---|
+| [AutoGPT Platform](https://github.com/Significant-Gravitas/AutoGPT) | system | operations, marketing, sales | 188301 | Platform where a coordinator ('Otto') brings in specialist Experts for content, sales, research and recurring operations work; self-hostable or managed. Use it when you want a hos… |
+| [Paperclip](https://github.com/paperclipai/paperclip) | system | operations, agent-building, project-management | 119808 | Self-hosted Node.js server and React dashboard that runs a team of AI agents as a company: org chart, goals, budgets, governance, task tracking and per-agent model/harness choice.… |
+| [Agno / AgentOS](https://github.com/agno-agi/agno) | system | agent-building, operations | 43404 | Self-managing agent platform: build agents and teams with Agno, Claude Agent or Codex SDKs and run them as durable services on AgentOS to automate company operations. Use it to de… |
+| [Kortix CompanyOS](https://github.com/kortix-ai/CompanyOS) | system | operations, agent-building | 20864 | Open-source 'company operating system': agents, skills, memory and connectors kept in one git repo, triggered by schedules, webhooks and messages, each agent running on its own cl… |
+| [Edict (Three Departments and Six Ministries)](https://github.com/cft0808/edict) | system | agent-building, operations | 17157 | OpenClaw multi-agent orchestration modelled on the imperial Chinese 'three departments, six ministries' bureaucracy: nine specialised agents plan, review and execute with a real-t… |
+| [Eigent](https://github.com/eigent-ai/eigent) | system | operations, personal-productivity, agent-building | 15968 | Open-source desktop 'cowork' app for building and running a custom AI workforce on complex workflows, built on CAMEL multi-agent tooling. Use it as a local, free alternative to ho… |
+| [Hive](https://github.com/aden-hive/hive) | system | agent-building, research, operations | 11205 | Multi-agent harness where a 'queen' agent does the first piece of a job, then delegates the rest to parallel workers and records every result in a shared, auditable tracker. Use i… |
+| [SoduWork](https://github.com/mdiri-ai/SoduWork) | system | operations, agent-building | 10160 | Self-hosted multi-harness, multi-agent work engine for teams: a request runs through agents until the requester signs it off. Use it as a team-level task engine with agents from s… |
+| [IntentKit](https://github.com/crestalnetwork/intentkit) | system | agent-building, operations | 6511 | Self-hosted cloud agent cluster that manages a collaborative team of AI agents for you, positioned as cloud-native rather than local-first. Use it to host a persistent agent team… |
+| [AIS-OS](https://github.com/nateherkai/AIS-OS) | system | personal-productivity, operations | 1971 | Free starter kit that turns Claude Code or Codex into a personal 'AI Operating System' for solopreneurs and operators, personalised through an /onboard interview with audit and li… |
+| [FounderOS](https://github.com/Bennettxai/FounderOS) | system | operations, finance-accounting, marketing | 1629 | Single Node.js app acting as a command centre for a one-person company: clients, comms, social growth, finances, knowledge and a roster of AI-assisted department agents. Use it as… |
+| [CrewMeld](https://github.com/proinsight-io/crewmeld) | system | operations, agent-building | 1186 | Enterprise 'digital employee' platform with orchestration, deployment and runtime for AI agents, deployable on-premise. Use it when an organisation wants to manage AI employees li… |
+| [OpenCompany](https://github.com/zeenie-ai/OpenCompany) | system | operations, agent-building | 1125 | Open-source operating system for self-improving 'AI employees' that get browsers, apps and integrations on your computer; you describe a job and connect tools. Use it to run local… |
+| [QuietHarness](https://github.com/runesleo/quietharness) | system | operations, product-management | 716 | AI one-person-company OS: open tools and workflows for opportunity research, product development, content production and agent collaboration (Chinese). Use it as a template for ru… |
+| [ClawCompany](https://github.com/Claw-Company/clawcompany) | system | operations, agent-building | 489 | Open-source AI company OS with 38 roles, 6 company templates, 4-layer memory and 9 tools, running locally; also packaged as a macOS app. Use it to spin up a templated AI company o… |
+| [beevibe](https://github.com/beevibe-ai/beevibe) | system | operations | 341 | Agent-native operating system for companies. Use it to evaluate an early alternative company OS. |
+| [AI Business OS for Claude Code](https://stan.store/smartandeasy/p/ai-business-os-bjd61ipx?lang=en) | system | operations, marketing, sales |  | Paid ZIP of 20 business workflow skills in four groups (strategy, offers and pricing, marketing and sales, client delivery and growth) with install guide, workflow map and a guide… |
+| [Synax Operating System](https://whop.com/elias-stack/synax-operating-system/) | system | personal-productivity, operations, agent-building |  | Paid Claude Code OS: 22 modular skills, 3 permission-scoped sub-agents (researcher, content synthesiser, code reviewer), three-tier memory with an optional vector DB and an Obsidi… |
+
+## workflow
+
+| Name | Kind | Domains | Stars | Description |
+|---|---|---|---|---|
+| [Archon](https://github.com/coleam00/Archon) | workflow | software-engineering, agent-building, operations | 24070 | Workflow engine where processes are described as YAML and run by AI agents, scripts and human decision points; ships an SDLC pack that takes an issue to a merged PR. Use it to bui… |

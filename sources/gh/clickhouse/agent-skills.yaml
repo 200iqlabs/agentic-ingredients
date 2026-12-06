@@ -6,8 +6,16 @@ description: Repository of plugin clickhouse-best-practices listed in gh:anthrop
   28 best practice rules for ClickHouse schema design, query optimization, and data ingestion — prioritized
   by impact
 kinds: [plugin]
+platforms: [agent-skills]
 access: free
+size: ~11 SKILL.md, ~1 plugin manifests (2026-12-06)
+popularity: {stars: 582, as_of: 2026-12-06}
+license: Apache-2.0
 status: discovered
 status_note: ''
-discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: gh:anthropics/claude-plugins-official; gh:heilcheng/awesome-agent-skills
 harvest_hint: git clone; listed as a plugin in a marketplace.json
+notes: last push 2026-11-24

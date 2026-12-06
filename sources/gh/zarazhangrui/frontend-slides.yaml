@@ -1,0 +1,19 @@
+id: gh:zarazhangrui/frontend-slides
+name: zarazhangrui/frontend-slides
+url: https://github.com/zarazhangrui/frontend-slides
+type: collection
+description: Single skill that builds HTML slide decks.
+kinds: [skill]
+platforms: [agent-skills]
+access: free
+size: ~2 SKILL.md, ~1 plugin manifests (2026-12-06)
+popularity: {stars: 33869, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github '--topic claude-skill --sort stars --limit 50'
+harvest_hint: SKILL.md at root
+notes: single-skill repository; last push 2026-06-23

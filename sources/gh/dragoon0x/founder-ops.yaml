@@ -1,0 +1,18 @@
+id: gh:dragoon0x/founder-ops
+name: Founder-Ops
+url: https://github.com/Dragoon0x/founder-ops
+type: project
+description: AI-powered founder operating system for Claude Code. 660+ files, 50 modes, 40 playbooks,
+  300K+ words of operator-grade startup guidance.
+kinds: [system]
+platforms: [claude-code]
+access: free
+popularity: {stars: 0, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+discovered:
+  on: 2026-12-06
+  via: search:web '"Claude Code" "operating system" for founders kit'
+harvest_hint: git clone (shallow); whole-repository ingredient written by ingredient import
+notes: last push 2026-04-17; founder OS of 660+ Markdown files, 50 modes, 40 playbooks; 0 stars - unvetted

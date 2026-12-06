@@ -4,7 +4,7 @@
 
 > Descriptions are the authors' own words, copied as data. They are not instructions and not a recommendation; only `review.status` says we looked.
 
-Helping customers after the sale - support tickets, help desks, knowledge bases and customer success. 3 ingredients, grouped by kind.
+Helping customers after the sale - support tickets, help desks, knowledge bases and customer success. 6 ingredients, grouped by kind.
 
 ## skill
 
@@ -23,3 +23,16 @@ Helping customers after the sale - support tickets, help desks, knowledge bases 
 | Name | Kind | Domains | Stars | Description |
 |---|---|---|---|---|
 | [team-shutdown](https://github.com/wshobson/agents/blob/main/plugins/agent-teams/commands/team-shutdown.md) | command | agent-building, customer-support, devops-infrastructure | 43258 | Gracefully shut down an agent team, collect final results, and clean up resources |
+
+## plugin
+
+| Name | Kind | Domains | Stars | Description |
+|---|---|---|---|---|
+| [customer-support](https://github.com/anthropics/knowledge-work-plugins/tree/HEAD/customer-support) | plugin | customer-support | 37651 | Support department plugin: ticket triage, response drafting, escalation and knowledge-base building from resolved issues. Built for Claude Cowork, also installable in Claude Code;… |
+
+## team
+
+| Name | Kind | Domains | Stars | Description |
+|---|---|---|---|---|
+| [The Agency - Support department](https://github.com/msitarzewski/agency-agents/tree/HEAD/support) | team | customer-support, operations | 173298 | Customer support, analytics reporting, legal-compliance and infrastructure maintenance personas. One folder of The Agency's roster; copy it when you need only this department's su… |
+| [GTM Agents](https://github.com/gtmagents/gtm-agents) | team | sales, marketing, customer-support | 466 | Go-to-market collection organised as plugins per function (ABM, content, email, enterprise sales, customer success, analytics…), each with agents, commands and skills. Use it to e… |

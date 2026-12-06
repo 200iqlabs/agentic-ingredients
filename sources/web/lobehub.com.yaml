@@ -1,0 +1,24 @@
+id: web:lobehub.com
+name: LobeHub Marketplace (skills, agents, MCP)
+url: https://lobehub.com/skills
+type: aggregator
+description: LobeHub's marketplace of skills (mostly indexed from GitHub, with install counts and ratings),
+  agent personas and MCP servers.
+kinds: [skill, agent, mcp-server]
+platforms: [agent-skills, claude-code]
+access: free
+size: '''Browse 334,893 Skills'' (WebFetch of /skills, 2026-12-06); agents/MCP counts not shown'
+status: discovered
+status_note: curl gets HTTP 402 on /skills, /agent, /mcp; content read only via WebFetch.
+priority: normal
+discovered: {on: 2026-12-06, via: known}
+harvest_hint: 'No public catalog API found for the marketplace (app API at app.lobehub.com/api/v1 needs
+  a key). CLI @lobehub/market-cli and setup guide lobehub.com/skills/skill.md. Legacy agent index: gh:lobehub/lobe-chat-agents
+  (JSON agents, 1,253 stars, last push 2026-10-15). Needs JS-capable fetcher or the CLI.'
+scans:
+- on: 2026-12-06
+  method: manual
+  coverage: sample
+  found: 0
+  by: aggregators-track agent
+  note: 'checked live today: landing page, llms.txt/robots/sitemap and entry points'

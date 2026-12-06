@@ -1,0 +1,31 @@
+id: web:aitmpl.com
+name: Claude Code Templates (aitmpl.com)
+url: https://www.aitmpl.com
+type: collection
+description: Catalog and CLI (npx claude-code-templates) of ready-to-use Claude Code components - agents,
+  slash commands, skills, hooks, MCP configs, settings, loops and mods - all stored in one GitHub repo.
+kinds: [agent, command, skill, hook, mcp-server, template, plugin]
+platforms: [claude-code]
+access: free
+size: '2,121 components: 1,001 skills, 424 agents, 288 commands, 183 MCP configs, 90 settings, 65 hooks,
+  52 mods, 18 loops (catalog.json generatedAt 2026-12-06T03:18Z)'
+popularity: {stars: 34830, as_of: 2026-12-06}
+license: MIT
+status: queued
+status_note: ''
+priority: high
+discovered: {on: 2026-12-06, via: known}
+harvest_hint: 'Full JSON catalog: GET https://www.aitmpl.com/api/v1/catalog.json (3.2 MB; id, type, name,
+  category, path, description, downloads, install.command, urls) or /api/v1/catalog/<type>.json; one component:
+  /component-content/<type>/<category>/<name>.json. Source of truth is gh:davila7/claude-code-templates
+  (git clone). Stars = that repo.'
+scans:
+- on: 2026-12-06
+  method: api
+  coverage: sample
+  found: 0
+  by: aggregators-track agent
+  note: catalog.json fetched and counted; items originate in gh:davila7/claude-code-templates, so no external
+    leads
+notes: Site is a front-end for one repository; harvesting gh:davila7/claude-code-templates is equivalent.
+  Also has /plugins page listing plugin marketplaces.

@@ -1,0 +1,23 @@
+id: gh:jackyst0/awesome-agent-skills
+name: JackyST0/awesome-agent-skills
+url: https://github.com/JackyST0/awesome-agent-skills
+type: awesome-list
+description: Curated agent skills list for Cursor, Claude Code, Copilot (Chinese).
+kinds: [skill]
+platforms: [agent-skills]
+access: free
+size: 34 files, no recognised ingredient files (README list) (2026-12-06)
+popularity: {stars: 674, as_of: 2026-12-06}
+license: CC0-1.0
+status: discovered
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'search:github ''awesome claude code --sort stars --limit 50'''}
+harvest_hint: README.md
+leads_to: ['gh:addyosmani/agent-skills', 'gh:alirezarezvani/claude-skills', 'gh:anthropics/skills', 'gh:composiohq/awesome-claude-skills',
+  'gh:coreyhaines31/marketingskills', 'gh:daymade/claude-code-skills', 'gh:elastic/agent-skills', 'gh:expo/skills',
+  'gh:github/awesome-copilot', 'gh:lackeyjb/playwright-skill', 'gh:laolaoshiren/claude-code-skills-zh',
+  'gh:microsoft/skills', 'gh:mrgoonie/claudekit-skills', 'gh:muratcankoylan/agent-skills-for-context-engineering',
+  'gh:mvanhorn/last30days-skill', 'gh:nexscope-ai/ecommerce-skills', 'gh:obra/superpowers', 'gh:othmanadi/planning-with-files',
+  'gh:sno-ai/sno-station-skills', 'gh:supabase/agent-skills', 'gh:trailofbits/skills', 'gh:vercel-labs/agent-skills']
+notes: last push 2026-12-03

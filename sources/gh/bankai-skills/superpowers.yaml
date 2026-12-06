@@ -1,0 +1,14 @@
+id: gh:bankai-skills/superpowers
+name: bankai-skills/superpowers
+url: https://github.com/bankai-skills/superpowers
+type: collection
+description: 'Listed by web:skills.sh. Repository description (author''s text): Agent superpowers'
+kinds: [skill]
+access: free
+popularity: {stars: 0, as_of: 2026-12-06}
+license: unknown
+status: discovered
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'web:skills.sh'}
+notes: last push 2026-11-26T12:18:51Z

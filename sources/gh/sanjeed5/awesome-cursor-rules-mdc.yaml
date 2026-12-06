@@ -1,0 +1,17 @@
+id: gh:sanjeed5/awesome-cursor-rules-mdc
+name: sanjeed5/awesome-cursor-rules-mdc
+url: https://github.com/sanjeed5/awesome-cursor-rules-mdc
+type: collection
+description: ~1,100 generated Cursor .mdc rule files for libraries and frameworks.
+kinds: [template]
+platforms: [cursor]
+access: free
+size: ~1121 Cursor .mdc rules (2026-12-06)
+popularity: {stars: 3588, as_of: 2026-12-06}
+license: CC0-1.0
+status: queued
+status_note: ''
+priority: high
+discovered: {on: 2026-12-06, via: 'search:github ''cursor rules mdc --sort stars --limit 50'''}
+harvest_hint: rules-mdc/*.mdc
+notes: last push 2026-11-23

@@ -1,0 +1,19 @@
+id: gh:levnikolaevich/claude-code-skills
+name: levnikolaevich/claude-code-skills
+url: https://github.com/levnikolaevich/claude-code-skills
+type: collection
+description: Skills for Claude Code and Codex grouped into suites (discovery, architecture, QA).
+kinds: [skill, plugin]
+platforms: [agent-skills, claude-code, codex]
+access: free
+size: ~41 SKILL.md, ~19 plugin manifests (2026-12-06)
+popularity: {stars: 599, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github 'skills claude in:name --sort stars --limit 50'
+harvest_hint: plugins/<suite>/skills
+notes: last push 2026-11-11

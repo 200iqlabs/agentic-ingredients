@@ -8,9 +8,11 @@ platforms: [agent-skills, claude-code]
 access: free
 size: 25 ingredients (2026-12-06)
 popularity: {stars: 204886, as_of: 2026-12-06}
+license: unknown
 status: harvested
 status_note: ''
-discovered: {on: 2026-12-06, via: known}
+priority: high
+discovered: {on: 2026-12-06, via: 'known; web:skills.sh'}
 harvest_hint: git clone; skills live under skills/*/SKILL.md
 scans:
 - on: 2026-12-06
@@ -34,3 +36,4 @@ scans:
   ref: c82f95b
   by: registry.py harvest
   note: 5 plugin, 20 skill
+notes: last push 2026-12-04

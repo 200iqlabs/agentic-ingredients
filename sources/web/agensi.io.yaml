@@ -1,0 +1,19 @@
+id: web:agensi.io
+name: Agensi
+url: https://www.agensi.io/
+type: marketplace
+description: Marketplace for AI agent skills, skill bundles ('crew packs') and paid tools; creators keep
+  70%, Agensi takes 30%.
+kinds: [skill, team]
+platforms: [claude-code, codex, cursor, gemini-cli, copilot, opencode, windsurf]
+access: mixed
+size: 38,000+ skills claimed, 34 categories (2026-12-06)
+status: queued
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:web 'gumroad claude code agents pack marketing sales team subagents'; search:web 'AI agent
+    marketplace directory prompts agents skills 2026'
+harvest_hint: by hand; bundles under /bundles/<slug>; check for an API or sitemap before scraping
+notes: mostly single skills - only bundles belong to this track

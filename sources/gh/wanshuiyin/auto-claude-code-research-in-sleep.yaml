@@ -1,0 +1,20 @@
+id: gh:wanshuiyin/auto-claude-code-research-in-sleep
+name: wanshuiyin/Auto-claude-code-research-in-sleep
+url: https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep
+type: collection
+description: 'ARIS: Markdown-only skills for autonomous ML research loops, with Codex variants.'
+kinds: [skill, agent, command]
+platforms: [agent-skills, claude-code, codex]
+access: free
+size: ~197 SKILL.md, ~3 agent files, ~1 command files, ~2 plugin manifests (2026-12-06)
+popularity: {stars: 20482, as_of: 2026-12-06}
+license: MIT
+status: queued
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github '--topic claude-code-skills --sort stars --limit 50'; search:github 'claude code
+    framework --stars=>1000'
+harvest_hint: skills/<skill>/SKILL.md plus skills/skills-codex*/ variant copies
+notes: last push 2026-12-02

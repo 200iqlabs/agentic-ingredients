@@ -1,0 +1,19 @@
+id: gh:alirezarezvani/claude-skills
+name: alirezarezvani/claude-skills
+url: https://github.com/alirezarezvani/claude-skills
+type: collection
+description: 400+ Claude Code skills, agents, commands and plugins across engineering, marketing, product,
+  compliance and C-level advisory.
+kinds: [skill, agent, command, plugin]
+platforms: [agent-skills, claude-code, codex, gemini-cli, cursor]
+access: free
+size: ~502 SKILL.md, ~139 agent files, ~198 command files, ~124 plugin manifests (2026-12-06)
+popularity: {stars: 30958, as_of: 2026-12-06}
+license: MIT
+status: queued
+status_note: ''
+priority: high
+discovered: {on: 2026-12-06, via: 'known; search:github ''subagents claude code --stars=>500'''}
+harvest_hint: <domain>-skill/skills/*/SKILL.md, <domain>/agents/; .gemini/skills/ holds converted copies
+  (exclude)
+notes: last push 2026-12-05

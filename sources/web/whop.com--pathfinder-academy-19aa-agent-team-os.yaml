@@ -1,0 +1,18 @@
+id: web:whop.com/pathfinder-academy-19aa-agent-team-os
+name: Agent Team OS for Claude Code (Whop)
+url: https://whop.com/pathfinder-academy-19aa/agent-team-os/
+type: marketplace
+description: 'Paid Claude Code operating model sold on Whop: main session becomes a board coordinating
+  10 specialist subagents with review gates.'
+kinds: [system, team]
+platforms: [claude-code]
+access: paid
+size: 1 product, $39 (2026-12-06)
+status: queued
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:web 'buy Claude Code agent team kit department agents gumroad'
+harvest_hint: by hand (product page)
+notes: ''

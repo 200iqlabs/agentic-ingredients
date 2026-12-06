@@ -1,0 +1,19 @@
+id: gh:gsd-build/get-shit-done
+name: gsd-build/get-shit-done
+url: https://github.com/gsd-build/get-shit-done
+type: project
+description: GSD meta-prompting and spec-driven development system.
+kinds: [system, command, agent]
+platforms: [claude-code]
+access: free
+size: ~37 agent files, ~67 command files (2026-12-06)
+popularity: {stars: 64080, as_of: 2026-12-06}
+license: MIT
+status: skipped
+status_note: archived; system - other track
+priority: low
+discovered:
+  on: 2026-12-06
+  via: search:github '--topic claude-code --sort stars --limit 50'; known
+harvest_hint: commands/gsd/, agents/
+notes: archived; system - other track; last push 2026-05-31

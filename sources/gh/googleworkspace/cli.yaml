@@ -1,0 +1,15 @@
+id: gh:googleworkspace/cli
+name: googleworkspace/cli
+url: https://github.com/googleworkspace/cli
+type: project
+description: 'Listed by web:geminicli.com/extensions. Repository description (author''s text): Community
+  CLI for Google Workspace APIs.'
+kinds: [plugin]
+access: free
+popularity: {stars: 32644, as_of: 2026-12-06}
+license: Apache-2.0
+status: discovered
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'web:geminicli.com/extensions'}
+notes: last push 2026-12-05T15:05:50Z

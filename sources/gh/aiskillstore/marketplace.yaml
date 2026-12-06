@@ -1,0 +1,20 @@
+id: gh:aiskillstore/marketplace
+name: aiskillstore/marketplace
+url: https://github.com/aiskillstore/marketplace
+type: collection
+description: Store mirroring skills from other repos under skills/<upstream-owner>/.
+kinds: [skill]
+platforms: [agent-skills]
+access: free
+size: '>= 6400 SKILL.md, >= 28 agent files, >= 8 command files, >= 20 plugin manifests, >= 1 Cursor .mdc
+  rules, 1 gemini-extension.json (2026-12-06)'
+popularity: {stars: 510, as_of: 2026-12-06}
+license: unknown
+status: skipped
+status_note: copies of upstream skills; use as a lead list only
+priority: low
+discovered:
+  on: 2026-12-06
+  via: search:github '--topic codex-skills --sort stars --limit 50'
+harvest_hint: skills/<owner>/...; tree truncated (>= 6,400 SKILL.md)
+notes: copies of upstream skills; use as a lead list only; last push 2026-12-06

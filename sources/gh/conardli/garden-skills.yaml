@@ -1,0 +1,17 @@
+id: gh:conardli/garden-skills
+name: ConardLi/garden-skills
+url: https://github.com/ConardLi/garden-skills
+type: collection
+description: 'Personal skills collection: web design, knowledge retrieval, image generation.'
+kinds: [skill]
+platforms: [agent-skills]
+access: free
+size: ~6 SKILL.md (2026-12-06)
+popularity: {stars: 16307, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'search:github ''--topic skills --sort stars --limit 50'''}
+harvest_hint: skills/*/SKILL.md
+notes: last push 2026-11-19

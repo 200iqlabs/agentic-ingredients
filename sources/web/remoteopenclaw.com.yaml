@@ -1,0 +1,23 @@
+id: web:remoteopenclaw.com
+name: Remote OpenClaw directory
+url: https://www.remoteopenclaw.com
+type: aggregator
+description: 'Directory claiming to index Claude Code plugins across plugin marketplaces (claim from search
+  snippet: 3,687 plugins across 1,462 marketplaces).'
+kinds: [plugin, skill]
+platforms: [claude-code]
+access: free
+status: discovered
+status_note: Vercel Security Checkpoint (HTTP 429) on 2026-12-06; size claim unverified.
+priority: low
+discovered:
+  on: 2026-12-06
+  via: search:web 'best claude code plugin marketplaces directories 2026'
+harvest_hint: Unknown - blocked by bot protection; needs a real-browser fetcher.
+scans:
+- on: 2026-12-06
+  method: manual
+  coverage: sample
+  found: 0
+  by: aggregators-track agent
+  note: 'checked live today: landing page, llms.txt/robots/sitemap and entry points'

@@ -1,0 +1,17 @@
+id: gh:gooseworks-ai/goose-skills
+name: gooseworks-ai/goose-skills
+url: https://github.com/gooseworks-ai/goose-skills
+type: collection
+description: ~185 growth and GTM skills with data APIs.
+kinds: [skill]
+platforms: [agent-skills]
+access: free
+size: ~185 SKILL.md, ~2 plugin manifests (2026-12-06)
+popularity: {stars: 1385, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'gh:voltagent/awesome-agent-skills'}
+harvest_hint: skills/<area>/*/SKILL.md
+notes: last push 2026-11-28

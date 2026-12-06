@@ -1,0 +1,24 @@
+id: gh:internscience/awesome-scientific-skills
+name: InternScience/Awesome-Scientific-Skills
+url: https://github.com/InternScience/Awesome-Scientific-Skills
+type: awesome-list
+description: Curated list of agent skills for scientific research.
+kinds: [skill]
+platforms: [agent-skills]
+access: free
+size: 45 files, no recognised ingredient files (README list) (2026-12-06)
+popularity: {stars: 615, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github 'awesome agent skills --sort stars --limit 50'
+harvest_hint: README.md only
+leads_to: ['gh:anthropics/skills', 'gh:composiohq/awesome-claude-skills', 'gh:coreyhaines31/marketingskills',
+  'gh:heilcheng/awesome-agent-skills', 'gh:hesreallyhim/awesome-claude-code', 'gh:huggingface/skills',
+  'gh:muratcankoylan/agent-skills-for-context-engineering', 'gh:nextlevelbuilder/ui-ux-pro-max-skill',
+  'gh:obra/superpowers', 'gh:openai/skills', 'gh:othmanadi/planning-with-files', 'gh:travisvn/awesome-claude-skills',
+  'gh:vercel-labs/agent-skills', 'gh:voltagent/awesome-openclaw-skills']
+notes: last push 2026-08-13

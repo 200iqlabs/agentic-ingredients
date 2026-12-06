@@ -1,0 +1,17 @@
+id: gh:hugohe3/ppt-master
+name: hugohe3/ppt-master
+url: https://github.com/hugohe3/ppt-master
+type: project
+description: 'Listed by web:claudemarketplaces.com. Repository description (author''s text): AI turns
+  documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations,
+  data-backed charts and tables on demand, audio narration from speaker notes, and support for your own
+  .pptx templates. · by Hugo He'
+kinds: [plugin]
+access: free
+popularity: {stars: 82651, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'web:claudemarketplaces.com'}
+notes: last push 2026-12-06T02:06:00Z

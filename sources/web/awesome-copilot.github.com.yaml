@@ -1,0 +1,28 @@
+id: web:awesome-copilot.github.com
+name: Awesome GitHub Copilot (site)
+url: https://awesome-copilot.github.com
+type: collection
+description: 'GitHub''s community library for Copilot: custom agents, instructions, skills, plugins, hooks,
+  workflows and extensions, generated from github/awesome-copilot.'
+kinds: [agent, skill, plugin, template, hook, workflow]
+platforms: [copilot]
+access: free
+size: 226 agents, 196 instructions, 469 skills, 243 plugins, 66 extensions (homepage, 2026-12-06)
+popularity: {stars: 41867, as_of: 2026-12-06}
+license: MIT
+status: queued
+status_note: ''
+priority: high
+discovered:
+  on: 2026-12-06
+  via: search:web 'awesome copilot agents prompts instructions website browse custom agents'
+harvest_hint: Site is generated from gh:github/awesome-copilot - git clone that repo (agents/*.agent.md,
+  instructions/, skills/, plugins/); llms.txt on the site.
+scans:
+- on: 2026-12-06
+  method: manual
+  coverage: sample
+  found: 0
+  by: aggregators-track agent
+  note: 'checked live today: landing page, llms.txt/robots/sitemap and entry points'
+notes: Harvest the repo, not the site.

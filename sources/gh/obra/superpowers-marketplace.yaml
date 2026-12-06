@@ -1,0 +1,20 @@
+id: gh:obra/superpowers-marketplace
+name: obra/superpowers-marketplace
+url: https://github.com/obra/superpowers-marketplace
+type: awesome-list
+description: Curated Claude Code plugin marketplace by the Superpowers author; a marketplace.json pointing
+  to plugin repos.
+kinds: [plugin]
+platforms: [claude-code]
+access: free
+size: 6 files, no recognised ingredient files (README list) (2026-12-06)
+popularity: {stars: 1348, as_of: 2026-12-06}
+license: MIT
+status: queued
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github 'plugin marketplace claude --sort stars --limit 50'
+harvest_hint: .claude-plugin/marketplace.json only - every entry is an external repo
+notes: last push 2026-11-22

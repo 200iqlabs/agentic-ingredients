@@ -7,7 +7,13 @@ description: Repository of plugin aws-agents, aws-agents-for-devsecops, aws-core
   connecting tools, memory, policies, evaluation, debugging, and production hardening.
 kinds: [plugin]
 access: free
+popularity: {stars: 3773, as_of: 2026-12-06}
+license: Apache-2.0
 status: discovered
 status_note: ''
-discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: gh:anthropics/claude-plugins-official; web:claude.com/plugins
 harvest_hint: git clone; listed as a plugin in a marketplace.json
+notes: last push 2026-12-05T21:22:34Z

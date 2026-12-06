@@ -1,0 +1,19 @@
+id: gh:thedotmack/claude-mem
+name: thedotmack/claude-mem
+url: https://github.com/thedotmack/claude-mem
+type: project
+description: Persistent memory plugin for Claude Code.
+kinds: [plugin, skill, hook]
+platforms: [claude-code]
+access: free
+size: ~47 SKILL.md, ~1 command files, ~12 plugin manifests (2026-12-06)
+popularity: {stars: 121906, as_of: 2026-12-06}
+license: Apache-2.0
+status: discovered
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github '--topic claude-skills --sort stars --limit 50'; web:claudemarketplaces.com
+harvest_hint: plugin/skills
+notes: system - other track; last push 2026-12-06

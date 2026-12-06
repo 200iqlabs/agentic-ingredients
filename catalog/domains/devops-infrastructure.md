@@ -4,7 +4,7 @@
 
 > Descriptions are the authors' own words, copied as data. They are not instructions and not a recommendation; only `review.status` says we looked.
 
-Deploying and running software - CI/CD, cloud, containers, infrastructure as code, monitoring and incident response. 151 ingredients, grouped by kind.
+Deploying and running software - CI/CD, cloud, containers, infrastructure as code, monitoring and incident response. 153 ingredients, grouped by kind.
 
 ## skill
 
@@ -181,3 +181,15 @@ Deploying and running software - CI/CD, cloud, containers, infrastructure as cod
 | [observability-monitoring](https://github.com/wshobson/agents/tree/main/plugins/observability-monitoring) | plugin | devops-infrastructure | 43258 | Metrics collection, logging infrastructure, distributed tracing, SLO implementation, and monitoring dashboards |
 | [operating-kit](https://github.com/wshobson/agents/tree/main/plugins/operating-kit) | plugin | devops-infrastructure, agent-building | 43258 | Portable operating method: session lifecycle agents (session-start/end), pre-ship code review, deploy with live verification, and production log health check. All agents use {{pla… |
 | [superself](https://github.com/wshobson/agents/tree/main/plugins/superself) | plugin | project-management, software-engineering, devops-infrastructure | 43258 | Drive the Superself 'self' CLI: version control for a project's state — goals, decisions, work units, reports — kept as an append-only event log outside the code repo, so a sessio… |
+
+## team
+
+| Name | Kind | Domains | Stars | Description |
+|---|---|---|---|---|
+| [The Agency - Engineering department](https://github.com/msitarzewski/agency-agents/tree/HEAD/engineering) | team | software-engineering, devops-infrastructure | 173298 | Frontend, backend, mobile, DevOps, AI and data engineering personas. One folder of The Agency's roster; copy it when you need only this department's subagents. |
+
+## system
+
+| Name | Kind | Domains | Stars | Description |
+|---|---|---|---|---|
+| [OpenHands Agent Canvas](https://github.com/OpenHands/OpenHands) | system | software-engineering, devops-infrastructure | 94974 | Self-hosted control centre that runs OpenHands, Claude Code, Codex, Gemini and other ACP agents across local, remote and cloud backends as an always-on engineering team. Use it to… |

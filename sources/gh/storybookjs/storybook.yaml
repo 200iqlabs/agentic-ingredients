@@ -1,0 +1,15 @@
+id: gh:storybookjs/storybook
+name: storybookjs/storybook
+url: https://github.com/storybookjs/storybook
+type: project
+description: 'Listed by web:claudemarketplaces.com. Repository description (author''s text): Storybook
+  is the industry standard workshop for building, documenting, and testing UI components in isolation'
+kinds: [plugin]
+access: free
+popularity: {stars: 91896, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'web:claudemarketplaces.com'}
+notes: last push 2026-12-05T18:15:48Z

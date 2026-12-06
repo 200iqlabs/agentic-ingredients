@@ -1,0 +1,16 @@
+id: gh:cathrynlavery/diagram-design
+name: cathrynlavery/diagram-design
+url: https://github.com/cathrynlavery/diagram-design
+type: project
+description: 'Listed by web:claudemarketplaces.com. Repository description (author''s text): Editorial
+  diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram
+  types. Self-contained HTML + SVG. No shadows. No Mermaid slop.'
+kinds: [plugin]
+access: free
+popularity: {stars: 79676, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'web:claudemarketplaces.com'}
+notes: last push 2026-12-05T21:19:26Z

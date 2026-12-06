@@ -1,0 +1,17 @@
+id: gh:cloudai-x/threejs-skills
+name: CloudAI-X/threejs-skills
+url: https://github.com/CloudAI-X/threejs-skills
+type: collection
+description: 13 three.js skills.
+kinds: [skill]
+platforms: [agent-skills]
+access: free
+size: ~13 SKILL.md (2026-12-06)
+popularity: {stars: 4886, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'gh:voltagent/awesome-agent-skills'}
+harvest_hint: skills/threejs-*/SKILL.md
+notes: last push 2026-10-19

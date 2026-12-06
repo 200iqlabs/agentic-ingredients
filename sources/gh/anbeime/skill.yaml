@@ -1,0 +1,19 @@
+id: gh:anbeime/skill
+name: anbeime/skill
+url: https://github.com/anbeime/skill
+type: collection
+description: Chinese skills store with packaged skills for documents, content and coding.
+kinds: [skill, plugin]
+platforms: [agent-skills]
+access: free
+size: ~137 SKILL.md, ~6 command files, ~6 plugin manifests (2026-12-06)
+popularity: {stars: 10234, as_of: 2026-12-06}
+license: unknown
+status: discovered
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github '--topic claude-skills --sort stars --limit 50'
+harvest_hint: skills/<skill>/...; nested sub-skills
+notes: license file present but not recognised by GitHub (NOASSERTION); last push 2026-12-06

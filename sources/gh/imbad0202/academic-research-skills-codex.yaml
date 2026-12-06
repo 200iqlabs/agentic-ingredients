@@ -1,0 +1,18 @@
+id: gh:imbad0202/academic-research-skills-codex
+name: Imbad0202/academic-research-skills-codex
+url: https://github.com/Imbad0202/academic-research-skills-codex
+type: collection
+description: Codex-native port of the Academic Research Skills suite.
+kinds: [skill, agent, command, plugin]
+platforms: [codex]
+access: free
+size: ~2 SKILL.md, ~110 agent files, ~32 command files, ~1 plugin manifests (2026-12-06)
+popularity: {stars: 15512, as_of: 2026-12-06}
+license: unknown
+status: discovered
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'search:github ''codex skills --sort stars --limit 50'''}
+harvest_hint: plugins/ars-codex/{agents,commands}
+notes: port of gh:imbad0202/academic-research-skills; license file present but not recognised by GitHub
+  (NOASSERTION); last push 2026-11-26

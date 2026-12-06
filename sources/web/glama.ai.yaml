@@ -1,0 +1,21 @@
+id: web:glama.ai
+name: Glama MCP Server Registry
+url: https://glama.ai/mcp/servers
+type: aggregator
+description: MCP server registry, inspector and gateway.
+kinds: [mcp-server]
+access: free
+status: out-of-scope
+status_note: 'MCP server registry; individual MCP servers are not harvested in v1 (contract: MCP servers
+  out of scope for mass harvest).'
+priority: low
+discovered: {on: 2026-12-06, via: known}
+harvest_hint: API https://glama.ai/api/mcp/v1/servers requires an API key (HTTP 401 unauthorised on 2026-12-06)
+  and an attribution licence.
+scans:
+- on: 2026-12-06
+  method: manual
+  coverage: sample
+  found: 0
+  by: aggregators-track agent
+  note: 'checked live today: landing page, llms.txt/robots/sitemap and entry points'

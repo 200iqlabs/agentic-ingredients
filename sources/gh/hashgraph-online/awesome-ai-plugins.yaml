@@ -1,0 +1,20 @@
+id: gh:hashgraph-online/awesome-ai-plugins
+name: hashgraph-online/awesome-ai-plugins
+url: https://github.com/hashgraph-online/awesome-ai-plugins
+type: awesome-list
+description: Large curated list of AI-assistant plugins (~1,400 links).
+kinds: [plugin, skill, mcp-server]
+platforms: [claude-code, codex, copilot, cursor]
+access: free
+size: ~1 SKILL.md (2026-12-06)
+popularity: {stars: 1131, as_of: 2026-12-06}
+license: Apache-2.0
+status: discovered
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'search:github ''awesome claude code --sort stars --limit 50'''}
+harvest_hint: README.md
+leads_to: ['gh:aiskillstore/marketplace', 'gh:alirezarezvani/claude-skills', 'gh:hashgraph-online/awesome-codex-plugins',
+  'gh:jeffallan/claude-skills', 'gh:mohitagw15856/pm-claude-skills', 'gh:mvanhorn/last30days-skill', 'gh:othmanadi/planning-with-files',
+  'gh:sergebulaev/linkedin-skills']
+notes: last push 2026-12-04

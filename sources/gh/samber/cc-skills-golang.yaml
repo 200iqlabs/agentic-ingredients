@@ -1,0 +1,19 @@
+id: gh:samber/cc-skills-golang
+name: samber/cc-skills-golang
+url: https://github.com/samber/cc-skills-golang
+type: collection
+description: ~45 Go programming skills.
+kinds: [skill, plugin]
+platforms: [agent-skills, claude-code, cursor, gemini-cli]
+access: free
+size: ~46 SKILL.md, ~3 plugin manifests, ~2 Cursor .mdc rules, 1 gemini-extension.json (2026-12-06)
+popularity: {stars: 4081, as_of: 2026-12-06}
+license: MIT
+status: queued
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github 'agents collection claude --sort stars --limit 50'
+harvest_hint: skills/golang-*/SKILL.md
+notes: last push 2026-12-01

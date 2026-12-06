@@ -6,8 +6,16 @@ description: Repository of plugin superpowers listed in gh:anthropics/claude-plu
   teaches Claude brainstorming, subagent driven development with built in code review, systematic debugging,
   and red/green TDD. Additionally, it teaches Claude how to author and test new skills.
 kinds: [plugin]
+platforms: [agent-skills, claude-code, codex, gemini-cli, opencode, cursor]
 access: free
+size: ~15 SKILL.md, ~7 plugin manifests, 1 gemini-extension.json (2026-12-06)
+popularity: {stars: 333470, as_of: 2026-12-06}
+license: MIT
 status: discovered
 status_note: ''
-discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+priority: high
+discovered:
+  on: 2026-12-06
+  via: gh:anthropics/claude-plugins-official; known; web:geminicli.com/extensions
 harvest_hint: git clone; listed as a plugin in a marketplace.json
+notes: last push 2026-11-28

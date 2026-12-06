@@ -8,7 +8,13 @@ description: Repository of plugin airwallex-agentos listed in gh:anthropics/clau
   across currencies. AgentOS bundles pre-built finance Skills with MCP servers. A public CLI co…
 kinds: [plugin]
 access: free
+popularity: {stars: 8, as_of: 2026-12-06}
+license: Apache-2.0
 status: discovered
 status_note: ''
-discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: gh:anthropics/claude-plugins-official; web:claude.com/plugins
 harvest_hint: git clone; listed as a plugin in a marketplace.json
+notes: last push 2026-12-03T13:28:42Z

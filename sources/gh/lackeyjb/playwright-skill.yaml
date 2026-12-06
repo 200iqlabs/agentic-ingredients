@@ -1,0 +1,17 @@
+id: gh:lackeyjb/playwright-skill
+name: lackeyjb/playwright-skill
+url: https://github.com/lackeyjb/playwright-skill
+type: collection
+description: Single Playwright browser-automation skill.
+kinds: [skill]
+platforms: [agent-skills]
+access: free
+size: ~1 SKILL.md, ~1 plugin manifests (2026-12-06)
+popularity: {stars: 3343, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'gh:composiohq/awesome-claude-skills'}
+harvest_hint: skills/playwright-skill/SKILL.md
+notes: single-skill repository; last push 2026-12-01

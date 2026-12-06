@@ -1,0 +1,17 @@
+id: gh:vercel-labs/skills
+name: vercel-labs/skills
+url: https://github.com/vercel-labs/skills
+type: project
+description: The open agent-skills CLI (npx skills) for installing skills.
+kinds: [system]
+platforms: [agent-skills]
+access: free
+size: ~5 SKILL.md (2026-12-06)
+popularity: {stars: 42512, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'gh:heilcheng/awesome-agent-skills; web:skills.sh'}
+harvest_hint: CLI source, no skills
+notes: tool - installer for skills; last push 2026-12-06

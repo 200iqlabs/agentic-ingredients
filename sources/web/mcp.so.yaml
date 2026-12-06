@@ -1,0 +1,22 @@
+id: web:mcp.so
+name: MCP.so
+url: https://mcp.so
+type: aggregator
+description: Large community directory of MCP servers and clients, also some agent skills and CLI tools.
+kinds: [mcp-server]
+access: free
+size: 21,086 MCP servers (1,758 remote), 396 clients, 279 agent skills, 184 CLI tools (llms.txt, 2026-12-06)
+status: out-of-scope
+status_note: 'MCP server registry; individual MCP servers are not harvested in v1 (contract: MCP servers
+  out of scope for mass harvest).'
+priority: low
+discovered: {on: 2026-12-06, via: known}
+harvest_hint: llms.txt with counts; sitemap https://mcp.so/sitemap.xml; /rankings.
+scans:
+- on: 2026-12-06
+  method: manual
+  coverage: sample
+  found: 0
+  by: aggregators-track agent
+  note: 'checked live today: landing page, llms.txt/robots/sitemap and entry points'
+notes: Has a small agent-skills section (279) that could be revisited.

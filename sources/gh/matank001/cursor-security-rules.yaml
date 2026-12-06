@@ -1,0 +1,19 @@
+id: gh:matank001/cursor-security-rules
+name: matank001/cursor-security-rules
+url: https://github.com/matank001/cursor-security-rules
+type: collection
+description: Security-focused Cursor rules.
+kinds: [template]
+platforms: [cursor]
+access: free
+size: ~16 Cursor .mdc rules (2026-12-06)
+popularity: {stars: 384, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: low
+discovered:
+  on: 2026-12-06
+  via: search:github '--topic cursor-rules --sort stars --limit 50'
+harvest_hint: '*.mdc'
+notes: last push 2025-08-27

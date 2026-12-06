@@ -1,0 +1,18 @@
+id: gh:ykdojo/claude-code-tips
+name: ykdojo/claude-code-tips
+url: https://github.com/ykdojo/claude-code-tips
+type: collection
+description: Claude Code tips with a few skills.
+kinds: [skill, template]
+platforms: [claude-code]
+access: free
+size: ~9 SKILL.md, ~1 plugin manifests (2026-12-06)
+popularity: {stars: 10421, as_of: 2026-12-06}
+license: unknown
+status: discovered
+status_note: ''
+priority: low
+discovered: {on: 2026-12-06, via: 'gh:composiohq/awesome-claude-skills'}
+harvest_hint: skills/
+notes: mostly documentation; license file present but not recognised by GitHub (NOASSERTION); last push
+  2026-09-25

@@ -1,0 +1,25 @@
+id: web:awesomeskill.ai
+name: Awesome Skills (awesomeskill.ai)
+url: https://awesomeskill.ai
+type: aggregator
+description: Curated marketplace of open-source SKILL.md files from GitHub for Claude Code, Codex and
+  ChatGPT.
+kinds: [skill]
+platforms: [agent-skills, claude-code, codex, claude-apps]
+access: free
+size: homepage claims 50,000+ skills (2026-12-06)
+status: discovered
+status_note: ''
+priority: low
+discovered:
+  on: 2026-12-06
+  via: search:web 'skills directory site for agent skills claudeskills OR skillhub'
+harvest_hint: Next.js site; sitemap https://awesomeskill.ai/sitemap.xml; llms.txt route returns HTML;
+  no API found.
+scans:
+- on: 2026-12-06
+  method: manual
+  coverage: sample
+  found: 0
+  by: aggregators-track agent
+  note: 'checked live today: landing page, llms.txt/robots/sitemap and entry points'

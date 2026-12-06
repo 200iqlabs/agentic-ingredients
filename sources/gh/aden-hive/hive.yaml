@@ -1,0 +1,16 @@
+id: gh:aden-hive/hive
+name: Hive
+url: https://github.com/aden-hive/hive
+type: project
+description: Multi-Agent Harness for Production AI
+kinds: [system]
+platforms: [generic]
+access: free
+popularity: {stars: 11205, as_of: 2026-12-06}
+license: Apache-2.0
+status: queued
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'search:github ''--topic=agent-framework --stars=>3000'''}
+harvest_hint: git clone (shallow); whole-repository ingredient written by ingredient import
+notes: last push 2026-12-04

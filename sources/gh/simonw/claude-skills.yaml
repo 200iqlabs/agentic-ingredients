@@ -1,0 +1,19 @@
+id: gh:simonw/claude-skills
+name: simonw/claude-skills
+url: https://github.com/simonw/claude-skills
+type: collection
+description: Snapshot of /mnt/skills from Claude's code interpreter environment.
+kinds: [skill]
+platforms: [agent-skills]
+access: free
+size: 2 files, no recognised ingredient files (README list) (2026-12-06)
+popularity: {stars: 931, as_of: 2026-12-06}
+license: unknown
+status: skipped
+status_note: snapshot, no own content; inactive
+priority: low
+discovered:
+  on: 2026-12-06
+  via: search:github 'skills claude in:name --sort stars --limit 50'
+harvest_hint: 2 files only
+notes: snapshot, no own content; inactive; last push 2025-12-12

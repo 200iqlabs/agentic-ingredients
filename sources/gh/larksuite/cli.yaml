@@ -1,0 +1,17 @@
+id: gh:larksuite/cli
+name: larksuite/cli
+url: https://github.com/larksuite/cli
+type: project
+description: 'Listed by web:skills.sh. Repository description (author''s text): The official Lark/飞书 CLI
+  tool, maintained by the larksuite team — built for humans and AI Agents. Covers core business domains
+  including Messenger, Docs, Base, Sheets, Calendar, Mail, Tasks, Meetings, and more, with 200+ commands
+  and 20+ AI Agent Skills.'
+kinds: [skill]
+access: free
+popularity: {stars: 18313, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'web:skills.sh'}
+notes: last push 2026-12-05T12:14:39Z

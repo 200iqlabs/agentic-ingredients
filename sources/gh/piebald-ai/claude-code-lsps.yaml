@@ -1,0 +1,19 @@
+id: gh:piebald-ai/claude-code-lsps
+name: Piebald-AI/claude-code-lsps
+url: https://github.com/Piebald-AI/claude-code-lsps
+type: collection
+description: Claude Code plugin marketplace of LSP-server plugins.
+kinds: [plugin]
+platforms: [claude-code]
+access: free
+size: ~37 plugin manifests (2026-12-06)
+popularity: {stars: 519, as_of: 2026-12-06}
+license: unknown
+status: discovered
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github 'plugin marketplace claude --sort stars --limit 50'
+harvest_hint: <plugin>/.claude-plugin/plugin.json; no skills
+notes: last push 2026-12-01

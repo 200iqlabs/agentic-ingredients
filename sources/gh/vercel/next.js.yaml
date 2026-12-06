@@ -1,0 +1,15 @@
+id: gh:vercel/next.js
+name: vercel/next.js
+url: https://github.com/vercel/next.js
+type: project
+description: 'Listed by web:claudemarketplaces.com. Repository description (author''s text): The React
+  Framework'
+kinds: [plugin, skill]
+access: free
+popularity: {stars: 143970, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'web:claudemarketplaces.com'}
+notes: last push 2026-12-06T07:01:22Z; also listed by web:claudeskills.info

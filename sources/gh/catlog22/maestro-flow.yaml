@@ -1,0 +1,17 @@
+id: gh:catlog22/maestro-flow
+name: Maestro Flow
+url: https://github.com/catlog22/maestro-flow
+type: project
+description: Intent-driven workflow orchestration for multi-agent AI development — adaptive lifecycle
+  engine, self-reinforcing knowledge graph, and visual dashboard for Claude Code, Gemini, Codex & more
+kinds: [system]
+platforms: [claude-code, codex, gemini-cli]
+access: free
+popularity: {stars: 583, as_of: 2026-12-06}
+license: unknown
+status: queued
+status_note: ''
+priority: low
+discovered: {on: 2026-12-06, via: 'gh:catlog22/claude-code-workflow'}
+harvest_hint: git clone (shallow); whole-repository ingredient written by ingredient import
+notes: no license file detected by GitHub; last push 2026-10-26

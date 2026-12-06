@@ -1,0 +1,25 @@
+id: web:subagents.cc
+name: Claude Code Agents (subagents.cc)
+url: https://subagents.cc
+type: aggregator
+description: Community site where users share and download Claude Code subagent definitions, with download
+  counts.
+kinds: [agent]
+platforms: [claude-code]
+access: free
+size: 'homepage shows 6 top agents (top: frontend-developer, 2,984 downloads); total not shown (2026-12-06)'
+status: discovered
+status_note: ''
+priority: low
+discovered: {on: 2026-12-06, via: known}
+harvest_hint: Next.js page rendered client-side; no API, sitemap or llms.txt found (llms.txt 404). Browse
+  at /browse?sort=popular; agents are hosted on the site itself (user uploads), not on GitHub. Needs a
+  JS-rendering fetcher to list.
+scans:
+- on: 2026-12-06
+  method: manual
+  coverage: sample
+  found: 0
+  by: aggregators-track agent
+  note: 'checked live today: landing page, llms.txt/robots/sitemap and entry points'
+notes: Small and low activity compared with GitHub collections.

@@ -1,0 +1,19 @@
+id: gh:emilkowalski/skills
+name: emilkowalski/skills
+url: https://github.com/emilkowalski/skills
+type: collection
+description: Design and animation skills for designers and engineers.
+kinds: [skill, plugin]
+platforms: [agent-skills, claude-code]
+access: free
+size: ~21 SKILL.md, ~1 plugin manifests (2026-12-06)
+popularity: {stars: 63090, as_of: 2026-12-06}
+license: MIT
+status: queued
+status_note: ''
+priority: high
+discovered:
+  on: 2026-12-06
+  via: search:github '--topic agent-skills --sort stars --limit 50'; web:skills.sh
+harvest_hint: skills/*/SKILL.md
+notes: last push 2026-12-02

@@ -1,0 +1,24 @@
+id: web:opencode.cafe
+name: opencode.cafe
+url: https://www.opencode.cafe
+type: aggregator
+description: Community site listing extensions and plugins for OpenCode, linked from OpenCode's official
+  ecosystem page.
+kinds: [plugin, agent]
+platforms: [opencode]
+access: free
+status: discovered
+status_note: ''
+priority: low
+discovered:
+  on: 2026-12-06
+  via: search:web 'opencode agents plugins directory community site'
+harvest_hint: Client-rendered; no sitemap/llms.txt/API found. Prefer gh:awesome-opencode/awesome-opencode
+  (11,214 stars) and opencode.ai/docs/ecosystem for leads.
+scans:
+- on: 2026-12-06
+  method: manual
+  coverage: sample
+  found: 0
+  by: aggregators-track agent
+  note: 'checked live today: landing page, llms.txt/robots/sitemap and entry points'

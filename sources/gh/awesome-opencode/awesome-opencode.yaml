@@ -1,0 +1,18 @@
+id: gh:awesome-opencode/awesome-opencode
+name: awesome-opencode/awesome-opencode
+url: https://github.com/awesome-opencode/awesome-opencode
+type: awesome-list
+description: Curated list of OpenCode plugins, themes, agents and projects.
+kinds: [plugin, agent, template]
+platforms: [opencode]
+access: free
+size: 240 files, no recognised ingredient files (README list) (2026-12-06)
+popularity: {stars: 11214, as_of: 2026-12-06}
+license: CC0-1.0
+status: queued
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'search:github ''awesome opencode --sort stars --limit 50'''}
+harvest_hint: README.md generated from data/*.yaml - read data/
+leads_to: ['gh:obra/superpowers', 'gh:voltagent/awesome-claude-code-subagents']
+notes: last push 2026-11-13

@@ -1,0 +1,37 @@
+id: web:claudeskills.info
+name: Claude Skills Hub (claudeskills.info)
+url: https://claudeskills.info
+type: aggregator
+description: 'Searchable directory of harness components indexed from GitHub: skills, plugins, subagents,
+  commands, hooks, automations, memory tools and CLAUDE.md examples, with source links.'
+kinds: [skill, plugin, agent, command, hook, workflow, template]
+platforms: [claude-code, codex, agent-skills]
+access: free
+size: '51,921 items from 10,776 repos: 42,828 skills, 6,365 plugins, 2,179 subagents, 467 commands, 25
+  hooks, 21 memory tools, 18 automations, 18 CLAUDE.md examples (API /meta, 2026-12-06)'
+status: queued
+status_note: ''
+priority: high
+discovered:
+  on: 2026-12-06
+  via: search:web 'skills directory site for agent skills claudeskills OR skillhub'
+harvest_hint: 'Public read-only JSON API, CORS *, no key: GET https://claudeskills.info/api/v1/meta (counts,
+  categories), /api/v1/search?q=&type=skill|subagent|plugin|command|hook|automation|memory-tool|claude-md-example&category=&limit<=100&offset=&sort=stars|newest,
+  /api/v1/items/<slug>. Each item has source.repo and source.url (GitHub tree path). Also sitemap.xml
+  and llms.txt.'
+leads_to: ['gh:openclaw/openclaw', 'gh:mattpocock/skills', 'gh:obra/superpowers', 'gh:affaan-m/ecc', 'gh:nousresearch/hermes-agent',
+  'gh:react/react', 'gh:multica-ai/andrej-karpathy-skills', 'gh:n8n-io/n8n', 'gh:dietrichgebert/ponytail',
+  'gh:anthropics/skills', 'gh:microsoft/vscode', 'gh:f/prompts.chat', 'gh:langgenius/dify', 'gh:nextlevelbuilder/ui-ux-pro-max-skill',
+  'gh:stablyai/orca', 'gh:anthropics/claude-code', 'gh:graphify-labs/graphify', 'gh:shubhamsaboo/awesome-llm-apps',
+  'gh:vercel/next.js', 'gh:garrytan/gstack', 'gh:openai/codex', 'gh:shadcn-ui/ui', 'gh:leonxlnx/taste-skill',
+  'gh:juliusbrussee/caveman', 'gh:electron/electron', 'gh:addyosmani/agent-skills', 'gh:browser-use/browser-use',
+  'gh:pbakaus/impeccable', 'gh:thedotmack/claude-mem', 'gh:paperclipai/paperclip']
+scans:
+- on: 2026-12-06
+  method: api
+  coverage: sample
+  found: 30
+  by: aggregators-track agent
+  note: 'checked live today: landing page, llms.txt/robots/sitemap and entry points'
+notes: '''stars'' in API results are repository stars of the source repo, not per-item. Best machine-readable
+  entry point found today for subagents, commands and hooks.'

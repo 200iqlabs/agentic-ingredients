@@ -1,0 +1,26 @@
+id: gh:libukai/awesome-agent-skills
+name: libukai/awesome-agent-skills
+url: https://github.com/libukai/awesome-agent-skills
+type: awesome-list
+description: Guide to agent skills with curated picks (Chinese/English).
+kinds: [skill]
+platforms: [agent-skills]
+access: free
+size: 36 files, no recognised ingredient files (README list) (2026-12-06)
+popularity: {stars: 5239, as_of: 2026-12-06}
+license: unknown
+status: discovered
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github 'awesome agent skills --sort stars --limit 50'
+harvest_hint: README.md
+leads_to: ['gh:anthropics/skills', 'gh:clickhouse/agent-skills', 'gh:cloudai-x/threejs-skills', 'gh:cloudflare/skills',
+  'gh:coreyhaines31/marketingskills', 'gh:czlonkowski/n8n-skills', 'gh:databricks/databricks-agent-skills',
+  'gh:elastic/agent-skills', 'gh:expo/skills', 'gh:garrytan/gstack', 'gh:getsentry/skills', 'gh:google-gemini/gemini-skills',
+  'gh:google/skills', 'gh:hashicorp/agent-skills', 'gh:huggingface/skills', 'gh:jimliu/baoyu-skills',
+  'gh:microsoft/skills', 'gh:nextlevelbuilder/ui-ux-pro-max-skill', 'gh:nvidia/skills', 'gh:obra/superpowers',
+  'gh:openai/skills', 'gh:remotion-dev/skills', 'gh:supabase/agent-skills', 'gh:vercel-labs/agent-skills',
+  'gh:vercel-labs/skills']
+notes: last push 2026-10-25

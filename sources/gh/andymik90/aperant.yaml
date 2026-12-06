@@ -1,0 +1,16 @@
+id: gh:andymik90/aperant
+name: Aperant (formerly Auto Claude)
+url: https://github.com/AndyMik90/Aperant
+type: project
+description: Autonomous multi-session AI coding
+kinds: [system]
+platforms: [claude-code]
+access: free
+popularity: {stars: 14627, as_of: 2026-12-06}
+license: AGPL-3.0
+status: queued
+status_note: ''
+priority: low
+discovered: {on: 2026-12-06, via: known}
+harvest_hint: git clone (shallow); whole-repository ingredient written by ingredient import
+notes: last push 2026-06-14; AGPL-3.0; renamed from Auto-Claude

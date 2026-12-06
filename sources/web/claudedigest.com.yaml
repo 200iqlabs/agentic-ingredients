@@ -1,0 +1,24 @@
+id: web:claudedigest.com
+name: Claude Digest - Ecosystem
+url: https://claudedigest.com/ecosystem
+type: community
+description: Community hub for Claude news with an ecosystem section browsing curated skills, MCP servers,
+  plugins and marketplaces.
+kinds: [skill, plugin, mcp-server]
+platforms: [claude-code]
+access: free
+status: discovered
+status_note: ''
+priority: low
+discovered:
+  on: 2026-12-06
+  via: search:web 'best claude code plugin marketplaces directories 2026'
+harvest_hint: Sitemap https://claudedigest.com/sitemap.xml; /ecosystem?type=all; no API. Small curated
+  list.
+scans:
+- on: 2026-12-06
+  method: manual
+  coverage: sample
+  found: 0
+  by: aggregators-track agent
+  note: 'checked live today: landing page, llms.txt/robots/sitemap and entry points'

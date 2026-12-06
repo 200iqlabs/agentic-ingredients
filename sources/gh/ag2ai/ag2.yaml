@@ -1,0 +1,16 @@
+id: gh:ag2ai/ag2
+name: AG2 (formerly AutoGen)
+url: https://github.com/ag2ai/ag2
+type: project
+description: 'AG2 (formerly AutoGen): The Open-Source AgentOS.Join us at: https://discord.gg/sNGSwQME3x'
+kinds: [system]
+platforms: [autogen]
+access: free
+popularity: {stars: 5107, as_of: 2026-12-06}
+license: Apache-2.0
+status: queued
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'search:github ''--topic=agent-framework --stars=>3000'''}
+harvest_hint: git clone (shallow); whole-repository ingredient written by ingredient import
+notes: last push 2026-12-05

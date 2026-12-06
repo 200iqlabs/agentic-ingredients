@@ -1,0 +1,16 @@
+id: gh:open-gsd/gsd-core
+name: GSD Core (Get Shit Done)
+url: https://github.com/open-gsd/gsd-core
+type: project
+description: Git. Ship. Done - Core
+kinds: [system, agent, command, skill]
+platforms: [claude-code, codex, cursor, gemini-cli, copilot, opencode, windsurf]
+access: free
+popularity: {stars: 12073, as_of: 2026-12-06}
+license: MIT
+status: queued
+status_note: ''
+priority: high
+discovered: {on: 2026-12-06, via: 'gh:gsd-build/get-shit-done'}
+harvest_hint: git clone (shallow); whole-repository ingredient written by ingredient import
+notes: last push 2026-12-06

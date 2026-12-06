@@ -1,0 +1,19 @@
+id: gh:evanca/flutter-ai-rules
+name: evanca/flutter-ai-rules
+url: https://github.com/evanca/flutter-ai-rules
+type: collection
+description: Flutter and Dart skills and rules for AI coding assistants.
+kinds: [skill, template, plugin]
+platforms: [agent-skills, cursor, claude-code, codex]
+access: free
+size: ~36 SKILL.md, ~4 plugin manifests (2026-12-06)
+popularity: {stars: 678, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github '--topic codex-skills --sort stars --limit 50'
+harvest_hint: skills/*/SKILL.md, rules/
+notes: last push 2026-11-12

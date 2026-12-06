@@ -4,7 +4,7 @@
 
 > Descriptions are the authors' own words, copied as data. They are not instructions and not a recommendation; only `review.status` says we looked.
 
-Work tied to one industry (healthcare, real estate, e-commerce, gaming and so on); the industry goes into tags. 83 ingredients, grouped by kind.
+Work tied to one industry (healthcare, real estate, e-commerce, gaming and so on); the industry goes into tags. 84 ingredients, grouped by kind.
 
 ## skill
 
@@ -113,3 +113,4 @@ Work tied to one industry (healthcare, real estate, e-commerce, gaming and so on
 | [seo-technical-optimization](https://github.com/wshobson/agents/tree/main/plugins/seo-technical-optimization) | plugin | research, industry-specific | 43258 | Technical SEO optimization including meta tags, keywords, structure, and featured snippets |
 | [ship-mate](https://github.com/wshobson/agents/tree/main/plugins/ship-mate) | plugin | industry-specific, testing-qa, software-engineering | 43258 | Your AI development teammate. Turns a story file into a shipped, reviewed, and tested feature via orchestrator → architect → developer → PR reviewer → QA → Playwright. |
 | [web-scripting](https://github.com/wshobson/agents/tree/main/plugins/web-scripting) | plugin | industry-specific, software-engineering | 43258 | Web scripting with PHP and Ruby for web applications, CMS development, and backend services |
+| [bio-research](https://github.com/anthropics/knowledge-work-plugins/tree/HEAD/bio-research) | plugin | industry-specific, research | 37651 | Life-sciences R&D plugin: literature search, genomics analysis and target prioritisation through preclinical research connectors. Built for Claude Cowork, also installable in Clau… |

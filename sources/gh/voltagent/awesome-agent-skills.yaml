@@ -1,0 +1,29 @@
+id: gh:voltagent/awesome-agent-skills
+name: VoltAgent/awesome-agent-skills
+url: https://github.com/VoltAgent/awesome-agent-skills
+type: awesome-list
+description: Curated list of 1000+ agent skills from official vendor teams and the community, organised
+  by publisher.
+kinds: [skill]
+platforms: [agent-skills, claude-code, codex, cursor, gemini-cli, copilot]
+access: free
+size: 4 files, no recognised ingredient files (README list) (2026-12-06)
+popularity: {stars: 37848, as_of: 2026-12-06}
+license: MIT
+status: queued
+status_note: ''
+priority: high
+discovered: {on: 2026-12-06, via: known}
+harvest_hint: README.md only; links to vendor skill repos
+leads_to: ['gh:agricidaniel/claude-seo', 'gh:blader/humanizer', 'gh:cbrock84/headcount', 'gh:cloudai-x/threejs-skills',
+  'gh:coreyhaines31/marketingskills', 'gh:czlonkowski/n8n-skills', 'gh:deanpeters/product-manager-skills',
+  'gh:google/skills', 'gh:gooseworks-ai/goose-skills', 'gh:ibelick/ui-skills', 'gh:k-dense-ai/scientific-agent-skills',
+  'gh:lackeyjb/playwright-skill', 'gh:laolaoshiren/claude-code-skills-zh', 'gh:lawve-ai/awesome-legal-skills',
+  'gh:leonxlnx/taste-skill', 'gh:mattpocock/skills', 'gh:mukul975/anthropic-cybersecurity-skills', 'gh:muratcankoylan/agent-skills-for-context-engineering',
+  'gh:mvanhorn/last30days-skill', 'gh:neolabhq/context-engineering-kit', 'gh:nexscope-ai/ecommerce-skills',
+  'gh:nextlevelbuilder/ui-ux-pro-max-skill', 'gh:nvidia/skills', 'gh:obra/superpowers', 'gh:onewave-ai/claude-skills',
+  'gh:orchestra-research/ai-research-skills', 'gh:paramchoudhary/resumeskills', 'gh:phuryn/pm-skills',
+  'gh:scrapecreators/social-media-research-skills', 'gh:sergebulaev/linkedin-skills', 'gh:sno-ai/sno-station-skills',
+  'gh:thedotmack/claude-mem', 'gh:vercel-labs/agent-skills', 'gh:voltagent/awesome-codex-subagents', 'gh:wanshuiyin/auto-claude-code-research-in-sleep',
+  'gh:zarazhangrui/frontend-slides']
+notes: last push 2026-11-29

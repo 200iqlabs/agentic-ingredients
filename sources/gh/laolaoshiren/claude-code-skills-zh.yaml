@@ -1,0 +1,43 @@
+id: gh:laolaoshiren/claude-code-skills-zh
+name: laolaoshiren/claude-code-skills-zh
+url: https://github.com/laolaoshiren/claude-code-skills-zh
+type: awesome-list
+description: Chinese curated list of 450+ skills for Claude Code, Codex, Cursor, Gemini CLI, with a few
+  skills.
+kinds: [skill]
+platforms: [agent-skills]
+access: free
+size: ~22 SKILL.md, ~1 plugin manifests (2026-12-06)
+popularity: {stars: 933, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github '--topic claude-code-skills --sort stars --limit 50'
+harvest_hint: README.md + skills/
+leads_to: ['gh:addyosmani/agent-skills', 'gh:affaan-m/ecc', 'gh:agricidaniel/claude-seo', 'gh:aiskillstore/marketplace',
+  'gh:alirezarezvani/claude-skills', 'gh:anthropics/claude-plugins-official', 'gh:anthropics/skills',
+  'gh:binance/binance-skills-hub', 'gh:blader/humanizer', 'gh:borghei/claude-skills', 'gh:ciembor/agent-rules-books',
+  'gh:code-yeongyu/oh-my-openagent', 'gh:composio-community/awesome-codex-skills', 'gh:composiohq/awesome-claude-skills',
+  'gh:coreyhaines31/marketingskills', 'gh:czlonkowski/n8n-skills', 'gh:davepoon/buildwithclaude', 'gh:daymade/claude-code-skills',
+  'gh:diet103/claude-code-infrastructure-showcase', 'gh:disler/claude-code-hooks-mastery', 'gh:donchitos/claude-code-game-studios',
+  'gh:elementalsouls/claude-bughunter', 'gh:garrytan/gstack', 'gh:github/awesome-copilot', 'gh:google-labs-code/stitch-skills',
+  'gh:google/skills', 'gh:gtmagents/gtm-agents', 'gh:hashicorp/agent-skills', 'gh:hesreallyhim/awesome-claude-code',
+  'gh:huggingface/skills', 'gh:imbad0202/academic-research-skills', 'gh:jackyst0/awesome-agent-skills',
+  'gh:jeffallan/claude-skills', 'gh:jeremylongshore/tons-of-skills-marketplace', 'gh:jimliu/baoyu-skills',
+  'gh:juliusbrussee/caveman', 'gh:k-dense-ai/scientific-agent-skills', 'gh:lackeyjb/playwright-skill',
+  'gh:leonxlnx/taste-skill', 'gh:mattpocock/skills', 'gh:microsoft/power-platform-skills', 'gh:microsoft/skills',
+  'gh:mksglu/context-mode', 'gh:msitarzewski/agency-agents', 'gh:mukul975/anthropic-cybersecurity-skills',
+  'gh:mvanhorn/last30days-skill', 'gh:mxyhi/ok-skills', 'gh:neolabhq/context-engineering-kit', 'gh:nexscope-ai/ecommerce-skills',
+  'gh:nextlevelbuilder/ui-ux-pro-max-skill', 'gh:numman-ali/n-skills', 'gh:nvidia/skills', 'gh:obra/superpowers',
+  'gh:obra/superpowers-marketplace', 'gh:obsidianmd/obsidian-skills', 'gh:openai/skills', 'gh:othmanadi/planning-with-files',
+  'gh:paperclipai/paperclip', 'gh:phuryn/pm-skills', 'gh:rshankras/claude-code-apple-skills', 'gh:samber/cc-skills-golang',
+  'gh:sangrokjung/claude-forge', 'gh:sergebulaev/linkedin-skills', 'gh:sickn33/agentic-awesome-skills',
+  'gh:supabase/agent-skills', 'gh:thedotmack/claude-mem', 'gh:tradermonty/claude-trading-skills', 'gh:trailofbits/skills',
+  'gh:trailofbits/skills-curated', 'gh:utkusen/sast-skills', 'gh:vercel-labs/agent-skills', 'gh:vercel-labs/skills',
+  'gh:voltagent/awesome-agent-skills', 'gh:voltagent/awesome-claude-code-subagents', 'gh:voltagent/awesome-openclaw-skills',
+  'gh:wanshuiyin/auto-claude-code-research-in-sleep', 'gh:wondelai/skills', 'gh:wshobson/agents', 'gh:yeachan-heo/oh-my-claudecode',
+  'gh:zubair-trabzada/ai-marketing-claude']
+notes: last push 2026-12-01

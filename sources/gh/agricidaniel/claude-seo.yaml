@@ -1,0 +1,17 @@
+id: gh:agricidaniel/claude-seo
+name: AgriciDaniel/claude-seo
+url: https://github.com/AgriciDaniel/claude-seo
+type: collection
+description: 'SEO skill suite for Claude Code: 29 sub-skills and 20 subagents.'
+kinds: [skill, agent]
+platforms: [claude-code]
+access: free
+size: ~40 SKILL.md, ~24 agent files, ~1 plugin manifests (2026-12-06)
+popularity: {stars: 34839, as_of: 2026-12-06}
+license: MIT
+status: queued
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'gh:voltagent/awesome-agent-skills'}
+harvest_hint: skills/, agents/, extensions/
+notes: last push 2026-12-01

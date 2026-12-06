@@ -1,0 +1,17 @@
+id: gh:superclaude-org/superclaude_framework
+name: SuperClaude Framework
+url: https://github.com/SuperClaude-Org/SuperClaude_Framework
+type: project
+description: A configuration framework that enhances Claude Code with specialized commands, cognitive
+  personas, and development methodologies.
+kinds: [system, command, agent]
+platforms: [claude-code]
+access: free
+popularity: {stars: 23984, as_of: 2026-12-06}
+license: MIT
+status: queued
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: known}
+harvest_hint: git clone (shallow); whole-repository ingredient written by ingredient import
+notes: last push 2026-12-03

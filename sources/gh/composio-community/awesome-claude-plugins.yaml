@@ -1,0 +1,19 @@
+id: gh:composio-community/awesome-claude-plugins
+name: composio-community/awesome-claude-plugins
+url: https://github.com/composio-community/awesome-claude-plugins
+type: awesome-list
+description: Curated list of Claude Code plugins with some included examples.
+kinds: [plugin, skill, agent, command]
+platforms: [claude-code]
+access: free
+size: ~23 SKILL.md, ~12 agent files, ~26 command files, ~25 plugin manifests (2026-12-06)
+popularity: {stars: 2013, as_of: 2026-12-06}
+license: unknown
+status: queued
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github '--topic claude-code-plugins --sort stars --limit 50'
+harvest_hint: README.md + example plugins
+notes: last push 2026-11-05

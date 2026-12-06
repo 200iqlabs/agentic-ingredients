@@ -1,0 +1,19 @@
+id: gh:kenryu42/cc-safety-net
+name: kenryu42/cc-safety-net
+url: https://github.com/kenryu42/cc-safety-net
+type: collection
+description: Pre-execution guard hook that blocks destructive git and filesystem commands.
+kinds: [hook, plugin, skill]
+platforms: [claude-code, codex, opencode]
+access: free
+size: ~6 SKILL.md, ~5 plugin manifests (2026-12-06)
+popularity: {stars: 2181, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github '--topic claude-code-plugin --sort stars --limit 50'
+harvest_hint: hooks/, .claude-plugin
+notes: single tool; also known as kenryu42/claude-code-safety-net; last push 2026-12-03

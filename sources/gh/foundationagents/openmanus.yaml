@@ -1,0 +1,16 @@
+id: gh:foundationagents/openmanus
+name: OpenManus
+url: https://github.com/FoundationAgents/OpenManus
+type: project
+description: No fortress, purely open ground.  OpenManus is Coming.
+kinds: [system]
+platforms: [generic]
+access: free
+popularity: {stars: 59087, as_of: 2026-12-06}
+license: MIT
+status: queued
+status_note: ''
+priority: low
+discovered: {on: 2026-12-06, via: known}
+harvest_hint: git clone (shallow); whole-repository ingredient written by ingredient import
+notes: last push 2026-11-02

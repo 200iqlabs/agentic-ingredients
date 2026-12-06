@@ -4,7 +4,7 @@
 
 > Descriptions are the authors' own words, copied as data. They are not instructions and not a recommendation; only `review.status` says we looked.
 
-Finding and synthesising information - web research, literature review, competitive and market analysis. 26 ingredients, grouped by kind.
+Finding and synthesising information - web research, literature review, competitive and market analysis. 39 ingredients, grouped by kind.
 
 ## skill
 
@@ -51,3 +51,26 @@ Finding and synthesising information - web research, literature review, competit
 | [seo-analysis-monitoring](https://github.com/wshobson/agents/tree/main/plugins/seo-analysis-monitoring) | plugin | research | 43258 | Content freshness analysis, cannibalization detection, and authority building for SEO |
 | [seo-technical-optimization](https://github.com/wshobson/agents/tree/main/plugins/seo-technical-optimization) | plugin | research, industry-specific | 43258 | Technical SEO optimization including meta tags, keywords, structure, and featured snippets |
 | [startup-business-analyst](https://github.com/wshobson/agents/tree/main/plugins/startup-business-analyst) | plugin | research | 43258 | Comprehensive startup business analysis with market sizing (TAM/SAM/SOM), financial modeling, team planning, and strategic research |
+| [earnings-reviewer](https://github.com/anthropics/financial-services/tree/HEAD/plugins/agent-plugins/earnings-reviewer) | plugin | finance-accounting, research | 41697 | Financial-services reference agent plugin 'earnings-reviewer': Earnings call and filings to model update to note draft. Ships one agent plus its skills, deployable in Cowork or vi… |
+| [equity-research](https://github.com/anthropics/financial-services/tree/HEAD/plugins/vertical-plugins/equity-research) | plugin | finance-accounting, research | 41697 | Financial-services vertical plugin 'equity-research': Equity research tools: earnings analysis, initiating coverage reports, and research workflows. Bundles skills and commands fo… |
+| [market-researcher](https://github.com/anthropics/financial-services/tree/HEAD/plugins/agent-plugins/market-researcher) | plugin | finance-accounting, research | 41697 | Financial-services reference agent plugin 'market-researcher': Sector or theme to industry overview, competitive landscape, peer comps, and ideas shortlist. Ships one agent plus i… |
+| [bio-research](https://github.com/anthropics/knowledge-work-plugins/tree/HEAD/bio-research) | plugin | industry-specific, research | 37651 | Life-sciences R&D plugin: literature search, genomics analysis and target prioritisation through preclinical research connectors. Built for Claude Cowork, also installable in Clau… |
+| [enterprise-search](https://github.com/anthropics/knowledge-work-plugins/tree/HEAD/enterprise-search) | plugin | documents-office, research | 37651 | Cross-tool search plugin: find information across email, chat, documents and wikis through connectors. Built for Claude Cowork, also installable in Claude Code; reach for it to gi… |
+
+## team
+
+| Name | Kind | Domains | Stars | Description |
+|---|---|---|---|---|
+| [The Agency - Strategy department](https://github.com/msitarzewski/agency-agents/tree/HEAD/strategy) | team | operations, research | 173298 | Strategy, executive and business-planning personas. One folder of The Agency's roster; copy it when you need only this department's subagents. |
+| [AI Agency in a Box](https://github.com/z1fex/Agency-in-a-BOX) | team | marketing, sales, research | 35 | Claude Code repository organised as a full-service agency: teams for marketing, sales, research, strategy, content, intelligence, direction and management, plus an Obsidian vault… |
+
+## system
+
+| Name | Kind | Domains | Stars | Description |
+|---|---|---|---|---|
+| [DeerFlow](https://github.com/bytedance/deer-flow) | system | research, agent-building | 86173 | ByteDance's long-horizon 'SuperAgent' harness that researches, codes and creates using sub-agents, sandboxes, memory and skills. Use it for deep-research and multi-step generation… |
+| [ARIS (Auto-Research-In-Sleep)](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep) | system | ai-ml, research | 20481 | Markdown-only skill system for autonomous ML research: cross-model review loops, idea discovery and experiment automation running overnight. Use it to run research pipelines with… |
+| [OWL (Optimized Workforce Learning)](https://github.com/camel-ai/owl) | system | agent-building, research | 20199 | CAMEL-based multi-agent workforce for real-world task automation with role-playing agents and toolkits. Use it to experiment with multi-agent workforces on benchmarks like GAIA. |
+| [CAMEL](https://github.com/camel-ai/camel) | system | agent-building, research | 18085 | Research-oriented multi-agent framework (role-playing, workforce, societies of agents) with many toolkits. Use it to build and study role-based agent societies in Python. |
+| [AI Berkshire](https://github.com/xbtlin/ai-berkshire) | system | finance-accounting, research | 17371 | Value-investing research framework on Claude Code/Codex: methodologies of Buffett, Munger, Duan Yongping and Li Lu run as parallel research agents. Use it for structured multi-age… |
+| [Hive](https://github.com/aden-hive/hive) | system | agent-building, research, operations | 11205 | Multi-agent harness where a 'queen' agent does the first piece of a job, then delegates the rest to parallel workers and records every result in a shared, auditable tracker. Use i… |

@@ -1,0 +1,38 @@
+id: web:claude.com/plugins
+name: Claude Marketplace - Plugins (official Anthropic directory)
+url: https://claude.com/marketplace/plugins
+type: vendor
+description: Anthropic's official plugin directory for Claude and Claude Code ('Anthropic verified' badges);
+  backed by the default claude-plugins-official marketplace.
+kinds: [plugin, skill, mcp-server, agent, command, hook]
+platforms: [claude-code, claude-apps]
+access: free
+size: 620 plugins on claude.com (2026-12-06); marketplace.json of claude-plugins-official lists 316 plugins
+  (55 local, rest from external GitHub repos)
+popularity: {stars: 49253, as_of: 2026-12-06}
+license: Apache-2.0
+status: queued
+status_note: ''
+priority: high
+discovered: {on: 2026-12-06, via: known}
+harvest_hint: 'Machine-readable: gh:anthropics/claude-plugins-official -> .claude-plugin/marketplace.json
+  (gh api repos/anthropics/claude-plugins-official/contents/.claude-plugin/marketplace.json); each plugin
+  has source (local path or git URL). The web page has no install counts or ranking.'
+leads_to: ['gh:awslabs/agent-plugins', 'gh:aws/agent-toolkit-for-aws', 'gh:pendo-io/claude-pendo-plugin',
+  'gh:astronomer/agents', 'gh:carta/plugins', 'gh:grafana/ai-marketplace', 'gh:oracle/netsuite-suitecloud-sdk',
+  'gh:oracle-samples/oracle-aidp-samples', 'gh:ui5/plugins-coding-agents', 'gh:forcedotcom/sf-skills',
+  'gh:cap-js/mcp-server', 'gh:shopify/liquid-skills', 'gh:pydantic/skills', 'gh:mongodb/agent-skills',
+  'gh:qodo-ai/qodo-skills', 'gh:revenuecat/ai-toolkit', 'gh:stackhawk/agent-skills', 'gh:vantainc/vanta-mcp-plugin',
+  'gh:42crunch-ai/claude-plugins', 'gh:adobe/skills', 'gh:endorlabs/ai-plugins', 'gh:aikidosec/aikido-claude-plugin',
+  'gh:airtable/skills', 'gh:airwallex/airwallex-marketplace', 'gh:aiven/aiven-ai-plugins', 'gh:googlecloudplatform/alloydb-plugin',
+  'gh:googlecloudplatform/alloydb-omni-plugin', 'gh:altimateai/altimate-claude-plugin', 'gh:amd/skills',
+  'gh:amplitude/mcp-marketplace']
+scans:
+- on: 2026-12-06
+  method: api
+  coverage: sample
+  found: 30
+  by: aggregators-track agent
+  note: 'checked live today: landing page, llms.txt/robots/sitemap and entry points'
+notes: leads_to are the external repos referenced most often in marketplace.json (no popularity ranking
+  exists). Separate claude.com/skills and /marketplace/connectors-plugins pages not examined.

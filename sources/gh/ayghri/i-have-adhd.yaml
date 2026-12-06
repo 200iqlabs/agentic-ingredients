@@ -1,0 +1,15 @@
+id: gh:ayghri/i-have-adhd
+name: ayghri/i-have-adhd
+url: https://github.com/ayghri/i-have-adhd
+type: project
+description: 'Listed by web:geminicli.com/extensions. Repository description (author''s text): A skill
+  to stop your coding agent from burying the answer. ADHD-friendly output.'
+kinds: [plugin]
+access: free
+popularity: {stars: 64739, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'web:geminicli.com/extensions'}
+notes: last push 2026-12-06T05:07:25Z

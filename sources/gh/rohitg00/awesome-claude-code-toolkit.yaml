@@ -1,0 +1,17 @@
+id: gh:rohitg00/awesome-claude-code-toolkit
+name: rohitg00/awesome-claude-code-toolkit
+url: https://github.com/rohitg00/awesome-claude-code-toolkit
+type: collection
+description: 'Claude Code toolkit: ~135 agents, ~260 commands, skills and plugins.'
+kinds: [agent, command, skill, plugin]
+platforms: [claude-code]
+access: free
+size: ~40 SKILL.md, ~138 agent files, ~262 command files, ~121 plugin manifests (2026-12-06)
+popularity: {stars: 2894, as_of: 2026-12-06}
+license: Apache-2.0
+status: discovered
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'search:github ''awesome claude code --sort stars --limit 50'''}
+harvest_hint: agents/<group>/, commands/<group>/, skills/
+notes: last push 2026-05-12

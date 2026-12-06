@@ -1,0 +1,19 @@
+id: gh:daymade/claude-code-skills
+name: daymade/claude-code-skills
+url: https://github.com/daymade/claude-code-skills
+type: collection
+description: ~125 Claude Code skills marketplace.
+kinds: [skill, agent, plugin]
+platforms: [claude-code]
+access: free
+size: ~126 SKILL.md, ~3 agent files (2026-12-06)
+popularity: {stars: 1564, as_of: 2026-12-06}
+license: MIT
+status: queued
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github 'skills claude in:name --sort stars --limit 50'
+harvest_hint: <skill>/SKILL.md at root
+notes: last push 2026-12-06

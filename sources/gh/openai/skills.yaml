@@ -1,0 +1,17 @@
+id: gh:openai/skills
+name: openai/skills
+url: https://github.com/openai/skills
+type: vendor
+description: 'OpenAI''s skills catalog for Codex: curated, system and experimental skills.'
+kinds: [skill]
+platforms: [agent-skills, codex]
+access: free
+size: ~44 SKILL.md (2026-12-06)
+popularity: {stars: 29341, as_of: 2026-12-06}
+license: unknown
+status: queued
+status_note: ''
+priority: high
+discovered: {on: 2026-12-06, via: known}
+harvest_hint: skills/.curated/*/SKILL.md, skills/.system/*/SKILL.md, skills/.experimental - hidden dot-folders
+notes: last push 2026-10-28

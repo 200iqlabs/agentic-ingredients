@@ -1,0 +1,18 @@
+id: gh:imbad0202/academic-research-skills
+name: Imbad0202/academic-research-skills
+url: https://github.com/Imbad0202/academic-research-skills
+type: collection
+description: 'Academic research suite for Claude Code: research, writing, review and revision skills with
+  ~45 agents.'
+kinds: [skill, agent, command, plugin]
+platforms: [claude-code]
+access: free
+size: ~5 SKILL.md, ~47 agent files, ~16 command files, ~1 plugin manifests (2026-12-06)
+popularity: {stars: 59768, as_of: 2026-12-06}
+license: unknown
+status: queued
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'search:github ''--topic claude-code --sort stars --limit 50'''}
+harvest_hint: <skill>/SKILL.md at root, <skill>/agents/*.md, commands/
+notes: license file present but not recognised by GitHub (NOASSERTION); last push 2026-12-02

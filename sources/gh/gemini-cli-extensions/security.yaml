@@ -1,0 +1,19 @@
+id: gh:gemini-cli-extensions/security
+name: gemini-cli-extensions/security
+url: https://github.com/gemini-cli-extensions/security
+type: vendor
+description: Google's security extension for Gemini CLI.
+kinds: [plugin, command, skill]
+platforms: [gemini-cli]
+access: free
+size: ~3 SKILL.md, ~3 TOML commands, 1 gemini-extension.json (2026-12-06)
+popularity: {stars: 794, as_of: 2026-12-06}
+license: Apache-2.0
+status: discovered
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github '--topic gemini-cli-extensions --sort stars --limit 50'
+harvest_hint: gemini-extension.json, commands/*.toml, skills/
+notes: last push 2026-07-25

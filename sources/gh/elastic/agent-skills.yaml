@@ -1,0 +1,17 @@
+id: gh:elastic/agent-skills
+name: elastic/agent-skills
+url: https://github.com/elastic/agent-skills
+type: vendor
+description: Elastic's official agent skills.
+kinds: [skill, plugin]
+platforms: [agent-skills]
+access: free
+size: ~64 SKILL.md, ~10 plugin manifests (2026-12-06)
+popularity: {stars: 615, as_of: 2026-12-06}
+license: Apache-2.0
+status: queued
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'gh:libukai/awesome-agent-skills'}
+harvest_hint: skills/<product>/* and plugins/ (copies)
+notes: last push 2026-12-03

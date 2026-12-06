@@ -1,0 +1,21 @@
+id: gh:mohitagw15856/pm-claude-skills
+name: mohitagw15856/pm-claude-skills
+url: https://github.com/mohitagw15856/pm-claude-skills
+type: collection
+description: Large professional skill set (claims 1,300) built for many tools; heavy duplication across
+  per-platform builds and translations.
+kinds: [skill, agent, command, plugin, template]
+platforms: [agent-skills, claude-code, cursor]
+access: free
+size: ~3229 SKILL.md, ~9 agent files, ~29 command files, ~351 plugin manifests, ~1431 Cursor .mdc rules
+  (2026-12-06)
+popularity: {stars: 1644, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github 'skills claude in:name --sort stars --limit 50'
+harvest_hint: plugins/*, skills-i18n/<lang>/ (translated copies), 1,400 .mdc builds; >3,000 SKILL.md
+notes: harvest one canonical tree only; last push 2026-12-05

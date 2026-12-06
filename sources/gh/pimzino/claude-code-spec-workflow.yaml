@@ -1,0 +1,17 @@
+id: gh:pimzino/claude-code-spec-workflow
+name: claude-code-spec-workflow
+url: https://github.com/Pimzino/claude-code-spec-workflow
+type: project
+description: Automated workflows for Claude Code. Features spec-driven development for new features (Requirements
+  → Design → Tasks → Implementation) and streamlined bug fix workflow for quick issue resolution (Report
+  → Analyze → Fix → Verify).
+kinds: [workflow]
+platforms: [claude-code]
+access: free
+popularity: {stars: 3849, as_of: 2026-12-06}
+license: MIT
+status: skipped
+status_note: no push since 2025-09; superseded by maintained SDD systems (spec-kit, OpenSpec, cc-sdd)
+discovered: {on: 2026-12-06, via: known}
+harvest_hint: git clone (shallow); whole-repository ingredient written by ingredient import
+notes: last push 2025-09-07

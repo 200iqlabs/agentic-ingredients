@@ -1,0 +1,17 @@
+id: gh:cloudflare/cloudflare-os
+name: Cloudflare OS
+url: https://github.com/cloudflare/cloudflare-os
+type: project
+description: Agent workspace built on Cloudflare Workers for creating documents, building apps, and running
+  agents with your company’s context and systems.
+kinds: [system]
+platforms: [generic]
+access: free
+popularity: {stars: 11924, as_of: 2026-12-06}
+license: Apache-2.0
+status: discovered
+status_note: ''
+discovered: {on: 2026-12-06, via: 'search:github ''company os agents --stars=>200'''}
+harvest_hint: git clone (shallow); whole-repository ingredient written by ingredient import
+notes: last push 2026-12-06; agent workspace on Cloudflare Workers for documents, apps and agents; check
+  whether it is a deployable team system

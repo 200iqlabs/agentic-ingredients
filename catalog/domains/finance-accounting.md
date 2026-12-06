@@ -4,7 +4,7 @@
 
 > Descriptions are the authors' own words, copied as data. They are not instructions and not a recommendation; only `review.status` says we looked.
 
-Money matters - accounting, bookkeeping, financial analysis, invoicing, budgeting and tax. 4 ingredients, grouped by kind.
+Money matters - accounting, bookkeeping, financial analysis, invoicing, budgeting and tax. 25 ingredients, grouped by kind.
 
 ## skill
 
@@ -19,3 +19,39 @@ Money matters - accounting, bookkeeping, financial analysis, invoicing, budgetin
 | Name | Kind | Domains | Stars | Description |
 |---|---|---|---|---|
 | [financial-projections](https://github.com/wshobson/agents/blob/main/plugins/startup-business-analyst/commands/financial-projections.md) | command | finance-accounting | 43258 | Create detailed 3-5 year financial model with revenue, costs, cash flow, and scenarios |
+
+## plugin
+
+| Name | Kind | Domains | Stars | Description |
+|---|---|---|---|---|
+| [earnings-reviewer](https://github.com/anthropics/financial-services/tree/HEAD/plugins/agent-plugins/earnings-reviewer) | plugin | finance-accounting, research | 41697 | Financial-services reference agent plugin 'earnings-reviewer': Earnings call and filings to model update to note draft. Ships one agent plus its skills, deployable in Cowork or vi… |
+| [equity-research](https://github.com/anthropics/financial-services/tree/HEAD/plugins/vertical-plugins/equity-research) | plugin | finance-accounting, research | 41697 | Financial-services vertical plugin 'equity-research': Equity research tools: earnings analysis, initiating coverage reports, and research workflows. Bundles skills and commands fo… |
+| [financial-analysis](https://github.com/anthropics/financial-services/tree/HEAD/plugins/vertical-plugins/financial-analysis) | plugin | finance-accounting, data-analytics | 41697 | Financial-services vertical plugin 'financial-analysis': Core financial modeling and analysis tools: DCF, comps, LBO, 3-statement models, competitive analysis, and deck QC. Bundle… |
+| [fund-admin](https://github.com/anthropics/financial-services/tree/HEAD/plugins/vertical-plugins/fund-admin) | plugin | finance-accounting | 41697 | Financial-services vertical plugin 'fund-admin': Fund administration and finance ops skills: GL reconciliation, break tracing, accruals, roll-forwards, variance commentary, NAV ti… |
+| [gl-reconciler](https://github.com/anthropics/financial-services/tree/HEAD/plugins/agent-plugins/gl-reconciler) | plugin | finance-accounting | 41697 | Financial-services reference agent plugin 'gl-reconciler': Finds breaks, traces root cause, routes for sign-off. Ships one agent plus its skills, deployable in Cowork or via the M… |
+| [investment-banking](https://github.com/anthropics/financial-services/tree/HEAD/plugins/vertical-plugins/investment-banking) | plugin | finance-accounting | 41697 | Financial-services vertical plugin 'investment-banking': Investment banking productivity tools: client and market insights, deck creation, financial analysis, and transaction mana… |
+| [kyc-screener](https://github.com/anthropics/financial-services/tree/HEAD/plugins/agent-plugins/kyc-screener) | plugin | finance-accounting, legal-compliance | 41697 | Financial-services reference agent plugin 'kyc-screener': Parses onboarding docs, runs the rules engine, flags gaps. Ships one agent plus its skills, deployable in Cowork or via t… |
+| [market-researcher](https://github.com/anthropics/financial-services/tree/HEAD/plugins/agent-plugins/market-researcher) | plugin | finance-accounting, research | 41697 | Financial-services reference agent plugin 'market-researcher': Sector or theme to industry overview, competitive landscape, peer comps, and ideas shortlist. Ships one agent plus i… |
+| [meeting-prep-agent](https://github.com/anthropics/financial-services/tree/HEAD/plugins/agent-plugins/meeting-prep-agent) | plugin | finance-accounting, sales | 41697 | Financial-services reference agent plugin 'meeting-prep-agent': Briefing pack before every client meeting. Ships one agent plus its skills, deployable in Cowork or via the Managed… |
+| [model-builder](https://github.com/anthropics/financial-services/tree/HEAD/plugins/agent-plugins/model-builder) | plugin | finance-accounting, data-analytics | 41697 | Financial-services reference agent plugin 'model-builder': DCF, LBO, 3-statement, comps - live in Excel. Ships one agent plus its skills, deployable in Cowork or via the Managed A… |
+| [month-end-closer](https://github.com/anthropics/financial-services/tree/HEAD/plugins/agent-plugins/month-end-closer) | plugin | finance-accounting | 41697 | Financial-services reference agent plugin 'month-end-closer': Accruals, roll-forwards, variance commentary. Ships one agent plus its skills, deployable in Cowork or via the Manage… |
+| [operations](https://github.com/anthropics/financial-services/tree/HEAD/plugins/vertical-plugins/operations) | plugin | finance-accounting, legal-compliance | 41697 | Financial-services vertical plugin 'operations': Operational workflows: KYC document parsing and rules-grid evaluation. Bundles skills and commands for this finance team; use it t… |
+| [pitch-agent](https://github.com/anthropics/financial-services/tree/HEAD/plugins/agent-plugins/pitch-agent) | plugin | finance-accounting, sales | 41697 | Financial-services reference agent plugin 'pitch-agent': Comps, precedents, LBO to a branded pitch deck, end to end. Ships one agent plus its skills, deployable in Cowork or via t… |
+| [private-equity](https://github.com/anthropics/financial-services/tree/HEAD/plugins/vertical-plugins/private-equity) | plugin | finance-accounting, sales | 41697 | Financial-services vertical plugin 'private-equity': Private equity deal sourcing and workflow tools: company discovery, CRM integration, and founder outreach. Bundles skills and… |
+| [statement-auditor](https://github.com/anthropics/financial-services/tree/HEAD/plugins/agent-plugins/statement-auditor) | plugin | finance-accounting | 41697 | Financial-services reference agent plugin 'statement-auditor': Audits pre-generated LP statements before distribution. Ships one agent plus its skills, deployable in Cowork or via… |
+| [valuation-reviewer](https://github.com/anthropics/financial-services/tree/HEAD/plugins/agent-plugins/valuation-reviewer) | plugin | finance-accounting | 41697 | Financial-services reference agent plugin 'valuation-reviewer': Ingests GP packages, runs valuation template, stages LP reporting. Ships one agent plus its skills, deployable in C… |
+| [finance](https://github.com/anthropics/knowledge-work-plugins/tree/HEAD/finance) | plugin | finance-accounting | 37651 | Finance and accounting department plugin: journal entries, reconciliation, statements, variance analysis, month-end close and audit prep. Built for Claude Cowork, also installable… |
+| [small-business](https://github.com/anthropics/knowledge-work-plugins/tree/HEAD/small-business) | plugin | operations, finance-accounting, marketing | 37651 | Small-business operations plugin with 44 skills for running and growing a business, with approval on every step touching money or customers. Built for Claude Cowork, also installa… |
+
+## team
+
+| Name | Kind | Domains | Stars | Description |
+|---|---|---|---|---|
+| [The Agency - Finance department](https://github.com/msitarzewski/agency-agents/tree/HEAD/finance) | team | finance-accounting | 173298 | Financial analysis, bookkeeping and planning personas. One folder of The Agency's roster; copy it when you need only this department's subagents. |
+
+## system
+
+| Name | Kind | Domains | Stars | Description |
+|---|---|---|---|---|
+| [AI Berkshire](https://github.com/xbtlin/ai-berkshire) | system | finance-accounting, research | 17371 | Value-investing research framework on Claude Code/Codex: methodologies of Buffett, Munger, Duan Yongping and Li Lu run as parallel research agents. Use it for structured multi-age… |
+| [FounderOS](https://github.com/Bennettxai/FounderOS) | system | operations, finance-accounting, marketing | 1629 | Single Node.js app acting as a command centre for a one-person company: clients, comms, social growth, finances, knowledge and a roster of AI-assisted department agents. Use it as… |

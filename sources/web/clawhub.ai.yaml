@@ -1,0 +1,28 @@
+id: web:clawhub.ai
+name: ClawHub (OpenClaw registry)
+url: https://clawhub.ai
+type: registry
+description: Public registry for OpenClaw skills (SKILL.md bundles) and plugin packages, with downloads,
+  installs, stars, versions and security audits; items are hosted in the registry itself.
+kinds: [skill, plugin]
+platforms: [agent-skills]
+access: free
+size: not stated on page; API paginated (2026-12-06)
+license: MIT
+status: queued
+status_note: ''
+priority: high
+discovered: {on: 2026-12-06, via: known}
+harvest_hint: 'OpenAPI v1: https://clawhub.ai/api/v1/openapi.json. Public GET /api/v1/skills?limit=&sort=downloads
+  (items with ownerHandle, slug, summary, categories, stats{downloads,installs,stars}, versions), /api/v1/skills/{slug},
+  /skills/{slug}/file, /api/v1/search, /api/v1/plugins, /api/v1/packages. Registry code: gh:openclaw/clawhub.
+  Ingredient ids would be web:clawhub.ai#<owner>/<slug> (origin is the registry).'
+scans:
+- on: 2026-12-06
+  method: api
+  coverage: sample
+  found: 0
+  by: aggregators-track agent
+  note: 'API sampled (top skill by downloads: self-improving-agent, 497,369 downloads); items hosted on
+    ClawHub, not GitHub'
+notes: Platform is OpenClaw - not yet in taxonomy.platforms; propose adding `openclaw`.

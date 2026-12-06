@@ -1,0 +1,15 @@
+id: gh:github/github-mcp-server
+name: github/github-mcp-server
+url: https://github.com/github/github-mcp-server
+type: project
+description: 'Listed by web:geminicli.com/extensions. Repository description (author''s text): GitHub''s
+  official MCP Server'
+kinds: [plugin]
+access: free
+popularity: {stars: 35009, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'web:geminicli.com/extensions'}
+notes: last push 2026-12-04T13:47:15Z

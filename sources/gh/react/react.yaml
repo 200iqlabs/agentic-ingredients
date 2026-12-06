@@ -1,0 +1,15 @@
+id: gh:react/react
+name: react/react
+url: https://github.com/react/react
+type: project
+description: 'Listed by web:claudeskills.info. Repository description (author''s text): The library for
+  web and native user interfaces.'
+kinds: [skill]
+access: free
+popularity: {stars: 252451, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'web:claudeskills.info'}
+notes: last push 2026-12-06T01:57:20Z

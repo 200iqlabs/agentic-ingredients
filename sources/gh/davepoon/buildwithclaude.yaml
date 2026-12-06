@@ -1,0 +1,17 @@
+id: gh:davepoon/buildwithclaude
+name: davepoon/buildwithclaude
+url: https://github.com/davepoon/buildwithclaude
+type: collection
+description: Hub of Claude skills, agents, commands, hooks and plugins with a website.
+kinds: [skill, agent, command, hook, plugin]
+platforms: [claude-code]
+access: free
+size: ~471 SKILL.md, ~343 agent files, ~426 command files, ~149 plugin manifests (2026-12-06)
+popularity: {stars: 3834, as_of: 2026-12-06}
+license: MIT
+status: queued
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'search:github ''--topic subagents --sort stars --limit 50'''}
+harvest_hint: plugins/all-{skills,agents,commands}/, many copied from upstream
+notes: last push 2026-12-05

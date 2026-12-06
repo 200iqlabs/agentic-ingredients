@@ -1,0 +1,19 @@
+id: gh:nextlevelbuilder/ui-ux-pro-max-skill
+name: nextlevelbuilder/ui-ux-pro-max-skill
+url: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
+type: collection
+description: Single popular UI/UX design-intelligence skill for many harnesses.
+kinds: [skill]
+platforms: [agent-skills]
+access: free
+size: ~13 SKILL.md, ~1 agent files, ~2 command files, ~1 plugin manifests (2026-12-06)
+popularity: {stars: 159590, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github '--topic claude-code --sort stars --limit 50'; web:claudemarketplaces.com
+harvest_hint: .claude/skills/, cli/assets
+notes: single-skill repository; last push 2026-12-06

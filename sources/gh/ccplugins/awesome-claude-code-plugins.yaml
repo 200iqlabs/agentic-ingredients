@@ -1,0 +1,20 @@
+id: gh:ccplugins/awesome-claude-code-plugins
+name: ccplugins/awesome-claude-code-plugins
+url: https://github.com/ccplugins/awesome-claude-code-plugins
+type: collection
+description: Curated list and copies of Claude Code plugins, commands, subagents and hooks.
+kinds: [plugin, agent, command, skill]
+platforms: [claude-code]
+access: free
+size: ~84 SKILL.md, ~132 agent files, ~129 command files, ~189 plugin manifests, ~1 Cursor .mdc rules
+  (2026-12-06)
+popularity: {stars: 1029, as_of: 2026-12-06}
+license: Apache-2.0
+status: discovered
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github '--topic claude-code-subagents --sort stars --limit 50'
+harvest_hint: plugins/<plugin>/ vendored copies
+notes: copies of upstream plugins; last push 2026-08-12

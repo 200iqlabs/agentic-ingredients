@@ -1,0 +1,18 @@
+id: gh:significant-gravitas/autogpt
+name: AutoGPT Platform
+url: https://github.com/Significant-Gravitas/AutoGPT
+type: project
+description: AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use
+  the managed platform or self-host with your own infrastructure and model access.
+kinds: [system]
+platforms: [generic]
+access: free
+popularity: {stars: 188301, as_of: 2026-12-06}
+license: unknown
+status: queued
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'search:github ''--topic=agentic-workflow --stars=>1000'''}
+harvest_hint: git clone (shallow); whole-repository ingredient written by ingredient import
+notes: GitHub reports NOASSERTION (custom license text); last push 2026-12-06; Polyform Shield for platform
+  code, MIT for classic

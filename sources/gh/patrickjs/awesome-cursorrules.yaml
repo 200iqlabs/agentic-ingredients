@@ -1,0 +1,17 @@
+id: gh:patrickjs/awesome-cursorrules
+name: PatrickJS/awesome-cursorrules
+url: https://github.com/PatrickJS/awesome-cursorrules
+type: collection
+description: Collection of Cursor rules files for many frameworks and languages.
+kinds: [template]
+platforms: [cursor]
+access: free
+size: ~257 Cursor .mdc rule files (2026-12-06)
+popularity: {stars: 41214, as_of: 2026-12-06}
+license: CC0-1.0
+status: queued
+status_note: ''
+priority: high
+discovered: {on: 2026-12-06, via: known}
+harvest_hint: rules/<name>/.cursorrules and rules-new/*.mdc - rule files, not SKILL.md
+notes: last push 2026-05-30

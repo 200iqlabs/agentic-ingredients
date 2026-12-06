@@ -1,0 +1,19 @@
+id: gh:anthropics/claude-code
+name: anthropics/claude-code
+url: https://github.com/anthropics/claude-code
+type: vendor
+description: The Claude Code repository; ships a small set of example plugins and commands alongside the
+  product.
+kinds: [plugin, command, hook]
+platforms: [claude-code]
+access: free
+size: ~3 command files, ~7 plugin manifests (2026-12-06)
+popularity: {stars: 158268, as_of: 2026-12-06}
+license: unknown
+status: discovered
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'known; web:claudemarketplaces.com'}
+harvest_hint: plugins/*/.claude-plugin/plugin.json, .claude/commands; huge hooks count is product code,
+  not hook ingredients
+notes: product repo, only plugins/ is ingredient material; last push 2026-12-06

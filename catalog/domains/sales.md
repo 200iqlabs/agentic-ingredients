@@ -4,7 +4,7 @@
 
 > Descriptions are the authors' own words, copied as data. They are not instructions and not a recommendation; only `review.status` says we looked.
 
-Selling - prospecting, outreach, CRM, proposals, pipelines and closing deals. 2 ingredients, grouped by kind.
+Selling - prospecting, outreach, CRM, proposals, pipelines and closing deals. 16 ingredients, grouped by kind.
 
 ## agent
 
@@ -17,3 +17,27 @@ Selling - prospecting, outreach, CRM, proposals, pipelines and closing deals. 2 
 | Name | Kind | Domains | Stars | Description |
 |---|---|---|---|---|
 | [customer-sales-automation](https://github.com/wshobson/agents/tree/main/plugins/customer-sales-automation) | plugin | sales | 43258 | Customer support workflow automation, sales pipeline management, email campaigns, and CRM integration |
+| [meeting-prep-agent](https://github.com/anthropics/financial-services/tree/HEAD/plugins/agent-plugins/meeting-prep-agent) | plugin | finance-accounting, sales | 41697 | Financial-services reference agent plugin 'meeting-prep-agent': Briefing pack before every client meeting. Ships one agent plus its skills, deployable in Cowork or via the Managed… |
+| [pitch-agent](https://github.com/anthropics/financial-services/tree/HEAD/plugins/agent-plugins/pitch-agent) | plugin | finance-accounting, sales | 41697 | Financial-services reference agent plugin 'pitch-agent': Comps, precedents, LBO to a branded pitch deck, end to end. Ships one agent plus its skills, deployable in Cowork or via t… |
+| [private-equity](https://github.com/anthropics/financial-services/tree/HEAD/plugins/vertical-plugins/private-equity) | plugin | finance-accounting, sales | 41697 | Financial-services vertical plugin 'private-equity': Private equity deal sourcing and workflow tools: company discovery, CRM integration, and founder outreach. Bundles skills and… |
+| [common-room](https://github.com/anthropics/knowledge-work-plugins/tree/HEAD/partner-built/common-room) | plugin | sales, marketing | 37651 | Partner plugin (Common Room) turning signal data into account research, call prep, outreach drafts and account plans. Built for Claude Cowork, also installable in Claude Code; rea… |
+| [sales](https://github.com/anthropics/knowledge-work-plugins/tree/HEAD/sales) | plugin | sales | 37651 | Sales department plugin with 36 skills: call prep, follow-ups, account research, deal and pipeline review, forecasting and CRM updates through connectors. Built for Claude Cowork,… |
+
+## team
+
+| Name | Kind | Domains | Stars | Description |
+|---|---|---|---|---|
+| [The Agency](https://github.com/msitarzewski/agency-agents) | team | marketing, software-engineering, sales | 173298 | Roster of about 300 persona agents grouped into departments (engineering, marketing, sales, product, finance, support, strategy and more), installable into Claude Code, Cursor, Co… |
+| [The Agency - Sales department](https://github.com/msitarzewski/agency-agents/tree/HEAD/sales) | team | sales | 173298 | Prospecting, discovery, deal strategy and sales engineering personas. One folder of The Agency's roster; copy it when you need only this department's subagents. |
+| [AI Employees](https://github.com/markfulton/ai-employees) | team | operations, marketing, sales | 958 | Eight 'AI employee' folders (chief of staff, sales, SEO, social media, ad manager, GTM engineer, customer satisfaction, web dev), each a set of scheduled routines that run on your… |
+| [GTM Agents](https://github.com/gtmagents/gtm-agents) | team | sales, marketing, customer-support | 466 | Go-to-market collection organised as plugins per function (ABM, content, email, enterprise sales, customer success, analytics…), each with agents, commands and skills. Use it to e… |
+| [AI Agency in a Box](https://github.com/z1fex/Agency-in-a-BOX) | team | marketing, sales, research | 35 | Claude Code repository organised as a full-service agency: teams for marketing, sales, research, strategy, content, intelligence, direction and management, plus an Obsidian vault… |
+| [AI Agent Business Kit - 5 AI Employees in One Folder](https://payhip.com/b/Chkzp) | team | marketing, sales |  | Paid ZIP kit with five agents (offer, attraction, conversion, delivery, insights), 18 commands/skills and 5 workflows from research to launch, for Claude Code or Claude Desktop. U… |
+| [The AI Agency Pack (Claude + Codex + Gemini)](https://contra.com/products/KI9BgjVI-the-ai-agency-pack-claude-codex-gemini) | team | marketing, sales, design-ux |  | Free download (was paid) of 41 skills: 4 orchestrator 'studios' (sales consultancy, marketing, enterprise sales, UI/UX) and 37 specialists, packaged for Claude, Codex and Gemini.… |
+
+## system
+
+| Name | Kind | Domains | Stars | Description |
+|---|---|---|---|---|
+| [AutoGPT Platform](https://github.com/Significant-Gravitas/AutoGPT) | system | operations, marketing, sales | 188301 | Platform where a coordinator ('Otto') brings in specialist Experts for content, sales, research and recurring operations work; self-hostable or managed. Use it when you want a hos… |
+| [AI Business OS for Claude Code](https://stan.store/smartandeasy/p/ai-business-os-bjd61ipx?lang=en) | system | operations, marketing, sales |  | Paid ZIP of 20 business workflow skills in four groups (strategy, offers and pricing, marketing and sales, client delivery and growth) with install guide, workflow map and a guide… |

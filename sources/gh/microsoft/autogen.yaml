@@ -1,0 +1,15 @@
+id: gh:microsoft/autogen
+name: AutoGen (Microsoft)
+url: https://github.com/microsoft/autogen
+type: project
+description: A programming framework for agentic AI
+kinds: [system]
+platforms: [autogen]
+access: free
+popularity: {stars: 61968, as_of: 2026-12-06}
+license: CC-BY-4.0
+status: dead
+status_note: archived; Microsoft points to microsoft/agent-framework, community fork continues as gh:ag2ai/ag2
+discovered: {on: 2026-12-06, via: known}
+harvest_hint: git clone (shallow); whole-repository ingredient written by ingredient import
+notes: archived on GitHub; last push 2026-11-12

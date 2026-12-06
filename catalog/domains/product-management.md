@@ -4,7 +4,7 @@
 
 > Descriptions are the authors' own words, copied as data. They are not instructions and not a recommendation; only `review.status` says we looked.
 
-Deciding what to build - product discovery, requirements, PRDs, roadmaps and user research. 16 ingredients, grouped by kind.
+Deciding what to build - product discovery, requirements, PRDs, roadmaps and user research. 25 ingredients, grouped by kind.
 
 ## skill
 
@@ -41,3 +41,22 @@ Deciding what to build - product discovery, requirements, PRDs, roadmaps and use
 |---|---|---|---|---|
 | [before-you-build](https://github.com/wshobson/agents/tree/main/plugins/before-you-build) | plugin | product-management | 43258 | Pre-build product risk review for founders, product teams, and AI-assisted builders before implementation starts. |
 | [git-pr-workflows](https://github.com/wshobson/agents/tree/main/plugins/git-pr-workflows) | plugin | software-engineering, product-management, devops-infrastructure | 43258 | Git workflow automation, pull request enhancement, and team onboarding processes |
+| [product-management](https://github.com/anthropics/knowledge-work-plugins/tree/HEAD/product-management) | plugin | product-management | 37651 | Product department plugin: feature specs, roadmaps, user-research synthesis, stakeholder updates and competitive tracking. Built for Claude Cowork, also installable in Claude Code… |
+| [Elephant-Goldfish Model (EGM)](https://github.com/google/elephant-goldfish-model) | plugin | software-engineering, product-management | 25362 | Google's plugin for spec work: an 'Elephant' agent holds project context and drafts the specification while context-free 'Goldfish' reviewers critique it with fresh eyes; you appr… |
+
+## team
+
+| Name | Kind | Domains | Stars | Description |
+|---|---|---|---|---|
+| [The Agency - Product department](https://github.com/msitarzewski/agency-agents/tree/HEAD/product) | team | product-management | 173298 | Product management, feedback synthesis and trend research personas. One folder of The Agency's roster; copy it when you need only this department's subagents. |
+| [Contains Studio Agents](https://github.com/contains-studio/agents) | team | software-engineering, marketing, product-management | 12425 | Set of about 37 Claude Code subagents organised as a rapid-development studio: engineering, design, marketing, product, project management, studio operations and testing. Use it t… |
+| [founder-os](https://github.com/cloudrepo-io/founder-os) | team | operations, product-management, marketing | 25 | Markdown-only AI team for running a company in Claude Code: architect, PM, engineer, GTM director, content strategist and other roles set up after a short questionnaire. Use it as… |
+
+## system
+
+| Name | Kind | Domains | Stars | Description |
+|---|---|---|---|---|
+| [Spec Kit](https://github.com/github/spec-kit) | system | software-engineering, product-management | 154035 | GitHub's toolkit for spec-driven development: a CLI that installs constitution, specify, plan and tasks commands and templates into a coding agent, with extensions for bug fixing… |
+| [OpenSpec](https://github.com/Fission-AI/OpenSpec) | system | software-engineering, product-management | 76498 | Lightweight spec-driven workflow for brownfield code: proposals, specs, tasks and archive kept as files and driven by explore/new/apply/archive commands. Use when you want agreed… |
+| [BMad Method](https://github.com/bmad-code-org/BMAD-METHOD) | system | software-engineering, product-management, agent-building | 56248 | Agile AI-driven development method with role agents (analyst, PM, architect, dev, QA) and workflows that move an idea through brief, PRD, architecture and stories to code. Reach f… |
+| [QuietHarness](https://github.com/runesleo/quietharness) | system | operations, product-management | 716 | AI one-person-company OS: open tools and workflows for opportunity research, product development, content production and agent collaboration (Chinese). Use it as a template for ru… |

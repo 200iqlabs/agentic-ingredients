@@ -1,0 +1,19 @@
+id: gh:mxyhi/ok-skills
+name: mxyhi/ok-skills
+url: https://github.com/mxyhi/ok-skills
+type: collection
+description: Curated coding-agent skills and AGENTS.md playbooks.
+kinds: [skill, template]
+platforms: [agent-skills]
+access: free
+size: ~37 SKILL.md (2026-12-06)
+popularity: {stars: 519, as_of: 2026-12-06}
+license: Apache-2.0
+status: discovered
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github '--topic codex-skills --sort stars --limit 50'
+harvest_hint: <skill>/SKILL.md at root
+notes: last push 2026-11-20

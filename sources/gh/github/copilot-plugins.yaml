@@ -1,0 +1,19 @@
+id: gh:github/copilot-plugins
+name: github/copilot-plugins
+url: https://github.com/github/copilot-plugins
+type: vendor
+description: GitHub's small Copilot plugin marketplace (2 plugins).
+kinds: [plugin, skill]
+platforms: [copilot]
+access: free
+size: ~2 SKILL.md, ~1 plugin manifests (2026-12-06)
+popularity: {stars: 390, as_of: 2026-12-06}
+license: MIT
+status: skipped
+status_note: archived
+priority: low
+discovered:
+  on: 2026-12-06
+  via: search:github 'copilot skills plugins --sort stars --limit 50'
+harvest_hint: plugins/*
+notes: archived; last push 2026-10-14

@@ -1,0 +1,16 @@
+id: gh:msitarzewski/agency-agents-app
+name: Agency Agents app
+url: https://github.com/msitarzewski/agency-agents-app
+type: project
+description: Agency Agents is a small, native app for browsing, installing, and tracking the agent personas
+  from msitarzewski/agency-agents across the AI coding tools you actually use.
+kinds: [system]
+platforms: [claude-code, codex, cursor, gemini-cli, copilot, opencode, windsurf]
+access: free
+popularity: {stars: 1130, as_of: 2026-12-06}
+license: MIT
+status: out-of-scope
+status_note: installer app for The Agency roster, not an ingredient itself
+discovered: {on: 2026-12-06, via: 'gh:msitarzewski/agency-agents'}
+harvest_hint: git clone (shallow); whole-repository ingredient written by ingredient import
+notes: last push 2026-11-28

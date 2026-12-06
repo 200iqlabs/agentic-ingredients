@@ -1,0 +1,27 @@
+id: web:tokrepo.com
+name: TokRepo
+url: https://tokrepo.com
+type: registry
+description: Open AI asset registry of agent skills, MCP configs, prompts and workflows with CLI/MCP install
+  and harvest; skillregistry.io redirects to it.
+kinds: [skill, mcp-server, workflow, template]
+platforms: [agent-skills, claude-code, codex, generic]
+access: free
+size: '''500+'' assets (meta description, 2026-12-06)'
+status: discovered
+status_note: ''
+priority: low
+discovered:
+  on: 2026-12-06
+  via: search:web 'agent skills SKILL.md registry search Codex Cursor Gemini CLI'
+harvest_hint: 'Manifests: https://tokrepo.com/.well-known/tokrepo.json, /.well-known/tool-catalog.json;
+  read-only MCP https://tokrepo.com/mcp; REST POST /api/v1/tokenboard/agent/find_for_task; sitemap.xml.
+  /en/collections/skills now 404.'
+scans:
+- on: 2026-12-06
+  method: manual
+  coverage: sample
+  found: 0
+  by: aggregators-track agent
+  note: 'checked live today: landing page, llms.txt/robots/sitemap and entry points'
+notes: skillregistry.io serves the same TokRepo page (no separate source).

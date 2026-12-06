@@ -1,0 +1,16 @@
+id: gh:snarktank/ralph
+name: Ralph
+url: https://github.com/snarktank/ralph
+type: project
+description: 'Ralph is an autonomous AI agent loop that runs repeatedly until all PRD items are complete. '
+kinds: [workflow]
+platforms: [claude-code, generic]
+access: free
+popularity: {stars: 22412, as_of: 2026-12-06}
+license: MIT
+status: queued
+status_note: ''
+priority: low
+discovered: {on: 2026-12-06, via: known}
+harvest_hint: git clone (shallow); whole-repository ingredient written by ingredient import
+notes: last push 2026-02-02

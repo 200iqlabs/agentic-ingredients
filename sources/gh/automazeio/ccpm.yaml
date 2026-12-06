@@ -1,0 +1,17 @@
+id: gh:automazeio/ccpm
+name: CCPM
+url: https://github.com/automazeio/ccpm
+type: project
+description: Project management skill system for Agents that uses GitHub Issues and Git worktrees for
+  parallel agent execution.
+kinds: [system]
+platforms: [claude-code, agent-skills]
+access: free
+popularity: {stars: 8486, as_of: 2026-12-06}
+license: MIT
+status: queued
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: known}
+harvest_hint: git clone (shallow); whole-repository ingredient written by ingredient import
+notes: last push 2026-11-04

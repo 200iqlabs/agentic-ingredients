@@ -1,0 +1,17 @@
+id: gh:carlrannaberg/claudekit
+name: carlrannaberg/claudekit
+url: https://github.com/carlrannaberg/claudekit
+type: collection
+description: Toolkit of Claude Code commands, hooks and agents.
+kinds: [agent, command, hook]
+platforms: [claude-code]
+access: free
+size: ~46 agent files, ~31 command files (2026-12-06)
+popularity: {stars: 763, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'search:github ''claude code hooks --sort stars --limit 50'''}
+harvest_hint: src/agents, src/commands, src/hooks
+notes: last push 2026-03-31

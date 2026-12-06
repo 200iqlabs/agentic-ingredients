@@ -1,0 +1,23 @@
+id: web:chat2anyllm.github.io/awesome-claude-plugins
+name: Awesome Claude Plugins (site)
+url: https://chat2anyllm.github.io/awesome-claude-plugins/
+type: awesome-list
+description: GitHub Pages site of a curated list of Claude plugin marketplaces and plugins.
+kinds: [plugin]
+platforms: [claude-code]
+access: free
+status: discovered
+status_note: ''
+priority: low
+discovered:
+  on: 2026-12-06
+  via: search:web 'best claude code plugin marketplaces directories 2026'
+harvest_hint: Static page generated from repo gh:chat2anyllm/awesome-claude-plugins (handled by the GitHub-collections
+  track).
+scans:
+- on: 2026-12-06
+  method: manual
+  coverage: sample
+  found: 0
+  by: aggregators-track agent
+  note: 'checked live today: landing page, llms.txt/robots/sitemap and entry points'

@@ -13,7 +13,10 @@ popularity: {stars: 43258, as_of: 2026-12-06}
 license: MIT
 status: harvested
 status_note: ''
-discovered: {on: 2026-12-06, via: known}
+priority: high
+discovered:
+  on: 2026-12-06
+  via: known; search:github '--topic=multi-agent --stars=>3000'; web:geminicli.com/extensions
 harvest_hint: git clone; plugins/*/ with agents, skills, commands; .claude-plugin/marketplace.json
 leads_to: ['gh:major7apps/pensyve', 'gh:vshulcz/deja-vu']
 scans:
@@ -24,3 +27,4 @@ scans:
   ref: e66c24f
   by: registry.py harvest
   note: 199 agent, 103 command, 2 hook, 91 plugin, 185 skill, 2 leads to other repositories
+notes: last push 2026-12-02

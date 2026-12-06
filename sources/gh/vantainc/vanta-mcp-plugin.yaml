@@ -8,7 +8,13 @@ description: Repository of plugin vanta, vanta-mcp-plugin listed in gh:anthropic
   to help you fix compliance failures faster.
 kinds: [plugin]
 access: free
+popularity: {stars: 6, as_of: 2026-12-06}
+license: MIT
 status: discovered
 status_note: ''
-discovered: {on: 2026-12-06, via: 'gh:anthropics/claude-plugins-official'}
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: gh:anthropics/claude-plugins-official; web:claude.com/plugins
 harvest_hint: git clone; listed as a plugin in a marketplace.json
+notes: last push 2026-05-13T14:06:23Z

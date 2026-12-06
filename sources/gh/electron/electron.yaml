@@ -1,0 +1,15 @@
+id: gh:electron/electron
+name: electron/electron
+url: https://github.com/electron/electron
+type: project
+description: 'Listed by web:claudeskills.info. Repository description (author''s text): :electron: Build
+  cross-platform desktop apps with JavaScript, HTML, and CSS'
+kinds: [skill]
+access: free
+popularity: {stars: 124338, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'web:claudeskills.info'}
+notes: last push 2026-12-06T03:41:11Z

@@ -1,0 +1,16 @@
+id: gh:github/spec-kit
+name: Spec Kit
+url: https://github.com/github/spec-kit
+type: project
+description: 💫 Toolkit to help you get started with SDD or any other process!
+kinds: [system, command, template]
+platforms: [claude-code, codex, cursor, gemini-cli, copilot, opencode, windsurf]
+access: free
+popularity: {stars: 154035, as_of: 2026-12-06}
+license: MIT
+status: queued
+status_note: ''
+priority: high
+discovered: {on: 2026-12-06, via: known}
+harvest_hint: git clone (shallow); whole-repository ingredient written by ingredient import
+notes: last push 2026-12-04

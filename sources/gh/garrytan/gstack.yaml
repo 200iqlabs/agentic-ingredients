@@ -1,0 +1,20 @@
+id: gh:garrytan/gstack
+name: garrytan/gstack
+url: https://github.com/garrytan/gstack
+type: project
+description: 'gstack: Garry Tan''s agent working method - skills for review, QA, shipping and a browser
+  tool.'
+kinds: [skill, system]
+platforms: [agent-skills, claude-code]
+access: free
+size: ~64 skills, ~79 SKILL.md, ~1 command files, ~1 plugin manifests (2026-12-06)
+popularity: {stars: 142638, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github '--topic agent-skills --sort stars --limit 50'; known; web:claudemarketplaces.com
+harvest_hint: <skill>/SKILL.md per top-level folder (autoplan/, careful/, ...), root SKILL.md
+notes: whole system - other track; last push 2026-12-06

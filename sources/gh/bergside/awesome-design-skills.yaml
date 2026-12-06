@@ -1,0 +1,19 @@
+id: gh:bergside/awesome-design-skills
+name: bergside/awesome-design-skills
+url: https://github.com/bergside/awesome-design-skills
+type: collection
+description: 67 design skill files (DESIGN.md and SKILL.md) for agentic tools.
+kinds: [skill, template]
+platforms: [agent-skills]
+access: free
+size: ~67 SKILL.md (2026-12-06)
+popularity: {stars: 3918, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github 'awesome agent skills --sort stars --limit 50'
+harvest_hint: skills/*/SKILL.md
+notes: last push 2026-06-28

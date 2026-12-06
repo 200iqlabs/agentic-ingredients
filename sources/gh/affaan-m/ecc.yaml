@@ -1,0 +1,22 @@
+id: gh:affaan-m/ecc
+name: affaan-m/ECC
+url: https://github.com/affaan-m/ECC
+type: collection
+description: 'Everything Claude Code (ECC): agent harness configuration with skills, agents, commands,
+  hooks and rules for several harnesses.'
+kinds: [skill, agent, command, hook, template]
+platforms: [claude-code, codex, cursor, opencode]
+access: free
+size: ~1089 SKILL.md, ~311 agent files, ~454 command files, ~7 plugin manifests, ~1 Cursor .mdc rules
+  (2026-12-06)
+popularity: {stars: 317283, as_of: 2026-12-06}
+license: MIT
+status: queued
+status_note: ''
+priority: high
+discovered:
+  on: 2026-12-06
+  via: known; search:github '--topic=claude-code --stars=>2000'; web:claudemarketplaces.com
+harvest_hint: skills/, agents/, commands/, hooks/, rules/ at root; docs/<lang>/ hold translated copies
+  of skills (exclude docs/)
+notes: renamed from affaan-m/everything-claude-code; last push 2026-12-01

@@ -1,0 +1,19 @@
+id: gh:zhuyansen/awesome-claude-video-skills
+name: zhuyansen/awesome-claude-video-skills
+url: https://github.com/zhuyansen/awesome-claude-video-skills
+type: awesome-list
+description: List of video skills and toolkits for coding agents, with previews.
+kinds: [skill]
+platforms: [agent-skills]
+access: free
+size: 431 files, no recognised ingredient files (README list) (2026-12-06)
+popularity: {stars: 3446, as_of: 2026-12-06}
+license: unknown
+status: discovered
+status_note: ''
+priority: normal
+discovered:
+  on: 2026-12-06
+  via: search:github 'skills claude in:name --sort stars --limit 50'
+harvest_hint: README.md + data/
+notes: license file present but not recognised by GitHub (NOASSERTION); last push 2026-12-05

@@ -1,0 +1,17 @@
+id: gh:supabase/agent-skills
+name: supabase/agent-skills
+url: https://github.com/supabase/agent-skills
+type: vendor
+description: Supabase's official agent skills (Postgres best practices).
+kinds: [skill]
+platforms: [agent-skills]
+access: free
+size: ~2 SKILL.md (2026-12-06)
+popularity: {stars: 3198, as_of: 2026-12-06}
+license: MIT
+status: discovered
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: known}
+harvest_hint: skills/*/SKILL.md
+notes: last push 2026-12-02

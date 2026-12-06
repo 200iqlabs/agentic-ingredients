@@ -1,0 +1,23 @@
+id: gh:hesreallyhim/awesome-claude-code
+name: hesreallyhim/awesome-claude-code
+url: https://github.com/hesreallyhim/awesome-claude-code
+type: awesome-list
+description: 'The main hand-picked list of Claude Code resources: skills, agents, slash commands, hooks,
+  CLAUDE.md files, workflows and tooling.'
+kinds: [skill, agent, command, hook, plugin, template]
+platforms: [claude-code]
+access: free
+size: 68 files, no recognised ingredient files (README list) (2026-12-06)
+popularity: {stars: 59469, as_of: 2026-12-06}
+license: unknown
+status: queued
+status_note: ''
+priority: high
+discovered: {on: 2026-12-06, via: known}
+harvest_hint: README.md (+ THE_RESOURCES_TABLE.csv); ~245 GitHub links
+leads_to: ['gh:affaan-m/ecc', 'gh:anthropics/claude-code', 'gh:anthropics/claude-plugins-official', 'gh:anthropics/skills',
+  'gh:diet103/claude-code-infrastructure-showcase', 'gh:everyinc/compound-engineering-plugin', 'gh:fcakyon/claude-codex-settings',
+  'gh:garrytan/gstack', 'gh:jeffallan/claude-skills', 'gh:juliusbrussee/caveman', 'gh:k-dense-ai/scientific-agent-skills',
+  'gh:karanb192/awesome-claude-code-mods', 'gh:neolabhq/context-engineering-kit', 'gh:obra/superpowers',
+  'gh:revfactory/harness', 'gh:sergebulaev/linkedin-skills', 'gh:trailofbits/skills']
+notes: license file present but not recognised by GitHub (NOASSERTION); last push 2026-12-06
