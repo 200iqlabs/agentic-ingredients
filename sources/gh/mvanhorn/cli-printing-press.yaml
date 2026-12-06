@@ -1,0 +1,15 @@
+id: gh:mvanhorn/cli-printing-press
+name: mvanhorn/cli-printing-press
+url: https://github.com/mvanhorn/cli-printing-press
+type: collection
+description: Repository listed by web:skills.sh with 10 item(s) (skill), e.g. printing-press, printing-press-publish,
+  printing-press-polish.
+kinds: [skill]
+access: free
+popularity: {stars: 5100, as_of: 2026-12-06}
+status: discovered
+status_note: ''
+priority: low
+discovered: {on: 2026-12-06, via: 'web:skills.sh'}
+harvest_hint: git clone; seeds from web:skills.sh point here (ingredients/web/ file of web:skills.sh,
+  field origin)

@@ -1,0 +1,15 @@
+id: gh:eachlabs/skills
+name: eachlabs/skills
+url: https://github.com/eachlabs/skills
+type: collection
+description: Repository listed by web:skills.sh with 12 item(s) (skill), e.g. poster-design-generation,
+  3d-model-generation, instagram-content-generation.
+kinds: [skill]
+access: free
+popularity: {stars: 53, as_of: 2026-12-06}
+status: discovered
+status_note: ''
+priority: low
+discovered: {on: 2026-12-06, via: 'web:skills.sh'}
+harvest_hint: git clone; seeds from web:skills.sh point here (ingredients/web/ file of web:skills.sh,
+  field origin)

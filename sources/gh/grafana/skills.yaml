@@ -1,0 +1,14 @@
+id: gh:grafana/skills
+name: grafana/skills
+url: https://github.com/grafana/skills
+type: collection
+description: Repository listed by web:skills.sh with 54 item(s) (skill), e.g. dashboarding, promql, loki.
+kinds: [skill]
+access: free
+popularity: {stars: 331, as_of: 2026-12-06}
+status: discovered
+status_note: ''
+priority: high
+discovered: {on: 2026-12-06, via: 'web:skills.sh'}
+harvest_hint: git clone; seeds from web:skills.sh point here (ingredients/web/ file of web:skills.sh,
+  field origin)

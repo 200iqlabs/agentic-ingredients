@@ -1,0 +1,15 @@
+id: gh:dart-lang/skills
+name: dart-lang/skills
+url: https://github.com/dart-lang/skills
+type: collection
+description: Repository listed by web:skills.sh with 15 item(s) (skill), e.g. dart-add-unit-test, dart-run-static-analysis,
+  dart-use-pattern-matching.
+kinds: [skill]
+access: free
+popularity: {stars: 567, as_of: 2026-12-06}
+status: discovered
+status_note: ''
+priority: low
+discovered: {on: 2026-12-06, via: 'web:skills.sh'}
+harvest_hint: git clone; seeds from web:skills.sh point here (ingredients/web/ file of web:skills.sh,
+  field origin)

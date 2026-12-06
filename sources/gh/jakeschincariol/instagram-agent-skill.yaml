@@ -1,0 +1,14 @@
+id: gh:jakeschincariol/instagram-agent-skill
+name: jakeschincariol/instagram-agent-skill
+url: https://github.com/jakeschincariol/instagram-agent-skill
+type: collection
+description: Repository listed by web:skills.sh with 13 item(s) (skill), e.g. ig-reel, ig-carousel, ig-caption.
+kinds: [skill]
+access: free
+popularity: {stars: 12200, as_of: 2026-12-06}
+status: discovered
+status_note: ''
+priority: low
+discovered: {on: 2026-12-06, via: 'web:skills.sh'}
+harvest_hint: git clone; seeds from web:skills.sh point here (ingredients/web/ file of web:skills.sh,
+  field origin)

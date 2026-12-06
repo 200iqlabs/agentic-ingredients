@@ -1,0 +1,15 @@
+id: gh:zhaono1/agent-playbook
+name: zhaono1/agent-playbook
+url: https://github.com/zhaono1/agent-playbook
+type: collection
+description: Repository listed by web:skills.sh with 24 item(s) (skill), e.g. self-improving-agent, planning-with-files,
+  security-auditor.
+kinds: [skill]
+access: free
+popularity: {stars: 91, as_of: 2026-12-06}
+status: discovered
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'web:skills.sh'}
+harvest_hint: git clone; seeds from web:skills.sh point here (ingredients/web/ file of web:skills.sh,
+  field origin)

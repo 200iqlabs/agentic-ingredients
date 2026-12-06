@@ -1,0 +1,15 @@
+id: gh:dceoy/speckit-agent-skills
+name: dceoy/speckit-agent-skills
+url: https://github.com/dceoy/speckit-agent-skills
+type: collection
+description: Repository listed by web:skills.sh with 12 item(s) (skill), e.g. speckit-specify, speckit-plan,
+  speckit-tasks.
+kinds: [skill]
+access: free
+popularity: {stars: 177, as_of: 2026-12-06}
+status: discovered
+status_note: ''
+priority: low
+discovered: {on: 2026-12-06, via: 'web:skills.sh'}
+harvest_hint: git clone; seeds from web:skills.sh point here (ingredients/web/ file of web:skills.sh,
+  field origin)

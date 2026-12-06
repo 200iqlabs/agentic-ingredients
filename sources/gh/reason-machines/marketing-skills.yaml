@@ -1,0 +1,15 @@
+id: gh:reason-machines/marketing-skills
+name: reason-machines/marketing-skills
+url: https://github.com/reason-machines/marketing-skills
+type: collection
+description: Repository listed by web:skills.sh with 75 item(s) (skill), e.g. marketing-for-founders-saas-growth,
+  agentkits-marketing-automation, composiohq-awesome-claude-skills-seo-content-marketing.
+kinds: [skill]
+access: free
+popularity: {stars: 13, as_of: 2026-12-06}
+status: discovered
+status_note: ''
+priority: high
+discovered: {on: 2026-12-06, via: 'web:skills.sh'}
+harvest_hint: git clone; seeds from web:skills.sh point here (ingredients/web/ file of web:skills.sh,
+  field origin)

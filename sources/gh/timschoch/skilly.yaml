@@ -1,0 +1,15 @@
+id: gh:timschoch/skilly
+name: timschoch/skilly
+url: https://github.com/timschoch/skilly
+type: collection
+description: Repository listed by web:skills.sh with 15 item(s) (skill), e.g. 1-3-1, cleanup-merged-branches,
+  git-shortcuts.
+kinds: [skill]
+access: free
+popularity: {stars: 1, as_of: 2026-12-06}
+status: discovered
+status_note: ''
+priority: low
+discovered: {on: 2026-12-06, via: 'web:skills.sh'}
+harvest_hint: git clone; seeds from web:skills.sh point here (ingredients/web/ file of web:skills.sh,
+  field origin)

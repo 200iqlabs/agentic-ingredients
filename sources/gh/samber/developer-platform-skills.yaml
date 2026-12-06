@@ -1,0 +1,15 @@
+id: gh:samber/developer-platform-skills
+name: samber/developer-platform-skills
+url: https://github.com/samber/developer-platform-skills
+type: collection
+description: Repository listed by web:skills.sh with 32 item(s) (skill), e.g. app-marketplace-monetization-model,
+  webhook-platform-design, app-marketplace-listing-standards.
+kinds: [skill]
+access: free
+popularity: {stars: 11, as_of: 2026-12-06}
+status: discovered
+status_note: ''
+priority: high
+discovered: {on: 2026-12-06, via: 'web:skills.sh'}
+harvest_hint: git clone; seeds from web:skills.sh point here (ingredients/web/ file of web:skills.sh,
+  field origin)

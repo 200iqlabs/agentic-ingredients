@@ -1,0 +1,15 @@
+id: gh:caffeinelabs/skills
+name: caffeinelabs/skills
+url: https://github.com/caffeinelabs/skills
+type: collection
+description: Repository listed by web:skills.sh with 34 item(s) (skill), e.g. extension-email-calendar-events,
+  extension-stripe, extension-qr-code.
+kinds: [skill]
+access: free
+popularity: {stars: 2, as_of: 2026-12-06}
+status: discovered
+status_note: ''
+priority: high
+discovered: {on: 2026-12-06, via: 'web:skills.sh'}
+harvest_hint: git clone; seeds from web:skills.sh point here (ingredients/web/ file of web:skills.sh,
+  field origin)

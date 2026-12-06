@@ -1,0 +1,15 @@
+id: gh:mbfinotti/revops-skills
+name: mbfinotti/revops-skills
+url: https://github.com/mbfinotti/revops-skills
+type: collection
+description: Repository listed by web:skills.sh with 20 item(s) (skill), e.g. revenue-kpi-framework, revenue-funnel,
+  sales-pipeline-hygiene.
+kinds: [skill]
+access: free
+popularity: {stars: 3, as_of: 2026-12-06}
+status: discovered
+status_note: ''
+priority: low
+discovered: {on: 2026-12-06, via: 'web:skills.sh'}
+harvest_hint: git clone; seeds from web:skills.sh point here (ingredients/web/ file of web:skills.sh,
+  field origin)

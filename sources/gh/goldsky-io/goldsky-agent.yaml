@@ -1,0 +1,15 @@
+id: gh:goldsky-io/goldsky-agent
+name: goldsky-io/goldsky-agent
+url: https://github.com/goldsky-io/goldsky-agent
+type: collection
+description: Repository listed by web:skills.sh with 19 item(s) (skill), e.g. turbo-builder, turbo-pipelines,
+  datasets.
+kinds: [skill]
+access: free
+popularity: {stars: 12, as_of: 2026-12-06}
+status: discovered
+status_note: ''
+priority: low
+discovered: {on: 2026-12-06, via: 'web:skills.sh'}
+harvest_hint: git clone; seeds from web:skills.sh point here (ingredients/web/ file of web:skills.sh,
+  field origin)

@@ -9,8 +9,8 @@ platforms: [agent-skills, claude-code, codex, cursor, gemini-cli, copilot, openc
 access: free
 size: homepage payload says totalSkills 9907 on leaderboard; 'All Time' tab 1,670,572 (2026-12-06); third
   parties quote ~1.37M skills
-status: partial
-status_note: 'https://www.skills.sh/api/git/vip-test-plan: disallowed by robots.txt'
+status: harvested
+status_note: ''
 priority: high
 discovered: {on: 2026-12-06, via: known}
 harvest_hint: Sitemap index https://www.skills.sh/sitemap.xml (sitemap-skills-1..N.xml, sitemap-owners.xml)
@@ -18,14 +18,66 @@ harvest_hint: Sitemap index https://www.skills.sh/sitemap.xml (sitemap-skills-1.
   owner/repo, skillId, installs) but robots.txt disallows /api/ and /search - prefer sitemap + page HTML
   (Next.js RSC payload carries source+installs). Origins are GitHub repos (source = owner/repo).
 harvest_rules: {adapter: skills-sh, note: 'robots.txt closes /api/ and /search: sitemap + skill pages'}
-leads_to: ['gh:mattpocock/skills', 'gh:microsoft/azure-skills', 'gh:heygen-com/hyperframes', 'gh:larksuite/cli',
-  'gh:prime-skills/runcomfy-agent-skills', 'gh:remotion-dev/skills', 'gh:coreyhaines31/marketingskills',
-  'gh:leonxlnx/taste-skill', 'gh:101-skills/superpowers', 'gh:juliusbrussee/caveman', 'gh:magentosh/superpowers',
-  'gh:vercel-labs/skills', 'gh:lllllllama/rigorpilot-skills', 'gh:skills-shell/superpowers', 'gh:qu-skills/superpowers',
-  'gh:gencraft-labs/skills', 'gh:google/agents-cli', 'gh:emilkowalski/skills', 'gh:prisma/skills', 'gh:obra/superpowers',
-  'gh:anthropics/skills', 'gh:vercel-labs/agent-skills', 'gh:bankai-skills/superpowers', 'gh:its-a-skill-issue/superpowers',
-  'gh:beltsh/superpowers', 'gh:flowkit-labs/skills', 'gh:addyosmani/agent-skills', 'gh:vercel-labs/agent-browser',
-  'gh:firebase/agent-skills', 'gh:designed-by-ai/skills']
+leads_to: ['gh:101-skills/superpowers', 'gh:aahl/skills', 'gh:aaron-he-zhu/seo-geo-claude-skills', 'gh:addyosmani/agent-skills',
+  'gh:agents365-ai/365-skills', 'gh:ai-native-camp/camp-2', 'gh:aicodeking/deepseek-stack', 'gh:aj-geddes/useful-ai-prompts',
+  'gh:aladicf/better-web-ui', 'gh:am-will/codex-skills', 'gh:analogjs/angular-skills', 'gh:anthropics/skills',
+  'gh:apidojo-io/apidojo-skills', 'gh:arize-ai/arize-skills', 'gh:arnabbagxd/brand-building-skills', 'gh:asmartbear/asb-skills',
+  'gh:assistant-ui/skills', 'gh:asyrafhussin/agent-skills', 'gh:backnotprop/pstack', 'gh:bankai-skills/superpowers',
+  'gh:beltsh/superpowers', 'gh:bencium/bencium-marketplace', 'gh:bklit/bklit-ui', 'gh:blacktwist/social-media-skills',
+  'gh:blockmatic-icebox/basilic-skills', 'gh:bobmatnyc/claude-mpm-skills', 'gh:brave/brave-search-skills',
+  'gh:brianlovin/agent-config', 'gh:caffeinelabs/skills', 'gh:calm-north/seojuice-skills', 'gh:capawesome-team/skills',
+  'gh:catalystbyzoho/agent-skills', 'gh:cesartevisual/threejs-skills', 'gh:charleswiltgen/axiom', 'gh:cheaper-inference/omniroute',
+  'gh:chrisbanes/skills', 'gh:clerk/skills', 'gh:cline/skills', 'gh:codestable/codestable', 'gh:codewithmukesh/dotnet-agent-kit',
+  'gh:cognitedata/builder-skills', 'gh:convex/agent-skills', 'gh:coralogix/cx-cli', 'gh:coreyhaines31/marketingskills',
+  'gh:crontap/skills', 'gh:cxuu/golang-skills', 'gh:cyrusagents/cyrus', 'gh:dart-lang/skills', 'gh:datadog-labs/agent-skills',
+  'gh:daveebbelaar/bama', 'gh:dceoy/speckit-agent-skills', 'gh:designed-by-ai/skills', 'gh:digitalsamba/agent-video-toolkit',
+  'gh:doany-ai/skills', 'gh:dontbesilent2025/dbskill', 'gh:dylantarre/animation-principles', 'gh:eachlabs/skills',
+  'gh:el4cteo/blender-skills', 'gh:el4cteo/roblox-skills', 'gh:elevenlabs/skills', 'gh:elvisun/newsjack',
+  'gh:emilkowalski/skills', 'gh:encoredev/skills', 'gh:enzed/r3f-skills', 'gh:equinor/fusion-skills',
+  'gh:fandhe-ai/agent-cli-skills', 'gh:fetcher-sh/fetcher-skills', 'gh:firebase/agent-skills', 'gh:firecrawl/firecrawl-workflows',
+  'gh:flowkit-labs/skills', 'gh:freshtechbro/claudedesignskills', 'gh:full-stack-skills/tauri-skills',
+  'gh:gasserane/personal-skills', 'gh:gencraft-labs/skills', 'gh:getagentseal/founder-playbook', 'gh:getcargohq/cargo-skills',
+  'gh:getpaseo/paseo', 'gh:getsentry/sentry-for-ai', 'gh:ghaida/intent', 'gh:gmgnai/gmgn-skills', 'gh:goldsky-io/goldsky-agent',
+  'gh:google/agents-cli', 'gh:google/mantis', 'gh:grafana/skills', 'gh:hairyf/skills', 'gh:halt-catch-fire/mutiny',
+  'gh:halt-catch-fire/superpowers', 'gh:haowjy/creative-writing-skills', 'gh:hedera-dev/hedera-skills',
+  'gh:heygen-com/hyperframes', 'gh:heygen-com/skills', 'gh:huaweicloud/huaweicloud-skills', 'gh:hubspot/agent-cli-skills',
+  'gh:hyva-themes/hyva-ai-tools', 'gh:ilteoood/harness', 'gh:inference-sh/skills', 'gh:inngest/inngest-skills',
+  'gh:intellectronica/agent-skills', 'gh:its-a-skill-issue/superpowers', 'gh:jackwener/opencli', 'gh:jaganpro/sf-skills',
+  'gh:jakeschincariol/instagram-agent-skill', 'gh:jakeschincariol/replica-skill', 'gh:jakeschincariol/youtube-agent-skill',
+  'gh:jihe520/mathmodelagent', 'gh:joellewis/finance_skills', 'gh:jssblck/agents', 'gh:juliusbrussee/caveman',
+  'gh:jwynia/agent-skills', 'gh:kostja94/marketing-skills', 'gh:kotlin/kotlin-agent-skills', 'gh:larksuite/cli',
+  'gh:layerai/skills', 'gh:leonxlnx/taste-skill', 'gh:lilmgenius/paperthin', 'gh:lingzhi227/agent-research-skills',
+  'gh:lllllllama/rigorpilot-skills', 'gh:lobehub/lobehub', 'gh:longbridge/skills', 'gh:magentosh/superpowers',
+  'gh:manaflow-ai/cmux', 'gh:manutej/luxor-claude-marketplace', 'gh:markdown-viewer/skills', 'gh:mattpocock/skills',
+  'gh:mbfinotti/advertising-skills', 'gh:mbfinotti/partnerships-skills', 'gh:mbfinotti/revops-skills',
+  'gh:mbfinotti/sales-skills', 'gh:medusajs/medusa-agent-skills', 'gh:melvynx/video-agent-skills', 'gh:membranedev/application-skills',
+  'gh:microsoft/azure-skills', 'gh:mirzaaghazadeh/iphone-duo-skills', 'gh:mohitmishra786/low-level-dev-skills',
+  'gh:mosaic/ai', 'gh:msw-git/msw-ai-coding-plugins-official', 'gh:mvanhorn/cli-printing-press', 'gh:mvanhorn/printing-press-library',
+  'gh:n8n-io/skills', 'gh:new-silvermoon/awesome-android-agent-skills', 'gh:nomadamas/k-skill', 'gh:nonlooped/roblox-suite',
+  'gh:obra/superpowers', 'gh:okx/agent-skills', 'gh:okx/onchainos-skills', 'gh:onmax/nuxt-skills', 'gh:open-mercato/skills',
+  'gh:openmontageinc/openmontage', 'gh:oxbshw/watch-skill', 'gh:patternsdev/skills', 'gh:paulnsorensen/easy-cheese',
+  'gh:paulrberg/agent-skills', 'gh:phaserjs/phaser', 'gh:pika-labs/pika-plugins', 'gh:pipefy/ai-toolkit',
+  'gh:pixijs/pixijs-skills', 'gh:planetscale/skills', 'gh:playableintelligence/game-creator', 'gh:postplusai/postplus-skills',
+  'gh:pproenca/dot-skills', 'gh:prime-skills/runcomfy-agent-skills', 'gh:prisma-labs-dev/apple-skills',
+  'gh:prisma/prisma-next', 'gh:prisma/skills', 'gh:pwguler/skills', 'gh:pymodel/react-frontend-skills',
+  'gh:qianwen-ai/qianwen-ai', 'gh:qu-skills/superpowers', 'gh:quodsoler/unreal-engine-skills', 'gh:reason-machines/data-skills',
+  'gh:reason-machines/marketing-skills', 'gh:reason-machines/security-skills', 'gh:reason-machines/trending-skills',
+  'gh:remotion-dev/remotion', 'gh:remotion-dev/skills', 'gh:revnu-app/revnu-plugin', 'gh:riba2534/feishu-cli',
+  'gh:riekelt/principal-engineer', 'gh:riekelt/technical-writer', 'gh:rivet-dev/skills', 'gh:roble3/cc-blender-skill',
+  'gh:rohitg00/ai-engineering-from-scratch', 'gh:runcomfy-com/skills', 'gh:samber/dev-event-organizer-skills',
+  'gh:samber/developer-platform-skills', 'gh:samber/developer-relations-skills', 'gh:secondsky/sap-skills',
+  'gh:sentimony/skills', 'gh:serpdownloaders/skills', 'gh:skills-101/superpowers', 'gh:skills-shell/superpowers',
+  'gh:slavingia/skills', 'gh:starchild-ai-agent/official-skills', 'gh:stark-ai-de/agent-skills', 'gh:sumsub/agent-skills',
+  'gh:sundial-org/awesome-openclaw-skills', 'gh:suzheng/k2f', 'gh:syncfusion/react-ui-components-skills',
+  'gh:tabooharmony/roblox-brain', 'gh:tanstack-skills/tanstack-skills', 'gh:tencentcloudbase/skills',
+  'gh:thedivergentai/game-dev-agentic-skills', 'gh:thinkingaiagenticengine/ae-cli', 'gh:timschoch/mattpocock-skills',
+  'gh:timschoch/skilly', 'gh:tursodatabase/turso', 'gh:twbs/bootstrap', 'gh:uniswap/uniswap-ai', 'gh:unity-technologies/skills',
+  'gh:upstash/skills', 'gh:useosint/skills', 'gh:vercel-labs/agent-browser', 'gh:vercel-labs/agent-skills',
+  'gh:vercel-labs/json-render', 'gh:vercel-labs/skills', 'gh:vtex/skills', 'gh:warpdotdev/common-skills',
+  'gh:waynesutton/builder-skills', 'gh:wecomteam/wecom-cli', 'gh:whytryharder/superpowers', 'gh:wind-alice/alicemarket',
+  'gh:xixu-me/skills', 'gh:yoanbernabeu/grepai-skills', 'gh:yonatangross/orchestkit', 'gh:zc277584121/marketing-skills',
+  'gh:zhaono1/agent-playbook', 'gh:zhaoxuya520/reverse-skill', 'gh:zhinkgit/embeddedskills', 'gh:ziniao-open/skills',
+  'gh:zubair-trabzada/geo-seo-claude']
 scans:
 - on: 2026-12-06
   method: scrape
@@ -53,6 +105,16 @@ scans:
   by: registry.py harvest (skills-sh)
   note: '3660 listed, 3658 taken, 2570 seeds (origin not harvested), 1088 matched to harvested ingredients,
     refused: https://www.skills.sh/api/git/vip-test-plan: disallowed by robots.txt'
+- on: 2026-12-06
+  method: scrape
+  coverage: full
+  found: 16148
+  listed: 19985
+  new: 13578
+  matched: 3833
+  by: registry.py harvest (skills-sh)
+  note: '19985 listed, 19982 taken, 16148 seeds (origin not harvested), 3833 matched to harvested ingredients,
+    200 origin repositories added as discovered sources, 15 skipped: page disallowed by robots.txt'
 notes: Homepage leaderboard contains many near-identical 'superpowers' repos under unrelated owners (101-skills,
   magentosh, qu-skills, skills-shell, bankai-skills, its-a-skill-issue, beltsh) with ~2-5M installs each
   - possible install inflation/clones; verify before trusting install counts.

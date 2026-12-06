@@ -1,0 +1,14 @@
+id: gh:markdown-viewer/skills
+name: markdown-viewer/skills
+url: https://github.com/markdown-viewer/skills
+type: collection
+description: Repository listed by web:skills.sh with 16 item(s) (skill), e.g. uml, architecture, infographic.
+kinds: [skill]
+access: free
+popularity: {stars: 3400, as_of: 2026-12-06}
+status: discovered
+status_note: ''
+priority: low
+discovered: {on: 2026-12-06, via: 'web:skills.sh'}
+harvest_hint: git clone; seeds from web:skills.sh point here (ingredients/web/ file of web:skills.sh,
+  field origin)

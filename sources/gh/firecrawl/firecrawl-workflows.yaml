@@ -1,0 +1,15 @@
+id: gh:firecrawl/firecrawl-workflows
+name: firecrawl/firecrawl-workflows
+url: https://github.com/firecrawl/firecrawl-workflows
+type: collection
+description: Repository listed by web:skills.sh with 16 item(s) (skill), e.g. firecrawl-deep-research,
+  firecrawl-research-papers, firecrawl-website-design-clone.
+kinds: [skill]
+access: free
+popularity: {stars: 246, as_of: 2026-12-06}
+status: discovered
+status_note: ''
+priority: low
+discovered: {on: 2026-12-06, via: 'web:skills.sh'}
+harvest_hint: git clone; seeds from web:skills.sh point here (ingredients/web/ file of web:skills.sh,
+  field origin)

@@ -1,0 +1,15 @@
+id: gh:lingzhi227/agent-research-skills
+name: lingzhi227/agent-research-skills
+url: https://github.com/lingzhi227/agent-research-skills
+type: collection
+description: Repository listed by web:skills.sh with 31 item(s) (skill), e.g. literature-review, literature-search,
+  latex-formatting.
+kinds: [skill]
+access: free
+popularity: {stars: 492, as_of: 2026-12-06}
+status: discovered
+status_note: ''
+priority: high
+discovered: {on: 2026-12-06, via: 'web:skills.sh'}
+harvest_hint: git clone; seeds from web:skills.sh point here (ingredients/web/ file of web:skills.sh,
+  field origin)

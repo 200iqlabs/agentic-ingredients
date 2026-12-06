@@ -1,0 +1,15 @@
+id: gh:ai-native-camp/camp-2
+name: ai-native-camp/camp-2
+url: https://github.com/ai-native-camp/camp-2
+type: collection
+description: Repository listed by web:skills.sh with 12 item(s) (skill), e.g. day1-onboarding, day3-clarify,
+  day2-mcp-and-context-sync.
+kinds: [skill]
+access: free
+popularity: {stars: 19, as_of: 2026-12-06}
+status: discovered
+status_note: ''
+priority: low
+discovered: {on: 2026-12-06, via: 'web:skills.sh'}
+harvest_hint: git clone; seeds from web:skills.sh point here (ingredients/web/ file of web:skills.sh,
+  field origin)

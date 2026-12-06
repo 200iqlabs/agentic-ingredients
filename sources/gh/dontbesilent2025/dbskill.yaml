@@ -1,0 +1,14 @@
+id: gh:dontbesilent2025/dbskill
+name: dontbesilent2025/dbskill
+url: https://github.com/dontbesilent2025/dbskill
+type: collection
+description: Repository listed by web:skills.sh with 47 item(s) (skill), e.g. dbs, dbs-content, dbs-diagnosis.
+kinds: [skill]
+access: free
+popularity: {stars: 11700, as_of: 2026-12-06}
+status: discovered
+status_note: ''
+priority: high
+discovered: {on: 2026-12-06, via: 'web:skills.sh'}
+harvest_hint: git clone; seeds from web:skills.sh point here (ingredients/web/ file of web:skills.sh,
+  field origin)

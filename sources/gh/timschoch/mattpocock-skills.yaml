@@ -1,0 +1,13 @@
+id: gh:timschoch/mattpocock-skills
+name: timschoch/mattpocock-skills
+url: https://github.com/timschoch/mattpocock-skills
+type: collection
+description: Repository listed by web:skills.sh with 20 item(s) (skill), e.g. code-review, ask-matt, domain-modeling.
+kinds: [skill]
+access: free
+status: discovered
+status_note: ''
+priority: low
+discovered: {on: 2026-12-06, via: 'web:skills.sh'}
+harvest_hint: git clone; seeds from web:skills.sh point here (ingredients/web/ file of web:skills.sh,
+  field origin)

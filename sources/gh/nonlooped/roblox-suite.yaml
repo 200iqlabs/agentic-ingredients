@@ -1,0 +1,15 @@
+id: gh:nonlooped/roblox-suite
+name: nonlooped/roblox-suite
+url: https://github.com/nonlooped/roblox-suite
+type: collection
+description: Repository listed by web:skills.sh with 16 item(s) (skill), e.g. roblox-vfx, roblox-animation,
+  roblox-user-interfaces.
+kinds: [skill]
+access: free
+popularity: {stars: 42, as_of: 2026-12-06}
+status: discovered
+status_note: ''
+priority: low
+discovered: {on: 2026-12-06, via: 'web:skills.sh'}
+harvest_hint: git clone; seeds from web:skills.sh point here (ingredients/web/ file of web:skills.sh,
+  field origin)

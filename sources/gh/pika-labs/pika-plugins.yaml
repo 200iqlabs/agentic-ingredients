@@ -1,0 +1,15 @@
+id: gh:pika-labs/pika-plugins
+name: pika-labs/pika-plugins
+url: https://github.com/pika-labs/pika-plugins
+type: collection
+description: Repository listed by web:skills.sh with 18 item(s) (skill), e.g. ugc-ads, build-a-brand,
+  founder-product-video.
+kinds: [skill]
+access: free
+popularity: {stars: 43, as_of: 2026-12-06}
+status: discovered
+status_note: ''
+priority: low
+discovered: {on: 2026-12-06, via: 'web:skills.sh'}
+harvest_hint: git clone; seeds from web:skills.sh point here (ingredients/web/ file of web:skills.sh,
+  field origin)

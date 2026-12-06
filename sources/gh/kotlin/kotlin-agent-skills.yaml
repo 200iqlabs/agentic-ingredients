@@ -1,0 +1,15 @@
+id: gh:kotlin/kotlin-agent-skills
+name: kotlin/kotlin-agent-skills
+url: https://github.com/kotlin/kotlin-agent-skills
+type: collection
+description: Repository listed by web:skills.sh with 10 item(s) (skill), e.g. kotlin-tooling-agp9-migration,
+  kotlin-tooling-java-to-kotlin, kotlin-tooling-cocoapods-spm-migration.
+kinds: [skill]
+access: free
+popularity: {stars: 1200, as_of: 2026-12-06}
+status: discovered
+status_note: ''
+priority: low
+discovered: {on: 2026-12-06, via: 'web:skills.sh'}
+harvest_hint: git clone; seeds from web:skills.sh point here (ingredients/web/ file of web:skills.sh,
+  field origin)

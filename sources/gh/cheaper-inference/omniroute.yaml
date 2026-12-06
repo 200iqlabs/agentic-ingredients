@@ -1,0 +1,15 @@
+id: gh:cheaper-inference/omniroute
+name: cheaper-inference/omniroute
+url: https://github.com/cheaper-inference/omniroute
+type: collection
+description: Repository listed by web:skills.sh with 46 item(s) (skill), e.g. cli-setup, omni-combos-routing,
+  omni-providers.
+kinds: [skill]
+access: free
+popularity: {stars: 92500, as_of: 2026-12-06}
+status: discovered
+status_note: ''
+priority: high
+discovered: {on: 2026-12-06, via: 'web:skills.sh'}
+harvest_hint: git clone; seeds from web:skills.sh point here (ingredients/web/ file of web:skills.sh,
+  field origin)

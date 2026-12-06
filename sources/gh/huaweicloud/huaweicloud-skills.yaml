@@ -1,0 +1,15 @@
+id: gh:huaweicloud/huaweicloud-skills
+name: huaweicloud/huaweicloud-skills
+url: https://github.com/huaweicloud/huaweicloud-skills
+type: collection
+description: Repository listed by web:skills.sh with 23 item(s) (skill), e.g. huawei-cloud-find-skills,
+  huawei-cloud-terraform-installer, huawei-cloud-billing-scout.
+kinds: [skill]
+access: free
+popularity: {stars: 67, as_of: 2026-12-06}
+status: discovered
+status_note: ''
+priority: normal
+discovered: {on: 2026-12-06, via: 'web:skills.sh'}
+harvest_hint: git clone; seeds from web:skills.sh point here (ingredients/web/ file of web:skills.sh,
+  field origin)

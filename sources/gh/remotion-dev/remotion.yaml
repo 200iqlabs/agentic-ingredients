@@ -1,0 +1,15 @@
+id: gh:remotion-dev/remotion
+name: remotion-dev/remotion
+url: https://github.com/remotion-dev/remotion
+type: collection
+description: Repository listed by web:skills.sh with 54 item(s) (skill), e.g. add-sfx, web-renderer-test,
+  writing-docs.
+kinds: [skill]
+access: free
+popularity: {stars: 77800, as_of: 2026-12-06}
+status: discovered
+status_note: ''
+priority: high
+discovered: {on: 2026-12-06, via: 'web:skills.sh'}
+harvest_hint: git clone; seeds from web:skills.sh point here (ingredients/web/ file of web:skills.sh,
+  field origin)

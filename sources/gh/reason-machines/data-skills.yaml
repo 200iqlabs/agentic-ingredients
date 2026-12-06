@@ -1,0 +1,15 @@
+id: gh:reason-machines/data-skills
+name: reason-machines/data-skills
+url: https://github.com/reason-machines/data-skills
+type: collection
+description: Repository listed by web:skills.sh with 71 item(s) (skill), e.g. apache-airflow-orchestration,
+  datatalks-data-engineering-zoomcamp, llm-public-opinion-analytics-assistant.
+kinds: [skill]
+access: free
+popularity: {stars: 5, as_of: 2026-12-06}
+status: discovered
+status_note: ''
+priority: high
+discovered: {on: 2026-12-06, via: 'web:skills.sh'}
+harvest_hint: git clone; seeds from web:skills.sh point here (ingredients/web/ file of web:skills.sh,
+  field origin)
