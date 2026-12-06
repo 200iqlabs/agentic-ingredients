@@ -8,17 +8,17 @@ Every place we know of, by status. A source is never deleted: a rejected one kee
 
 | Sources by status | | Ingredients by kind (copies excluded) | |
 |---|---|---|---|
-| discovered | 3471 | skill | 63819 |
+| discovered | 3471 | skill | 66360 |
 | queued | 0 | agent | 4813 |
-| harvested | 121 | command | 2653 |
+| harvested | 122 | command | 2653 |
 | mined | 16 | hook | 284 |
-| partial | 24 | mcp-server | 308 |
+| partial | 23 | mcp-server | 308 |
 | skipped | 34 | plugin | 13484 |
 | out-of-scope | 14 | team | 35 |
 | dead | 8 | system | 64 |
-| **all sources** | 3688 | workflow | 31 |
+| **all sources** | 3688 | workflow | 9459 |
 |  |  | template | 2694 |
-|  |  | **all ingredients** | 88185 |
+|  |  | **all ingredients** | 100154 |
 
 ## Queue - 0 sources to harvest
 
@@ -3500,7 +3500,7 @@ Nothing queued.
 | [web:tokrepo.com](https://tokrepo.com) | TokRepo | registry | 2026-12-06 | 0 | 0 | checked live today: landing page, llms.txt/robots/sitemap and entry points |
 | [web:yourchatgptguide.gumroad.com](https://yourchatgptguide.gumroad.com/l/ClaudeOS) | Ziks - Your AI Guy (Gumroad) | marketplace | 2026-12-06 | 1 | [1](catalog/sources/web/yourchatgptguide.gumroad.com.md) | one product page read; 40 ratings, 4.9 |
 
-## harvested (121)
+## harvested (122)
 
 | Source | Name | Type | Last scan | Found | Ingredients | Note |
 |---|---|---|---|---|---|---|
@@ -3619,6 +3619,7 @@ Nothing queued.
 | [web:aitmpl.com](https://www.aitmpl.com) | Claude Code Templates (aitmpl.com) | collection | 2026-12-06 | 257 | [257](catalog/sources/web/aitmpl.com.md) | 1938 listed, 1936 taken, 257 seeds (origin not harvested), 1679 matched to harvested ingredients, 11 origin repositorie… |
 | [web:claude.com/plugins](https://claude.com/marketplace/plugins) | Claude Marketplace - Plugins (official Anthropic… | vendor | 2026-12-06 | 283 | [283](catalog/sources/web/claude.com--plugins.md) | marketplace home, connectors-plugins, agents-products, /skills; found: 0 |
 | [web:geminicli.com/extensions](https://geminicli.com/extensions/) | Gemini CLI Extensions gallery (official) | vendor | 2026-12-06 | 6148 | [6148](catalog/sources/web/geminicli.com--extensions.md) | 6265 listed, 6262 taken, 6148 seeds (origin not harvested), 114 matched to harvested ingredients, 200 origin repositori… |
+| [web:n8n.io](https://n8n.io/workflows/) | n8n workflow templates | marketplace | 2026-12-06 | 9438 | [9438](catalog/sources/web/n8n.io.md) | 9438 listed, 9438 taken, 9438 items hosted by the site, 0 seeds (origin not harvested), 0 matched to harvested ingredie… |
 | [web:payhip.com/b-chkzp](https://payhip.com/b/Chkzp) | AI Agent Business Kit (Payhip) | marketplace | 2026-12-06 | 1 | [1](catalog/sources/web/payhip.com--b-chkzp.md) | the one product of this Payhip page (AI Agent Business Kit) is in the registry from ingredient import |
 | [web:skillagent.dev](https://skillagent.dev) | SkillAgent | aggregator | 2026-12-06 | 10082 | [10082](catalog/sources/web/skillagent.dev.md) | 13314 listed, 13312 taken, 10082 seeds (origin not harvested), 3230 matched to harvested ingredients, 200 origin reposi… |
 | [web:stan.store/smartandeasy](https://stan.store/smartandeasy/p/ai-business-os-bjd61ipx?lang=en) | Smart & Easy - AI Business OS (Stan Store) | marketplace | 2026-12-06 | 1 | [1](catalog/sources/web/stan.store--smartandeasy.md) | the store's agentic product (AI Business OS for Claude Code) is in the registry from ingredient import |
@@ -3647,7 +3648,7 @@ Nothing queued.
 | [web:everydev.ai](https://www.everydev.ai/tools/claude-code-marketplaces) | EveryDev.ai - Claude Code marketplaces | aggregator | 2026-12-06 | 0 | 0 | profile page of claudemarketplaces.com (2,900+ marketplaces, 5+ stars filter, daily GitHub discovery, open source); no… |
 | [web:skillsmp.com](https://skillsmp.com) | SkillsMP (Agent Skills Marketplace) | aggregator | 2026-12-06 | 0 | 0 | top repositories checked against the registry: nearly all already known; 3 new leads recorded |
 
-## partial (24)
+## partial (23)
 
 | Source | Name | Type | Last scan | Found | Ingredients | Note |
 |---|---|---|---|---|---|---|
@@ -3673,8 +3674,7 @@ Nothing queued.
 | [web:clawhub.ai](https://clawhub.ai) | ClawHub (OpenClaw registry) | registry | 2026-12-06 | 1190 | [1190](catalog/sources/web/clawhub.ai.md) | community packages: /api/ is disallowed by robots.txt - only the verified-publisher feeds were read |
 | [web:contra.com](https://contra.com/products/KI9BgjVI-the-ai-agency-pack-claude-codex-gemini) | Contra (products) | marketplace | 2026-12-06 | 1 | [1](catalog/sources/web/contra.com.md) | one product imported by hand; Contra's product catalogue not browsed (shop: no adapter by design) |
 | [web:gumroad.com](https://gumroad.com/discover?query=claude%20code%20agents) | Gumroad | marketplace | 2026-12-06 | 0 | 0 | discover search is JS-rendered and returned no listings to fetch; only seller pages found through web search are record… |
-| [web:n8n.io](https://n8n.io/workflows/) | n8n workflow templates | marketplace | 2026-12-06 | 10 | [10](catalog/sources/web/n8n.io.md) | trial run: stopped after 10 items (--limit) |
-| [web:skills.sh](https://skills.sh) | skills.sh (The Agent Skills Directory, Vercel Lab… | registry | 2026-12-06 | 29 | [29](catalog/sources/web/skills.sh.md) | trial run: stopped after 30 items (--limit) |
+| [web:skills.sh](https://skills.sh) | skills.sh (The Agent Skills Directory, Vercel Lab… | registry | 2026-12-06 | 2570 | [2570](catalog/sources/web/skills.sh.md) | https://www.skills.sh/api/git/vip-test-plan: disallowed by robots.txt |
 
 ## skipped (34)
 
