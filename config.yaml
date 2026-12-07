@@ -24,8 +24,14 @@ classify:
   # domain as document + item as classification query 25/31).
   domain_template: "task: search result | query: {definition} Keywords: {keywords}."
   item_template: "title: {name} | text: {text}"
-  # A second and third domain are kept only when their score is within this margin of the first.
-  secondary_margin: 0.015
+  # A second and third domain are kept only on a clear similarity of their own: a score within
+  # `secondary_margin` of the first AND at least `secondary_min_score` (cosine). Measured 2026-12-07 on
+  # 90 hand-judged items (126 secondary domains the old rule - margin 0.015, no floor - kept): the margin
+  # alone hardly tells a right second domain from a near tie of weak scores (precision 0.46 at 0.015,
+  # 0.55 at 0.0075); with the floor 0.62 and margin 0.01 precision 0.71, recall 0.55, wrong second
+  # domains 68 -> 13; records with a second domain 40% -> 15% (3,000-record sample).
+  secondary_margin: 0.01
+  secondary_min_score: 0.62
 
 paths:
   sources: sources

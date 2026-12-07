@@ -121,6 +121,34 @@ def self_get(repo, iid):
     return next(r for r in store.load_all(repo) if r["id"] == iid)
 
 
+class ClassifyPickTest(unittest.TestCase):
+    """A second or third domain needs a clear similarity of its own: close to the best AND high enough."""
+
+    NAMES = ["content-writing", "marketing", "industry-specific", "software-engineering", "design-ux"]
+
+    def pick(self, scores):
+        import numpy as np
+        return classify.pick(np.array(scores), self.NAMES, margin=0.01, max_domains=3, min_score=0.62)
+
+    def test_close_and_strong_second_is_kept(self):
+        # scores shaped like "copywriting" in the 2026-12-07 sample
+        self.assertEqual(self.pick([0.670, 0.665, 0.623, 0.60, 0.59]), ["content-writing", "marketing"])
+
+    def test_near_tie_of_weak_scores_gives_one_domain(self):
+        # shaped like "dropbox": everything close, nothing clearly similar
+        self.assertEqual(self.pick([0.548, 0.540, 0.560, 0.562, 0.560]), ["software-engineering"])
+
+    def test_strong_but_distant_second_is_dropped_and_third_needs_both(self):
+        self.assertEqual(self.pick([0.640, 0.628, 0.635, 0.50, 0.50]), ["content-writing", "industry-specific"])
+        self.assertEqual(self.pick([0.700, 0.660, 0.650, 0.50, 0.50]), ["content-writing"])
+
+    def test_config_carries_both_thresholds(self):
+        from tools.ingredients.core import Repo
+        cfg = Repo.open().config["classify"]
+        self.assertGreater(cfg["secondary_min_score"], 0)
+        self.assertGreater(cfg["secondary_margin"], 0)
+
+
 class SearchTest(HarvestCase):
     def setUp(self):
         super().setUp()
