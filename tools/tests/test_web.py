@@ -391,6 +391,62 @@ class ParserTest(RegistryCase):
         self.assertEqual((agent.kind, agent.origin, agent.description, agent.stars),
                          ("agent", "gh:acme/kit#agents/reviewer.md", "Reviews code for bugs.", 1234))
 
+    def test_claudeskills_smaller_sections_2026_12_07(self):
+        """Fragments cut from the pages as served 2026-12-07: page 1 of the commands directory empty while
+        page 2 lists (the sitemap gives the rest), one-page libraries of cards, an empty hooks library."""
+        d = "/claude-code-commands/directory/"
+        cmd_page1 = ('<h1 class="mb-4 text-4xl">Custom Slash Commands Directory</h1><p class="max-w-2xl">0<!-- --> '
+                     'commands in the directory. This page shows items 1 – 0 .</p><p>No commands on this page match.</p>')
+        cmd_page2 = (f'<a class="group block h-full p-5" href="{d}analyze-sentiment/"><div class="flex"><h3 class="font-bold">'
+                     'Analyze Sentiment</h3><span class="flex-shrink-0">command</span></div><p class="text-sm">Analyze market '
+                     'sentiment from social media, news, and on-chain metrics</p><div class="flex"><span class="flex"><svg '
+                     'class="lucide lucide-star"><polygon points="12 2 15.09 8.26"></polygon></svg><span>2,470</span></span>'
+                     '</div></a><a href="/claude-code-commands/directory/page/3/">3</a>')
+        item = ('<title>{n} — Claude Code Slash Command | Claude Skills Hub</title><meta name="description" content="{d}"/>'
+                '<h1 class="text-3xl md:text-4xl font-bold">{n}</h1><a href="https://github.com/Acme/Kit/blob/main/{p}" '
+                'target="_blank" rel="noopener noreferrer" class="x"><svg class="lucide"><path d="M4 22h14"></path></svg>'
+                'View full source</a>')
+        sitemap = (f"<urlset><url><loc>https://claudeskills.info{d}a11y-scan/</loc></url><url><loc>https://claudeskills.info"
+                   f"{d}analyze-sentiment/</loc></url><url><loc>https://claudeskills.info{d}page/2/</loc></url></urlset>")
+        memory = ('<h2 class="text-2xl">4 Vault-based Tools</h2><article id="claude-code-memory-setup" class="group"><div class="flex">'
+                  '<div><svg class="lucide"><path d="M12 2"></path></svg></div><div><div class="flex"><h3 class="text-lg">'
+                  '<a href="#claude-code-memory-setup">Claude Code Memory Setup<svg class="lucide"><path d="M15 3h6"></path>'
+                  '</svg></a></h3><span class="inline-flex"><svg class="lucide"><path d="M11.525"></path></svg>818</span></div>'
+                  '<div class="mt-1"><span>claude-code</span></div></div></div><p class="mt-4 text-sm">Extracts prior '
+                  'conversations into an Obsidian vault plus a lightweight graph.</p><div class="mt-4"><span aria-hidden="true">'
+                  '$</span><code>pip install claude-conversation-extractor</code></div><a href="https://github.com/lucasrosati/'
+                  'claude-code-memory-setup" target="_blank" rel="noopener noreferrer"><span>lucasrosati/claude-code-memory-setup'
+                  '</span></a></article>')
+        examples = ('<article id="vercel-skill-authoring-template" class="x"><div><div><svg><path d="M1"></path></svg></div><div>'
+                    '<div><h3><a href="#vercel-skill-authoring-template">Vercel Labs Agent Skills — Skill-Authoring Template'
+                    '</a></h3><span><svg><path d="M2"></path></svg>29k</span></div><div><span>AGENTS.md</span></div></div></div>'
+                    '<div><svg><path d="M3"></path></svg><p class="text-sm"><span class="font-semibold">Why it&#x27;s notable: '
+                    '</span>A full SKILL.md skeleton.</p></div><div><p>Read the file</p><a href="https://github.com/vercel-labs/'
+                    'agent-skills/blob/main/AGENTS.md" target="_blank"><span>vercel-labs/agent-skills</span></a></div></article>')
+        hooks = ('<h2 class="text-2xl font-bold tracking-tight text-foreground md:text-4xl">0 Hook Patterns</h2>'
+                 '<p>Deep-link any pattern with its anchor, e.g. <code>/hooks#typecheck-gate</code>.</p>')
+        cs = "https://claudeskills.info"
+        pages = {cs + d: cmd_page1, cs + d + "page/2/": cmd_page2, cs + "/sitemap_components.xml": sitemap,
+                 cs + d + "analyze-sentiment/": item.format(n="Analyze Sentiment", d="Analyze market...", p="commands/analyze-sentiment.md"),
+                 cs + d + "a11y-scan/": item.format(n="A11y Scan", d="Scan for accessibility issues.", p="commands/a11y-scan.md"),
+                 cs + "/memory-tools/": memory, cs + "/claude-md-examples/": examples, cs + "/hooks/": hooks}
+        ctx = self.ctx(pages, {"sections": ["commands", "memory-tools", "claude-md-examples", "hooks"]})
+        items = list(adapters.claudeskills(ctx))
+        self.assertEqual([(i.kind, i.name, i.origin, i.key) for i in items], [
+            ("command", "Analyze Sentiment", "gh:acme/kit#commands/analyze-sentiment.md", "acme/kit/commands/analyze-sentiment.md"),
+            ("command", "A11y Scan", "gh:acme/kit#commands/a11y-scan.md", "acme/kit/commands/a11y-scan.md"),   # from the sitemap
+            ("system", "Claude Code Memory Setup", "gh:lucasrosati/claude-code-memory-setup",
+             "lucasrosati/claude-code-memory-setup"),      # a whole repository: keyed by it, not by "<repo>/<slug>"
+            ("template", "Vercel Labs Agent Skills — Skill-Authoring Template", "gh:vercel-labs/agent-skills#AGENTS.md",
+             "vercel-labs/agent-skills/AGENTS.md")])
+        cmd, page1_cmd, mem, ex = items
+        self.assertEqual(cmd.description, "Analyze market sentiment from social media, news, and on-chain metrics")
+        self.assertEqual(page1_cmd.description, "Scan for accessibility issues.")
+        self.assertEqual((mem.stars, mem.url), (818, "https://github.com/lucasrosati/claude-code-memory-setup"))
+        self.assertTrue(mem.description.startswith("Extracts prior conversations"))
+        self.assertEqual((ex.stars, ex.description), (29000, "A full SKILL.md skeleton."))
+        self.assertEqual(ctx.gaps, ['https://claudeskills.info/hooks/ listed nothing - the page says "0 Hook Patterns"'])
+
     def test_skillagent(self):
         body = json.dumps({"total": 3, "skills": [
             {"format": "skill-md", "name": "pdf", "description": "PDF.", "githubUrl": "https://github.com/a/b/blob/HEAD/skills/pdf/SKILL.md",

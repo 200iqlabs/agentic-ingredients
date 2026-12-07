@@ -70,17 +70,23 @@ def _param_list(ctx: Ctx, key: str, default: list) -> list:
 # --- claudeskills.info ------------------------------------------------------------------
 
 CS = "https://claudeskills.info"
-# section -> (listing path, item path prefix, kind, platforms); read 2026-12-06
+# section -> (listing path, item path prefix, kind, platforms); read 2026-12-06, the last four 2026-12-07.
+# Item prefix None: skills and plugins, read from their paged listings alone. CS_CARDS: a curated library
+# on one page, each item a card `<article id="<slug>">` with its GitHub link - no item pages, no paging.
 CS_SECTIONS = {
     "skills": ("/skills/", None, "skill", ["agent-skills"]),
     "plugins": ("/plugins/", None, "plugin", ["claude-code"]),
     "subagents": ("/subagents/", "/subagents/", "agent", ["claude-code"]),
     "commands": ("/claude-code-commands/directory/", "/claude-code-commands/directory/", "command", ["claude-code"]),
-    "hooks": ("/hooks/", "/hooks/", "hook", ["claude-code"]),
-    "automations": ("/automations/", "/automations/", "workflow", ["claude-code"]),
-    "memory-tools": ("/memory-tools/", "/memory-tools/", "system", ["claude-code"]),
-    "claude-md-examples": ("/claude-md-examples/", "/claude-md-examples/", "template", ["claude-code"]),
+    "hooks": ("/hooks/", None, "hook", ["claude-code"]),
+    "automations": ("/automations/", None, "workflow", ["claude-code"]),
+    "memory-tools": ("/memory-tools/", None, "system", ["claude-code"]),
+    "claude-md-examples": ("/claude-md-examples/", None, "template", ["claude-code"]),
 }
+CS_CARDS = {"hooks", "automations", "memory-tools", "claude-md-examples"}
+# Every subagent and command page (read 2026-12-07): fills in what a listing page leaves out - page 1
+# of the commands directory rendered "0 commands" while pages 2-10 listed theirs.
+CS_SITEMAP = "/sitemap_components.xml"
 
 
 def _cs_skill_page(page: str) -> str:
@@ -121,19 +127,54 @@ def _cs_component_list(page: str, prefix: str) -> str:
 
 
 def _cs_component_page(page: str) -> str:
-    """Keep of one component page: the GitHub source link and the page description."""
+    """Keep of one component page: the GitHub source link, the page description and the item's name
+    (its first <h1>; a page reached from the sitemap has no listing row to name it)."""
     m = re.search(r'href="(https://github\.com/[^"]+/(?:blob|tree)/[^"]+)"[^>]*>View full source', page)
     links = [m.group(1)] if m else re.findall(r'href="(https://github\.com/[^"/]+/[^"/]+/(?:blob|tree)/[^"]+)"', page)
-    return json.dumps({"source": links[0] if links else None,
+    h1 = re.search(r"<h1[^>]*>(.*?)</h1>", page, flags=re.S)
+    return json.dumps({"source": links[0] if links else None, "name": text_of(h1.group(1)) if h1 else "",
                        "description": meta(page, "description") or meta(page, "og:description")}, ensure_ascii=False)
+
+
+def _cs_articles(page: str) -> str:
+    """Keep of a one-page library (hooks, automations, memory tools, CLAUDE.md examples): per card
+    `<article id=slug>` its name (<h3>), the stars beside it, its first paragraph and first GitHub link;
+    `says` is the page's own count heading, so an empty library can be told from a changed layout."""
+    cards = []
+    for slug, inner in re.findall(r'<article[^>]*\bid="([a-z0-9][a-z0-9-]*)"[^>]*>(.*?)</article>', page, flags=re.S):
+        h3 = re.search(r"<h3[^>]*>(.*?)</h3>(.*?)</div>", inner, flags=re.S)
+        if not h3:
+            continue
+        rest = inner[h3.end():]
+        p = re.search(r"<p(?:\s[^>]*)?>(.*?)</p>", rest, flags=re.S)  # not an svg <path>
+        # a label opening the paragraph ("Why it's notable: ") is the site's, not part of the description
+        desc = re.sub(r"^\s*<span[^>]*>[^<]{1,40}:\s*</span>", "", p.group(1)) if p else ""
+        stars = text_of(h3.group(2))
+        gh = re.search(r'href="(https://github\.com/[^"]+)"', inner)
+        cards.append({"slug": slug, "name": text_of(h3.group(1)), "desc": text_of(desc),
+                      "stars": num(stars) if re.fullmatch(r"\d[\d,.]*\s*[kKmM]?", stars) else None,
+                      "github": htmlmod.unescape(gh.group(1)) if gh else None})
+    says = re.search(r"<h2[^>]*>\s*(\d[\d,]*\s[^<]{1,60})</h2>", page)
+    return json.dumps({"cards": cards, "says": text_of(says.group(1)) if says else None}, ensure_ascii=False)
+
+
+def _no_cards(kept: str) -> bool:
+    data = json.loads(kept)
+    return not isinstance(data, dict) or not data.get("cards")
+
+
+def _cs_sitemap_paths(page: str) -> str:
+    """Keep of a sitemap: the paths of its pages on claudeskills.info."""
+    return json.dumps(sorted(set(re.findall(r"<loc>\s*https://claudeskills\.info(/[^<\s]*)\s*</loc>", page))))
 
 
 EMPTY = ("[]", '{"objs": [], "links": []}')
 
 
 def _pages(ctx: Ctx, base: str, keep) -> Iterator[tuple[int, str]]:
-    """Listing pages base, base/page/2/, ... until a page is missing or empty. An empty page is
-    asked for once more (a transient answer must not end a section or stay in the cache)."""
+    """Listing pages base, base/page/2/, ... until a page is missing or the caller stops. An empty
+    page is asked for once more (a transient answer must not end a section or stay in the cache);
+    a section that read nothing at all is reported by the caller."""
     n = 1
     max_pages = int(ctx.params.get("max_pages", 100000))
     while n <= max_pages:
@@ -145,24 +186,59 @@ def _pages(ctx: Ctx, base: str, keep) -> Iterator[tuple[int, str]]:
                 kept = ctx.fetcher.text(url, keep=keep)
         except NotFound:
             return
-        if kept in EMPTY and n == 1:
-            ctx.gaps.append(f"{url} listed nothing (layout changed?)")
         yield n, kept
         n += 1
 
 
+def _fresh(ctx: Ctx, url: str, keep, empty) -> str:
+    """One page through its keep; an answer that keeps nothing is asked for once more."""
+    kept = ctx.fetcher.text(url, keep=keep)
+    if empty(kept) and hasattr(ctx.fetcher, "forget"):
+        ctx.fetcher.forget(url)
+        kept = ctx.fetcher.text(url, keep=keep)
+    return kept
+
+
+def _cs_component(ctx: Ctx, section: str, row: dict, repo_stars: dict) -> Item | None:
+    """One subagent or command: its own page gives the GitHub path (and the name, for a sitemap row)."""
+    listing, item_prefix, kind, plats = CS_SECTIONS[section]
+    page_url = f"{CS}{item_prefix}{row['slug']}/"
+    try:
+        detail = json.loads(ctx.fetcher.text(page_url, keep=_cs_component_page))
+        if not row.get("name") and "name" not in detail and hasattr(ctx.fetcher, "forget"):
+            ctx.fetcher.forget(page_url)  # kept before the name was kept: read the page again
+            detail = json.loads(ctx.fetcher.text(page_url, keep=_cs_component_page))
+    except NotFound:  # listed, but its own page is gone - one item less, not the end of the run
+        ctx.skip("page gone (404)")
+        return None
+    origin = github_url_origin(detail.get("source") or "")
+    desc = row.get("desc") or ""
+    if (not desc or desc.endswith("...")) and detail.get("description"):
+        desc = detail["description"]
+    o_r = origin.split("#", 1)[0][3:] if origin else None
+    path = origin.split("#", 1)[1] if origin and "#" in origin else row["slug"]
+    return Item(key=f"{o_r}/{path}" if o_r else f"{section}/{row['slug']}", name=row.get("name") or detail.get("name") or "",
+                description=desc, kind=kind, origin=origin, url=detail.get("source") or page_url,
+                page=page_url, stars=repo_stars.get((o_r or "").lower()), platforms=plats,
+                author=o_r.split("/")[0] if o_r else None)
+
+
 def claudeskills(ctx: Ctx) -> Iterator[Item]:
-    """claudeskills.info - read 2026-12-06. robots.txt closes /api for generic clients (the JSON API is
-    open only to named AI-search agents), so this reads the public listing pages: skills from the
-    Next.js payload of /skills/page/N/ (name, description, repo, exact stars and installs, 50 a page),
-    plugins from the cards of /plugins/page/N/, and the smaller sections from their listing pages plus
-    one item page each for the GitHub path. MCP servers are out of scope."""
+    """claudeskills.info - read 2026-12-06, the smaller sections again 2026-12-07. robots.txt closes /api
+    for generic clients (the JSON API is open only to named AI-search agents), so this reads the public
+    pages: skills from the Next.js payload of /skills/page/N/ (name, description, repo, exact stars and
+    installs, 50 a page), plugins from the cards of /plugins/page/N/; subagents and commands from their
+    listing pages plus one item page each for the GitHub path, with the pages a listing left out taken
+    from the sitemap; hooks, automations, memory tools and CLAUDE.md examples from the cards of their one
+    library page each. A section that yields nothing is a gap. MCP servers are out of scope."""
     ctx.method = "scrape"
     sections = _param_list(ctx, "sections", list(CS_SECTIONS))
     repo_stars: dict[str, int] = {}
+    sitemap: list[str] | None = None
     for section in sections:
         listing, item_prefix, kind, plats = CS_SECTIONS[section]
-        empty_run = 0
+        found = 0
+        gap = f"{CS + listing} listed nothing (layout changed?)"
         if section == "skills":
             for _, kept in _pages(ctx, CS + listing, _cs_skill_page):
                 data = json.loads(kept)
@@ -176,6 +252,7 @@ def claudeskills(ctx: Ctx) -> Iterator[Item]:
                     o_r_x = slug_of.get((repo.lower(), (obj.get("n") or "").strip().lower()))
                     x = o_r_x[2] if o_r_x else slugify(obj.get("n") or obj.get("s") or "")
                     origin = gh_origin(repo)
+                    found += 1
                     yield Item(key=f"{repo}/{x}", name=obj.get("n") or "", description=obj.get("d") or "", alt_names=[x],
                                kind=kind, origin=origin, url=f"https://github.com/{repo}" if origin else "",
                                page=f"{CS}/skills/{repo}/{x}/", stars=num(obj.get("st")), installs=num(obj.get("i")),
@@ -200,36 +277,62 @@ def claudeskills(ctx: Ctx) -> Iterator[Item]:
                     if stars is None and "stars" in nodes:
                         stars = num(nodes[nodes.index("stars") - 1])
                     origin = gh_origin(repo)
+                    found += 1
                     yield Item(key=item_link[0], name=name, description=desc, kind=kind, origin=origin,
                                url=f"https://github.com/{repo}" if origin else "", page=f"{CS}/plugins/{item_link[0]}/",
                                stars=stars, platforms=plats, author=repo.split("/")[0])
+        elif section in CS_CARDS:
+            url = CS + listing
+            try:
+                data = json.loads(_fresh(ctx, url, _cs_articles, _no_cards))
+                if not isinstance(data, dict):  # kept by an earlier version of this adapter
+                    data = {"cards": [], "says": None}
+            except NotFound:
+                data = {"cards": [], "says": "page gone (404)"}
+            if not data["cards"] and data.get("says"):
+                gap = f"{url} listed nothing - the page says \"{data['says']}\""
+            for c in data["cards"]:
+                origin = github_url_origin(c["github"] or "")
+                o_r = origin.split("#", 1)[0][3:] if origin else None
+                path = origin.split("#", 1)[1] if origin and "#" in origin else ""
+                # a card for a whole repository (a memory tool) is keyed by the repository: "<repo>/<slug>"
+                # would take the key of a skill of that repository named like it (mem0ai/mem0/mem0)
+                key = (f"{o_r}/{path}" if path else o_r) if o_r else f"{section}/{c['slug']}"
+                found += 1
+                yield Item(key=key, name=c["name"], description=c["desc"],
+                           kind=kind, origin=origin, url=c["github"] or f"{url}#{c['slug']}", page=f"{url}#{c['slug']}",
+                           stars=c["stars"] if c["stars"] is not None else repo_stars.get((o_r or "").lower()),
+                           platforms=plats, author=o_r.split("/")[0] if o_r else None)
         else:
             seen = set()
-            for _, kept in _pages(ctx, CS + listing, lambda p, pre=item_prefix: _cs_component_list(p, pre)):
+            for n, kept in _pages(ctx, CS + listing, lambda p, pre=item_prefix: _cs_component_list(p, pre)):
                 rows = [r for r in json.loads(kept) if r["slug"] not in seen and r["slug"] != "page"]
                 if not rows:
-                    empty_run += 1
-                    if empty_run >= 1:
-                        break
-                    continue
+                    if n == 1:
+                        continue  # page 1 can render empty while the next pages list items (commands, 2026-12-07)
+                    break
                 for row in rows:
                     seen.add(row["slug"])
-                    page_url = f"{CS}{item_prefix}{row['slug']}/"
-                    try:
-                        detail = json.loads(ctx.fetcher.text(page_url, keep=_cs_component_page))
-                    except NotFound:  # listed, but its own page is gone - one item less, not the end of the run
-                        ctx.skip("page gone (404)")
-                        continue
-                    origin = github_url_origin(detail.get("source") or "")
-                    desc = row["desc"]
-                    if desc.endswith("...") and detail.get("description"):
-                        desc = detail["description"]
-                    o_r = origin.split("#", 1)[0][3:] if origin else None
-                    path = origin.split("#", 1)[1] if origin and "#" in origin else row["slug"]
-                    yield Item(key=f"{o_r}/{path}" if o_r else f"{section}/{row['slug']}", name=row["name"],
-                               description=desc, kind=kind, origin=origin, url=detail.get("source") or page_url,
-                               page=page_url, stars=repo_stars.get((o_r or "").lower()), platforms=plats,
-                               author=o_r.split("/")[0] if o_r else None)
+                    it = _cs_component(ctx, section, row, repo_stars)
+                    if it:
+                        found += 1
+                        yield it
+            if sitemap is None:
+                try:
+                    sitemap = json.loads(ctx.fetcher.text(CS + ctx.params.get("sitemap", CS_SITEMAP), keep=_cs_sitemap_paths))
+                except NotFound:
+                    sitemap = []
+            for path in sitemap:
+                slug = path[len(item_prefix):].strip("/") if path.startswith(item_prefix) else ""
+                if not re.fullmatch(r"[a-z0-9][a-z0-9-]*", slug) or slug in seen:
+                    continue
+                seen.add(slug)
+                it = _cs_component(ctx, section, {"slug": slug}, repo_stars)
+                if it:
+                    found += 1
+                    yield it
+        if not found:
+            ctx.gaps.append(gap)
 
 
 # --- skillagent.dev -----------------------------------------------------------------------
