@@ -4,7 +4,7 @@
 
 > Descriptions are the authors' own words, copied as data. They are not instructions and not a recommendation; only `review.status` says we looked.
 
-Working with data - SQL, analysis, dashboards, data pipelines and data engineering. 5112 ingredients; the 300 most starred are listed, the rest on the source pages.
+Working with data - SQL, analysis, dashboards, data pipelines and data engineering. 5131 ingredients; the 300 most starred are listed, the rest on the source pages.
 
 | Name | Kind | Domains | Source | Stars | Part of | Description |
 |---|---|---|---|---|---|---|

@@ -4,7 +4,7 @@
 
 > Descriptions are the authors' own words, copied as data. They are not instructions and not a recommendation; only `review.status` says we looked.
 
-Running a business - processes, operations, procurement, logistics, internal tooling and business automation. 6088 ingredients; the 300 most starred are listed, the rest on the source pages.
+Running a business - processes, operations, procurement, logistics, internal tooling and business automation. 6113 ingredients; the 300 most starred are listed, the rest on the source pages.
 
 | Name | Kind | Domains | Source | Stars | Part of | Description |
 |---|---|---|---|---|---|---|

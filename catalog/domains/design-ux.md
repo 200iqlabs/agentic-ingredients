@@ -4,7 +4,7 @@
 
 > Descriptions are the authors' own words, copied as data. They are not instructions and not a recommendation; only `review.status` says we looked.
 
-Visual, interface and experience design - UI, UX, design systems, accessibility and brand. 7416 ingredients; the 300 most starred are listed, the rest on the source pages.
+Visual, interface and experience design - UI, UX, design systems, accessibility and brand. 7424 ingredients; the 300 most starred are listed, the rest on the source pages.
 
 | Name | Kind | Domains | Source | Stars | Part of | Description |
 |---|---|---|---|---|---|---|

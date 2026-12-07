@@ -4,7 +4,7 @@
 
 > Descriptions are the authors' own words, copied as data. They are not instructions and not a recommendation; only `review.status` says we looked.
 
-Helping one person get their own work done - notes, email, calendar, habits and personal knowledge management. 2976 ingredients; the 300 most starred are listed, the rest on the source pages.
+Helping one person get their own work done - notes, email, calendar, habits and personal knowledge management. 2982 ingredients; the 300 most starred are listed, the rest on the source pages.
 
 | Name | Kind | Domains | Source | Stars | Part of | Description |
 |---|---|---|---|---|---|---|

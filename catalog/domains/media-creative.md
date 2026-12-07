@@ -4,7 +4,7 @@
 
 > Descriptions are the authors' own words, copied as data. They are not instructions and not a recommendation; only `review.status` says we looked.
 
-Creating images, video, audio, music and other creative or generative media. 10991 ingredients; the 300 most starred are listed, the rest on the source pages.
+Creating images, video, audio, music and other creative or generative media. 11024 ingredients; the 300 most starred are listed, the rest on the source pages.
 
 | Name | Kind | Domains | Source | Stars | Part of | Description |
 |---|---|---|---|---|---|---|

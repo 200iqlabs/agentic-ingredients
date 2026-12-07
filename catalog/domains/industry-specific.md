@@ -4,7 +4,7 @@
 
 > Descriptions are the authors' own words, copied as data. They are not instructions and not a recommendation; only `review.status` says we looked.
 
-Work tied to one industry (healthcare, real estate, e-commerce, gaming and so on); the industry goes into tags. 17947 ingredients; the 300 most starred are listed, the rest on the source pages.
+Work tied to one industry (healthcare, real estate, e-commerce, gaming and so on); the industry goes into tags. 18017 ingredients; the 300 most starred are listed, the rest on the source pages.
 
 | Name | Kind | Domains | Source | Stars | Part of | Description |
 |---|---|---|---|---|---|---|

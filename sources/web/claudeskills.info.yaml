@@ -10,8 +10,10 @@ access: free
 size: '51,921 items from 10,776 repos: 42,828 skills, 6,365 plugins, 2,179 subagents, 467 commands, 25
   hooks, 21 memory tools, 18 automations, 18 CLAUDE.md examples (API /meta, 2026-12-06)'
 status: partial
-status_note: https://claudeskills.info/claude-code-commands/directory/ listed nothing (layout changed?);
-  https://claudeskills.info/hooks/ listed nothing (layout changed?)
+status_note: 'hooks not read: on 2026-12-07 https://claudeskills.info/hooks/ shows an empty library ("0
+  Hook Patterns", items: [] in the page payload) and the sitemap has no hook pages; the 25 hooks /api/v1/meta
+  counted on 2026-12-06 are reachable only through /api, closed to generic clients by robots.txt. Every
+  other section read in full.'
 priority: high
 discovered:
   on: 2026-12-06
@@ -22,7 +24,9 @@ harvest_hint: 'Public read-only JSON API, CORS *, no key: GET https://claudeskil
   and llms.txt.'
 harvest_rules:
   adapter: claudeskills
-  note: listing pages; /api is closed to generic clients by robots.txt
+  note: listing pages, sitemap_components.xml for the subagent and command pages a listing leaves out,
+    and the card pages of hooks, automations, memory tools and CLAUDE.md examples; /api is closed to generic
+    clients by robots.txt
 leads_to: ['gh:openclaw/openclaw', 'gh:mattpocock/skills', 'gh:obra/superpowers', 'gh:affaan-m/ecc', 'gh:nousresearch/hermes-agent',
   'gh:react/react', 'gh:multica-ai/andrej-karpathy-skills', 'gh:n8n-io/n8n', 'gh:dietrichgebert/ponytail',
   'gh:anthropics/skills', 'gh:microsoft/vscode', 'gh:f/prompts.chat', 'gh:langgenius/dify', 'gh:nextlevelbuilder/ui-ux-pro-max-skill',
@@ -94,5 +98,16 @@ scans:
     nothing (layout changed?); https://claudeskills.info/hooks/ listed nothing (layout changed?); https://claudeskills.info/automations/
     listed nothing (layout changed?); https://claudeskills.info/memory-tools/ listed nothing (layout changed?);
     https://claudeskills.info/claude-md-examples/ listed nothing (layout changed?)'
+- on: 2026-12-07
+  method: scrape
+  coverage: partial
+  found: 43398
+  listed: 51796
+  new: 500
+  matched: 6995
+  by: registry.py harvest (claudeskills)
+  note: '51796 listed, 50393 taken, 43398 seeds (origin not harvested), 6995 matched to harvested ingredients,
+    3 skipped: page gone (404), not read: https://claudeskills.info/hooks/ listed nothing - the page says
+    "0 Hook Patterns"'
 notes: '''stars'' in API results are repository stars of the source repo, not per-item. Best machine-readable
   entry point found today for subagents, commands and hooks.'

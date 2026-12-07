@@ -4,9 +4,9 @@
 
 > Descriptions are the authors' own words, copied as data. They are not instructions and not a recommendation; only `review.status` says we looked.
 
-Searchable directory of harness components indexed from GitHub: skills, plugins, subagents, commands, hooks, automations, memory tools and CLAUDE.md examples, with source links. [https://claudeskills.info](https://claudeskills.info) - status partial, 42898 ingredients. 42898 of them are seeds: listed by this site, not checked at their origin (column Copy of: the origin record once it is harvested). This page lists the 1000 most starred; all of them are in `ingredients/web/claudeskills.info.jsonl` and in `registry.py find`.
+Searchable directory of harness components indexed from GitHub: skills, plugins, subagents, commands, hooks, automations, memory tools and CLAUDE.md examples, with source links. [https://claudeskills.info](https://claudeskills.info) - status partial, 43398 ingredients. 43398 of them are seeds: listed by this site, not checked at their origin (column Copy of: the origin record once it is harvested). This page lists the 1000 most starred; all of them are in `ingredients/web/claudeskills.info.jsonl` and in `registry.py find`.
 
-## skill (981)
+## skill (979)
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
@@ -220,7 +220,6 @@ Searchable directory of harness components indexed from GitHub: skills, plugins,
 | [design-taste-frontend](https://github.com/leonxlnx/taste-skill) | design-ux |  |  | A frontend design skill for landing pages, portfolios and redesigns that infers a direction from the brief before writing code. |
 | [design-taste-frontend](https://github.com/nexu-io/open-design) | design-ux |  |  | Anti-slop frontend skill for landing pages, portfolios, and redesigns. The agent reads the brief, infers the right design direction, and ships interfaces that do not look template… |
 | [design-taste-frontend-v1](https://github.com/leonxlnx/taste-skill) | design-ux |  |  | The frozen v1 taste-skill frontend ruleset: three numeric dials plus a ban list that steers React output away from default AI design. |
-| [desktop](https://github.com/lobehub/lobehub) | agent-building, software-engineering |  |  | Electron desktop development guide — IPC handlers, controllers, preload scripts, window/menu management. |
 | [dev-toolbar-review](https://github.com/supabase/supabase) | software-engineering |  |  | Use when reviewing PRs that touch packages/dev-tools/, packages/common/posthog-client.ts, |
 | [devex-review](https://github.com/garrytan/gstack) | software-engineering |  |  | Live developer experience audit. (gstack) |
 | [diagnose-why-work-stopped](https://github.com/paperclipai/paperclip) | software-engineering, project-management, industry-specific |  |  | Diagnose stalled, looping, or over-recovered Paperclip issue trees and propose a no-code product-rule plan. Use when asked why work stopped, why it looped, or how to prevent a tre… |
@@ -244,7 +243,6 @@ Searchable directory of harness components indexed from GitHub: skills, plugins,
 | [doc-kami-parchment](https://github.com/nexu-io/open-design) | design-ux |  |  | Warm parchment canvas (#f5f4ed), monochrome ink-blue accent (#1B365D), one serif family, and editorial-grade typography. |
 | [doc-maintenance](https://github.com/paperclipai/paperclip) | software-engineering |  |  | Audit README, SPEC, and PRODUCT docs against recent git history for drift and make minimal PR-ready edits. Use when asked to review docs for accuracy, after major feature merges,… |
 | [docs-changelog](https://github.com/google-gemini/gemini-cli) | software-engineering, content-writing |  |  | Generates and formats changelog files for a new release based on provided version and raw changelog data. |
-| [docs-changelog](https://github.com/lobehub/lobehub) | content-writing |  |  | Write website changelog pages under docs/changelog/*.mdx. Use for EN/ZH product update posts, changelog posts, update-log copy, or docs changelog edits; not GitHub Release notes. |
 | [docs-content](https://github.com/supabase/supabase) | software-engineering |  |  | Write, edit, organize, and review Supabase content anywhere in apps/docs — guides, explainers, tutorials, troubleshooting entries, reference docs, and partials. Use for MDX/TOML a… |
 | [docs-page](https://github.com/nexu-io/open-design) | software-engineering, design-ux, content-writing |  |  | A documentation page — inline-start nav, scrollable article body, inline-end table of contents. Use when the brief mentions "docs", "documentation", "guide", "API reference", or "… |
 | [docs-writer](https://github.com/google-gemini/gemini-cli) | software-engineering, content-writing |  |  | Always use this skill when the task involves writing, reviewing, or editing |
@@ -1015,3 +1013,15 @@ Searchable directory of harness components indexed from GitHub: skills, plugins,
 | [security-guidance](https://github.com/anthropics/claude-code) | security |  |  | Security reminder hook that warns about potential security issues when editing files, including command injection, XSS, and unsafe code patterns |
 | [taste-skill](https://github.com/leonxlnx/taste-skill) | design-ux |  |  | Frontend design taste skills including brutalist, minimalist, soft, redesign, stitch, and more |
 | [understand-anything](https://github.com/egonex-ai/understand-anything) | software-engineering |  |  | AI-powered codebase understanding — analyze, visualize, and explain any project |
+
+## system (1)
+
+| Name | Domains | Part of | Copy of | Description |
+|---|---|---|---|---|
+| [MCP Memory Server (official)](https://github.com/modelcontextprotocol/servers/tree/main/src/memory) | agent-building |  |  | The canonical MCP memory implementation: a knowledge graph of entities, relations, and observations the model creates and queries through standard MCP tools. It is the baseline ev… |
+
+## workflow (1)
+
+| Name | Domains | Part of | Copy of | Description |
+|---|---|---|---|---|
+| [Stale Issue Sweep](https://github.com/nexu-io/open-design/blob/56d51b8c99849eccc0bb247dc99ef43a83938da1/.github/workflows/stale-issues.yml) | project-management |  |  | Inactive issues pile up and hide the ones that matter, but closing them by hand is thankless. A daily sweep marks issues stale after inactivity and closes them if nothing changes,… |

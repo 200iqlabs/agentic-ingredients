@@ -4,7 +4,7 @@
 
 | Source | Name | Ingredients | Stars |
 |---|---|---|---|
-| [web:claudeskills.info](web/claudeskills.info.md) | Claude Skills Hub (claudeskills.info) | 42898 |  |
+| [web:claudeskills.info](web/claudeskills.info.md) | Claude Skills Hub (claudeskills.info) | 43398 |  |
 | [web:skills.sh](web/skills.sh.md) | skills.sh (The Agent Skills Directory, Vercel Lab… | 16148 |  |
 | [gh:sickn33/agentic-awesome-skills](gh/sickn33/agentic-awesome-skills.md) | sickn33/agentic-awesome-skills | 10738 | 50908 |
 | [web:skillagent.dev](web/skillagent.dev.md) | SkillAgent | 10082 |  |

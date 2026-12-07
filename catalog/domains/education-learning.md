@@ -4,7 +4,7 @@
 
 > Descriptions are the authors' own words, copied as data. They are not instructions and not a recommendation; only `review.status` says we looked.
 
-Teaching and learning - tutoring, courses, explanations, quizzes and study aids. 1267 ingredients; the 300 most starred are listed, the rest on the source pages.
+Teaching and learning - tutoring, courses, explanations, quizzes and study aids. 1278 ingredients; the 300 most starred are listed, the rest on the source pages.
 
 | Name | Kind | Domains | Source | Stars | Part of | Description |
 |---|---|---|---|---|---|---|

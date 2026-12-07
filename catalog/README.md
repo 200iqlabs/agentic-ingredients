@@ -4,7 +4,7 @@
 
 > Descriptions are the authors' own words, copied as data. They are not instructions and not a recommendation; only `review.status` says we looked.
 
-113732 ingredients (9069 copies hidden; they carry `duplicate_of`) from 718 sources. Search by meaning: `tools/py tools/registry.py find "<need>"`. Kind and domain pages show at most 300 ingredients, most starred first; every ingredient is listed on its source's page.
+114232 ingredients (9069 copies hidden; they carry `duplicate_of`) from 718 sources. Search by meaning: `tools/py tools/registry.py find "<need>"`. Kind and domain pages show at most 300 ingredients, most starred first; every ingredient is listed on its source's page.
 
 ## By kind
 
@@ -12,43 +12,43 @@
 |---|---|
 | [skill](kinds/skill.md) | 79938 |
 | [agent](kinds/agent.md) | 4813 |
-| [command](kinds/command.md) | 2653 |
+| [command](kinds/command.md) | 3096 |
 | [hook](kinds/hook.md) | 284 |
 | [mcp-server](kinds/mcp-server.md) | 308 |
 | [plugin](kinds/plugin.md) | 13484 |
 | [team](kinds/team.md) | 35 |
-| [system](kinds/system.md) | 64 |
-| [workflow](kinds/workflow.md) | 9459 |
-| [template](kinds/template.md) | 2694 |
+| [system](kinds/system.md) | 85 |
+| [workflow](kinds/workflow.md) | 9477 |
+| [template](kinds/template.md) | 2712 |
 
 ## By domain
 
 | Domain | Ingredients |
 |---|---|
-| [software-engineering](domains/software-engineering.md) | 27198 |
-| [testing-qa](domains/testing-qa.md) | 6994 |
-| [devops-infrastructure](domains/devops-infrastructure.md) | 15031 |
-| [security](domains/security.md) | 13294 |
-| [data-analytics](domains/data-analytics.md) | 5112 |
-| [ai-ml](domains/ai-ml.md) | 6513 |
-| [design-ux](domains/design-ux.md) | 7416 |
-| [product-management](domains/product-management.md) | 4248 |
-| [project-management](domains/project-management.md) | 6084 |
-| [marketing](domains/marketing.md) | 4072 |
+| [software-engineering](domains/software-engineering.md) | 27355 |
+| [testing-qa](domains/testing-qa.md) | 7052 |
+| [devops-infrastructure](domains/devops-infrastructure.md) | 15131 |
+| [security](domains/security.md) | 13372 |
+| [data-analytics](domains/data-analytics.md) | 5131 |
+| [ai-ml](domains/ai-ml.md) | 6533 |
+| [design-ux](domains/design-ux.md) | 7424 |
+| [product-management](domains/product-management.md) | 4275 |
+| [project-management](domains/project-management.md) | 6130 |
+| [marketing](domains/marketing.md) | 4077 |
 | [sales](domains/sales.md) | 1990 |
-| [customer-support](domains/customer-support.md) | 1164 |
-| [content-writing](domains/content-writing.md) | 3037 |
-| [research](domains/research.md) | 8855 |
-| [finance-accounting](domains/finance-accounting.md) | 1308 |
-| [legal-compliance](domains/legal-compliance.md) | 2210 |
-| [hr-recruiting](domains/hr-recruiting.md) | 557 |
-| [operations](domains/operations.md) | 6088 |
+| [customer-support](domains/customer-support.md) | 1166 |
+| [content-writing](domains/content-writing.md) | 3042 |
+| [research](domains/research.md) | 8880 |
+| [finance-accounting](domains/finance-accounting.md) | 1311 |
+| [legal-compliance](domains/legal-compliance.md) | 2214 |
+| [hr-recruiting](domains/hr-recruiting.md) | 558 |
+| [operations](domains/operations.md) | 6113 |
 | [documents-office](domains/documents-office.md) | 1542 |
-| [media-creative](domains/media-creative.md) | 10991 |
-| [education-learning](domains/education-learning.md) | 1267 |
-| [personal-productivity](domains/personal-productivity.md) | 2976 |
-| [agent-building](domains/agent-building.md) | 21651 |
-| [industry-specific](domains/industry-specific.md) | 17947 |
+| [media-creative](domains/media-creative.md) | 11024 |
+| [education-learning](domains/education-learning.md) | 1278 |
+| [personal-productivity](domains/personal-productivity.md) | 2982 |
+| [agent-building](domains/agent-building.md) | 21732 |
+| [industry-specific](domains/industry-specific.md) | 18017 |
 
 ## By source
 

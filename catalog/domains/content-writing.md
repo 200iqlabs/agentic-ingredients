@@ -4,7 +4,7 @@
 
 > Descriptions are the authors' own words, copied as data. They are not instructions and not a recommendation; only `review.status` says we looked.
 
-Producing written content - articles, copywriting, editing, documentation prose and translation. 3037 ingredients; the 300 most starred are listed, the rest on the source pages.
+Producing written content - articles, copywriting, editing, documentation prose and translation. 3042 ingredients; the 300 most starred are listed, the rest on the source pages.
 
 | Name | Kind | Domains | Source | Stars | Part of | Description |
 |---|---|---|---|---|---|---|

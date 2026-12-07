@@ -10,15 +10,15 @@ Every place we know of, by status. A source is never deleted: a rejected one kee
 |---|---|---|---|
 | discovered | 3671 | skill | 79938 |
 | queued | 0 | agent | 4813 |
-| harvested | 123 | command | 2653 |
+| harvested | 123 | command | 3096 |
 | mined | 16 | hook | 284 |
 | partial | 22 | mcp-server | 308 |
 | skipped | 34 | plugin | 13484 |
 | out-of-scope | 14 | team | 35 |
-| dead | 8 | system | 64 |
-| **all sources** | 3888 | workflow | 9459 |
-|  |  | template | 2694 |
-|  |  | **all ingredients** | 113732 |
+| dead | 8 | system | 85 |
+| **all sources** | 3888 | workflow | 9477 |
+|  |  | template | 2712 |
+|  |  | **all ingredients** | 114232 |
 
 ## Queue - 0 sources to harvest
 
@@ -3871,7 +3871,7 @@ Nothing queued.
 | [gh:z1fex/agency-in-a-box](https://github.com/z1fex/Agency-in-a-BOX) | AI Agency in a Box | project | 2026-12-06 | 0 | [1](catalog/sources/gh/z1fex/agency-in-a-box.md) | no ingredient layout recognised by the harvester |
 | [web:agensi.io](https://www.agensi.io/) | Agensi | marketplace | 2026-12-06 | 1 | [1](catalog/sources/web/agensi.io.md) | one bundle imported by hand; other bundles and single skills not read (paid marketplace: no adapter by design - check i… |
 | [web:claudemarketplaces.com](https://claudemarketplaces.com) | Claude Marketplaces | aggregator | 2026-12-06 | 51 | [51](catalog/sources/web/claudemarketplaces.com.md) | only the top lists of /llms-full.txt; the full catalog is one page per item (sitemaps) and was not read |
-| [web:claudeskills.info](https://claudeskills.info) | Claude Skills Hub (claudeskills.info) | aggregator | 2026-12-06 | 42898 | [42898](catalog/sources/web/claudeskills.info.md) | https://claudeskills.info/claude-code-commands/directory/ listed nothing (layout changed?); https://claudeskills.info/h… |
+| [web:claudeskills.info](https://claudeskills.info) | Claude Skills Hub (claudeskills.info) | aggregator | 2026-12-07 | 43398 | [43398](catalog/sources/web/claudeskills.info.md) | hooks not read: on 2026-12-07 https://claudeskills.info/hooks/ shows an empty library ("0 Hook Patterns", items: \[\] in… |
 | [web:clawhub.ai](https://clawhub.ai) | ClawHub (OpenClaw registry) | registry | 2026-12-06 | 1190 | [1190](catalog/sources/web/clawhub.ai.md) | community packages: /api/ is disallowed by robots.txt - only the verified-publisher feeds were read |
 | [web:contra.com](https://contra.com/products/KI9BgjVI-the-ai-agency-pack-claude-codex-gemini) | Contra (products) | marketplace | 2026-12-06 | 1 | [1](catalog/sources/web/contra.com.md) | one product imported by hand; Contra's product catalogue not browsed (shop: no adapter by design) |
 | [web:gumroad.com](https://gumroad.com/discover?query=claude%20code%20agents) | Gumroad | marketplace | 2026-12-06 | 0 | 0 | discover search is JS-rendered and returned no listings to fetch; only seller pages found through web search are record… |
