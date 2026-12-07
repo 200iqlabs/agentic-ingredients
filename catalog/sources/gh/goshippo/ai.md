@@ -10,4 +10,4 @@ Repository of plugin shippo listed in gh:anthropics/claude-plugins-official. Shi
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [shippo](https://github.com/goshippo/ai/tree/HEAD/providers/claude/plugin) | operations, industry-specific |  |  | Shippo connects you to USPS, UPS, FedEx, DHL, and 40+ carriers, so you can handle a shipment end to end right inside Claude. Compare live rates and pick the cheapest or best optio… |
+| [shippo](https://github.com/goshippo/ai/tree/HEAD/providers/claude/plugin) | operations |  |  | Shippo connects you to USPS, UPS, FedEx, DHL, and 40+ carriers, so you can handle a shipment end to end right inside Claude. Compare live rates and pick the cheapest or best optio… |

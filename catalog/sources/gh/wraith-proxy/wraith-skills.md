@@ -10,4 +10,4 @@ Repository of plugin wraith listed in gh:github/awesome-copilot. Skills and agen
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [wraith](https://github.com/wraith-proxy/wraith-skills/tree/HEAD/plugin) | agent-building, devops-infrastructure |  |  | Skills and agents for data and infrastructure engineering on GCP: dbt on BigQuery, ODCS data contracts, Cloud Run and Terraform. Reviews data and infrastructure plans before anyon… |
+| [wraith](https://github.com/wraith-proxy/wraith-skills/tree/HEAD/plugin) | agent-building |  |  | Skills and agents for data and infrastructure engineering on GCP: dbt on BigQuery, ODCS data contracts, Cloud Run and Terraform. Reviews data and infrastructure plans before anyon… |

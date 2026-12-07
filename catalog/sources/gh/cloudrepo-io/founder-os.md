@@ -10,12 +10,12 @@ Run your company with an AI team. No complex tooling—just markdown files and C
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [add](https://github.com/cloudrepo-io/founder-os/blob/master/.claude/commands/queue/add.md) | project-management, operations | founder-os |  | Add a new implementation work item to the queue |
+| [add](https://github.com/cloudrepo-io/founder-os/blob/master/.claude/commands/queue/add.md) | project-management | founder-os |  | Add a new implementation work item to the queue |
 | [approve](https://github.com/cloudrepo-io/founder-os/blob/master/.claude/commands/queue/approve.md) | project-management | founder-os |  | Approve a research plan and create implementation task |
-| [create-command](https://github.com/cloudrepo-io/founder-os/blob/master/.claude/commands/create-command.md) | media-creative, project-management | founder-os |  | Create a new slash command from scratch |
+| [create-command](https://github.com/cloudrepo-io/founder-os/blob/master/.claude/commands/create-command.md) | media-creative | founder-os |  | Create a new slash command from scratch |
 | [dashboard](https://github.com/cloudrepo-io/founder-os/blob/master/.claude/commands/founder/dashboard.md) | project-management | founder-os |  | Overview of company state - queue, team, and recent work |
-| [init](https://github.com/cloudrepo-io/founder-os/blob/master/.claude/commands/init.md) | security, media-creative, devops-infrastructure | founder-os |  | Initialize founder-os for your company - interactive setup wizard |
-| [research](https://github.com/cloudrepo-io/founder-os/blob/master/.claude/commands/queue/research.md) | project-management, research | founder-os |  | Add a research/investigation task to the queue |
+| [init](https://github.com/cloudrepo-io/founder-os/blob/master/.claude/commands/init.md) | security | founder-os |  | Initialize founder-os for your company - interactive setup wizard |
+| [research](https://github.com/cloudrepo-io/founder-os/blob/master/.claude/commands/queue/research.md) | project-management | founder-os |  | Add a research/investigation task to the queue |
 | [review](https://github.com/cloudrepo-io/founder-os/blob/master/.claude/commands/founder/review.md) | software-engineering, project-management | founder-os |  | Review completed work and approve or request changes |
 | [revise](https://github.com/cloudrepo-io/founder-os/blob/master/.claude/commands/queue/revise.md) | software-engineering, research, project-management | founder-os |  | Request changes to a research plan |
 | [status](https://github.com/cloudrepo-io/founder-os/blob/master/.claude/commands/queue/status.md) | project-management | founder-os |  | View current work queue status |

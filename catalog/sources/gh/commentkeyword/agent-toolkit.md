@@ -10,4 +10,4 @@ Repository of plugin commentkeyword listed in gh:davepoon/buildwithclaude. Plan 
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [commentkeyword](https://github.com/commentkeyword/agent-toolkit) | media-creative, agent-building |  |  | Plan the "Comment KEYWORD" CTA of an Instagram Reel (keyword, on-screen text, caption, DM copy) and set up the automatic DM in CommentKeyword, which sends it through Instagram's o… |
+| [commentkeyword](https://github.com/commentkeyword/agent-toolkit) | media-creative |  |  | Plan the "Comment KEYWORD" CTA of an Instagram Reel (keyword, on-screen text, caption, DM copy) and set up the automatic DM in CommentKeyword, which sends it through Instagram's o… |

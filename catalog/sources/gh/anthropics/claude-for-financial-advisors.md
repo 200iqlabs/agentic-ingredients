@@ -10,4 +10,4 @@ Repository of plugin claude-for-financial-advisors listed in gh:anthropics/knowl
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [claude-for-financial-advisors](https://github.com/anthropics/claude-for-financial-advisors) | agent-building, operations |  |  | Ready-to-run workflows for financial advisors in Claude Cowork, drawing live data from the tools their firm already uses through third-party connectors. The plugin holds no client… |
+| [claude-for-financial-advisors](https://github.com/anthropics/claude-for-financial-advisors) | agent-building |  |  | Ready-to-run workflows for financial advisors in Claude Cowork, drawing live data from the tools their firm already uses through third-party connectors. The plugin holds no client… |

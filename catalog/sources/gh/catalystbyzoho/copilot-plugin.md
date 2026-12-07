@@ -10,4 +10,4 @@ Repository of plugin catalyst-by-zoho listed in gh:github/awesome-copilot. Offic
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [catalyst-by-zoho](https://github.com/catalystbyzoho/copilot-plugin) | agent-building, devops-infrastructure |  |  | Official GitHub Copilot plugin for Catalyst by Zoho — a full-stack serverless cloud platform. Includes skills covering services, SDKs, CLI workflows, architecture patterns, pricin… |
+| [catalyst-by-zoho](https://github.com/catalystbyzoho/copilot-plugin) | agent-building |  |  | Official GitHub Copilot plugin for Catalyst by Zoho — a full-stack serverless cloud platform. Includes skills covering services, SDKs, CLI workflows, architecture patterns, pricin… |

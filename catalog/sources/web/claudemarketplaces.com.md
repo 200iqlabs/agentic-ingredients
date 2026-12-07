@@ -22,12 +22,12 @@ Independent directory of Claude Code plugin marketplaces, plugins, skills and MC
 | [find-skills](https://github.com/vercel-labs/skills) | agent-building |  |  | Helps users discover and install agent skills when they ask questions like "how do I do X", "find a skill for X", "is there a skill that can...", or express interest in extending… |
 | [grill-me](https://github.com/mattpocock/skills) | hr-recruiting |  |  | A relentless interview to sharpen a plan or design. |
 | [grill-with-docs](https://github.com/mattpocock/skills) | software-engineering, content-writing, product-management |  |  | A relentless interview to sharpen a plan or design, which also creates docs (ADR's and glossary) as we go. |
-| [grilling](https://github.com/mattpocock/skills) | media-creative, design-ux, agent-building |  |  | Grill the user relentlessly about a plan, decision, or idea. Use when the user wants to stress-test their thinking, or uses any 'grill' trigger phrases. |
+| [grilling](https://github.com/mattpocock/skills) | media-creative |  |  | Grill the user relentlessly about a plan, decision, or idea. Use when the user wants to stress-test their thinking, or uses any 'grill' trigger phrases. |
 | [handoff](https://github.com/mattpocock/skills) | agent-building |  |  | Compact the current conversation into a handoff document for another agent to pick up. |
 | [hyperframes](https://github.com/heygen-com/hyperframes) | media-creative |  |  | Mandatory entry point: read this first for any request to make, create, edit, animate, or render a video, animation, or motion graphic, including a promo, explainer, captioned cli… |
-| [hyperframes-animation](https://github.com/heygen-com/hyperframes) | software-engineering, media-creative, agent-building |  |  | All animation knowledge for HyperFrames — atomic motion rules, multi-phase scene blueprints, scene transitions, broader motion-design techniques, AND the seven runtime adapters (G… |
+| [hyperframes-animation](https://github.com/heygen-com/hyperframes) | software-engineering |  |  | All animation knowledge for HyperFrames — atomic motion rules, multi-phase scene blueprints, scene transitions, broader motion-design techniques, AND the seven runtime adapters (G… |
 | [hyperframes-cli](https://github.com/heygen-com/hyperframes) | software-engineering, media-creative |  |  | Use the HyperFrames CLI development loop: init, add, catalog, capture, lint, check, snapshot, compare, grade-compare, preview, play, present, beats, keyframes, single or batch ren… |
-| [hyperframes-registry](https://github.com/heygen-com/hyperframes) | media-creative, software-engineering, design-ux |  |  | Install, discover, and wire registry blocks and components into HyperFrames compositions. Use when running hyperframes add or hyperframes catalog, installing one item or every blo… |
+| [hyperframes-registry](https://github.com/heygen-com/hyperframes) | media-creative |  |  | Install, discover, and wire registry blocks and components into HyperFrames compositions. Use when running hyperframes add or hyperframes catalog, installing one item or every blo… |
 | [improve](https://github.com/shadcn/improve) | software-engineering |  |  | Survey any codebase as a senior advisor and produce prioritized, self-contained implementation plans for OTHER models/agents to execute. Strictly read-only on source code — never… |
 | [improve-codebase-architecture](https://github.com/mattpocock/skills) | software-engineering |  |  | Scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through whichever one you pick. |
 | [media-use](https://github.com/heygen-com/hyperframes) | agent-building, media-creative |  |  | Agent Media OS, the single skill for every media need in a HyperFrames project. Resolve BGM, SFX, image, icon, brand logo, voice, color grade, or LUT into a frozen local file or p… |
@@ -38,7 +38,7 @@ Independent directory of Claude Code plugin marketplaces, plugins, skills and MC
 | [tdd](https://github.com/mattpocock/skills) | testing-qa |  |  | Test-driven development. Use when the user wants to build features or fix bugs test-first, mentions "red-green-refactor", or wants integration tests. |
 | [teach](https://github.com/mattpocock/skills) | education-learning |  |  | Teach the user a new skill or concept, within this workspace. |
 | [triage](https://github.com/mattpocock/skills) | project-management |  |  | Move issues and external PRs through a state machine of triage roles — categorise, verify, grill if needed, and write agent-ready briefs. |
-| [twitter-automation](https://github.com/inference-sh/skills) | agent-building, devops-infrastructure |  |  | Automate Twitter/X with posting, engagement, and user management via inference.sh CLI. Apps: x/post-tweet, x/post-create (with media), x/post-like, x/post-retweet, x/dm-send, x/us… |
+| [twitter-automation](https://github.com/inference-sh/skills) | agent-building |  |  | Automate Twitter/X with posting, engagement, and user management via inference.sh CLI. Apps: x/post-tweet, x/post-create (with media), x/post-like, x/post-retweet, x/dm-send, x/us… |
 
 ## plugin (22)
 
@@ -48,12 +48,12 @@ Independent directory of Claude Code plugin marketplaces, plugins, skills and MC
 | [claude-code](https://github.com/anthropics/claude-code) | agent-building |  |  | Anthropic's Claude Code plugins, installed from the claude-plugins-official repository |
 | [claude-mem](https://github.com/thedotmack/claude-mem) | agent-building |  |  | Plugins by Alex Newman (thedotmack) |
 | [daily-stock-analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | agent-building |  |  | Daily Stock Analysis agent plugin: stock_analyzer skill for multi-market stock analysis. |
-| [diagram-design](https://github.com/cathrynlavery/diagram-design) | design-ux, software-engineering, industry-specific |  |  | Editorial diagrams in your brand, as self-contained HTML and SVG. Architecture, flowcharts, sequence, state machines, ER and database schemas, timelines, swimlanes, org charts, Ga… |
+| [diagram-design](https://github.com/cathrynlavery/diagram-design) | design-ux, software-engineering |  |  | Editorial diagrams in your brand, as self-contained HTML and SVG. Architecture, flowcharts, sequence, state machines, ER and database schemas, timelines, swimlanes, org charts, Ga… |
 | [ecc](https://github.com/affaan-m/everything-claude-code) | agent-building |  |  | Harness-native ECC skills, hooks, rules, MCP conventions, and operator workflows |
 | [graphify](https://github.com/Graphify-Labs/graphify) | software-engineering |  |  | Knowledge graph and codebase architecture intelligence for AI coding assistants |
 | [headroom](https://github.com/headroomlabs-ai/headroom) | agent-building, devops-infrastructure, industry-specific |  |  | Headroom marketplace for Claude Code and GitHub Copilot CLI plugins. |
 | [humanizer](https://github.com/blader/humanizer) | agent-building |  |  | Install Humanizer as a Claude plugin. |
-| [impeccable](https://github.com/pbakaus/impeccable) | design-ux, agent-building |  |  | Design fluency for AI harnesses. 1 skill, 24 commands, and curated anti-patterns for impeccable frontend design. |
+| [impeccable](https://github.com/pbakaus/impeccable) | design-ux |  |  | Design fluency for AI harnesses. 1 skill, 24 commands, and curated anti-patterns for impeccable frontend design. |
 | [mole](https://github.com/tw93/Mole) | agent-building |  |  | Agent skill for the Mole CLI on macOS and Windows. |
 | [n8n](https://github.com/n8n-io/n8n) | devops-infrastructure, operations, software-engineering |  |  | Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. |
 | [nextjs](https://github.com/vercel/next.js) | agent-building |  |  | Official Claude Code plugin marketplace for Next.js, serving the skills that ship in the vercel/next.js repository. |

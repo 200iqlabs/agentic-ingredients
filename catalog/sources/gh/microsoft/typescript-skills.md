@@ -10,4 +10,4 @@ Repository of plugin typescript listed in gh:github/awesome-copilot. Skills from
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [typescript](https://github.com/microsoft/typescript-skills/tree/HEAD/plugins/typescript) | agent-building, software-engineering |  |  | Skills from the TypeScript team for coding agents working with TypeScript, JavaScript, and Node.js, including project setup, strictness, build references, declaration publishing,… |
+| [typescript](https://github.com/microsoft/typescript-skills/tree/HEAD/plugins/typescript) | software-engineering, agent-building |  |  | Skills from the TypeScript team for coding agents working with TypeScript, JavaScript, and Node.js, including project setup, strictness, build references, declaration publishing,… |

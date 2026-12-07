@@ -10,4 +10,4 @@ Repository of plugin tmforge listed in gh:github/awesome-copilot. The Strider ag
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [tmforge](https://github.com/Hacks4Snacks/tmforge/tree/HEAD/plugins/tmforge) | security, agent-building |  |  | The Strider agent that comes with the tmforge plugin adds evidence-backed STRIDE threat modeling to GitHub Copilot, with structured risk assessment, deterministic validation, and… |
+| [tmforge](https://github.com/Hacks4Snacks/tmforge/tree/HEAD/plugins/tmforge) | security |  |  | The Strider agent that comes with the tmforge plugin adds evidence-backed STRIDE threat modeling to GitHub Copilot, with structured risk assessment, deterministic validation, and… |

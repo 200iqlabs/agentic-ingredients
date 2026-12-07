@@ -10,4 +10,4 @@ Repository of plugin chronograph-lp listed in gh:anthropics/claude-plugins-offic
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [chronograph-lp](https://github.com/chronograph-pe/chronograph-lp-claude-plugin) | industry-specific, project-management |  |  | Portfolio monitoring and analytics for private-capital LP teams using the Chronograph connector: cashflow forecasting, commitment pacing, look-through exposure scans and GP-meetin… |
+| [chronograph-lp](https://github.com/chronograph-pe/chronograph-lp-claude-plugin) | project-management |  |  | Portfolio monitoring and analytics for private-capital LP teams using the Chronograph connector: cashflow forecasting, commitment pacing, look-through exposure scans and GP-meetin… |

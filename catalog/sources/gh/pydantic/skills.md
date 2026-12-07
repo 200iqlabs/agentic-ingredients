@@ -10,5 +10,5 @@ Repository of plugin logfire, pydantic-ai listed in gh:anthropics/claude-plugins
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [logfire](https://github.com/pydantic/skills/tree/HEAD/plugins/logfire) | devops-infrastructure, security |  |  | Add Logfire observability to Python applications with auto-instrumentation for FastAPI, httpx, asyncpg, SQLAlchemy, and more |
+| [logfire](https://github.com/pydantic/skills/tree/HEAD/plugins/logfire) | devops-infrastructure |  |  | Add Logfire observability to Python applications with auto-instrumentation for FastAPI, httpx, asyncpg, SQLAlchemy, and more |
 | [pydantic-ai](https://github.com/pydantic/skills/tree/HEAD/plugins/ai) | software-engineering |  |  | Write accurate Pydantic AI code from the start. Up-to-date patterns, decision trees, and common gotchas for agents, tools, structured output, streaming, and multi-agent apps. |

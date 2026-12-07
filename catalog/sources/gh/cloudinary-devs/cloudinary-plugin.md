@@ -10,4 +10,4 @@ Repository of plugin cloudinary listed in gh:anthropics/claude-plugins-official.
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [cloudinary](https://github.com/cloudinary-devs/cloudinary-plugin) | media-creative, devops-infrastructure, software-engineering |  |  | Use Cloudinary directly in Claude. Manage assets, apply transformations, optimize media, and more through natural conversation. |
+| [cloudinary](https://github.com/cloudinary-devs/cloudinary-plugin) | media-creative |  |  | Use Cloudinary directly in Claude. Manage assets, apply transformations, optimize media, and more through natural conversation. |

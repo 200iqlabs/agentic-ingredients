@@ -10,4 +10,4 @@ Repository of plugin confidence listed in gh:anthropics/claude-plugins-official.
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [confidence](https://github.com/spotify/confidence-ai-plugins) | agent-building, ai-ml, devops-infrastructure |  |  | Access Confidence feature flags, experiments, and migration tools directly from Claude Code. |
+| [confidence](https://github.com/spotify/confidence-ai-plugins) | agent-building, ai-ml |  |  | Access Confidence feature flags, experiments, and migration tools directly from Claude Code. |

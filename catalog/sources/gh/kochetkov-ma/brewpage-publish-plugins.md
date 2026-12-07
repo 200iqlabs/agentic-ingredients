@@ -10,4 +10,4 @@ Repository of plugin brewpage listed in gh:davepoon/buildwithclaude. Draft, publ
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [brewpage](https://github.com/kochetkov-ma/brewpage-publish-plugins/tree/HEAD/catalogs/buildwithclaude) | software-engineering, content-writing |  |  | Draft, publish and update HTML, Markdown, files and sites with BrewPage. Published content expires. Anyone with the link can open it unless password protection is enabled. |
+| [brewpage](https://github.com/kochetkov-ma/brewpage-publish-plugins/tree/HEAD/catalogs/buildwithclaude) | software-engineering |  |  | Draft, publish and update HTML, Markdown, files and sites with BrewPage. Published content expires. Anyone with the link can open it unless password protection is enabled. |

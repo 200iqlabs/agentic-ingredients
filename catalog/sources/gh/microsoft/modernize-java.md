@@ -10,4 +10,4 @@ Repository of plugin modernize-java listed in gh:github/awesome-copilot. GitHub 
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [modernize-java](https://github.com/microsoft/modernize-java/tree/HEAD/plugins/modernize-java) | security, software-engineering |  |  | GitHub Copilot modernization – Java Upgrade CLI Plugin helps you upgrade Java applications from the command line. It brings intelligent modernization capabilities to your terminal… |
+| [modernize-java](https://github.com/microsoft/modernize-java/tree/HEAD/plugins/modernize-java) | security |  |  | GitHub Copilot modernization – Java Upgrade CLI Plugin helps you upgrade Java applications from the command line. It brings intelligent modernization capabilities to your terminal… |

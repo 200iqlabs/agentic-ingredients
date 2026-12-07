@@ -10,4 +10,4 @@ Repository of plugin research-skills listed in gh:davepoon/buildwithclaude. 22 s
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [research-skills](https://github.com/questionpunk/research-skills) | research, agent-building |  |  | 22 skills for survey and research methods: check a questionnaire for bias, size a sample, write a screener, design and score MaxDiff and conjoint, run Van Westendorp and Gabor-Gra… |
+| [research-skills](https://github.com/questionpunk/research-skills) | research |  |  | 22 skills for survey and research methods: check a questionnaire for bias, size a sample, write a screener, design and score MaxDiff and conjoint, run Van Westendorp and Gabor-Gra… |

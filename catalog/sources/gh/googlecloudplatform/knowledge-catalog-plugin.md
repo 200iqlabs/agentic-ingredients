@@ -10,4 +10,4 @@ Repository of plugin knowledge-catalog, knowledge-catalog listed in gh:google/sk
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [knowledge-catalog](https://github.com/GoogleCloudPlatform/knowledge-catalog-plugin) | industry-specific, agent-building |  |  | Skills for Knowledge Catalog. |
+| [knowledge-catalog](https://github.com/GoogleCloudPlatform/knowledge-catalog-plugin) | industry-specific |  |  | Skills for Knowledge Catalog. |

@@ -11,4 +11,4 @@ Repository of plugin mongodb, mongodb-atlas listed in gh:anthropics/claude-plugi
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
 | [mongodb](https://github.com/mongodb/agent-skills/tree/HEAD/plugins/mongodb) | agent-building |  |  | Official Claude plugin for MongoDB (MCP Server + Skills). Connect to databases, explore data, manage collections, optimize queries, generate reliable code, implement best practice… |
-| [mongodb-atlas](https://github.com/mongodb/agent-skills/tree/HEAD/plugins/mongodb-atlas) | agent-building, ai-ml |  |  | Connect to MongoDB Atlas clusters only through the Atlas Managed MCP Server. Sign in with your Atlas account to explore data, manage collections, optimize queries, generate reliab… |
+| [mongodb-atlas](https://github.com/mongodb/agent-skills/tree/HEAD/plugins/mongodb-atlas) | agent-building |  |  | Connect to MongoDB Atlas clusters only through the Atlas Managed MCP Server. Sign in with your Atlas account to explore data, manage collections, optimize queries, generate reliab… |

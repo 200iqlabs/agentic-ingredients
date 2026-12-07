@@ -10,4 +10,4 @@ Repository of plugin mergify listed in gh:anthropics/claude-plugins-official. Sk
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [mergify](https://github.com/mergifyio/mergify-cli) | devops-infrastructure, agent-building, testing-qa |  |  | Skills for the Mergify CLI: manage merge queues, stacked pull requests, Test Insights (flaky tests, quarantine), merge protections, and Mergify configuration directly from the ter… |
+| [mergify](https://github.com/mergifyio/mergify-cli) | devops-infrastructure, agent-building |  |  | Skills for the Mergify CLI: manage merge queues, stacked pull requests, Test Insights (flaky tests, quarantine), merge protections, and Mergify configuration directly from the ter… |

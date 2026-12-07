@@ -10,4 +10,4 @@ Repository of plugin trayui listed in gh:davepoon/buildwithclaude. Build and fix
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [trayui](https://github.com/VladislavKorzh/trayui/tree/HEAD/system/dist/skills/trayui) | design-ux, software-engineering, agent-building |  |  | Build and fix web pages and app screens with Tray UI, an MIT-licensed design system in plain HTML and CSS: 108 components, 64 blocks (whole screens), 118 icons and 10 themes, and… |
+| [trayui](https://github.com/VladislavKorzh/trayui/tree/HEAD/system/dist/skills/trayui) | software-engineering, design-ux |  |  | Build and fix web pages and app screens with Tray UI, an MIT-licensed design system in plain HTML and CSS: 108 components, 64 blocks (whole screens), 118 icons and 10 themes, and… |

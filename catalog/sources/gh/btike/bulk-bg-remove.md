@@ -10,4 +10,4 @@ Repository of plugin bulk-bg-remove listed in gh:hashgraph-online/awesome-codex-
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [bulk-bg-remove](https://github.com/Btike/bulk-bg-remove) | industry-specific, software-engineering |  |  | Plugin bulk-bg-remove listed in gh:hashgraph-online/awesome-codex-plugins. |
+| [bulk-bg-remove](https://github.com/Btike/bulk-bg-remove) | industry-specific |  |  | Plugin bulk-bg-remove listed in gh:hashgraph-online/awesome-codex-plugins. |

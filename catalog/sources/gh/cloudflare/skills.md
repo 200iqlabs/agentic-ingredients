@@ -10,4 +10,4 @@ Repository of plugin cloudflare listed in gh:anthropics/claude-plugins-official.
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [cloudflare](https://github.com/cloudflare/skills) | agent-building, devops-infrastructure |  |  | Skills for the Cloudflare developer platform: Workers, Durable Objects, Agents SDK, MCP servers, Wrangler CLI, and web performance. |
+| [cloudflare](https://github.com/cloudflare/skills) | agent-building |  |  | Skills for the Cloudflare developer platform: Workers, Durable Objects, Agents SDK, MCP servers, Wrangler CLI, and web performance. |

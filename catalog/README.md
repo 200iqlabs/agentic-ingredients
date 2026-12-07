@@ -25,30 +25,30 @@
 
 | Domain | Ingredients |
 |---|---|
-| [software-engineering](domains/software-engineering.md) | 27355 |
-| [testing-qa](domains/testing-qa.md) | 7052 |
-| [devops-infrastructure](domains/devops-infrastructure.md) | 15131 |
-| [security](domains/security.md) | 13372 |
-| [data-analytics](domains/data-analytics.md) | 5131 |
-| [ai-ml](domains/ai-ml.md) | 6533 |
-| [design-ux](domains/design-ux.md) | 7424 |
-| [product-management](domains/product-management.md) | 4275 |
-| [project-management](domains/project-management.md) | 6130 |
-| [marketing](domains/marketing.md) | 4077 |
-| [sales](domains/sales.md) | 1990 |
-| [customer-support](domains/customer-support.md) | 1166 |
-| [content-writing](domains/content-writing.md) | 3042 |
-| [research](domains/research.md) | 8880 |
-| [finance-accounting](domains/finance-accounting.md) | 1311 |
-| [legal-compliance](domains/legal-compliance.md) | 2214 |
-| [hr-recruiting](domains/hr-recruiting.md) | 558 |
-| [operations](domains/operations.md) | 6113 |
-| [documents-office](domains/documents-office.md) | 1542 |
-| [media-creative](domains/media-creative.md) | 11024 |
-| [education-learning](domains/education-learning.md) | 1278 |
-| [personal-productivity](domains/personal-productivity.md) | 2982 |
-| [agent-building](domains/agent-building.md) | 21732 |
-| [industry-specific](domains/industry-specific.md) | 18017 |
+| [software-engineering](domains/software-engineering.md) | 21664 |
+| [testing-qa](domains/testing-qa.md) | 5368 |
+| [devops-infrastructure](domains/devops-infrastructure.md) | 10789 |
+| [security](domains/security.md) | 10032 |
+| [data-analytics](domains/data-analytics.md) | 3695 |
+| [ai-ml](domains/ai-ml.md) | 4888 |
+| [design-ux](domains/design-ux.md) | 5708 |
+| [product-management](domains/product-management.md) | 3091 |
+| [project-management](domains/project-management.md) | 4152 |
+| [marketing](domains/marketing.md) | 3173 |
+| [sales](domains/sales.md) | 1641 |
+| [customer-support](domains/customer-support.md) | 763 |
+| [content-writing](domains/content-writing.md) | 2226 |
+| [research](domains/research.md) | 6822 |
+| [finance-accounting](domains/finance-accounting.md) | 919 |
+| [legal-compliance](domains/legal-compliance.md) | 1547 |
+| [hr-recruiting](domains/hr-recruiting.md) | 444 |
+| [operations](domains/operations.md) | 4173 |
+| [documents-office](domains/documents-office.md) | 1277 |
+| [media-creative](domains/media-creative.md) | 8983 |
+| [education-learning](domains/education-learning.md) | 867 |
+| [personal-productivity](domains/personal-productivity.md) | 2200 |
+| [agent-building](domains/agent-building.md) | 18047 |
+| [industry-specific](domains/industry-specific.md) | 11792 |
 
 ## By source
 

@@ -10,4 +10,4 @@ Repository of plugin anarlog listed in gh:github/awesome-copilot. Query Anarlog 
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [anarlog](https://github.com/fastrepl/anarlog/tree/HEAD/agent-plugins/anarlog) | security, personal-productivity |  |  | Query Anarlog meetings locally, or connect through OAuth to read opted-in Cloud snapshots. |
+| [anarlog](https://github.com/fastrepl/anarlog/tree/HEAD/agent-plugins/anarlog) | security |  |  | Query Anarlog meetings locally, or connect through OAuth to read opted-in Cloud snapshots. |

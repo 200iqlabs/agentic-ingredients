@@ -10,4 +10,4 @@ Repository of plugin oracledb listed in gh:anthropics/claude-plugins-official. C
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [oracledb](https://github.com/gemini-cli-extensions/oracledb) | industry-specific, data-analytics |  |  | Connect, query, and interact with Oracle Databases and their data. |
+| [oracledb](https://github.com/gemini-cli-extensions/oracledb) | industry-specific |  |  | Connect, query, and interact with Oracle Databases and their data. |

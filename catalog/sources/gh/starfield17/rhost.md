@@ -10,4 +10,4 @@ Repository of plugin rhost listed in gh:github/awesome-copilot. Use an installed
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [rhost](https://github.com/starfield17/rhost) | devops-infrastructure, security |  |  | Use an installed rhost CLI to run ordinary commands on SSH-reachable Linux hosts with local-like stdin, output, and exit behavior. |
+| [rhost](https://github.com/starfield17/rhost) | devops-infrastructure |  |  | Use an installed rhost CLI to run ordinary commands on SSH-reachable Linux hosts with local-like stdin, output, and exit behavior. |

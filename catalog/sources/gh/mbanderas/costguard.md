@@ -10,4 +10,4 @@ Repository of plugin costguard listed in gh:hashgraph-online/awesome-codex-plugi
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [costguard](https://github.com/mbanderas/costguard) | industry-specific, security, software-engineering |  |  | Plugin costguard listed in gh:hashgraph-online/awesome-codex-plugins. |
+| [costguard](https://github.com/mbanderas/costguard) | industry-specific |  |  | Plugin costguard listed in gh:hashgraph-online/awesome-codex-plugins. |

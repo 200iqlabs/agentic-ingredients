@@ -11,4 +11,4 @@ Repository of plugin stripe listed in gh:anthropics/claude-plugins-official. Str
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
 | [stripe](https://github.com/stripe/ai/tree/HEAD/providers/agent-plugins/plugin) | agent-building |  |  | Accept payments and grow your business. Stripe's agent plugin includes best practices, upgrade guidance, and our MCP server. |
-| [stripe](https://github.com/stripe/ai/tree/HEAD/providers/claude/plugin) | devops-infrastructure, software-engineering |  |  | Stripe development plugin for Claude |
+| [stripe](https://github.com/stripe/ai/tree/HEAD/providers/claude/plugin) | devops-infrastructure |  |  | Stripe development plugin for Claude |

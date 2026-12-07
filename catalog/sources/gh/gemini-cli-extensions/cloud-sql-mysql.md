@@ -10,4 +10,4 @@ Repository of plugin cloud-sql-mysql listed in gh:anthropics/claude-plugins-offi
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [cloud-sql-mysql](https://github.com/gemini-cli-extensions/cloud-sql-mysql) | data-analytics, devops-infrastructure |  |  | Connect and interact with a Cloud SQL for MySQL database and data. |
+| [cloud-sql-mysql](https://github.com/gemini-cli-extensions/cloud-sql-mysql) | data-analytics |  |  | Connect and interact with a Cloud SQL for MySQL database and data. |

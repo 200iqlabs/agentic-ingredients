@@ -10,4 +10,4 @@ Repository of plugin legwise listed in gh:davepoon/buildwithclaude. Plan, check 
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [legwise](https://github.com/zhanggangyi1224/legwise/tree/HEAD/plugins/legwise) | research, legal-compliance, software-engineering |  |  | Plan, check and repair multi-day road trips: multiple-choice intake, real road distances, a deterministic checker for sunset, fuel range, opening hours and bookings, overnight and… |
+| [legwise](https://github.com/zhanggangyi1224/legwise/tree/HEAD/plugins/legwise) | research |  |  | Plan, check and repair multi-day road trips: multiple-choice intake, real road distances, a deterministic checker for sunset, fuel range, opening hours and bookings, overnight and… |

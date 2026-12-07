@@ -10,4 +10,4 @@ Repository of plugin spanner listed in gh:anthropics/claude-plugins-official. Co
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [spanner](https://github.com/gemini-cli-extensions/spanner) | industry-specific, data-analytics |  |  | Connect and interact with Spanner data using natural language. |
+| [spanner](https://github.com/gemini-cli-extensions/spanner) | industry-specific |  |  | Connect and interact with Spanner data using natural language. |

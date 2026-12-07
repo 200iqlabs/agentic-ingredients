@@ -10,4 +10,4 @@ Repository of plugin base44 listed in gh:anthropics/claude-plugins-official. Bui
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [base44](https://github.com/base44/skills) | devops-infrastructure, software-engineering |  |  | Build and deploy Base44 full-stack apps with CLI project management and JavaScript/TypeScript SDK development skills |
+| [base44](https://github.com/base44/skills) | devops-infrastructure |  |  | Build and deploy Base44 full-stack apps with CLI project management and JavaScript/TypeScript SDK development skills |

@@ -10,4 +10,4 @@ Repository of plugin computer-use listed in gh:davepoon/buildwithclaude. Codex-s
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [computer-use](https://github.com/ridelink0/claude-computer-use) | agent-building, devops-infrastructure, software-engineering |  |  | Codex-style computer use for Claude Code. Drives Windows and macOS apps through the accessibility tree instead of screenshots, so it targets exactly, survives display scaling, and… |
+| [computer-use](https://github.com/ridelink0/claude-computer-use) | agent-building |  |  | Codex-style computer use for Claude Code. Drives Windows and macOS apps through the accessibility tree instead of screenshots, so it targets exactly, survives display scaling, and… |

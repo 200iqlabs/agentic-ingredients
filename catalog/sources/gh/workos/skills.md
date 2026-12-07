@@ -10,4 +10,4 @@ Repository of plugin workos listed in gh:anthropics/claude-plugins-official. Wor
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [workos](https://github.com/workos/skills/tree/HEAD/plugins/workos) | security, agent-building |  |  | WorkOS integration skills for AuthKit, SSO, Directory Sync, RBAC, Vault, Audit Logs, migrations, and API references. |
+| [workos](https://github.com/workos/skills/tree/HEAD/plugins/workos) | security |  |  | WorkOS integration skills for AuthKit, SSO, Directory Sync, RBAC, Vault, Audit Logs, migrations, and API references. |

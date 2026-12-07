@@ -10,4 +10,4 @@ Repository of plugin firestore-native, firestore-native listed in gh:google/skil
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [firestore-native](https://github.com/GoogleCloudPlatform/firestore-native-plugin) | industry-specific, software-engineering, devops-infrastructure |  |  | Connect and interact with Cloud Firestore. |
+| [firestore-native](https://github.com/GoogleCloudPlatform/firestore-native-plugin) | software-engineering, industry-specific, devops-infrastructure |  |  | Connect and interact with Cloud Firestore. |

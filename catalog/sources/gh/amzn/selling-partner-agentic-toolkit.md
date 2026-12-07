@@ -10,4 +10,4 @@ Repository of plugin amazon-selling-partner listed in gh:anthropics/claude-plugi
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [amazon-selling-partner](https://github.com/amzn/selling-partner-agentic-toolkit) | agent-building, industry-specific, sales |  |  | Connect your Amazon Seller Central account to Claude. Ask about sales, inventory, and listing performance and get recommendations grounded in your own data, then review and approv… |
+| [amazon-selling-partner](https://github.com/amzn/selling-partner-agentic-toolkit) | agent-building |  |  | Connect your Amazon Seller Central account to Claude. Ask about sales, inventory, and listing performance and get recommendations grounded in your own data, then review and approv… |

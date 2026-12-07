@@ -10,7 +10,7 @@ Project management skill system for Agents that uses GitHub Issues and Git workt
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [ccpm](https://github.com/automazeio/ccpm/tree/main/skill/ccpm) | project-management, devops-infrastructure, software-engineering | CCPM |  | CCPM - spec-driven project management: PRD → Epic → GitHub Issues → parallel agents → shipped code. Use this skill for anything in the software delivery lifecycle: writing a PRD (… |
+| [ccpm](https://github.com/automazeio/ccpm/tree/main/skill/ccpm) | project-management, devops-infrastructure | CCPM |  | CCPM - spec-driven project management: PRD → Epic → GitHub Issues → parallel agents → shipped code. Use this skill for anything in the software delivery lifecycle: writing a PRD (… |
 
 ## system (1)
 

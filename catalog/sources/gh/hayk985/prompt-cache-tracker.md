@@ -10,4 +10,4 @@ Repository of plugin prompt-cache-tracker listed in gh:davepoon/buildwithclaude.
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [prompt-cache-tracker](https://github.com/Hayk985/prompt-cache-tracker) | project-management, software-engineering, devops-infrastructure |  |  | Shows how long your prompt cache has left and refreshes it before it expires, so your next message after a break doesn't pay to rebuild it. |
+| [prompt-cache-tracker](https://github.com/Hayk985/prompt-cache-tracker) | project-management |  |  | Shows how long your prompt cache has left and refreshes it before it expires, so your next message after a break doesn't pay to rebuild it. |

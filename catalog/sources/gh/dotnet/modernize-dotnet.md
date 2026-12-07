@@ -10,4 +10,4 @@ Repository of plugin modernize-dotnet listed in gh:github/awesome-copilot. AI-po
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [modernize-dotnet](https://github.com/dotnet/modernize-dotnet/tree/HEAD/plugins/modernize-dotnet) | ai-ml, software-engineering |  |  | AI-powered .NET modernization and upgrade assistant. Helps upgrade .NET Framework and .NET applications to the latest versions of .NET. |
+| [modernize-dotnet](https://github.com/dotnet/modernize-dotnet/tree/HEAD/plugins/modernize-dotnet) | ai-ml |  |  | AI-powered .NET modernization and upgrade assistant. Helps upgrade .NET Framework and .NET applications to the latest versions of .NET. |

@@ -10,4 +10,4 @@ Repository of plugin wudland listed in gh:davepoon/buildwithclaude. Shows Claude
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [wudland](https://github.com/joexk1/wudland-plugins/tree/HEAD/claude-code) | security, industry-specific, legal-compliance |  |  | Shows Claude Code sessions as villagers in the Wudland iPhone app: working, waiting, done or failed. Updates are encrypted end to end over an ntfy relay; no account. The iPhone ap… |
+| [wudland](https://github.com/joexk1/wudland-plugins/tree/HEAD/claude-code) | security |  |  | Shows Claude Code sessions as villagers in the Wudland iPhone app: working, waiting, done or failed. Updates are encrypted end to end over an ntfy relay; no account. The iPhone ap… |

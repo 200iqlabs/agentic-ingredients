@@ -10,4 +10,4 @@ Repository of plugin chat-fork-map listed in gh:github/awesome-copilot. Maps bra
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [chat-fork-map](https://github.com/jdneo/copilot-chat-map) | education-learning, design-ux, agent-building |  |  | Maps branching Copilot conversations so parallel follow-up questions and exploration paths from complex tasks or learning can be navigated without losing context. Its visual layou… |
+| [chat-fork-map](https://github.com/jdneo/copilot-chat-map) | education-learning |  |  | Maps branching Copilot conversations so parallel follow-up questions and exploration paths from complex tasks or learning can be navigated without losing context. Its visual layou… |

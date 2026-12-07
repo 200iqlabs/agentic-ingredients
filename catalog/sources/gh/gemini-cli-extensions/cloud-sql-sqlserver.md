@@ -10,4 +10,4 @@ Repository of plugin cloud-sql-sqlserver listed in gh:anthropics/claude-plugins-
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [cloud-sql-sqlserver](https://github.com/gemini-cli-extensions/cloud-sql-sqlserver) | data-analytics, devops-infrastructure |  |  | Connect to Cloud SQL for SQL Server |
+| [cloud-sql-sqlserver](https://github.com/gemini-cli-extensions/cloud-sql-sqlserver) | devops-infrastructure, data-analytics |  |  | Connect to Cloud SQL for SQL Server |

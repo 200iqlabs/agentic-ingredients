@@ -11,4 +11,4 @@ Repository of plugin agentforce-adlc, salesforce-development listed in gh:anthro
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
 | [agentforce-adlc](https://github.com/forcedotcom/sf-skills/tree/HEAD/plugins/builder/agentforce-adlc) | agent-building |  |  | Agentforce Agent Development Life Cycle — author, discover, scaffold, deploy, test, and optimize .agent files |
-| [salesforce-development](https://github.com/forcedotcom/sf-skills/tree/HEAD/plugins/builder/salesforce-development) | devops-infrastructure, agent-building, security |  |  | Build Salesforce apps and agents using these core building blocks: metadata, Apex, deploy/retrieve, security, reporting, and generated installed-versus-available capability discov… |
+| [salesforce-development](https://github.com/forcedotcom/sf-skills/tree/HEAD/plugins/builder/salesforce-development) | devops-infrastructure, agent-building |  |  | Build Salesforce apps and agents using these core building blocks: metadata, Apex, deploy/retrieve, security, reporting, and generated installed-versus-available capability discov… |

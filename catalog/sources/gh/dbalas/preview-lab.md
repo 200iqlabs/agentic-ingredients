@@ -10,4 +10,4 @@ Repository of plugin preview-lab listed in gh:github/awesome-copilot. The agent 
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [preview-lab](https://github.com/dbalas/preview-lab) | software-engineering, agent-building |  |  | The agent screenshots the screens it changed and opens them in a local review page. You approve each screen or mark areas to change, and the feedback goes back to the session as s… |
+| [preview-lab](https://github.com/dbalas/preview-lab) | software-engineering |  |  | The agent screenshots the screens it changed and opens them in a local review page. You approve each screen or mark areas to change, and the feedback goes back to the session as s… |

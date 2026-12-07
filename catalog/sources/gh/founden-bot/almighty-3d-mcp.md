@@ -10,4 +10,4 @@ Repository of plugin almighty-3d listed in gh:davepoon/buildwithclaude. Almighty
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [almighty-3d](https://github.com/founden-bot/almighty-3d-mcp) | agent-building, media-creative |  |  | Almighty 3D asset pipeline plugin: keyless remote Streamable HTTP MCP server (https://almighty.you/api/mcp) and Agent Skill for 3D game asset workflows (GLB, Draco GLB, Mixamo FBX… |
+| [almighty-3d](https://github.com/founden-bot/almighty-3d-mcp) | agent-building |  |  | Almighty 3D asset pipeline plugin: keyless remote Streamable HTTP MCP server (https://almighty.you/api/mcp) and Agent Skill for 3D game asset workflows (GLB, Draco GLB, Mixamo FBX… |

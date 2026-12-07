@@ -10,4 +10,4 @@ Repository of plugin appwrite listed in gh:anthropics/claude-plugins-official. A
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [appwrite](https://github.com/appwrite/claude-plugin) | devops-infrastructure, agent-building, software-engineering |  |  | Appwrite tools for Claude Code, including SDK skills, Appwrite MCP servers, and deployment commands. |
+| [appwrite](https://github.com/appwrite/claude-plugin) | devops-infrastructure, agent-building |  |  | Appwrite tools for Claude Code, including SDK skills, Appwrite MCP servers, and deployment commands. |

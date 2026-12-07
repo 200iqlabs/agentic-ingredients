@@ -10,5 +10,5 @@ Repository of plugin winappcli, winui listed in gh:github/awesome-copilot. Windo
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [winappcli](https://github.com/microsoft/WinAppCli/tree/HEAD/plugins/winapp) | devops-infrastructure, security, agent-building |  |  | Windows app development, packaging, and distribution. Helps with creating Windows installers (MSIX), code signing, certificates, Windows SDK and Windows App SDK setup, package ide… |
+| [winappcli](https://github.com/microsoft/WinAppCli/tree/HEAD/plugins/winapp) | devops-infrastructure |  |  | Windows app development, packaging, and distribution. Helps with creating Windows installers (MSIX), code signing, certificates, Windows SDK and Windows App SDK setup, package ide… |
 | [winui](https://github.com/microsoft/WinAppCli/tree/HEAD/plugins/winui/agent-plugin) | agent-building |  |  | Agents and skills for WinUI 3 app development. Create new WinUI 3 desktop apps, convert from other frameworks (WPF, WinForms, Electron, Tauri, Flutter) to WinUI 3, or add features… |

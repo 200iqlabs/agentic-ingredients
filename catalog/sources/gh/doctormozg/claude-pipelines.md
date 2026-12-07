@@ -10,4 +10,4 @@ Repository of plugin mz-memory listed in gh:davepoon/buildwithclaude. Cross-sess
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [mz-memory](https://github.com/DoctorMozg/claude-pipelines/tree/HEAD/plugins/mz-memory) | agent-building, project-management, software-engineering |  |  | Cross-session project memory kept in .mz/memory/MEMORY.md: hooks inject pinned notes and recent work at session start, after /clear and after compaction, add the entries that matc… |
+| [mz-memory](https://github.com/DoctorMozg/claude-pipelines/tree/HEAD/plugins/mz-memory) | agent-building |  |  | Cross-session project memory kept in .mz/memory/MEMORY.md: hooks inject pinned notes and recent work at session start, after /clear and after compaction, add the entries that matc… |

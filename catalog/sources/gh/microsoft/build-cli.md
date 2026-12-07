@@ -10,4 +10,4 @@ Repository of plugin microsoft-events listed in gh:github/awesome-copilot. Conne
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [microsoft-events](https://github.com/microsoft/Build-CLI) | devops-infrastructure, product-management, ai-ml |  |  | Connect your project to Microsoft Build and Ignite sessions — discover relevant talks, explore what's new for your stack, and plan next steps from your development environment. |
+| [microsoft-events](https://github.com/microsoft/Build-CLI) | devops-infrastructure |  |  | Connect your project to Microsoft Build and Ignite sessions — discover relevant talks, explore what's new for your stack, and plan next steps from your development environment. |

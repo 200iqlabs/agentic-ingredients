@@ -10,4 +10,4 @@ Repository of plugin bettercallgpt listed in gh:davepoon/buildwithclaude. Put th
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [bettercallgpt](https://github.com/insta-fusion/bettercallgpt/tree/HEAD/plugin) | agent-building, devops-infrastructure, security |  |  | Put this Claude Code session on a full-duplex voice call (Azure GPT Realtime or GPT-Live, macOS): talk while it codes, interrupt anytime, hear results read back. Voice never appro… |
+| [bettercallgpt](https://github.com/insta-fusion/bettercallgpt/tree/HEAD/plugin) | agent-building |  |  | Put this Claude Code session on a full-duplex voice call (Azure GPT Realtime or GPT-Live, macOS): talk while it codes, interrupt anytime, hear results read back. Voice never appro… |

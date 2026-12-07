@@ -10,4 +10,4 @@ Repository of plugin intercom listed in gh:anthropics/claude-plugins-official. I
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [intercom](https://github.com/intercom/claude-plugin-external) | industry-specific, customer-support, research |  |  | Intercom integration for Claude Code. Search conversations, analyze customer support patterns, look up contacts and companies, and install the Intercom Messenger. Connect your Int… |
+| [intercom](https://github.com/intercom/claude-plugin-external) | industry-specific, customer-support |  |  | Intercom integration for Claude Code. Search conversations, analyze customer support patterns, look up contacts and companies, and install the Intercom Messenger. Connect your Int… |

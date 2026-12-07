@@ -10,4 +10,4 @@ Repository of plugin sentry-cli listed in gh:anthropics/claude-plugins-official.
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [sentry-cli](https://github.com/getsentry/cli/tree/HEAD/packages/cli/plugins/sentry-cli) | devops-infrastructure, security |  |  | Skills for using the Sentry CLI to interact with Sentry from the command line |
+| [sentry-cli](https://github.com/getsentry/cli/tree/HEAD/packages/cli/plugins/sentry-cli) | devops-infrastructure |  |  | Skills for using the Sentry CLI to interact with Sentry from the command line |

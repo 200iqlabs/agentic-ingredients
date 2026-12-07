@@ -10,4 +10,4 @@ Repository of plugin fair-value-calculator listed in gh:davepoon/buildwithclaude
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [fair-value-calculator](https://github.com/petz00711/fair-value-calculator-mcp/tree/HEAD/plugins/fair-value-calculator) | finance-accounting, security, agent-building |  |  | Stock valuation for Claude: fair value per share, valuation verdict, quality score, uptrend and the three buy rules for 40,000+ listed stocks, plus side-by-side comparison, a scre… |
+| [fair-value-calculator](https://github.com/petz00711/fair-value-calculator-mcp/tree/HEAD/plugins/fair-value-calculator) | finance-accounting |  |  | Stock valuation for Claude: fair value per share, valuation verdict, quality score, uptrend and the three buy rules for 40,000+ listed stocks, plus side-by-side comparison, a scre… |

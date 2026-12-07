@@ -10,4 +10,4 @@ Repository of plugin noibu listed in gh:anthropics/claude-plugins-official. Buil
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [noibu](https://github.com/Noibu/ai-plugin/tree/HEAD/src) | industry-specific, operations |  |  | Built for ecommerce, the Noibu plugin bridges the gap between customer experience and revenue by connecting Claude directly to your store's session, error, and conversion data thr… |
+| [noibu](https://github.com/Noibu/ai-plugin/tree/HEAD/src) | industry-specific |  |  | Built for ecommerce, the Noibu plugin bridges the gap between customer experience and revenue by connecting Claude directly to your store's session, error, and conversion data thr… |

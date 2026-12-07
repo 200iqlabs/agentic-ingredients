@@ -10,4 +10,4 @@ Repository of plugin informatica-for-claude-platform listed in gh:anthropics/cla
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [informatica-for-claude-platform](https://github.com/forcedotcom/informatica-claude-plugins/tree/HEAD/informatica-for-claude-platform) | devops-infrastructure, security, legal-compliance |  |  | Governed catalog discovery for Informatica Intelligent Data Management Cloud (CDGC): find tables, columns, files, glossary terms and policies across the enterprise catalog, check… |
+| [informatica-for-claude-platform](https://github.com/forcedotcom/informatica-claude-plugins/tree/HEAD/informatica-for-claude-platform) | devops-infrastructure |  |  | Governed catalog discovery for Informatica Intelligent Data Management Cloud (CDGC): find tables, columns, files, glossary terms and policies across the enterprise catalog, check… |

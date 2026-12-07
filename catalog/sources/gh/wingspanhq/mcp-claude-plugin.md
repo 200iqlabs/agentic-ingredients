@@ -10,4 +10,4 @@ Repository of plugin wingspan listed in gh:anthropics/claude-plugins-official. A
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [wingspan](https://github.com/wingspanHQ/mcp-claude-plugin) | agent-building, finance-accounting |  |  | Ask Claude about the contractors you pay through Wingspan, what you owe them, and what is holding up a payment, then onboard contractors and log payments as drafts, with a preview… |
+| [wingspan](https://github.com/wingspanHQ/mcp-claude-plugin) | agent-building |  |  | Ask Claude about the contractors you pay through Wingspan, what you owe them, and what is holding up a payment, then onboard contractors and log payments as drafts, with a preview… |

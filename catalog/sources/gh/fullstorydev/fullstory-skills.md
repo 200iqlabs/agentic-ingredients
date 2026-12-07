@@ -10,4 +10,4 @@ Repository of plugin fullstory listed in gh:anthropics/claude-plugins-official. 
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [fullstory](https://github.com/fullstorydev/fullstory-skills) | data-analytics, industry-specific |  |  | Connect Claude to Fullstory to query behavioral analytics, session replays, and customer experience insights. |
+| [fullstory](https://github.com/fullstorydev/fullstory-skills) | data-analytics |  |  | Connect Claude to Fullstory to query behavioral analytics, session replays, and customer experience insights. |

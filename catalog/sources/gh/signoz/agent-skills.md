@@ -10,4 +10,4 @@ Repository of plugin signoz listed in gh:anthropics/knowledge-work-plugins. Offi
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [signoz](https://github.com/SigNoz/agent-skills/tree/HEAD/plugins/signoz) | agent-building, security |  |  | Official SigNoz plugin for MCP setup, docs, queries, dashboards, and alerts |
+| [signoz](https://github.com/SigNoz/agent-skills/tree/HEAD/plugins/signoz) | agent-building |  |  | Official SigNoz plugin for MCP setup, docs, queries, dashboards, and alerts |

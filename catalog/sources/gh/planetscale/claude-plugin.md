@@ -10,4 +10,4 @@ Repository of plugin planetscale listed in gh:anthropics/claude-plugins-official
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [planetscale](https://github.com/planetscale/claude-plugin) | devops-infrastructure, security, data-analytics |  |  | An authenticated hosted MCP server that accesses your PlanetScale organizations, databases, branches, schema, and Insights data. Query against your data, surface slow queries, and… |
+| [planetscale](https://github.com/planetscale/claude-plugin) | devops-infrastructure |  |  | An authenticated hosted MCP server that accesses your PlanetScale organizations, databases, branches, schema, and Insights data. Query against your data, surface slow queries, and… |

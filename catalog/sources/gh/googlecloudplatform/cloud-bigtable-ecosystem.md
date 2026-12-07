@@ -10,4 +10,4 @@ Repository of plugin bigtable, bigtable listed in gh:google/skills. Connect, que
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [bigtable](https://github.com/GoogleCloudPlatform/cloud-bigtable-ecosystem) | data-analytics, devops-infrastructure |  |  | Connect, query, and interact with Cloud Bigtable. |
+| [bigtable](https://github.com/GoogleCloudPlatform/cloud-bigtable-ecosystem) | data-analytics |  |  | Connect, query, and interact with Cloud Bigtable. |

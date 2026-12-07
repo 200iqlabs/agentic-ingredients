@@ -10,4 +10,4 @@ Repository of plugin cockroachdb listed in gh:github/awesome-copilot. Connect Gi
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [cockroachdb](https://github.com/cockroachdb/copilot-plugin) | agent-building, devops-infrastructure |  |  | Connect GitHub Copilot to your CockroachDB clusters: run and explore SQL through MCP, with DBA/Developer/Operator agents, CockroachDB best-practice skills, and safety hooks that b… |
+| [cockroachdb](https://github.com/cockroachdb/copilot-plugin) | agent-building |  |  | Connect GitHub Copilot to your CockroachDB clusters: run and explore SQL through MCP, with DBA/Developer/Operator agents, CockroachDB best-practice skills, and safety hooks that b… |

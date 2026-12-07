@@ -10,4 +10,4 @@ Repository of plugin langfuse-observability listed in gh:anthropics/claude-plugi
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [langfuse-observability](https://github.com/langfuse/claude-observability-plugin) | ai-ml, agent-building, devops-infrastructure |  |  | Langfuse observability plugin for Claude Code — captures and exports traces, spans, and session telemetry from Claude Code to Langfuse for LLM monitoring, debugging, and evaluation |
+| [langfuse-observability](https://github.com/langfuse/claude-observability-plugin) | ai-ml, agent-building |  |  | Langfuse observability plugin for Claude Code — captures and exports traces, spans, and session telemetry from Claude Code to Langfuse for LLM monitoring, debugging, and evaluation |

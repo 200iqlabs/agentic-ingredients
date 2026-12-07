@@ -10,4 +10,4 @@ Repository of plugin click listed in gh:hashgraph-online/awesome-codex-plugins. 
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [click](https://github.com/grapefruit0205/click) | industry-specific, software-engineering |  |  | Plugin click listed in gh:hashgraph-online/awesome-codex-plugins. |
+| [click](https://github.com/grapefruit0205/click) | industry-specific |  |  | Plugin click listed in gh:hashgraph-online/awesome-codex-plugins. |

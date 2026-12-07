@@ -10,4 +10,4 @@ Repository of plugin keep-mac-awake listed in gh:davepoon/buildwithclaude. Keep 
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [keep-mac-awake](https://github.com/bartdudzic/keepmacawake/tree/HEAD/plugins/keep-mac-awake) | agent-building, personal-productivity |  |  | Keep a MacBook with Apple silicon awake with the lid closed while long agent tasks run. Adds the keepmacawake skill and a read-only session-start hook: the agent starts a timed se… |
+| [keep-mac-awake](https://github.com/bartdudzic/keepmacawake/tree/HEAD/plugins/keep-mac-awake) | agent-building |  |  | Keep a MacBook with Apple silicon awake with the lid closed while long agent tasks run. Adds the keepmacawake skill and a read-only session-start hook: the agent starts a timed se… |

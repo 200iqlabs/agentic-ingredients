@@ -10,4 +10,4 @@ Repository of plugin orrery listed in gh:github/awesome-copilot. Architecture an
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [orrery](https://github.com/Sagargupta16/orrery) | software-engineering, devops-infrastructure |  |  | Architecture and system design diagrams with official AWS, Azure, Google Cloud, Kubernetes and GitHub icons, auto-laid out by ELK and rendered from a YAML spec to SVG, PNG, editab… |
+| [orrery](https://github.com/Sagargupta16/orrery) | software-engineering |  |  | Architecture and system design diagrams with official AWS, Azure, Google Cloud, Kubernetes and GitHub icons, auto-laid out by ELK and rendered from a YAML spec to SVG, PNG, editab… |

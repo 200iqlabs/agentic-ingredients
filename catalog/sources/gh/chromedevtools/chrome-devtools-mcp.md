@@ -10,4 +10,4 @@ Repository of plugin chrome-devtools-mcp listed in gh:anthropics/claude-plugins-
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | software-engineering, agent-building, devops-infrastructure |  |  | Control and inspect a live Chrome browser from your coding agent. Record performance traces, analyze network requests, check console messages with source-mapped stack traces, and… |
+| [chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | software-engineering, agent-building |  |  | Control and inspect a live Chrome browser from your coding agent. Record performance traces, analyze network requests, check console messages with source-mapped stack traces, and… |

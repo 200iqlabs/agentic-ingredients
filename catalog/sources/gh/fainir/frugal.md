@@ -10,4 +10,4 @@ Repository of plugin frugal listed in gh:github/awesome-copilot. Before your age
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [frugal](https://github.com/fainir/frugal) | agent-building, ai-ml |  |  | Before your agent signs up for a paid API, LLM model, cloud service, SaaS plan, domain or anything else that costs money, it checks free tiers, right-sized plans and billing perio… |
+| [frugal](https://github.com/fainir/frugal) | agent-building |  |  | Before your agent signs up for a paid API, LLM model, cloud service, SaaS plan, domain or anything else that costs money, it checks free tiers, right-sized plans and billing perio… |

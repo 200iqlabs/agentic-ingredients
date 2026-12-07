@@ -10,4 +10,4 @@ Repository of plugin datadog listed in gh:anthropics/claude-plugins-official. Us
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [datadog](https://github.com/datadog-labs/claude-code-plugin) | devops-infrastructure, agent-building, data-analytics |  |  | Use Datadog directly in Claude Code through a preconfigured Datadog MCP server. Query logs, metrics, traces, dashboards, and more through natural conversation. This plugin is in p… |
+| [datadog](https://github.com/datadog-labs/claude-code-plugin) | devops-infrastructure, agent-building |  |  | Use Datadog directly in Claude Code through a preconfigured Datadog MCP server. Query logs, metrics, traces, dashboards, and more through natural conversation. This plugin is in p… |

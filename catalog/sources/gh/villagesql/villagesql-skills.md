@@ -10,4 +10,4 @@ Repository of plugin vsql-extension-builder listed in gh:anthropics/claude-plugi
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [vsql-extension-builder](https://github.com/villagesql/villagesql-skills) | agent-building, industry-specific, ai-ml |  |  | Builds a VillageSQL extension for MySQL end-to-end through a 7-phase persona-driven workflow. Commonly used to port PostgreSQL extensions to MySQL. |
+| [vsql-extension-builder](https://github.com/villagesql/villagesql-skills) | agent-building |  |  | Builds a VillageSQL extension for MySQL end-to-end through a 7-phase persona-driven workflow. Commonly used to port PostgreSQL extensions to MySQL. |

@@ -11,5 +11,5 @@ Repository of plugin ui5, ui5-modernization, ui5-typescript-conversion listed in
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
 | [ui5](https://github.com/UI5/plugins-coding-agents/tree/HEAD/plugins/ui5) | security, software-engineering |  |  | SAPUI5 / OpenUI5 plugin for coding agents. Create and validate UI5 projects, access API documentation, run UI5 linter, get development guidelines and best practices for UI5 develo… |
-| [ui5-modernization](https://github.com/UI5/plugins-coding-agents/tree/HEAD/plugins/ui5-modernization) | operations, security |  |  | Complete UI5 modernization toolkit with workflow and specialized fix patterns for modernizing SAPUI5/OpenUI5 applications. |
+| [ui5-modernization](https://github.com/UI5/plugins-coding-agents/tree/HEAD/plugins/ui5-modernization) | operations |  |  | Complete UI5 modernization toolkit with workflow and specialized fix patterns for modernizing SAPUI5/OpenUI5 applications. |
 | [ui5-typescript-conversion](https://github.com/UI5/plugins-coding-agents/tree/HEAD/plugins/ui5-typescript-conversion) | software-engineering |  |  | SAPUI5 / OpenUI5 plugin for coding agents. Convert JavaScript based UI5 projects to TypeScript. |

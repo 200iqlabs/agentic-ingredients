@@ -10,4 +10,4 @@ Repository of plugin korean-law listed in gh:davepoon/buildwithclaude. Search an
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [korean-law](https://github.com/chrisryugj/korean-law-mcp) | research, legal-compliance, software-engineering |  |  | Search and read Korean law through the official Ministry of Government Legislation (법제처) Open API: statutes, precedents, administrative rules, local ordinances, treaties and legal… |
+| [korean-law](https://github.com/chrisryugj/korean-law-mcp) | legal-compliance, research, software-engineering |  |  | Search and read Korean law through the official Ministry of Government Legislation (법제처) Open API: statutes, precedents, administrative rules, local ordinances, treaties and legal… |

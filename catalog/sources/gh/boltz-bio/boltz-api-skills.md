@@ -10,4 +10,4 @@ Repository of plugin boltz listed in gh:anthropics/claude-plugins-official. Pred
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [boltz](https://github.com/boltz-bio/boltz-api-skills/tree/HEAD/plugins/boltz) | agent-building, industry-specific, ai-ml |  |  | Predict structures, screen molecules and proteins, and design binders with Boltz from Claude Code. |
+| [boltz](https://github.com/boltz-bio/boltz-api-skills/tree/HEAD/plugins/boltz) | agent-building |  |  | Predict structures, screen molecules and proteins, and design binders with Boltz from Claude Code. |

@@ -10,4 +10,4 @@ Repository of plugin spanner, spanner listed in gh:google/skills. Connect and in
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [spanner](https://github.com/GoogleCloudPlatform/spanner-plugin) | industry-specific, data-analytics |  |  | Connect and interact with Spanner data using natural language. |
+| [spanner](https://github.com/GoogleCloudPlatform/spanner-plugin) | industry-specific |  |  | Connect and interact with Spanner data using natural language. |

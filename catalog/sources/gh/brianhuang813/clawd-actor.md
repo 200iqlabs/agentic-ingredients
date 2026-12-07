@@ -10,4 +10,4 @@ Repository of plugin clawd-actor listed in gh:davepoon/buildwithclaude. While Cl
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [clawd-actor](https://github.com/BrianHuang813/clawd-actor) | agent-building, media-creative, industry-specific |  |  | While Claude works, Clawd (Claude Code's mascot) acts out the spinner's -ing word and the running tool on a little stage above the prompt: 26 animated scenes, wandering the band,… |
+| [clawd-actor](https://github.com/BrianHuang813/clawd-actor) | agent-building, media-creative |  |  | While Claude works, Clawd (Claude Code's mascot) acts out the spinner's -ing word and the running tool on a little stage above the prompt: 26 animated scenes, wandering the band,… |

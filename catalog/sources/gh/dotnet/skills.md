@@ -11,5 +11,5 @@ Repository of plugin dotnet, dotnet-diag, dotnet-test listed in gh:github/awesom
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
 | [dotnet](https://github.com/dotnet/skills/tree/HEAD/plugins/dotnet) | agent-building |  |  | C# language server (LSP) integration for coding agents and high-level .NET development skills. |
-| [dotnet-diag](https://github.com/dotnet/skills/tree/HEAD/plugins/dotnet-diag) | devops-infrastructure, industry-specific, software-engineering |  |  | Skills for .NET performance investigations, debugging, and incident analysis. |
+| [dotnet-diag](https://github.com/dotnet/skills/tree/HEAD/plugins/dotnet-diag) | devops-infrastructure |  |  | Skills for .NET performance investigations, debugging, and incident analysis. |
 | [dotnet-test](https://github.com/dotnet/skills/tree/HEAD/plugins/dotnet-test) | testing-qa |  |  | Skills for running, generating, analyzing, and improving .NET tests: test execution, filtering, platform detection, coverage, testability, and MSTest workflows. |

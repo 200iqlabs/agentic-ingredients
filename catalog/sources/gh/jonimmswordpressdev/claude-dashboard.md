@@ -10,4 +10,4 @@ Repository of plugin mission-control listed in gh:davepoon/buildwithclaude. Open
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [mission-control](https://github.com/JonImmsWordpressDev/claude-dashboard/tree/HEAD/plugin) | devops-infrastructure, agent-building |  |  | Open Claude Mission Control, a local read-only dashboard for every Claude Code session: who is waiting on you, cost per session and commit, and a usage-limit forecast. Adds a stat… |
+| [mission-control](https://github.com/JonImmsWordpressDev/claude-dashboard/tree/HEAD/plugin) | devops-infrastructure |  |  | Open Claude Mission Control, a local read-only dashboard for every Claude Code session: who is waiting on you, cost per session and commit, and a usage-limit forecast. Adds a stat… |

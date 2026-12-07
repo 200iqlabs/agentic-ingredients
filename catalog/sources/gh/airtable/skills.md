@@ -10,4 +10,4 @@ Repository of plugin airtable listed in gh:anthropics/claude-plugins-official. A
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [airtable](https://github.com/Airtable/skills/tree/HEAD/plugins/airtable) | data-analytics, agent-building, devops-infrastructure |  |  | Airtable is the database and operations layer for your agents — whether running product, marketing, sales, ops, HR, or a custom business app. It combines structured data with mult… |
+| [airtable](https://github.com/Airtable/skills/tree/HEAD/plugins/airtable) | data-analytics |  |  | Airtable is the database and operations layer for your agents — whether running product, marketing, sales, ops, HR, or a custom business app. It combines structured data with mult… |

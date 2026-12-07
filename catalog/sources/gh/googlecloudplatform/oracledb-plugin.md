@@ -10,4 +10,4 @@ Repository of plugin oracledb, oracledb listed in gh:google/skills. Connect, que
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [oracledb](https://github.com/GoogleCloudPlatform/oracledb-plugin) | data-analytics, industry-specific |  |  | Connect, query, and interact with Oracle Databases and their data within Gemini CLI. |
+| [oracledb](https://github.com/GoogleCloudPlatform/oracledb-plugin) | data-analytics |  |  | Connect, query, and interact with Oracle Databases and their data within Gemini CLI. |

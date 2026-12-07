@@ -10,4 +10,4 @@ Repository of plugin expo listed in gh:anthropics/claude-plugins-official. Offic
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [expo](https://github.com/expo/skills/tree/HEAD/plugins/expo) | agent-building, software-engineering, devops-infrastructure |  |  | Official Expo skills for building, deploying, upgrading, and debugging React Native apps with Expo. Covers UI development with Expo Router, SwiftUI and Jetpack Compose components,… |
+| [expo](https://github.com/expo/skills/tree/HEAD/plugins/expo) | agent-building, software-engineering |  |  | Official Expo skills for building, deploying, upgrading, and debugging React Native apps with Expo. Covers UI development with Expo Router, SwiftUI and Jetpack Compose components,… |

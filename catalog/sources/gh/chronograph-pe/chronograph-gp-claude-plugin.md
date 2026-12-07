@@ -10,4 +10,4 @@ Repository of plugin chronograph-gp listed in gh:anthropics/claude-plugins-offic
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [chronograph-gp](https://github.com/chronograph-pe/chronograph-gp-claude-plugin) | finance-accounting, industry-specific |  |  | Portfolio monitoring, valuations and analytics for private-capital GP teams using the Chronograph connector: portfolio-company one-pagers, fund quarterly review packs, markup/mark… |
+| [chronograph-gp](https://github.com/chronograph-pe/chronograph-gp-claude-plugin) | finance-accounting |  |  | Portfolio monitoring, valuations and analytics for private-capital GP teams using the Chronograph connector: portfolio-company one-pagers, fund quarterly review packs, markup/mark… |

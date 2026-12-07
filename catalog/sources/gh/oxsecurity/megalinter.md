@@ -10,4 +10,4 @@ Repository of plugin megalinter listed in gh:github/awesome-copilot. Set up, run
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [megalinter](https://github.com/oxsecurity/megalinter) | software-engineering, testing-qa |  |  | Set up, run and fix MegaLinter on any repository: 100+ linters for 69+ languages, 23+ formats and 21+ tooling formats, from CI or locally. |
+| [megalinter](https://github.com/oxsecurity/megalinter) | software-engineering |  |  | Set up, run and fix MegaLinter on any repository: 100+ linters for 69+ languages, 23+ formats and 21+ tooling formats, from CI or locally. |

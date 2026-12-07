@@ -10,4 +10,4 @@ Repository of plugin supabase listed in gh:anthropics/claude-plugins-official. S
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [supabase](https://github.com/supabase-community/supabase-plugin) | devops-infrastructure, agent-building, data-analytics |  |  | Supabase MCP integration for database operations, authentication, storage, and real-time subscriptions. Manage your Supabase projects, run SQL queries, and interact with your back… |
+| [supabase](https://github.com/supabase-community/supabase-plugin) | devops-infrastructure |  |  | Supabase MCP integration for database operations, authentication, storage, and real-time subscriptions. Manage your Supabase projects, run SQL queries, and interact with your back… |

@@ -10,4 +10,4 @@ Repository of plugin ship24 listed in gh:github/awesome-copilot. Ship24 shipment
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [ship24](https://github.com/ship24/ship24-ai-plugin) | devops-infrastructure, operations, industry-specific |  |  | Ship24 shipment tracking for Copilot: skills to integrate the Ship24 Tracking API, build webhook receivers and troubleshoot errors, plus the hosted Ship24 MCP server to track parc… |
+| [ship24](https://github.com/ship24/ship24-ai-plugin) | devops-infrastructure, operations |  |  | Ship24 shipment tracking for Copilot: skills to integrate the Ship24 Tracking API, build webhook receivers and troubleshoot errors, plus the hosted Ship24 MCP server to track parc… |

@@ -10,4 +10,4 @@ Repository of plugin conferencedb listed in gh:davepoon/buildwithclaude. Read-on
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [conferencedb](https://github.com/rdoyle99/conferencedb-plugin) | industry-specific, research, data-analytics |  |  | Read-only conference and trade show data: which companies sponsor and exhibit at an event, the conferences a company sponsors or exhibits at, event dates and places, and the spons… |
+| [conferencedb](https://github.com/rdoyle99/conferencedb-plugin) | industry-specific |  |  | Read-only conference and trade show data: which companies sponsor and exhibit at an event, the conferences a company sponsors or exhibits at, event dates and places, and the spons… |

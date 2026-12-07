@@ -10,4 +10,4 @@ Repository of plugin sectionsight listed in gh:davepoon/buildwithclaude. Sets up
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [sectionsight](https://github.com/Majny/sectionsight) | security, data-analytics, testing-qa |  |  | Sets up cookieless, privacy-first website analytics in your own site: time per page section, scroll, goals and 404s from a small tracker and a same-origin collector, an optional c… |
+| [sectionsight](https://github.com/Majny/sectionsight) | security |  |  | Sets up cookieless, privacy-first website analytics in your own site: time per page section, scroll, goals and 404s from a small tracker and a same-origin collector, an optional c… |

@@ -10,4 +10,4 @@ Repository of plugin guardrails-lite listed in gh:davepoon/buildwithclaude. Patt
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [guardrails-lite](https://github.com/edtrackai/claude-code-guardrails-lite) | software-engineering, security, devops-infrastructure |  |  | Pattern-based PreToolUse-style checks that deny .env reads (Read/Grep/Glob and Bash readers), git force pushes, and recursive rm on /, ~ or $HOME before Claude Code runs them. Abo… |
+| [guardrails-lite](https://github.com/edtrackai/claude-code-guardrails-lite) | software-engineering |  |  | Pattern-based PreToolUse-style checks that deny .env reads (Read/Grep/Glob and Bash readers), git force pushes, and recursive rm on /, ~ or $HOME before Claude Code runs them. Abo… |

@@ -10,4 +10,4 @@ Repository of plugin lidnight listed in gh:davepoon/buildwithclaude. Keeps a Mac
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [lidnight](https://github.com/whereisdw/lidnight-claude-plugin) | agent-building, devops-infrastructure, personal-productivity |  |  | Keeps a MacBook awake (lid closed, even on battery) while Claude Code works, then lets it sleep when it's done. Three commands (/lidnight:awake, /lidnight:status, /lidnight:sleep)… |
+| [lidnight](https://github.com/whereisdw/lidnight-claude-plugin) | agent-building |  |  | Keeps a MacBook awake (lid closed, even on battery) while Claude Code works, then lets it sleep when it's done. Three commands (/lidnight:awake, /lidnight:status, /lidnight:sleep)… |

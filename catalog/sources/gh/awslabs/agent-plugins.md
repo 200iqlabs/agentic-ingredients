@@ -10,7 +10,7 @@ Repository of plugin amazon-location-service, aws-amplify, aws-serverless listed
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [amazon-location-service](https://github.com/awslabs/agent-plugins/tree/HEAD/plugins/amazon-location-service) | security, software-engineering, devops-infrastructure |  |  | Guide developers through adding maps, places search, geocoding, routing, and other geospatial features with Amazon Location Service, including authentication setup, SDK integratio… |
+| [amazon-location-service](https://github.com/awslabs/agent-plugins/tree/HEAD/plugins/amazon-location-service) | software-engineering |  |  | Guide developers through adding maps, places search, geocoding, routing, and other geospatial features with Amazon Location Service, including authentication setup, SDK integratio… |
 | [aws-amplify](https://github.com/awslabs/agent-plugins/tree/HEAD/plugins/aws-amplify) | devops-infrastructure, security, software-engineering |  |  | Build full-stack apps with AWS Amplify Gen 2 using guided workflows for authentication, data models, storage, GraphQL APIs, and Lambda functions. |
 | [aws-serverless](https://github.com/awslabs/agent-plugins/tree/HEAD/plugins/aws-serverless) | devops-infrastructure |  |  | Design, build, deploy, test, and debug serverless applications with AWS Serverless services. |
 | [aws-transform](https://github.com/awslabs/agent-plugins/tree/HEAD/plugins/aws-transform) | security |  |  | Migrate, modernize, and upgrade codebases to AWS. Transforms .NET Framework to .NET 8/10, mainframe COBOL to Java, VMware VMs to EC2, SQL Server to Aurora, and upgrades Java/Pytho… |

@@ -10,4 +10,4 @@ Repository of plugin circleback listed in gh:anthropics/claude-plugins-official.
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [circleback](https://github.com/circlebackai/claude-code-plugin) | personal-productivity, research |  |  | Circleback conversational context integration. Search and access meetings, emails, calendar events, and more. |
+| [circleback](https://github.com/circlebackai/claude-code-plugin) | personal-productivity |  |  | Circleback conversational context integration. Search and access meetings, emails, calendar events, and more. |

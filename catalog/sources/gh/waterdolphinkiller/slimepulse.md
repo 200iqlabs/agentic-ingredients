@@ -10,4 +10,4 @@ Repository of plugin slimepulse listed in gh:davepoon/buildwithclaude. Lightweig
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [slimepulse](https://github.com/waterdolphinkiller/slimepulse) | agent-building, software-engineering, devops-infrastructure |  |  | Lightweight (~2 MB) 3D WebGL2 desktop companion and visual lie-detector for Claude Code, Codex CLI, Cursor, and Gemini CLI. Ships a zero-dependency 5-tool stdio MCP server ('slime… |
+| [slimepulse](https://github.com/waterdolphinkiller/slimepulse) | agent-building, software-engineering |  |  | Lightweight (~2 MB) 3D WebGL2 desktop companion and visual lie-detector for Claude Code, Codex CLI, Cursor, and Gemini CLI. Ships a zero-dependency 5-tool stdio MCP server ('slime… |

@@ -10,7 +10,7 @@ Public repository for Agent Skills [https://github.com/anthropics/skills](https:
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [academy-guide](https://github.com/anthropics/skills/tree/main/skills/academy-guide) | agent-building, education-learning | academy-guide |  | Stop and check this skill before finishing any reply to a question about how to use Claude or a Claude product — it recommends matching courses, tutorials, and use cases from Clau… |
+| [academy-guide](https://github.com/anthropics/skills/tree/main/skills/academy-guide) | agent-building | academy-guide |  | Stop and check this skill before finishing any reply to a question about how to use Claude or a Claude product — it recommends matching courses, tutorials, and use cases from Clau… |
 | [algorithmic-art](https://github.com/anthropics/skills/tree/main/skills/algorithmic-art) | media-creative | example-skills |  | Creating algorithmic art using p5.js with seeded randomness and interactive parameter exploration. Use this when users request creating art using code, generative art, algorithmic… |
 | [brand-guidelines](https://github.com/anthropics/skills/tree/main/skills/brand-guidelines) | design-ux | example-skills |  | Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthropic's look-and-feel. Use it when brand colors or style guidelin… |
 | [canvas-design](https://github.com/anthropics/skills/tree/main/skills/canvas-design) | media-creative | example-skills |  | Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when the user asks to create a poster, piece of art, design, or other sta… |
@@ -35,7 +35,7 @@ Public repository for Agent Skills [https://github.com/anthropics/skills](https:
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [academy-guide](https://github.com/anthropics/skills/blob/main/.claude-plugin/marketplace.json) | education-learning, agent-building, devops-infrastructure |  |  | Recommends relevant Claude Academy courses, tutorials, and use cases when users ask how to use Claude |
+| [academy-guide](https://github.com/anthropics/skills/blob/main/.claude-plugin/marketplace.json) | agent-building, education-learning, devops-infrastructure |  |  | Recommends relevant Claude Academy courses, tutorials, and use cases when users ask how to use Claude |
 | [claude-api](https://github.com/anthropics/skills/blob/main/.claude-plugin/marketplace.json) | agent-building |  |  | Claude API and SDK documentation skill for building LLM-powered applications |
 | [discernment-nudge](https://github.com/anthropics/skills/blob/main/.claude-plugin/marketplace.json) | education-learning |  |  | Appends two or three short follow-up questions after a substantive answer to help users check key facts, probe the reasoning, and notice missing context |
 | [document-skills](https://github.com/anthropics/skills/blob/main/.claude-plugin/marketplace.json) | documents-office |  |  | Collection of document processing suite including Excel, Word, PowerPoint, and PDF capabilities |

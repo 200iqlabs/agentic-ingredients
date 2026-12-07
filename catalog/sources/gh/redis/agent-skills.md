@@ -10,4 +10,4 @@ Repository of plugin redis-development listed in gh:anthropics/claude-plugins-of
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [redis-development](https://github.com/redis/agent-skills/tree/HEAD/plugins/redis-development) | product-management, software-engineering, ai-ml |  |  | Redis development best practices — data structures, query engine, vector search, caching, and performance optimization |
+| [redis-development](https://github.com/redis/agent-skills/tree/HEAD/plugins/redis-development) | product-management, software-engineering |  |  | Redis development best practices — data structures, query engine, vector search, caching, and performance optimization |

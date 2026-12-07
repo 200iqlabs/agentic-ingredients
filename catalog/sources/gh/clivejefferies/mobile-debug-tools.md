@@ -10,4 +10,4 @@ Repository of plugin mobile-debug-tools listed in gh:davepoon/buildwithclaude. I
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [mobile-debug-tools](https://github.com/clivejefferies/mobile-debug-tools/tree/HEAD/agent-plugin) | security, agent-building |  |  | Inspect and interact with Android and iOS apps through the mobile-debug-mcp server and a usage skill. |
+| [mobile-debug-tools](https://github.com/clivejefferies/mobile-debug-tools/tree/HEAD/agent-plugin) | security |  |  | Inspect and interact with Android and iOS apps through the mobile-debug-mcp server and a usage skill. |

@@ -10,4 +10,4 @@ Repository of plugin teamcity-cli listed in gh:anthropics/claude-plugins-officia
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [teamcity-cli](https://github.com/JetBrains/teamcity-cli) | agent-building, devops-infrastructure |  |  | Agent skill for interacting with TeamCity CI/CD using the teamcity CLI. Enables Claude to explore builds, view logs, start jobs, manage queues, agents, and more. |
+| [teamcity-cli](https://github.com/JetBrains/teamcity-cli) | agent-building |  |  | Agent skill for interacting with TeamCity CI/CD using the teamcity CLI. Enables Claude to explore builds, view logs, start jobs, manage queues, agents, and more. |

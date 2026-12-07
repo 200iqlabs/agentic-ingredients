@@ -10,4 +10,4 @@ Repository of plugin cache-stats listed in gh:github/awesome-copilot. Shows live
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [cache-stats](https://github.com/arafattehsin/cache-stats-extension) | agent-building, devops-infrastructure, ai-ml |  |  | Shows live prompt-cache reuse, expiry, token composition, and AI Credit cost for the current GitHub Copilot session without making model calls. |
+| [cache-stats](https://github.com/arafattehsin/cache-stats-extension) | agent-building |  |  | Shows live prompt-cache reuse, expiry, token composition, and AI Credit cost for the current GitHub Copilot session without making model calls. |

@@ -10,4 +10,4 @@ Repository of plugin nibbl listed in gh:davepoon/buildwithclaude. A tamagotchi-s
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [nibbl](https://github.com/nuromirzak/nibbl/tree/HEAD/plugin) | software-engineering, ai-ml |  |  | A tamagotchi-style pixel pet in a band above the prompt, built on function hooks. It reacts to tool calls, passing checks and commits, and adds a /nibbl command. Uses zero model t… |
+| [nibbl](https://github.com/nuromirzak/nibbl/tree/HEAD/plugin) | software-engineering |  |  | A tamagotchi-style pixel pet in a band above the prompt, built on function hooks. It reacts to tool calls, passing checks and commits, and adds a /nibbl command. Uses zero model t… |

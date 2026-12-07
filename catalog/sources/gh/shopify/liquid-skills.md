@@ -10,5 +10,5 @@ Repository of plugin liquid-lsp, liquid-skills listed in gh:anthropics/claude-pl
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [liquid-lsp](https://github.com/Shopify/liquid-skills/tree/HEAD/plugins/liquid-lsp) | software-engineering, industry-specific, design-ux |  |  | LSP integration for Shopify Liquid templates via the Shopify CLI theme language server. |
+| [liquid-lsp](https://github.com/Shopify/liquid-skills/tree/HEAD/plugins/liquid-lsp) | software-engineering |  |  | LSP integration for Shopify Liquid templates via the Shopify CLI theme language server. |
 | [liquid-skills](https://github.com/Shopify/liquid-skills/tree/HEAD/plugins/liquid-skills) | design-ux |  |  | Liquid language fundamentals, CSS/JS/HTML coding standards, and WCAG accessibility patterns for Shopify themes |

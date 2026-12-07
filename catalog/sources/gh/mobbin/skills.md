@@ -10,4 +10,4 @@ Repository of plugin mobbin listed in gh:github/awesome-copilot. Search screensh
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [mobbin](https://github.com/mobbin/skills) | research, agent-building, design-ux |  |  | Search screenshots of real iOS and web apps, user flows and website sections through the Mobbin MCP server, with skills for using them as references when building or redesigning U… |
+| [mobbin](https://github.com/mobbin/skills) | research, agent-building |  |  | Search screenshots of real iOS and web apps, user flows and website sections through the Mobbin MCP server, with skills for using them as references when building or redesigning U… |

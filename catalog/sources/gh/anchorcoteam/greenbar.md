@@ -10,4 +10,4 @@ Repository of plugin greenbar listed in gh:davepoon/buildwithclaude. Stop hook t
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [greenbar](https://github.com/anchorcoteam/greenbar/tree/HEAD/plugins/greenbar) | software-engineering, devops-infrastructure, agent-building |  |  | Stop hook that runs the checks you list in .claude/done-gate.json (tests, type-check, lint) each time Claude Code tries to end a turn, and blocks the stop while any fail; it skips… |
+| [greenbar](https://github.com/anchorcoteam/greenbar/tree/HEAD/plugins/greenbar) | software-engineering |  |  | Stop hook that runs the checks you list in .claude/done-gate.json (tests, type-check, lint) each time Claude Code tries to end a turn, and blocks the stop while any fail; it skips… |

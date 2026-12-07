@@ -10,4 +10,4 @@ Repository of plugin toolbox-pod listed in gh:davepoon/buildwithclaude. Design c
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [toolbox-pod](https://github.com/Toolbox-POD/toolbox-pod-mcp) | agent-building, media-creative |  |  | Design custom tees and hoodies, see mockups, and order prints made and shipped from Utah, through Toolbox POD's hosted MCP server (https://mcp.toolboxpod.com/mcp, OAuth sign-in; s… |
+| [toolbox-pod](https://github.com/Toolbox-POD/toolbox-pod-mcp) | agent-building |  |  | Design custom tees and hoodies, see mockups, and order prints made and shipped from Utah, through Toolbox POD's hosted MCP server (https://mcp.toolboxpod.com/mcp, OAuth sign-in; s… |

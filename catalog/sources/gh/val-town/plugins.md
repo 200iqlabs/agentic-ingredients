@@ -10,4 +10,4 @@ Repository of plugin valtown listed in gh:anthropics/claude-plugins-official. Bu
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [valtown](https://github.com/val-town/plugins/tree/HEAD/plugin) | agent-building, devops-infrastructure |  |  | Build and deploy on Val Town. Bundles the Val Town MCP server and platform skills (HTTP vals, cron/intervals, SQLite, email, OAuth, React UI, third-party integrations, templates). |
+| [valtown](https://github.com/val-town/plugins/tree/HEAD/plugin) | agent-building |  |  | Build and deploy on Val Town. Bundles the Val Town MCP server and platform skills (HTTP vals, cron/intervals, SQLite, email, OAuth, React UI, third-party integrations, templates). |

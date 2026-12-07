@@ -10,4 +10,4 @@ Repository of plugin blea listed in gh:github/awesome-copilot. Safe, agent-first
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [blea](https://github.com/Nitmi/blea) | industry-specific, security, agent-building |  |  | Safe, agent-first Bluetooth Low Energy diagnostics with portable evidence capture/diff/replay and guarded writes through a Skill, CLI, and local MCP server. |
+| [blea](https://github.com/Nitmi/blea) | industry-specific |  |  | Safe, agent-first Bluetooth Low Energy diagnostics with portable evidence capture/diff/replay and guarded writes through a Skill, CLI, and local MCP server. |

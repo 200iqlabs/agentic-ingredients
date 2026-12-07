@@ -10,4 +10,4 @@ Repository of plugin book-a-sponsor listed in gh:davepoon/buildwithclaude. Newsl
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [book-a-sponsor](https://github.com/rdoyle99/book-a-sponsor-plugin) | research, marketing |  |  | Newsletter sponsor data: give it a newsletter's web address and it finds similar newsletters and the brands that sponsored them, with the newsletter and date where each ad ran; li… |
+| [book-a-sponsor](https://github.com/rdoyle99/book-a-sponsor-plugin) | research |  |  | Newsletter sponsor data: give it a newsletter's web address and it finds similar newsletters and the brands that sponsored them, with the newsletter and date where each ad ran; li… |

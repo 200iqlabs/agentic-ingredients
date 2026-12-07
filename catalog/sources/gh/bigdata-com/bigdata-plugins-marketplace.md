@@ -10,4 +10,4 @@ Repository of plugin bigdata-com listed in gh:anthropics/claude-plugins-official
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [bigdata-com](https://github.com/Bigdata-com/bigdata-plugins-marketplace/tree/HEAD/plugins/bigdata-com) | research, industry-specific, data-analytics |  |  | Official Bigdata.com plugin providing financial research, analytics, and intelligence tools powered by Bigdata MCP. |
+| [bigdata-com](https://github.com/Bigdata-com/bigdata-plugins-marketplace/tree/HEAD/plugins/bigdata-com) | research |  |  | Official Bigdata.com plugin providing financial research, analytics, and intelligence tools powered by Bigdata MCP. |

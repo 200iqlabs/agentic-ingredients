@@ -10,4 +10,4 @@ Repository of plugin statuslines listed in gh:github/awesome-copilot. A checkout
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [statuslines](https://github.com/jongio/skills/tree/HEAD/extensions) | devops-infrastructure, agent-building, project-management |  |  | A checkout-aware session dashboard for Copilot CLI: group pull requests and linked issues by branch/worktree, show local changes and upstream/base divergence, monitor CI and revie… |
+| [statuslines](https://github.com/jongio/skills/tree/HEAD/extensions) | devops-infrastructure |  |  | A checkout-aware session dashboard for Copilot CLI: group pull requests and linked issues by branch/worktree, show local changes and upstream/base divergence, monitor CI and revie… |

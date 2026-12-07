@@ -10,4 +10,4 @@ Repository of plugin dash0 listed in gh:anthropics/claude-plugins-official. Open
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [dash0](https://github.com/dash0hq/dash0-agent-plugin) | ai-ml, devops-infrastructure, software-engineering |  |  | OpenTelemetry observability for Claude Code sessions. Captures tool calls, LLM invocations, token usage, and errors as OTel traces. Send telemetry to Dash0 or any OpenTelemetry-co… |
+| [dash0](https://github.com/dash0hq/dash0-agent-plugin) | software-engineering, devops-infrastructure, ai-ml |  |  | OpenTelemetry observability for Claude Code sessions. Captures tool calls, LLM invocations, token usage, and errors as OTel traces. Send telemetry to Dash0 or any OpenTelemetry-co… |

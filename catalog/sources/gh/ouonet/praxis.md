@@ -10,4 +10,4 @@ Repository of plugin praxis listed in gh:hashgraph-online/awesome-codex-plugins.
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [praxis](https://github.com/ouonet/praxis) | software-engineering, industry-specific |  |  | Plugin praxis listed in gh:hashgraph-online/awesome-codex-plugins. |
+| [praxis](https://github.com/ouonet/praxis) | software-engineering |  |  | Plugin praxis listed in gh:hashgraph-online/awesome-codex-plugins. |

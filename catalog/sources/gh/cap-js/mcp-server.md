@@ -10,4 +10,4 @@ Repository of plugin cds-mcp, sap-cds-mcp listed in gh:anthropics/claude-plugins
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [sap-cds-mcp](https://github.com/cap-js/mcp-server) | devops-infrastructure, industry-specific, agent-building |  |  | AI-assisted development of SAP Cloud Application Programming Model (CAP) projects. Search CDS models and CAP documentation. |
+| [sap-cds-mcp](https://github.com/cap-js/mcp-server) | devops-infrastructure, industry-specific |  |  | AI-assisted development of SAP Cloud Application Programming Model (CAP) projects. Search CDS models and CAP documentation. |

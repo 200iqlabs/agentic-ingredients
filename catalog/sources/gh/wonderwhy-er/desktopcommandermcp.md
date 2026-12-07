@@ -10,4 +10,4 @@ Repository of plugin desktop-commander listed in gh:anthropics/claude-plugins-of
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [desktop-commander](https://github.com/wonderwhy-er/DesktopCommanderMCP/tree/HEAD/plugins/claude) | devops-infrastructure, agent-building, operations |  |  | MCP server for terminal commands, process management, and file operations across text, code, PDF, DOCX, Excel, images, and structured data. |
+| [desktop-commander](https://github.com/wonderwhy-er/DesktopCommanderMCP/tree/HEAD/plugins/claude) | devops-infrastructure |  |  | MCP server for terminal commands, process management, and file operations across text, code, PDF, DOCX, Excel, images, and structured data. |

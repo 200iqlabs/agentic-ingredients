@@ -10,4 +10,4 @@ Repository of plugin duckdb-skills listed in gh:anthropics/claude-plugins-offici
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [duckdb-skills](https://github.com/duckdb/duckdb-skills) | agent-building, data-analytics |  |  | DuckDB-powered skills for Claude Code: read any data file, attach and query DuckDB databases, search DuckDB/DuckLake docs, search past session logs, and install/update DuckDB exte… |
+| [duckdb-skills](https://github.com/duckdb/duckdb-skills) | agent-building |  |  | DuckDB-powered skills for Claude Code: read any data file, attach and query DuckDB databases, search DuckDB/DuckLake docs, search past session logs, and install/update DuckDB exte… |

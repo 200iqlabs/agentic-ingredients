@@ -10,4 +10,4 @@ Repository of plugin twilio-developer-kit listed in gh:anthropics/claude-plugins
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [twilio-developer-kit](https://github.com/twilio/ai) | agent-building, software-engineering |  |  | Twilio Skills provide procedural knowledge for AI coding agents — which APIs to use, in what order, and what to avoid. Covers SMS, Voice, WhatsApp, Verify, SendGrid, Compliance, a… |
+| [twilio-developer-kit](https://github.com/twilio/ai) | software-engineering, agent-building |  |  | Twilio Skills provide procedural knowledge for AI coding agents — which APIs to use, in what order, and what to avoid. Covers SMS, Voice, WhatsApp, Verify, SendGrid, Compliance, a… |

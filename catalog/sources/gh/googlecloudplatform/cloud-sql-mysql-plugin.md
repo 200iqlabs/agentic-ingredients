@@ -10,4 +10,4 @@ Repository of plugin cloud-sql-mysql, cloud-sql-mysql listed in gh:google/skills
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [cloud-sql-mysql](https://github.com/GoogleCloudPlatform/cloud-sql-mysql-plugin) | data-analytics, devops-infrastructure |  |  | Connect and interact with a Cloud SQL for MySQL database and data. |
+| [cloud-sql-mysql](https://github.com/GoogleCloudPlatform/cloud-sql-mysql-plugin) | data-analytics |  |  | Connect and interact with a Cloud SQL for MySQL database and data. |

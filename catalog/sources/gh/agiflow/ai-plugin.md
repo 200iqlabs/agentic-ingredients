@@ -10,4 +10,4 @@ Repository of plugin agiflow listed in gh:hashgraph-online/awesome-codex-plugins
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [agiflow](https://github.com/AgiFlow/ai-plugin) | software-engineering, industry-specific |  |  | Plugin agiflow listed in gh:hashgraph-online/awesome-codex-plugins. |
+| [agiflow](https://github.com/AgiFlow/ai-plugin) | software-engineering |  |  | Plugin agiflow listed in gh:hashgraph-online/awesome-codex-plugins. |

@@ -10,4 +10,4 @@ Repository linked from the list gh:voltagent/awesome-agent-skills. [https://gith
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [backlink-guard](https://github.com/zhuyansen/backlink-guard) | agent-building, security |  |  | One skill and an MCP server that check a link source (directory, awesome list, guest-post site) before you submit your site to it: skip, look first, free only, low value or submit… |
+| [backlink-guard](https://github.com/zhuyansen/backlink-guard) | agent-building |  |  | One skill and an MCP server that check a link source (directory, awesome list, guest-post site) before you submit your site to it: skip, look first, free only, low value or submit… |

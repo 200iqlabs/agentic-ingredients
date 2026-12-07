@@ -10,4 +10,4 @@ Repository of plugin groundsocial-skills listed in gh:davepoon/buildwithclaude. 
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [groundsocial-skills](https://github.com/shivanshmehendiratta/groundsocial-skills) | marketing, research, industry-specific |  |  | 20 skills for social media research on the Groundsocial API: brand mention scans, competitor audits, creator vetting, subreddit and Reddit pain-point research, TikTok and cross-pl… |
+| [groundsocial-skills](https://github.com/shivanshmehendiratta/groundsocial-skills) | marketing, research |  |  | 20 skills for social media research on the Groundsocial API: brand mention scans, competitor audits, creator vetting, subreddit and Reddit pain-point research, TikTok and cross-pl… |

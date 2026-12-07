@@ -10,7 +10,7 @@ Repository of plugin govisit, govisit-travel-planner, govisit-destination listed
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [govisit](https://github.com/inhotel-io/govisit-toolkit/tree/HEAD/plugins/govisit) | research, product-management, customer-support |  |  | Read published GoVisit travel information with all available toolkit skills. |
-| [govisit-destination](https://github.com/inhotel-io/govisit-toolkit/tree/HEAD/plugins/govisit-destination) | product-management, research |  |  | Find and inspect destination profiles and their published inventory. Destination updates are planned. |
-| [govisit-local-business](https://github.com/inhotel-io/govisit-toolkit/tree/HEAD/plugins/govisit-local-business) | research, operations, product-management |  |  | Find and inspect business profiles and their local destination context. Place updates are planned. |
+| [govisit](https://github.com/inhotel-io/govisit-toolkit/tree/HEAD/plugins/govisit) | research |  |  | Read published GoVisit travel information with all available toolkit skills. |
+| [govisit-destination](https://github.com/inhotel-io/govisit-toolkit/tree/HEAD/plugins/govisit-destination) | product-management |  |  | Find and inspect destination profiles and their published inventory. Destination updates are planned. |
+| [govisit-local-business](https://github.com/inhotel-io/govisit-toolkit/tree/HEAD/plugins/govisit-local-business) | research |  |  | Find and inspect business profiles and their local destination context. Place updates are planned. |
 | [govisit-travel-planner](https://github.com/inhotel-io/govisit-toolkit/tree/HEAD/plugins/govisit-travel-planner) | research |  |  | Discover destinations and research places, categories, collections, and activities using GoVisit. |

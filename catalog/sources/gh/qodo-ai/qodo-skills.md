@@ -11,4 +11,4 @@ Repository of plugin qodo, qodo-standards listed in gh:anthropics/claude-plugins
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
 | [qodo](https://github.com/qodo-ai/qodo-skills/tree/HEAD/packages/qodo) | software-engineering, agent-building |  |  | Bring Qodo's codebase intelligence, coding standards, and code review into your coding agent. |
-| [qodo-standards](https://github.com/qodo-ai/qodo-skills/tree/HEAD/packages/qodo-standards) | product-management, software-engineering, operations |  |  | Optional Qodo rules discovery and standards administration workflows. |
+| [qodo-standards](https://github.com/qodo-ai/qodo-skills/tree/HEAD/packages/qodo-standards) | product-management |  |  | Optional Qodo rules discovery and standards administration workflows. |

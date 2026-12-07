@@ -10,4 +10,4 @@ Repository of plugin converter-studio listed in gh:hashgraph-online/awesome-code
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [converter-studio](https://github.com/tariksucu/converter-studio) | software-engineering, industry-specific |  |  | Plugin converter-studio listed in gh:hashgraph-online/awesome-codex-plugins. |
+| [converter-studio](https://github.com/tariksucu/converter-studio) | software-engineering |  |  | Plugin converter-studio listed in gh:hashgraph-online/awesome-codex-plugins. |

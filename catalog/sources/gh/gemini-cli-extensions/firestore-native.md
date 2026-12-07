@@ -10,4 +10,4 @@ Repository of plugin firestore-native listed in gh:anthropics/claude-plugins-off
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [firestore-native](https://github.com/gemini-cli-extensions/firestore-native) | software-engineering, industry-specific |  |  | Connect and interact with Firestore databases, collections, and documents. |
+| [firestore-native](https://github.com/gemini-cli-extensions/firestore-native) | software-engineering |  |  | Connect and interact with Firestore databases, collections, and documents. |

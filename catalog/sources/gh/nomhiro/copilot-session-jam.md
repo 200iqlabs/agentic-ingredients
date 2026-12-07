@@ -10,4 +10,4 @@ Repository of plugin copilot-session-dj listed in gh:github/awesome-copilot. A p
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [copilot-session-dj](https://github.com/nomhiro/copilot-session-jam/tree/HEAD/dist/copilot-session-dj) | media-creative, agent-building |  |  | A playful, local Strudel soundtrack for the current GitHub Copilot session and its subagents. Includes an English/Japanese DJ Canvas, three synth-only presets, and silent-until-cl… |
+| [copilot-session-dj](https://github.com/nomhiro/copilot-session-jam/tree/HEAD/dist/copilot-session-dj) | media-creative |  |  | A playful, local Strudel soundtrack for the current GitHub Copilot session and its subagents. Includes an English/Japanese DJ Canvas, three synth-only presets, and silent-until-cl… |

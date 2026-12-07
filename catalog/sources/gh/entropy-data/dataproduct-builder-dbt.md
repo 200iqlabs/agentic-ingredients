@@ -10,4 +10,4 @@ Repository of plugin dataproduct-builder-dbt listed in gh:hashgraph-online/aweso
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [dataproduct-builder-dbt](https://github.com/entropy-data/dataproduct-builder-dbt) | software-engineering, agent-building, industry-specific |  |  | Plugin dataproduct-builder-dbt listed in gh:hashgraph-online/awesome-codex-plugins. |
+| [dataproduct-builder-dbt](https://github.com/entropy-data/dataproduct-builder-dbt) | software-engineering, industry-specific, agent-building |  |  | Plugin dataproduct-builder-dbt listed in gh:hashgraph-online/awesome-codex-plugins. |

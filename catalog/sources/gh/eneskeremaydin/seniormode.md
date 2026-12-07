@@ -10,4 +10,4 @@ Repository of plugin seniormode listed in gh:davepoon/buildwithclaude. Make and 
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [seniormode](https://github.com/EnesKeremAYDIN/SeniorMode/tree/HEAD/skills/seniormode) | agent-building, software-engineering |  |  | Make and verify engineering decisions for coding agents across new projects and existing codebases, with practical guides for architecture, correctness, reliability and product be… |
+| [seniormode](https://github.com/EnesKeremAYDIN/SeniorMode/tree/HEAD/skills/seniormode) | agent-building |  |  | Make and verify engineering decisions for coding agents across new projects and existing codebases, with practical guides for architecture, correctness, reliability and product be… |

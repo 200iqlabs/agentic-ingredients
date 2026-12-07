@@ -10,4 +10,4 @@ Repository of plugin unstructured-foundation listed in gh:anthropics/knowledge-w
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [unstructured-foundation](https://github.com/Unstructured-IO/unstructured-foundation-marketplace/tree/HEAD/plugins/foundation) | industry-specific, operations, agent-building |  |  | Connect sources and search processed documents with Unstructured Foundation. Provides MCP access to source setup, processing status, document search, and document retrieval. |
+| [unstructured-foundation](https://github.com/Unstructured-IO/unstructured-foundation-marketplace/tree/HEAD/plugins/foundation) | industry-specific |  |  | Connect sources and search processed documents with Unstructured Foundation. Provides MCP access to source setup, processing status, document search, and document retrieval. |

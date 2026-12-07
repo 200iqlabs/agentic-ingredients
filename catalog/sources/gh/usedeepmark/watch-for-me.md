@@ -10,4 +10,4 @@ Repository of plugin watch-for-me listed in gh:davepoon/buildwithclaude. Watch a
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [watch-for-me](https://github.com/usedeepmark/watch-for-me) | media-creative, agent-building |  |  | Watch any video (YouTube, X, Instagram, TikTok, local files) on-device: local speech transcription plus keyframes read by your agent, several videos in parallel. |
+| [watch-for-me](https://github.com/usedeepmark/watch-for-me) | media-creative |  |  | Watch any video (YouTube, X, Instagram, TikTok, local files) on-device: local speech transcription plus keyframes read by your agent, several videos in parallel. |

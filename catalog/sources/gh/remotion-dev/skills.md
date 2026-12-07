@@ -15,12 +15,12 @@ Remotion's official skills for programmatic video. [https://github.com/remotion-
 | [remotion-create](https://github.com/remotion-dev/skills/tree/main/skills/remotion-create) | media-creative |  |  | Create a new Remotion video |
 | [remotion-docs](https://github.com/remotion-dev/skills/tree/main/skills/remotion-docs) | research, software-engineering |  |  | Search Remotion documentation |
 | [remotion-elements](https://github.com/remotion-dev/skills/tree/main/skills/remotion-elements) | media-creative |  |  | Installs Elements, reusable video components such as titles, backgrounds, charts and caption styles, into a Remotion project with 'npx remotion elements use'. Registers Element li… |
-| [remotion-interactivity](https://github.com/remotion-dev/skills/tree/main/skills/remotion-interactivity) | media-creative, software-engineering |  |  | Structures Remotion markup so layers, timing and styles are editable in Remotion Studio. Use when writing a new composition or restructuring existing markup. |
+| [remotion-interactivity](https://github.com/remotion-dev/skills/tree/main/skills/remotion-interactivity) | media-creative |  |  | Structures Remotion markup so layers, timing and styles are editable in Remotion Studio. Use when writing a new composition or restructuring existing markup. |
 | [remotion-license](https://github.com/remotion-dev/skills/tree/main/skills/remotion-license) | industry-specific |  |  | Find Remotion license information, FAQs, terms, and where to buy a license. |
-| [remotion-maps](https://github.com/remotion-dev/skills/tree/main/skills/remotion-maps) | industry-specific, media-creative |  |  | Remotion Map animation knowledge |
+| [remotion-maps](https://github.com/remotion-dev/skills/tree/main/skills/remotion-maps) | industry-specific |  |  | Remotion Map animation knowledge |
 | [remotion-markup](https://github.com/remotion-dev/skills/tree/main/skills/remotion-markup) | media-creative |  |  | Content, animation and effects best practices |
 | [remotion-multimedia](https://github.com/remotion-dev/skills/tree/main/skills/remotion-multimedia) | media-creative |  |  | Interacting with Mediabunny |
 | [remotion-render](https://github.com/remotion-dev/skills/tree/main/skills/remotion-render) | media-creative |  |  | Export a Remotion video, still image, or editable OpenTimelineIO timeline |
-| [remotion-saas](https://github.com/remotion-dev/skills/tree/main/skills/remotion-saas) | devops-infrastructure, industry-specific |  |  | Build an app with Remotion |
+| [remotion-saas](https://github.com/remotion-dev/skills/tree/main/skills/remotion-saas) | devops-infrastructure |  |  | Build an app with Remotion |
 | [remotion-studio](https://github.com/remotion-dev/skills/tree/main/skills/remotion-studio) | media-creative |  |  | Preview a Remotion video |
-| [remotion-upgrade](https://github.com/remotion-dev/skills/tree/main/skills/remotion-upgrade) | software-engineering, industry-specific |  |  | Upgrade Remotion, and related packages |
+| [remotion-upgrade](https://github.com/remotion-dev/skills/tree/main/skills/remotion-upgrade) | software-engineering |  |  | Upgrade Remotion, and related packages |

@@ -10,4 +10,4 @@ Repository of plugin dataproc, dataproc listed in gh:google/skills. Skills for D
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [dataproc](https://github.com/GoogleCloudPlatform/dataproc-plugin) | agent-building, data-analytics, devops-infrastructure |  |  | Skills for Dataproc. |
+| [dataproc](https://github.com/GoogleCloudPlatform/dataproc-plugin) | agent-building, data-analytics |  |  | Skills for Dataproc. |

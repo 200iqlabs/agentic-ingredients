@@ -10,4 +10,4 @@ Repository of plugin upgrade-agent listed in gh:github/awesome-copilot. AI-power
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [upgrade-agent](https://github.com/microsoft/upgrade-agent-plugins/tree/HEAD/plugins/upgrade-agent) | software-engineering, ai-ml, agent-building |  |  | AI-powered upgrade assistant for upgrading and migrating applications. Helps modernize legacy code and upgrade .NET applications to current frameworks. |
+| [upgrade-agent](https://github.com/microsoft/upgrade-agent-plugins/tree/HEAD/plugins/upgrade-agent) | software-engineering, ai-ml |  |  | AI-powered upgrade assistant for upgrading and migrating applications. Helps modernize legacy code and upgrade .NET applications to current frameworks. |

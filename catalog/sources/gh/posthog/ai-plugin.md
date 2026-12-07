@@ -10,4 +10,4 @@ Repository of plugin posthog listed in gh:anthropics/claude-plugins-official. Ac
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [posthog](https://github.com/PostHog/ai-plugin) | software-engineering, devops-infrastructure |  |  | Access PostHog analytics, feature flags, experiments, error tracking, and insights directly from Claude Code. |
+| [posthog](https://github.com/PostHog/ai-plugin) | software-engineering |  |  | Access PostHog analytics, feature flags, experiments, error tracking, and insights directly from Claude Code. |

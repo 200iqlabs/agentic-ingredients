@@ -10,4 +10,4 @@ Repository of plugin togetherai-skills listed in gh:anthropics/claude-plugins-of
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [togetherai-skills](https://github.com/togethercomputer/skills) | agent-building, ai-ml |  |  | Agent Skills for Together AI platform — inference, training, embeddings, audio, video, images, function calling, and infrastructure. Covers serverless chat completions, image/vide… |
+| [togetherai-skills](https://github.com/togethercomputer/skills) | agent-building |  |  | Agent Skills for Together AI platform — inference, training, embeddings, audio, video, images, function calling, and infrastructure. Covers serverless chat completions, image/vide… |

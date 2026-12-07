@@ -10,4 +10,4 @@ Repository of plugin tokentv listed in gh:davepoon/buildwithclaude. Your TokenTV
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [tokentv](https://github.com/click6067-ship-it/token-tv/tree/HEAD/claude-plugin) | media-creative, agent-building, project-management |  |  | Your TokenTV desk clock shows Clawd raising a hand while Claude Code waits for your permission, a bow when a turn is done, a courtroom for a risky command, a ghost for a deleted f… |
+| [tokentv](https://github.com/click6067-ship-it/token-tv/tree/HEAD/claude-plugin) | media-creative |  |  | Your TokenTV desk clock shows Clawd raising a hand while Claude Code waits for your permission, a bow when a turn is done, a courtroom for a risky command, a ghost for a deleted f… |

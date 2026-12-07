@@ -10,4 +10,4 @@ Microsoft skills for Windows development (WinDbg and others). [https://github.co
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [windbg](https://github.com/microsoft/win-dev-skills/tree/HEAD/plugins/windbg) | software-engineering, security |  |  | WinDbg diagnosis workflows for native Windows applications, services, UMDF/user-mode drivers, and kernel-mode drivers. Covers crashes, hangs, heap corruption, memory exhaustion, T… |
+| [windbg](https://github.com/microsoft/win-dev-skills/tree/HEAD/plugins/windbg) | software-engineering |  |  | WinDbg diagnosis workflows for native Windows applications, services, UMDF/user-mode drivers, and kernel-mode drivers. Covers crashes, hangs, heap corruption, memory exhaustion, T… |

@@ -10,4 +10,4 @@ Repository of plugin amd-skills listed in gh:anthropics/claude-plugins-official.
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [amd-skills](https://github.com/amd/skills/tree/HEAD/skills) | agent-building, ai-ml |  |  | AMD's verified Agent Skills in one plugin: route image/audio through local AI on Ryzen AI, serve LLMs on AMD Instinct GPUs with vLLM, optimize inference throughput with Hyperloom,… |
+| [amd-skills](https://github.com/amd/skills/tree/HEAD/skills) | agent-building |  |  | AMD's verified Agent Skills in one plugin: route image/audio through local AI on Ryzen AI, serve LLMs on AMD Instinct GPUs with vLLM, optimize inference throughput with Hyperloom,… |

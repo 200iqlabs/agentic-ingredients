@@ -10,4 +10,4 @@ Repository of plugin nitrosend listed in gh:github/awesome-copilot. Prepare and 
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [nitrosend](https://github.com/nitrosend/copilot) | marketing, operations, sales |  |  | Prepare and review email campaigns, automation flows, contacts and transactional messages in Nitrosend through its hosted OAuth MCP server. Includes a scoped skill for account sel… |
+| [nitrosend](https://github.com/nitrosend/copilot) | marketing |  |  | Prepare and review email campaigns, automation flows, contacts and transactional messages in Nitrosend through its hosted OAuth MCP server. Includes a scoped skill for account sel… |

@@ -10,4 +10,4 @@ Repository of plugin zoom-plugin listed in gh:anthropics/claude-plugins-official
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [zoom-plugin](https://github.com/zoom/zoom-plugin) | devops-infrastructure, agent-building |  |  | Claude plugin for planning, building, and debugging Zoom integrations across REST APIs, SDKs, webhooks, bots, and MCP workflows. |
+| [zoom-plugin](https://github.com/zoom/zoom-plugin) | devops-infrastructure |  |  | Claude plugin for planning, building, and debugging Zoom integrations across REST APIs, SDKs, webhooks, bots, and MCP workflows. |

@@ -10,4 +10,4 @@ Repository of plugin traderspy-mcp listed in gh:davepoon/buildwithclaude. Trader
 
 | Name | Domains | Part of | Copy of | Description |
 |---|---|---|---|---|
-| [traderspy-mcp](https://github.com/target1m/traderspy-mcp) | software-engineering, industry-specific, agent-building |  |  | TraderSpy — Read-only smart money tracking, AI trading signals, and elite trader leaderboard for crypto futures. Track whale positions across Binance, Hyperliquid, Bybit, and OKX.… |
+| [traderspy-mcp](https://github.com/target1m/traderspy-mcp) | software-engineering |  |  | TraderSpy — Read-only smart money tracking, AI trading signals, and elite trader leaderboard for crypto futures. Track whale positions across Binance, Hyperliquid, Bybit, and OKX.… |
