@@ -112,8 +112,10 @@ Klucze: `include`, `exclude`, `agents`, `commands`, `skills`, `templates`, `copi
 ```bash
 tools/py tools/registry.py harvest web:claudeskills.info --limit 200   # próba
 tools/py tools/registry.py harvest web:claudeskills.info               # pełny przebieg
-tools/py tools/registry.py harvest web:claudeskills.info --set 'sections=[plugins]'  # parametr tylko na ten przebieg
+tools/py tools/registry.py harvest web:claudeskills.info --set 'sections=[plugins]'  # tylko dział pluginów - przebieg częściowy
 ```
+
+Tylko pełny przebieg — całe źródło tak, jak opisuje je rekord, bez `--limit` i bez `--set` — usuwa pozycje, których strona już nie wymienia. Przebieg części działów (`sections=[plugins]`, także zapisanych na stałe w rekordzie) albo z parametrem tylko na ten przebieg jest częściowy: usuwa najwyżej to, czego nie ma już w przeczytanych działach (gdy adapter umie je rozpoznać — `claudeskills` po rodzaju składnika), a niczego spoza nich, i zostawia źródło w statusie `partial` z notatką do następnego pełnego przebiegu.
 
 Pozycja, której pochodzenie już mamy z klonu, nie dostaje nowego rekordu — temu składnikowi dopisuje się agregator w `seen_in` i liczbę instalacji. Pozycja z repozytorium, którego nie zebraliśmy, staje się **zalążkiem** w pliku agregatora (`ingredients/web/<agregator>.jsonl`, `added_by: aggregator`, pole `origin`); `find` pokazuje go jako „listed by …, not checked at origin”, a gdy pochodzenie zostanie zebrane, `dedupe` oznacza go jako kopię. Po pełnym przebiegu najwyżej 200 repozytoriów pochodzenia, których nie znamy, trafia do `sources/` jako `discovered`. Narzędzie pyta tylko publiczne strony, szanuje `robots.txt` i limit 2 zapytań na sekundę, a stronę, która odmawia, zapisuje w rekordzie źródła zamiast ją obchodzić; odpowiedzi trzyma w `.cache/web/`. Sklep, którego zestaw wczytano ręcznie, dostaje wpis skanu poleceniem `source scan web:… --coverage full --scan-note "…"`.
 

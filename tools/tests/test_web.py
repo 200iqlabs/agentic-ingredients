@@ -258,6 +258,17 @@ class WebRunTest(WebRunCase):
         self.assertEqual(own[f"{AGG}#carol/one/x"]["removed"], "2026-12-06")   # curated: kept, marked
         self.assertEqual(res["dropped"], 1)
 
+    def test_a_run_with_a_parameter_for_that_run_only_drops_nothing(self):
+        self.items = self.standard_items()
+        self.run_web()
+        self.items = [i for i in self.standard_items() if i.key != "bob/tools/ship"]
+        res = self.run_web(overrides={"page_size": 50})
+        self.assertEqual((res["complete"], res["dropped"]), (False, 0))
+        self.assertIn(f"{AGG}#bob/tools/ship", {r["id"] for r in store.load_source(self.repo, AGG)})
+        rec = sources.get(self.repo, AGG)
+        self.assertEqual((rec["status"], rec["scans"][-1]["coverage"]), ("partial", "partial"))
+        self.assertIn("page_size=50", rec["status_note"])
+
     def test_imported_kits_are_never_touched(self):
         store.write_source(self.repo, AGG, [{"id": f"{AGG}#kit", "name": "Paid kit", "kind": "team",
                                              "description": "Bought.", "source": AGG, "url": "https://example-hub.com/kit",
@@ -328,6 +339,62 @@ class WebRunTest(WebRunCase):
         self.assertEqual(code, 0)
         rec = sources.get(self.repo, AGG)
         self.assertEqual((rec["status"], rec["scans"][-1]["method"], rec["scans"][-1]["found"]), ("harvested", "manual", 1))
+
+
+CS = "web:claudeskills.info"
+CS_PLUGINS = ('<ol><li><a href="/plugins/acme/tools/deployer/">deployer</a><a href="/plugins/acme/tools/">acme/tools</a>'
+              '<p>Deploys apps.</p><span>12</span><span>stars</span></li></ol>')
+
+
+class SectionRunTest(RegistryCase):
+    """`harvest web:claudeskills.info --set 'sections=[plugins]'` (the README example) reads one section of eight:
+    it may drop a plugin the site no longer lists, never the seeds the other sections wrote."""
+
+    def setUp(self):
+        super().setUp()
+        sources.add(self.repo, sources.build(self.repo, "https://claudeskills.info", "aggregator", name="Hub",
+                                             description="A directory.", kinds=["skill", "plugin", "agent"],
+                                             access="free", status="harvested", harvest_rules={"adapter": "claudeskills"}))
+
+        def seed(key, kind):
+            o_r = "/".join(key.split("/")[:2])
+            return {"id": f"{CS}#{key}", "name": key.split("/")[-1], "kind": kind, "description": f"A {kind}.",
+                    "source": CS, "url": f"https://github.com/{o_r}", "added_by": "aggregator", "origin": f"gh:{o_r}",
+                    "harvested": "2026-12-01"}
+        store.write_source(self.repo, CS, [seed("bob/kit/pdf", "skill"), seed("old/plug/gone", "plugin"),
+                                           seed("carol/x/reviewer", "agent")])
+
+    def run_cs(self, **overrides):
+        pages = {"https://claudeskills.info/plugins/": CS_PLUGINS}
+        return webharvest.harvest_web(self.repo, CS, fetcher=CannedFetcher(pages, self.tmp / "canned"),
+                                      log=lambda *_: None, overrides=overrides)
+
+    def ids(self):
+        return {r["id"] for r in store.load_source(self.repo, CS)}
+
+    def test_a_run_of_some_sections_drops_only_in_them(self):
+        res = self.run_cs(sections=["plugins"], max_pages=1)     # the cap leaves the rest unread: nothing dropped
+        self.assertEqual((res["complete"], res["dropped"]), (False, 0))
+        self.assertIn(f"{CS}#old/plug/gone", self.ids())
+        self.assertIn("max_pages", sources.get(self.repo, CS)["status_note"])
+
+        res = self.run_cs(sections=["plugins"])
+        self.assertEqual(self.ids(), {f"{CS}#bob/kit/pdf", f"{CS}#carol/x/reviewer", f"{CS}#acme/tools/deployer"})
+        self.assertEqual((res["complete"], res["part"], res["dropped"], res["leads"]),
+                         (False, "sections plugins", 1, 0))                  # a plugin gone, no leads from a part
+        rec = sources.get(self.repo, CS)
+        self.assertEqual((rec["status"], rec["scans"][-1]["coverage"]), ("partial", "partial"))
+        self.assertIn("read only sections plugins", rec["status_note"])
+        self.assertFalse(sources.exists(self.repo, "gh:acme/tools"))
+
+        # the same narrowing written in the record, not given for one run, is just as partial
+        sources.set_fields(self.repo, CS, {"harvest_rules": {"adapter": "claudeskills", "sections": ["plugins"]}})
+        res = self.run_cs()
+        self.assertEqual((res["complete"], res["overrides"]), (False, {}))
+        self.assertIn(f"{CS}#bob/kit/pdf", self.ids())
+
+        with self.assertRaises(RegistryError):
+            self.run_cs(sections=["plugin"])                                   # a typo names no section
 
 
 class WebFindViewsTest(WebRunCase):

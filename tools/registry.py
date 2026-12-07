@@ -239,6 +239,10 @@ def _harvest_web(repo: Repo, sid: str, args) -> int:
         f"{res['seeds']} seeds, {res['new']} new records; {res['matched']} matched to harvested ingredients "
         f"({res['annotated']} updated); {res['leads']} new discovered sources; status {res['status']}")
     out(f"  requests {res['requests']}, from cache {res['cache_hits']}")
+    if res["part"]:
+        out(f"  partial run - read only {res['part']}: nothing outside it was dropped")
+    elif res["overrides"]:
+        out("  partial run - parameters set for this run only: nothing was dropped")
     for reason, n in sorted(res["skipped"].items()):
         out(f"  skipped {n}: {reason}")
     for r in res["refused"]:

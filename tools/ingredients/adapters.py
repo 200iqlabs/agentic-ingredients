@@ -188,6 +188,8 @@ def _pages(ctx: Ctx, base: str, keep) -> Iterator[tuple[int, str]]:
             return
         yield n, kept
         n += 1
+    # the cap ended the listing, not the site: what lies past it was not read
+    ctx.gaps.append(f"{base} read only up to page {max_pages} (max_pages)")
 
 
 def _fresh(ctx: Ctx, url: str, keep, empty) -> str:
@@ -233,6 +235,13 @@ def claudeskills(ctx: Ctx) -> Iterator[Item]:
     library page each. A section that yields nothing is a gap. MCP servers are out of scope."""
     ctx.method = "scrape"
     sections = _param_list(ctx, "sections", list(CS_SECTIONS))
+    unknown = [s for s in sections if s not in CS_SECTIONS]
+    if unknown:
+        raise RegistryError(f"claudeskills: unknown section(s) {', '.join(map(str, unknown))} (known: {', '.join(CS_SECTIONS)})")
+    if set(sections) != set(CS_SECTIONS):
+        # each section has its own kind, so the records of the sections read are told by kind
+        kinds = frozenset(CS_SECTIONS[s][2] for s in sections)
+        ctx.read_part("sections " + ", ".join(sections), covers=lambda r: r.get("kind") in kinds)
     repo_stars: dict[str, int] = {}
     sitemap: list[str] | None = None
     for section in sections:
@@ -598,6 +607,10 @@ def n8n_templates(ctx: Ctx) -> Iterator[Item]:
     templates in an AI category are taken; they live on n8n.io, so they are records, not seeds."""
     ctx.method = "scrape"
     wanted = [c.lower() for c in _param_list(ctx, "categories", ["AI"])]
+    if wanted != ["ai"]:
+        # the source is defined as the templates of the AI categories; another choice is not that whole,
+        # and a record does not say which category it came from - so such a run drops nothing
+        ctx.read_part("categories " + ", ".join(wanted))
     urls = sitemap_locs(ctx, "https://n8n.io/sitemap-workflows.xml")
     if ctx.params.get("newest_first", True):
         urls = list(reversed(urls))

@@ -14,6 +14,10 @@ adapter (adapters.py) and writes what it lists (docs/contract.md -> Web sources)
   with most items and stars - become `discovered` sources; the long tail stays visible only
   through the seeds' `origin`.
 
+Only a complete run - the whole source as its record defines it - drops records the site no longer
+lists. A run of some of the adapter's sections or categories, or with a parameter set for that run
+only (`--set`), is partial and drops nothing outside the part it read.
+
 Every run appends a `scans` entry and sets the status. Nothing an adapter reads is executed.
 """
 from __future__ import annotations
@@ -62,9 +66,17 @@ class Ctx:
     gaps: list = field(default_factory=list)      # what was not read and why (coverage stays partial)
     refused: list = field(default_factory=list)   # what the site refused (status, robots.txt)
     skipped: dict = field(default_factory=dict)   # reason -> count of entries not taken
+    part: str | None = None       # the run read only this part of the source ("sections plugins")
+    covers: Callable | None = None  # record -> True when it lies in that part; None: the adapter cannot tell
 
     def skip(self, reason: str, n: int = 1) -> None:
         self.skipped[reason] = self.skipped.get(reason, 0) + n
+
+    def read_part(self, part: str, covers: Callable | None = None) -> None:
+        """Declare that this run reads only part of the source (some of its sections or categories).
+        The run is then partial: it drops only earlier records `covers` says lie in that part - none when
+        the adapter cannot tell which records those are."""
+        self.part, self.covers = part, covers
 
 
 # --- matching items to records that are already in the registry -------------------------
@@ -239,8 +251,13 @@ def harvest_web(repo: Repo, sid: str, *, limit: int | None = None, fetcher=None,
             hosted += 1
         seeds.append(r)
 
-    complete = not (limit or ctx.gaps or ctx.refused)
-    written, dropped, removed = _write_own(repo, sid, seeds, complete, day)
+    # Complete = the whole source as its record defines it. A run of only some sections or categories, or
+    # with a parameter set for this run only (`--set`), is partial: it drops only what the adapter says lies
+    # in the part it read (a section's own kind), never a record outside it.
+    uncut = not (limit or ctx.gaps or ctx.refused)
+    complete = uncut and ctx.part is None and not overrides
+    covers = ctx.covers if uncut and ctx.part is not None else None
+    written, dropped, removed = _write_own(repo, sid, seeds, complete, day, covers)
     annotated = _annotate(repo, sid, matched, day)
     leads = _leads(repo, sid, list(items.values()), day) if complete or ctx.params.get("leads_when_partial") else []
 
@@ -257,13 +274,19 @@ def harvest_web(repo: Repo, sid: str, *, limit: int | None = None, fetcher=None,
         parts.append("refused: " + "; ".join(ctx.refused[:3]))
     if ctx.gaps:
         parts.append("not read: " + "; ".join(dict.fromkeys(ctx.gaps)))
+    narrowed = []
+    if ctx.part:
+        narrowed.append(f"read only {ctx.part}" + ("" if covers else ", nothing dropped"))
+    if overrides:
+        narrowed.append("parameters for this run only: " + ", ".join(f"{k}={v}" for k, v in overrides.items()))
+    parts += narrowed
     rec = src_mod.get(repo, sid)
     coverage = "full" if complete else ("sample" if limit else "partial")
     rec.setdefault("scans", []).append({
         "on": day, "method": ctx.method, "coverage": coverage, "found": len(seeds), "listed": listed,
         "new": written, "matched": len(matched), "by": f"registry.py harvest ({name})", "note": ", ".join(parts)})
     if not complete:
-        why = ctx.refused[:1] + list(dict.fromkeys(ctx.gaps))[:2]
+        why = ctx.refused[:1] + list(dict.fromkeys(ctx.gaps))[:2] + [f"the run of {day} {n}" for n in narrowed[:1]]
         rec["status"], rec["status_note"] = "partial", clean("; ".join(why), 300)
     elif seeds:
         rec["status"], rec["status_note"] = "harvested", ""
@@ -278,15 +301,18 @@ def harvest_web(repo: Repo, sid: str, *, limit: int | None = None, fetcher=None,
             "hosted": hosted, "new": written, "matched": len(matched), "annotated": annotated,
             "leads": len(leads), "dropped": dropped, "removed_kept": removed, "skipped": ctx.skipped,
             "refused": ctx.refused, "gaps": list(dict.fromkeys(ctx.gaps)), "status": rec["status"],
-            "requests": getattr(fetcher, "requests", 0), "cache_hits": getattr(fetcher, "cache_hits", 0)}
+            "requests": getattr(fetcher, "requests", 0), "cache_hits": getattr(fetcher, "cache_hits", 0),
+            "complete": complete, "part": ctx.part, "overrides": dict(overrides or {})}
 
 
-def _write_own(repo: Repo, sid: str, fresh: list[dict], complete: bool, day: str) -> tuple[int, int, int]:
+def _write_own(repo: Repo, sid: str, fresh: list[dict], complete: bool, day: str,
+               covers: Callable | None = None) -> tuple[int, int, int]:
     """Seeds and hosted items into the aggregator's own file; curated fields survive.
 
-    A complete run drops what the site no longer lists (curated ones are kept, marked removed);
-    a trial or partial run only adds and refreshes. Records written by `ingredient import`
-    (paid kits found by hand) are never touched.
+    A complete run drops what the site no longer lists (curated ones are kept, marked removed); a run
+    of part of the source drops only records `covers` places in that part; a trial or other partial run
+    only adds and refreshes. Records written by `ingredient import` (paid kits found by hand) are
+    never touched.
     """
     old = {r["id"]: r for r in store.load_source(repo, sid)}
     out: dict[str, dict] = {}
@@ -302,7 +328,7 @@ def _write_own(repo: Repo, sid: str, fresh: list[dict], complete: bool, day: str
     for iid, o in old.items():
         if iid in out:
             continue
-        if o.get("added_by") == "import" or not complete:
+        if o.get("added_by") == "import" or not (complete or (covers is not None and covers(o))):
             out[iid] = o
         elif any(k in o for k in store.CURATED) or o.get("domains_by") == "curated":
             o["removed"] = o.get("removed") or day
