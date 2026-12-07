@@ -105,6 +105,26 @@ class DedupeValidateViewsTest(HarvestCase):
         self.assertTrue((self.root / "LEDGER.md").exists())
         self.assertTrue((self.root / "catalog/kinds/skill.md").exists())
 
+        # copies inside the same repository: the canonical path is the original, whatever the id order
+        recs = [r for r in store.load_source(self.repo, SID) if r["id"] != f"{SID}#vendor/pdf"]
+        pdf = next(r for r in recs if r["id"].endswith("#skills/pdf"))
+        same = {"popularity": {"stars": 7, "as_of": "2026-12-06"}}
+        extra = [dict(pdf, id=f"{SID}#{p}", path=p, **same) for p in
+                 (".claude/skills/pdf", "backup/skills/pdf", "skills-old/pdf")]
+        extra.append(dict(pdf, id=f"{SID}#plugins/review/skills/pdf", path="plugins/review/skills/pdf",
+                          part_of=f"{SID}#plugins/review", **same))
+        store.write_source(self.repo, SID, recs + extra)
+        dedupe.dedupe(self.repo)
+        for p in (".claude/skills/pdf", "backup/skills/pdf", "skills-old/pdf", "plugins/review/skills/pdf"):
+            self.assertEqual(self_get(self.repo, f"{SID}#{p}")["duplicate_of"], f"{SID}#skills/pdf", p)
+        self.assertNotIn("duplicate_of", self_get(self.repo, f"{SID}#skills/pdf"))
+        # without the top-level folder: the plugin's copy beats the harness copy and the backup
+        store.write_source(self.repo, SID, [r for r in store.load_source(self.repo, SID) if r["id"] != pdf["id"]])
+        dedupe.dedupe(self.repo)
+        for p in (".claude/skills/pdf", "backup/skills/pdf", "skills-old/pdf"):
+            self.assertEqual(self_get(self.repo, f"{SID}#{p}")["duplicate_of"], f"{SID}#plugins/review/skills/pdf", p)
+        views.write(self.repo)
+
         (self.root / "LEDGER.md").write_text("edited by hand\n", encoding="utf-8")
         recs = store.load_source(self.repo, SID)
         recs[0]["kind"] = "gadget"
