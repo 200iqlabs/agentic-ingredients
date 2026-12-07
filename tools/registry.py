@@ -325,6 +325,18 @@ def cmd_index(repo: Repo, args) -> int:
     return 0
 
 
+def cmd_publish_index(repo: Repo, args) -> int:
+    from tools.ingredients import release
+    res = release.publish(repo, dry_run=args.dry_run, log=out)
+    return 1 if res["problems"] else 0
+
+
+def cmd_fetch_index(repo: Repo, args) -> int:
+    from tools.ingredients import release
+    release.fetch(repo, force=args.force, log=out)
+    return 0
+
+
 def cmd_find(repo: Repo, args) -> int:
     results, warnings = search.find(repo, args.query, kind=args.kind, domain=args.domain,
                                     platform=args.platform, pricing=args.pricing, top=args.top,
@@ -483,6 +495,13 @@ def build_parser() -> argparse.ArgumentParser:
     v.set_defaults(func=cmd_validate)
     sub.add_parser("views", help="regenerate LEDGER.md and catalog/").set_defaults(func=cmd_views)
     sub.add_parser("index", help="build or refresh the vector index").set_defaults(func=cmd_index)
+    pi = sub.add_parser("publish-index", help="publish the index as a GitHub Release of the registry - a person's "
+                                              "act; --dry-run checks and packs but sends nothing")
+    pi.add_argument("--dry-run", action="store_true", help="check, pack and show what would be sent; send nothing")
+    pi.set_defaults(func=cmd_publish_index)
+    fi = sub.add_parser("fetch-index", help="download the newest published index built with this station's model")
+    fi.add_argument("--force", action="store_true", help="replace the local index even when it is newer")
+    fi.set_defaults(func=cmd_fetch_index)
 
     f = sub.add_parser("find", help="semantic search")
     f.add_argument("query")

@@ -43,6 +43,17 @@ paths:
   embed_cache: .cache/embeddings.sqlite
   clones: .cache/clones
 
+index_release:
+  # The computed index as a file of a GitHub Release of this repository (docs/contract.md -> Embeddings
+  # and search): `publish-index` - a person's act - creates the release, `fetch-index` downloads the
+  # newest one built with the station's model. Two files per release: the gzip archive and its manifest.
+  repo: 200iqlabs/agentic-ingredients
+  tag_prefix: index-
+  archive: ingredients.sqlite.gz
+  manifest: index-manifest.json
+  # The public API, read without a key when `gh` is missing or not logged in.
+  api: https://api.github.com
+
 limits:
   description_chars: 1000
   # Files above this size are skipped by the harvester (never read).

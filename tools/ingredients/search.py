@@ -1,8 +1,16 @@
-"""The vector index (`index/ingredients.sqlite`, outside git) and semantic search over it."""
+"""The vector index (`index/ingredients.sqlite`, outside git) and semantic search over it.
+
+The index says what it reflects in its `meta` table: the model tag, a fingerprint of ingredients/ on the
+station that built it (`files`), and - station-independent - the commit checked out (`commit`), the git
+tree of ingredients/ when it had no uncommitted change (`ingredients_tree`) and when it was computed
+(`built`). An index downloaded with `fetch-index` is current wherever ingredients/ has that same tree.
+"""
 from __future__ import annotations
 
+import datetime as _dt
 import hashlib
 import sqlite3
+import subprocess
 import time
 from pathlib import Path
 
@@ -45,12 +53,69 @@ def _bar(items: list[str] | None) -> str:
 
 
 def files_digest(repo: Repo) -> str:
-    """A fingerprint of ingredients/ from file names, sizes and times - no file is read."""
+    """A fingerprint of ingredients/ from file names, sizes and times - no file is read. It holds only on
+    the station that computed it (times differ elsewhere); `checkout_state` is the portable one."""
     h = hashlib.sha256()
     for path in store.files(repo):
         st = path.stat()
         h.update(f"{path.relative_to(repo.root).as_posix()}|{st.st_size}|{st.st_mtime_ns}\n".encode())
     return h.hexdigest()
+
+
+def git(repo: Repo, *args: str) -> str | None:
+    """Output of a git command in the registry's checkout; None when git is missing or the command fails."""
+    try:
+        res = subprocess.run(["git", "-C", str(repo.root), *args], capture_output=True, text=True,
+                             encoding="utf-8", timeout=120)
+    except (OSError, subprocess.TimeoutExpired):
+        return None
+    # only the trailing newline goes: `status --porcelain` lines begin with a meaningful space
+    return res.stdout.rstrip("\r\n") if res.returncode == 0 else None
+
+
+def checkout_state(repo: Repo) -> dict:
+    """The commit checked out here and the git tree of ingredients/ - the tree only while ingredients/ has
+    no uncommitted or untracked change, so it names exactly the records an index built now reflects.
+    Both None when the registry root is not the top of a git checkout."""
+    top = git(repo, "rev-parse", "--show-toplevel")
+    if not top or Path(top).resolve() != repo.root.resolve():
+        return {"commit": None, "tree": None}
+    rel = repo.config["paths"]["ingredients"]
+    commit = git(repo, "rev-parse", "HEAD")
+    tree = git(repo, "rev-parse", f"HEAD:{rel}") if commit else None
+    changed = git(repo, "status", "--porcelain", "--untracked-files=all", "--", rel)
+    return {"commit": commit, "tree": tree if changed == "" else None}
+
+
+def utc_now() -> str:
+    return _dt.datetime.now(_dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def read_meta(path: Path) -> dict:
+    """The `meta` table of an index file, opened read-only; {} when there is no file or no table."""
+    if not path.exists():
+        return {}
+    try:
+        db = sqlite3.connect(path.resolve().as_uri() + "?mode=ro", uri=True)
+        try:
+            return dict(db.execute("SELECT key, value FROM meta"))
+        finally:
+            db.close()
+    except sqlite3.Error:
+        return {}
+
+
+def is_current(repo: Repo, meta: dict) -> bool:
+    """Does the index reflect ingredients/ as it is now? The station's own fingerprint first (fast), then
+    the git tree - which also holds for an index computed on another station."""
+    if meta.get("files") and meta["files"] == files_digest(repo):
+        return True
+    tree = meta.get("ingredients_tree")
+    return bool(tree) and checkout_state(repo)["tree"] == tree
+
+
+FETCH_HINT = ("download the published one: tools/py tools/registry.py fetch-index "
+              "(computing it here takes about two hours: tools/py tools/registry.py index)")
 
 
 def open_index(path: Path) -> sqlite3.Connection:
@@ -80,6 +145,7 @@ def build(repo: Repo, embedder=None, log=print) -> dict:
     embedder = embedder or Ollama(repo)
     embedder.check()
     t0 = time.perf_counter()
+    state = checkout_state(repo)   # read before the records, so it never names a newer tree than they are
     db = open_index(repo.path("index"))
     row = db.execute("SELECT value FROM meta WHERE key = 'model'").fetchone()
     if row and row[0] != embedder.model:
@@ -123,8 +189,9 @@ def build(repo: Repo, embedder=None, log=print) -> dict:
             updates.append((*fields, iid))
     db.executemany(f"INSERT OR REPLACE INTO items VALUES ({','.join('?' * (len(COLUMNS) + 3))})", new_rows)
     db.executemany("UPDATE items SET " + ", ".join(f"{c}=?" for c in COLUMNS) + " WHERE id=?", updates)
-    db.execute("INSERT OR REPLACE INTO meta VALUES ('model', ?)", (embedder.model,))
-    db.execute("INSERT OR REPLACE INTO meta VALUES ('files', ?)", (files_digest(repo),))
+    db.executemany("INSERT OR REPLACE INTO meta VALUES (?, ?)", [
+        ("model", embedder.model), ("files", files_digest(repo)), ("commit", state["commit"] or ""),
+        ("ingredients_tree", state["tree"] or ""), ("built", utc_now())])
     db.commit()
     db.close()
     return {"records": len(texts), "embedded": len(todo), "removed": len(stale),
@@ -137,20 +204,22 @@ def find(repo: Repo, query: str, *, kind=None, domain=None, platform=None, prici
     """Return (results, warnings)."""
     path = repo.path("index")
     if not path.exists():
-        raise RegistryError("no index yet - build it: tools/py tools/registry.py index")
+        raise RegistryError("no index yet - " + FETCH_HINT)
     embedder = embedder or Ollama(repo)
     db = open_index(path)
     try:
-        row = db.execute("SELECT value FROM meta WHERE key = 'model'").fetchone()
-        if not row:
-            raise RegistryError("the index is empty - build it: tools/py tools/registry.py index")
-        if row[0] != embedder.model:
-            raise RegistryError(f"the index was built with {row[0]}, this station uses {embedder.model}; "
-                                "vectors of two models are never compared. Rebuild: tools/py tools/registry.py index")
+        meta = dict(db.execute("SELECT key, value FROM meta"))
+        if not meta.get("model"):
+            raise RegistryError("the index is empty - " + FETCH_HINT)
+        if meta["model"] != embedder.model:
+            raise RegistryError(f"the index was built with {meta['model']}, this station uses {embedder.model}; "
+                                "vectors of two models are never compared. Download one built with "
+                                f"{embedder.model}: tools/py tools/registry.py fetch-index, or rebuild: "
+                                "tools/py tools/registry.py index")
         warnings = []
-        stored = db.execute("SELECT value FROM meta WHERE key = 'files'").fetchone()
-        if not stored or stored[0] != files_digest(repo):
-            warnings.append("the index is older than ingredients/ - refresh it: tools/py tools/registry.py index")
+        if not is_current(repo, meta):
+            warnings.append("the index is older than ingredients/ - refresh it: tools/py tools/registry.py index "
+                            "(embeds only the records whose text changed)")
         where, args = [], []
         for col, val in (("kind", kind), ("pricing", pricing)):
             if val:

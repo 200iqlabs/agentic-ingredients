@@ -87,13 +87,15 @@ def main() -> int:
     except (urllib.error.URLError, OSError):
         print(f"  No Ollama server at {url}. Install Ollama (https://ollama.com/download), then start it: ollama serve")
         print("  Searching (`find`, `index`, `classify`) needs it; everything else works without it.")
+        print("  The search index itself can be downloaded already: tools/py tools/registry.py fetch-index")
         return 0
     if model in tags or f"{model}:latest" in tags:
         print(f"  Ollama answers, model {model} is present")
     else:
         print(f"  Ollama answers, but model {model} is not on this station. Pull it: ollama pull {model}")
         print("  (or name a tag you have in config.local.yaml - embedding: / model: <tag>; present: " + ", ".join(sorted(t for t in tags if t)) + ")")
-    print("Ready. Next: tools/py tools/registry.py index")
+    print("Ready. Next: tools/py tools/registry.py fetch-index - downloads the published search index "
+          "(computing it here takes about two hours: tools/py tools/registry.py index)")
     return 0
 
 

@@ -12,9 +12,9 @@ Wiążący projekt — co jest rekordem, gdzie leży, jakie słowa są dozwolone
 | Zapytanie, które wykonaliśmy | `searches/RRRR-MM.jsonl` — jedna linia na zapytanie | `registry.py search-log …` |
 | Składnik | `ingredients/` — jeden plik JSONL na źródło, jedna linia na składnik | `registry.py harvest` i `registry.py ingredient …` |
 | Słowniki (rodzaje, dziedziny, platformy, typy i statusy źródeł) | `taxonomy.yaml` | ręcznie, w commicie z pierwszym rekordem, który używa nowej wartości |
-| Ustawienia (model, szablony tekstu, ścieżki, limity) | `config.yaml` | ręcznie |
+| Ustawienia (model, szablony tekstu, ścieżki, limity, miejsce publikacji indeksu) | `config.yaml` | ręcznie |
 | `LEDGER.md`, `catalog/` | generowane — **nie edytuj ręcznie** | `registry.py views` |
-| `index/` | generowany, poza gitem | `registry.py index` |
+| `index/` | generowany, poza gitem | pobierany przez `registry.py fetch-index`, odświeżany przez `registry.py index` |
 
 Wszystkie polecenia niżej wydajesz w korzeniu repozytorium; na Windowsie w Git Bash.
 
@@ -33,14 +33,15 @@ ollama serve                                   # serwer, jeśli nie działa w tl
 ollama pull embeddinggemma-2:270m-q8_0-text    # model z config.yaml, ok. 290 MB
 ```
 
-Stacja, która ma inny wariant tego modelu, może go wskazać na stałe w pliku stacji `config.local.yaml` w korzeniu repo (poza gitem; `embedding:` → `model: embeddinggemma-2:270m-bf16-text` na Macu) albo jednorazowo zmienną `INGREDIENTS_EMBED_MODEL`, która ma pierwszeństwo. Indeks zbudowany jednym znacznikiem nie jest porównywany z zapytaniem liczonym innym — `find` wtedy odmawia i mówi, żeby przebudować indeks.
+Stacja, która ma inny wariant tego modelu, może go wskazać na stałe w pliku stacji `config.local.yaml` w korzeniu repo (poza gitem; `embedding:` → `model: embeddinggemma-2:270m-bf16-text` na Macu) albo jednorazowo zmienną `INGREDIENTS_EMBED_MODEL`, która ma pierwszeństwo. Indeks zbudowany jednym znacznikiem nie jest porównywany z zapytaniem liczonym innym — `find` wtedy odmawia i mówi, żeby pobrać indeks policzony tym znacznikiem albo przebudować go; `fetch-index` pobiera tylko wydanie z modelem stacji, więc stacja z innym wariantem modelu niż opublikowany liczy indeks sama.
 
 ## Jak szukać
 
-Najpierw zbuduj albo odśwież indeks (przelicza tylko rekordy, których tekst się zmienił):
+Najpierw pobierz opublikowany indeks i odśwież go — `index` przelicza tylko rekordy, których tekst zmienił się od commitu, z którego indeks policzono (więcej: *Skąd się bierze indeks*):
 
 ```bash
-tools/py tools/registry.py index
+tools/py tools/registry.py fetch-index   # najnowszy opublikowany indeks dla modelu tej stacji
+tools/py tools/registry.py index         # dolicza to, co zmieniło się od tamtego commitu
 ```
 
 Potem opisz potrzebę:
@@ -136,9 +137,15 @@ tools/py tools/registry.py ingredient set "gh:anthropics/skills#skills/pdf" \
   --summary "Fills PDF forms and extracts text." --tags pdf,forms --review tried --by przemek
 ```
 
-## Jak przebudować indeks
+## Skąd się bierze indeks
 
-Indeks (`index/ingredients.sqlite`) jest pochodny i leży poza gitem; `tools/py tools/registry.py index` buduje go od zera na nowej stacji albo po zmianie modelu i odświeża przyrostowo po każdej zmianie w `ingredients/`. Wektory są też w pamięci podręcznej `.cache/embeddings.sqlite`, więc ten sam tekst nie jest liczony dwa razy. Na MacBooku z M1 pełne przeliczenie 13 561 rekordów trwało 508 s (ok. 37 s na 1000), odświeżenie bez zmian ok. 1 s, a jedno zapytanie `find` ok. 0,5 s.
+Indeks (`index/ingredients.sqlite`, ok. 500 MB) jest pochodny i leży poza gitem. Policzenie go od zera dla dzisiejszych ok. 123 tys. rekordów trwa ok. 2 godzin, więc liczy go jedna stacja, a osoba publikuje go jako plik wydania (GitHub Release) tego repozytorium; pozostałe stacje go pobierają.
+
+**Pobranie** — `tools/py tools/registry.py fetch-index` bierze najnowsze wydanie `index-*`, którego manifest ma ten sam model co stacja (`config.yaml` albo `config.local.yaml`), sprawdza rozmiar i sha256 archiwum i rozpakowanego pliku, podmienia indeks w jednym kroku i mówi, z jakiego commitu rejestru go policzono. Czyta przez `gh`, gdy jest zainstalowany i zalogowany, a bez niego przez publiczne API GitHuba, bez klucza (limit 60 zapytań na godzinę z jednego adresu; jedno pobranie to jedno zapytanie). Indeksu lokalnego, który jest nowszy niż wydanie — policzonego z późniejszego commitu albo później — nie nadpisuje; `--force` nadpisuje. Gdy `ingredients/` na stacji jest takie jak w tamtym commicie, indeks od razu jest gotowy; gdy się różni, `tools/py tools/registry.py index` dolicza tylko rekordy, których tekst się zmienił (potrzebuje Ollamy).
+
+**Publikacja** — `tools/py tools/registry.py publish-index` to akt osoby: wydanie jest publiczne. Polecenie odmawia, gdy indeks jest starszy niż `ingredients/`, gdy w repozytorium są niezacommitowane zmiany albo gdy HEAD nie jest jeszcze na originie (manifest wskazywałby commit, którego nikt inny nie ma), i mówi, co zrobić. Pakuje zwartą kopię indeksu gzipem, pisze manifest (model, wymiar wektorów, liczba rekordów, commit i drzewo `ingredients/`, z których go policzono, daty, rozmiary i sha256) i tworzy wydanie `index-RRRRMMDD-<krótki hash>` z dwoma plikami poleceniem `gh release create`. `--dry-run` robi wszystko poza wysłaniem: sprawdza, pakuje, pokazuje manifest, rozmiar archiwum i polecenie, które by wykonało.
+
+Od zera, na nowej stacji bez wydania dla jej modelu albo po zmianie modelu, indeks liczy `tools/py tools/registry.py index`. Wektory są też w pamięci podręcznej `.cache/embeddings.sqlite`, więc ten sam tekst nie jest liczony dwa razy. Na MacBooku z M1 pełne przeliczenie 13 561 rekordów trwało 508 s (ok. 37 s na 1000), odświeżenie bez zmian ok. 1 s, a jedno zapytanie `find` ok. 0,5 s.
 
 ## Testy
 
