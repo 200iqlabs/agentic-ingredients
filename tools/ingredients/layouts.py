@@ -342,14 +342,18 @@ def _gh_repo_from(value: str) -> str | None:
     return f"{owner}/{name}"
 
 
-def scan(root: Path, limits: dict, rules: Rules | None = None, *, mine_links: bool = False) -> Found:
-    """Recognise ingredients in a checked-out tree. Paths are POSIX, relative to root."""
+def scan(root: Path, limits: dict, rules: Rules | None = None, *, mine_links: bool = False,
+         symlinks: frozenset[str] = frozenset()) -> Found:
+    """Recognise ingredients in a checked-out tree. Paths are POSIX, relative to root. `symlinks`: paths
+    the commit stores as links - skipped like links in the tree, also where the checkout made them files."""
     rules = rules or Rules()
     max_bytes, dlim, hmin = limits["max_file_bytes"], limits["description_chars"], limits["hash_min_bytes"]
     found = Found()
     rels: dict[str, Path] = {}
     for p in walk(root):
         rel = _rel(root, p)
+        if rel in symlinks:
+            continue
         if (rules.include and not rules.match(rules.include, rel)) or rules.match(rules.exclude, rel) \
                 or is_fixture(rel):
             found.excluded += 1

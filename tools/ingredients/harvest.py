@@ -48,6 +48,21 @@ def clone(url: str, dest: Path, timeout: int, cwd: Path) -> tuple[str, str]:
     return sha, branch or "HEAD"
 
 
+def symlinks(dest: Path, timeout: int, cwd: Path) -> frozenset[str]:
+    """Paths the clone's commit stores as symbolic links (mode 120000). On macOS and Linux they are
+    links in the checkout and the scan skips them; on Windows git checks them out as plain files that
+    hold the link's target (core.symlinks=false), so only the commit tells them apart."""
+    res = git(["--git-dir", str(dest / ".git"), "ls-tree", "-r", "-z", "HEAD"], timeout, cwd)
+    if res.returncode != 0:
+        raise RegistryError(f"git ls-tree in {dest.name} failed: {res.stderr.decode('utf-8', 'replace').strip()}")
+    links = set()
+    for entry in res.stdout.split(b"\0"):
+        head, _, path = entry.partition(b"\t")
+        if head.startswith(b"120000 "):
+            links.add(path.decode("utf-8", "replace"))
+    return frozenset(links)
+
+
 def github_meta(owner_repo: str) -> dict:
     """Stars, license and description of a GitHub repository; {} when unavailable."""
     data = None
@@ -194,7 +209,8 @@ def harvest(repo: Repo, sid: str, *, clone_url: str | None = None,
     dest = repo.path("clones") / sid[3:].replace("/", "__")
     log(f"{sid}: cloning ...")
     sha, branch = clone(clone_url or base_url, dest, repo.limit("clone_timeout_s"), repo.root)
-    found = scan(dest, repo.config["limits"], rules, mine_links=rec.get("type") == "awesome-list")
+    found = scan(dest, repo.config["limits"], rules, mine_links=rec.get("type") == "awesome-list",
+                 symlinks=symlinks(dest, 60, repo.root))
     has_submodules = (dest / ".gitmodules").is_file()
     day = today()
 
