@@ -20,7 +20,7 @@ Wszystkie polecenia niżej wydajesz w korzeniu repozytorium; na Windowsie w Git 
 
 ## Przygotowanie stacji
 
-Potrzebny jest Python 3.10 lub nowszy i Ollama.
+Potrzebny jest Python 3.10 lub nowszy i Ollama. Na Debianie i Ubuntu (także w WSL) Python bez pakietu `python3-venv` nie zrobi środowiska — `setup.py` to sprawdza i mówi, co doinstalować: `sudo apt install python3-venv`.
 
 ```bash
 tools/py tools/setup.py
