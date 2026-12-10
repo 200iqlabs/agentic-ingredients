@@ -235,7 +235,8 @@ def publish(repo: Repo, *, dry_run: bool = False, log: Callable = print, runner=
             log("    " + line)
         result = {"tag": tag, "manifest": manifest, "command": cmd, "problems": problems, "published": False}
         if dry_run:
-            shown = [c.replace(str(work), (Path(rel_index).parent / ".publish").as_posix()) for c in cmd]
+            shown_dir = (Path(rel_index).parent / ".publish").as_posix()   # "/" on Windows too
+            shown = [f"{shown_dir}/{Path(c).name}" if c in (str(archive), str(mpath)) else c for c in cmd]
             log("dry run - nothing sent. Would run:")
             log("  " + shlex.join(shown))
             if problems:
