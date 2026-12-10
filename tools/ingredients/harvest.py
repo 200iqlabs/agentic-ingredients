@@ -17,7 +17,7 @@ from typing import Callable
 
 from . import sources as src_mod
 from . import store
-from .core import RegistryError, Repo, ingredients_file, source_file, today
+from .core import RegistryError, Repo, ingredients_file, remove_tree, source_file, today
 from .layouts import Rules, clean, scan, under
 
 AGGREGATOR_TYPES = {"aggregator", "marketplace", "awesome-list", "registry"}
@@ -36,7 +36,7 @@ def git(args: list[str], timeout: int, cwd: Path) -> subprocess.CompletedProcess
 def clone(url: str, dest: Path, timeout: int, cwd: Path) -> tuple[str, str]:
     """Fresh shallow clone; returns (commit sha, branch name)."""
     if dest.exists():
-        shutil.rmtree(dest)
+        remove_tree(dest)
     dest.parent.mkdir(parents=True, exist_ok=True)
     res = git(["clone", "--depth", "1", "--no-recurse-submodules", "--single-branch", "--quiet",
                url, str(dest)], timeout, cwd)

@@ -13,7 +13,7 @@ import unittest
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
-from tools.ingredients.core import Repo, dump_yaml, load_yaml
+from tools.ingredients.core import Repo, dump_yaml, load_yaml, remove_tree
 
 REAL_ROOT = Path(__file__).resolve().parents[2]
 FAKE_MODEL = "fake-embed:test"
@@ -101,7 +101,10 @@ class RegistryCase(unittest.TestCase):
                 os.environ.pop(k, None)
             else:
                 os.environ[k] = v
-        shutil.rmtree(self.tmp, ignore_errors=True)
+        try:
+            remove_tree(self.tmp)               # clones hold read-only git objects, which Windows keeps otherwise
+        except OSError:
+            shutil.rmtree(self.tmp, ignore_errors=True)
 
     def use_ollama(self, server: FakeOllama):
         cfg = load_yaml(self.root / "config.yaml")
