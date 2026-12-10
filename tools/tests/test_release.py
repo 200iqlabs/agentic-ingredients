@@ -109,7 +109,7 @@ class ReleaseCase(RegistryCase):
         git(self.root, "add", "-A")
         git(self.root, "commit", "-q", "-m", "registry")
         self.origin = self.tmp / "origin.git"
-        git(self.tmp, "init", "-q", "--bare", str(self.origin))
+        git(self.tmp, "init", "-q", "--bare", "-b", "main", str(self.origin))  # HEAD main, whatever init.defaultBranch says
         git(self.root, "remote", "add", "origin", str(self.origin))
         git(self.root, "push", "-q", "origin", "main")
         search.build(self.repo, log=quiet)
