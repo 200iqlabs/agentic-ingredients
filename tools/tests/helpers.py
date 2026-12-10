@@ -145,10 +145,18 @@ def make_upstream(base: Path) -> Path:
     write(up / "big/agents/huge.md", "---\nname: huge\ndescription: too big\n---\n" + "x" * 2_000_000)
     outside = base / "secret.txt"
     write(outside, "---\nname: leak\ndescription: must never be read\n---\n")
-    (up / "commands").mkdir(parents=True, exist_ok=True)
-    os.symlink(outside, up / "commands" / "leak.md")
     env = dict(os.environ, GIT_AUTHOR_NAME="t", GIT_AUTHOR_EMAIL="t@e", GIT_COMMITTER_NAME="t",
                GIT_COMMITTER_EMAIL="t@e")
-    for cmd in (["git", "init", "-q", "-b", "main"], ["git", "add", "-A"], ["git", "commit", "-q", "-m", "init"]):
-        subprocess.run(cmd, cwd=up, check=True, env=env, capture_output=True)
+
+    def run(*cmd: str, stdin: bytes | None = None) -> str:
+        return subprocess.run(cmd, cwd=up, check=True, env=env, capture_output=True, input=stdin).stdout.decode().strip()
+
+    run("git", "init", "-q", "-b", "main")
+    run("git", "add", "-A")
+    # commands/leak.md: a symbolic link to a file outside the repository. Written into the index directly
+    # (mode 120000, what `git add` stores for a link): os.symlink needs Developer Mode on Windows. A clone
+    # makes it a link on macOS and Linux and, with core.symlinks=false, a plain file on Windows.
+    blob = run("git", "hash-object", "-w", "--stdin", stdin=outside.as_posix().encode())
+    run("git", "update-index", "--add", "--cacheinfo", f"120000,{blob},commands/leak.md")
+    run("git", "commit", "-q", "-m", "init")
     return up
