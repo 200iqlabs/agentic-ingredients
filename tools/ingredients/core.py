@@ -8,6 +8,9 @@ import datetime as _dt
 import json
 import os
 import re
+import shutil
+import stat
+import sys
 from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any, Iterable
@@ -84,6 +87,22 @@ def write_text(path: Path, text: str) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     with open(path, "w", encoding="utf-8", newline="\n") as fh:
         fh.write(text)
+
+
+def remove_tree(path: Path) -> None:
+    """shutil.rmtree that also deletes read-only files: git writes its objects read-only, and Windows
+    refuses to delete a read-only file, so a second harvest of a cloned source would fail there."""
+    def make_writable(func, p, exc):
+        exc = exc if isinstance(exc, BaseException) else exc[1]   # onexc gets the error, onerror exc_info
+        if not isinstance(exc, PermissionError):
+            raise exc
+        os.chmod(p, os.stat(p).st_mode | stat.S_IWRITE)
+        func(p)
+
+    if sys.version_info >= (3, 12):
+        shutil.rmtree(path, onexc=make_writable)
+    else:
+        shutil.rmtree(path, onerror=make_writable)
 
 
 # --- JSONL ------------------------------------------------------------------------------
