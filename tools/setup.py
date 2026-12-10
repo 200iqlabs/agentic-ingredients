@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import json
 import os
+import shutil
 import subprocess
 import sys
 import urllib.error
@@ -52,11 +53,18 @@ def main() -> int:
     py = venv_python()
     if py is None:
         try:
-            import venv  # noqa: F401  (Debian/Ubuntu ship python3 without it)
+            # Debian/Ubuntu ship python3 with `venv` but without `ensurepip`: `-m venv` would then fail
+            # half-way and leave a .venv without pip, which tools/py would start from then on
+            import ensurepip  # noqa: F401
+            import venv  # noqa: F401
         except ImportError:
-            print("  The interpreter has no `venv` module. On Debian/Ubuntu: sudo apt install python3-venv")
+            print("  This Python cannot make an environment with pip (no `venv` or `ensurepip` module). "
+                  "On Debian/Ubuntu: sudo apt install python3-venv")
             return 1
+        made = not VENV.exists()
         if run([sys.executable, "-m", "venv", str(VENV)]) != 0:
+            if made:
+                shutil.rmtree(VENV, ignore_errors=True)  # no half-made .venv for tools/py to pick
             print("  Could not create .venv (on Debian/Ubuntu: sudo apt install python3-venv python3-pip)")
             return 1
         py = venv_python()
@@ -65,6 +73,13 @@ def main() -> int:
             return 1
     else:
         print(f"  {VENV.name}/ exists")
+        if subprocess.run([str(py), "-m", "pip", "--version"], capture_output=True).returncode != 0:
+            # made without pip - e.g. by an earlier run on Debian/Ubuntu before python3-venv was installed
+            print("  .venv has no pip - adding it")
+            if run([str(py), "-m", "ensurepip", "--default-pip"]) != 0:
+                print("  This Python cannot add pip (no `ensurepip`). On Debian/Ubuntu: sudo apt install "
+                      "python3-venv, then run setup again - or delete .venv/ and run it again")
+                return 1
     if run([str(py), "-m", "pip", "install", "--quiet", "--disable-pip-version-check",
             "-r", str(ROOT / "requirements.txt")]) != 0:
         print("  pip install failed - see the message above")
