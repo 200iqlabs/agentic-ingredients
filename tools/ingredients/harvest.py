@@ -52,8 +52,11 @@ def symlinks(dest: Path, timeout: int, cwd: Path) -> frozenset[str]:
     """Paths the clone's commit stores as symbolic links (mode 120000). On macOS and Linux they are
     links in the checkout and the scan skips them; on Windows git checks them out as plain files that
     hold the link's target (core.symlinks=false), so only the commit tells them apart."""
-    res = git(["--git-dir", str(dest / ".git"), "ls-tree", "-r", "-z", "HEAD"], timeout, cwd)
+    gitdir = ["--git-dir", str(dest / ".git")]
+    res = git(gitdir + ["ls-tree", "-r", "-z", "HEAD"], timeout, cwd)
     if res.returncode != 0:
+        if git(gitdir + ["rev-parse", "--verify", "--quiet", "HEAD"], timeout, cwd).returncode != 0:
+            return frozenset()  # an empty repository: no commit, nothing checked out, nothing to skip
         raise RegistryError(f"git ls-tree in {dest.name} failed: {res.stderr.decode('utf-8', 'replace').strip()}")
     links = set()
     for entry in res.stdout.split(b"\0"):

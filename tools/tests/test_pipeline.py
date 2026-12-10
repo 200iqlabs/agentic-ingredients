@@ -5,6 +5,7 @@ import contextlib
 import io
 import json
 import os
+import subprocess
 import unittest
 
 from tools import registry
@@ -35,6 +36,15 @@ class HarvestCase(RegistryCase):
 
 
 class HarvestTest(HarvestCase):
+    def test_symlinks_named_by_the_commit_and_none_in_an_empty_repository(self):
+        dest = self.tmp / "clone"
+        harvest.clone(str(self.upstream), dest, 60, self.root)
+        self.assertEqual(harvest.symlinks(dest, 60, self.root), {"commands/leak.md"})
+        empty = self.tmp / "empty"
+        subprocess.run(["git", "init", "-q", "-b", "main", str(empty)], check=True, capture_output=True)
+        harvest.clone(str(empty), self.tmp / "empty-clone", 60, self.root)   # no commit yet: nothing to skip
+        self.assertEqual(harvest.symlinks(self.tmp / "empty-clone", 60, self.root), frozenset())
+
     def test_recognises_layouts(self):
         res = self.run_harvest()
         recs = self.records()
