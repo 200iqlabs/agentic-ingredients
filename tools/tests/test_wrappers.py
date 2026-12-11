@@ -2,7 +2,7 @@
 
 Each test copies the wrapper into a temporary repository root, so whether `.venv/` exists is up to the test,
 not to the station. The cmd tests run only on Windows, the PowerShell tests wherever `pwsh` or `powershell`
-is installed.
+is installed - Windows PowerShell 5.1 and PowerShell 7 each.
 """
 from __future__ import annotations
 
@@ -20,7 +20,8 @@ from tools.ingredients.core import remove_tree
 from .helpers import REAL_ROOT
 
 ON_WINDOWS = os.name == "nt"
-POWERSHELL = shutil.which("pwsh") or shutil.which("powershell")
+PWSH = shutil.which("pwsh")                 # PowerShell 7, on any system
+WINDOWS_POWERSHELL = shutil.which("powershell") if ON_WINDOWS else None   # Windows PowerShell 5.1
 CMD = os.environ.get("ComSpec") or shutil.which("cmd.exe")
 # what an agent passes: spaces, Polish letters, and the characters cmd and PowerShell treat specially
 ARGS = ["a b", "zażółć gęślą", "R&D", "50%", "^", "!", "x)y"]
@@ -112,10 +113,12 @@ class CmdWrapper(WrapperCase):
         self.assertIn("no Python 3.10 or newer found", res.stderr.decode("utf-8", "replace"))
 
 
-@unittest.skipUnless(POWERSHELL, "no PowerShell on this station")
+@unittest.skipUnless(PWSH, "no PowerShell 7 (pwsh) on this station")
 class PowerShellWrapper(WrapperCase):
+    shell = PWSH
+
     def run_ps(self, root: Path, script: str, **env) -> subprocess.CompletedProcess:
-        return subprocess.run([POWERSHELL, "-NoProfile", "-NonInteractive", "-ExecutionPolicy", "Bypass",
+        return subprocess.run([self.shell, "-NoProfile", "-NonInteractive", "-ExecutionPolicy", "Bypass",
                                "-Command", script], cwd=root, env=self.env(**env), capture_output=True,
                               stdin=subprocess.DEVNULL, timeout=120)
 
@@ -143,14 +146,23 @@ class PowerShellWrapper(WrapperCase):
 
     def test_pipeline_input_reaches_python(self):
         root = self.root("ps-stdin", "py.ps1")
-        res = self.run_ps(root, f"'hello' | & tools/py '{self.show}' stdin; exit $LASTEXITCODE")
-        self.assertEqual(self.shown(res)["stdin"].strip(), "hello")
+        res = self.run_ps(root, f"$before = $OutputEncoding.WebName; 'hello','zażółć' | & tools/py '{self.show}' stdin; "
+                                f"$code = $LASTEXITCODE; Write-Output \"enc=$before,$($OutputEncoding.WebName)\"; exit $code")
+        self.assertEqual(self.shown(res)["stdin"].split(), ["hello", "zażółć"])   # UTF-8 in 5.1 too
+        enc = next(ln for ln in res.stdout.decode("utf-8", "replace").splitlines() if ln.startswith("enc="))
+        before, after = enc[4:].split(",")
+        self.assertEqual(before, after)   # the session's own pipeline encoding is back
 
     def test_no_interpreter_exit_127_with_a_message(self):
         root = self.root("ps-none", "py.ps1")
         res = self.run_ps(root, f"& tools/py '{self.show}'; exit $LASTEXITCODE", PATH=str(self.empty_path))
         self.assertEqual(res.returncode, 127)
         self.assertIn("no Python 3.10 or newer found", res.stderr.decode("utf-8", "replace"))
+
+
+@unittest.skipUnless(WINDOWS_POWERSHELL, "Windows PowerShell 5.1 exists only on Windows")
+class WindowsPowerShellWrapper(PowerShellWrapper):
+    shell = WINDOWS_POWERSHELL
 
 
 if __name__ == "__main__":
