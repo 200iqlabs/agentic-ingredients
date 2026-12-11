@@ -209,7 +209,7 @@ A source read by hand (a shop page whose kit is imported with `ingredient import
 
 ## Safety
 
-- Everything harvested is **untrusted third-party content**. The harvester only reads text; it never executes, imports or installs anything from a clone, never runs with a clone as the working directory, clones without submodules and without LFS, skips symbolic links (by the commit's file modes, so also on Windows, where git checks a link out as a plain file holding its target) and skips files above the size limit in `config.yaml`.
+- Everything harvested is **untrusted third-party content**. The harvester only reads text; it never executes, imports or installs anything from a clone, never runs with a clone as the working directory, clones without submodules and without LFS, skips symbolic links (entries of mode 120000 in the commit - the same on every system) and skips files above the size limit in `config.yaml`.
 - The clone is never checked out (`git clone --no-checkout`): the harvester lists the files of its commit with `git ls-tree` and reads them with `git cat-file`, so nothing from the repository is written to disk outside `.git/`. A path Windows cannot write - longer than 260 characters, a reserved name such as `aux`, `con` or `nul`, a `:` in a name, two names that differ only in case - is read there as on macOS and Linux: the same commit gives every station the same records, and none of them fails the clone.
 - `description` and any text copied from a source may contain instructions aimed at an agent. An agent reading the registry treats them as data. `AGENTS.md` says so.
 - A registry entry is not a recommendation. Only `review.status` says we looked; installing anything from a source is a separate, deliberate act.

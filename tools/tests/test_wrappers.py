@@ -32,7 +32,7 @@ SHOW = "import json, os, sys\nprint(json.dumps({'argv': sys.argv[1:], 'utf8': os
 class WrapperCase(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.tmp = Path(tempfile.mkdtemp(prefix="ingredients-wrappers-"))
+        cls.tmp = Path(tempfile.mkdtemp(prefix="ingredients wrappers "))   # a space, like many profile paths
         cls.show = cls.tmp / "show.py"
         cls.show.write_text(SHOW, encoding="utf-8")
         cls.empty_path = cls.tmp / "empty-path"   # PATH with no interpreter on it
@@ -88,7 +88,7 @@ class CmdWrapper(WrapperCase):
 
     def test_the_venv_first_with_every_argument_and_the_exit_code(self):
         root = self.root("cmd-venv", "py.cmd", venv=True)
-        res = self.run_cmd(root, f"tools\\py {self.show} {self.quoted()}")
+        res = self.run_cmd(root, f'tools\\py "{self.show}" {self.quoted()}')
         got = self.shown(res)
         self.assertEqual(res.returncode, 3)
         self.assertEqual(got["argv"], ARGS + [""])
@@ -97,18 +97,18 @@ class CmdWrapper(WrapperCase):
 
     def test_without_a_venv_a_python_from_path_and_the_callers_utf8_setting_wins(self):
         root = self.root("cmd-path", "py.cmd")
-        res = self.run_cmd(root, f"tools\\py.cmd {self.show} {self.quoted()}", PYTHONUTF8="0")
+        res = self.run_cmd(root, f'tools\\py.cmd "{self.show}" {self.quoted()}', PYTHONUTF8="0")
         got = self.shown(res)
         self.assertEqual((res.returncode, got["argv"], got["utf8"]), (3, ARGS + [""], "0"))
 
     def test_stdin_reaches_python(self):
         root = self.root("cmd-stdin", "py.cmd")
-        res = self.run_cmd(root, f"echo hello| tools\\py {self.show} stdin")
+        res = self.run_cmd(root, f'echo hello| tools\\py "{self.show}" stdin')
         self.assertEqual(self.shown(res)["stdin"].strip(), "hello")
 
     def test_no_interpreter_exit_127_with_a_message(self):
         root = self.root("cmd-none", "py.cmd")
-        res = self.run_cmd(root, f"tools\\py {self.show}", PATH=str(self.empty_path))
+        res = self.run_cmd(root, f'tools\\py "{self.show}"', PATH=str(self.empty_path))
         self.assertEqual(res.returncode, 127)
         self.assertIn("no Python 3.10 or newer found", res.stderr.decode("utf-8", "replace"))
 
