@@ -1,4 +1,8 @@
-"""Recognising ingredients in a checked-out tree by layout (docs/contract.md -> harvester).
+"""Recognising ingredients in a tree of files by layout (docs/contract.md -> harvester).
+
+The tree is a folder on disk (`Folder`) or, when harvesting, the clone's commit read from git's object
+store (`harvest.CommitFiles`) - `scan` asks either one only for its paths, a file's text and whether a
+folder exists.
 
 General rules live here, for layouts that repeat across repositories. A layout that only one
 repository uses is data: the source record's `harvest_rules` (see `Rules`), set with
@@ -161,6 +165,11 @@ def read_text(path: Path, max_bytes: int) -> str | None:
         data = path.read_bytes()
     except OSError:
         return None
+    return decode_text(data)
+
+
+def decode_text(data: bytes) -> str | None:
+    """A file's bytes as text with LF line ends; None for binary content."""
     if b"\x00" in data[:4096]:
         return None
     return data.decode("utf-8", errors="replace").replace("\r\n", "\n").replace("\r", "\n")
@@ -260,6 +269,32 @@ def walk(root: Path):
             yield Path(dirpath) / name
 
 
+def tree_order(paths) -> list[str]:
+    """POSIX relative paths in the order `walk` gives them - a folder's files by name, then its subfolders
+    by name - without files under a SKIP_DIRS folder: a commit's listing reads like a folder's."""
+    def key(rel: str):
+        parts = rel.split("/")
+        return [(1, seg) for seg in parts[:-1]] + [(0, parts[-1])]
+    return sorted((p for p in paths if not any(seg in SKIP_DIRS for seg in p.split("/")[:-1])), key=key)
+
+
+class Folder:
+    """The files of a folder on disk, as `scan` reads them (a commit: harvest.CommitFiles)."""
+
+    def __init__(self, root: Path):
+        self.root = root
+
+    def paths(self):
+        for p in walk(self.root):
+            yield _rel(self.root, p)
+
+    def read(self, rel: str, max_bytes: int) -> str | None:
+        return read_text(self.root / rel, max_bytes)
+
+    def is_dir(self, rel: str) -> bool:
+        return (self.root / rel).is_dir()
+
+
 def under(path: str, folder: str) -> bool:
     return folder == "/" or path == folder or path.startswith(folder.rstrip("/") + "/")
 
@@ -342,18 +377,16 @@ def _gh_repo_from(value: str) -> str | None:
     return f"{owner}/{name}"
 
 
-def scan(root: Path, limits: dict, rules: Rules | None = None, *, mine_links: bool = False,
-         symlinks: frozenset[str] = frozenset()) -> Found:
-    """Recognise ingredients in a checked-out tree. Paths are POSIX, relative to root. `symlinks`: paths
-    the commit stores as links - skipped like links in the tree, also where the checkout made them files."""
+def scan(root, limits: dict, rules: Rules | None = None, *, mine_links: bool = False) -> Found:
+    """Recognise ingredients in a tree: a folder (Path) or anything with `paths()`, `read(rel, max_bytes)`
+    and `is_dir(rel)` like `Folder` - the harvester passes the clone's commit. Paths are POSIX, relative
+    to the tree's root; links are not files of the tree."""
+    files = Folder(root) if isinstance(root, Path) else root
     rules = rules or Rules()
     max_bytes, dlim, hmin = limits["max_file_bytes"], limits["description_chars"], limits["hash_min_bytes"]
     found = Found()
-    rels: dict[str, Path] = {}
-    for p in walk(root):
-        rel = _rel(root, p)
-        if rel in symlinks:
-            continue
+    rels: dict[str, None] = {}   # the files to look at, in tree order
+    for rel in files.paths():
         if (rules.include and not rules.match(rules.include, rel)) or rules.match(rules.exclude, rel) \
                 or is_fixture(rel):
             found.excluded += 1
@@ -361,7 +394,11 @@ def scan(root: Path, limits: dict, rules: Rules | None = None, *, mine_links: bo
         if is_translation(rel):
             found.translations += 1
             continue
-        rels[rel] = p
+        rels[rel] = None
+
+    def read(rel: str) -> str | None:
+        return files.read(rel, max_bytes)
+
     lower = {rel.lower(): rel for rel in rels}
     cands: dict[str, dict] = {}   # path -> record, before copies are resolved
 
@@ -376,7 +413,7 @@ def scan(root: Path, limits: dict, rules: Rules | None = None, *, mine_links: bo
 
     def manifest(rel: str) -> dict:
         try:
-            data = json.loads(read_text(rels[rel], max_bytes) or "")
+            data = json.loads(read(rel) or "")
         except json.JSONDecodeError:
             return {}
         return data if isinstance(data, dict) else {}
@@ -406,7 +443,7 @@ def scan(root: Path, limits: dict, rules: Rules | None = None, *, mine_links: bo
         rec = cands.get(folder)
         if rec is None or rec.get("kind") != "plugin":
             plugin_dirs.append(folder)
-            text = read_text(rels[rel], max_bytes)
+            text = read(rel)
             put(folder, {"kind": "plugin", "name": as_name(data.get("name")) or PurePosixPath(folder).name or "plugin",
                          "description": clean(data.get("description"), dlim),
                          "author": as_name(data.get("author")), "license": as_name(data.get("license")),
@@ -417,12 +454,12 @@ def scan(root: Path, limits: dict, rules: Rules | None = None, *, mine_links: bo
 
     # 2. skills
     skill_dirs: list[str] = []
-    for rel, p in rels.items():
+    for rel in rels:
         name = PurePosixPath(rel).name
         explicit = rules.match(rules.skills, rel)
         if name.lower() != "skill.md" and not explicit:
             continue
-        text = read_text(p, max_bytes)
+        text = read(rel)
         if text is None:
             continue
         fm, body = split_front_matter(text)
@@ -438,7 +475,7 @@ def scan(root: Path, limits: dict, rules: Rules | None = None, *, mine_links: bo
         return any(under(rel, s) and rel != s for s in skill_dirs)
 
     # 3. Markdown agents, commands and templates
-    for rel, p in rels.items():
+    for rel in rels:
         pp = PurePosixPath(rel)
         low = pp.name.lower()
         if not low.endswith((".md", ".mdc")) and low not in (".cursorrules", ".windsurfrules") \
@@ -470,7 +507,7 @@ def scan(root: Path, limits: dict, rules: Rules | None = None, *, mine_links: bo
             kind, plat = "command", "claude-code"
         if not kind:
             continue
-        text = read_text(p, max_bytes)
+        text = read(rel)
         if text is None:
             continue
         fm, body = split_front_matter(text)
@@ -488,7 +525,7 @@ def scan(root: Path, limits: dict, rules: Rules | None = None, *, mine_links: bo
                   "platforms": [plat] if plat else [], "_dir": False}, rel)
 
     # 4. TOML: Codex agents (developer_instructions) and Gemini-style commands
-    for rel, p in rels.items():
+    for rel in rels:
         pp = PurePosixPath(rel)
         if pp.suffix.lower() != ".toml" or in_skill(rel):
             continue
@@ -497,7 +534,7 @@ def scan(root: Path, limits: dict, rules: Rules | None = None, *, mine_links: bo
         if pp.name.lower() in ("pyproject.toml", "cargo.toml", "netlify.toml", "lychee.toml", "config.toml",
                                "rustfmt.toml", "ruff.toml", "taplo.toml") and not (explicit_agent or explicit_cmd):
             continue
-        text = read_text(p, max_bytes)
+        text = read(rel)
         if text is None:
             continue
         data = read_toml(text)
@@ -513,10 +550,10 @@ def scan(root: Path, limits: dict, rules: Rules | None = None, *, mine_links: bo
                   "content_hash": content_hash(text, hmin), "platforms": [plat], "_dir": False}, rel)
 
     # 5. hooks and MCP configuration
-    for rel, p in rels.items():
+    for rel in rels:
         pp = PurePosixPath(rel)
         if rel.lower().endswith("hooks/hooks.json"):
-            text = read_text(p, max_bytes)
+            text = read(rel)
             try:
                 data = json.loads(text or "")
             except json.JSONDecodeError:
@@ -529,7 +566,7 @@ def scan(root: Path, limits: dict, rules: Rules | None = None, *, mine_links: bo
                       or (f"Hooks on: {', '.join(events)}." if events else "Hook configuration."),
                       "content_hash": content_hash(text, hmin), "platforms": ["claude-code"], "_dir": False}, rel)
         elif pp.name == ".mcp.json":
-            text = read_text(p, max_bytes)
+            text = read(rel)
             try:
                 data = json.loads(text or "")
             except json.JSONDecodeError:
@@ -550,7 +587,7 @@ def scan(root: Path, limits: dict, rules: Rules | None = None, *, mine_links: bo
             continue
         holder = m.group(2)
         base = (m.group(1) or "") if holder.startswith(".") and holder.endswith("-plugin") else ""
-        _marketplace(found, cands, rels, root, rel, base, manifest(rel), plugin_dirs, dlim, put)
+        _marketplace(found, cands, files, rel, base, manifest(rel), plugin_dirs, dlim, put)
 
     # 7. per-tool copies: one record per ingredient
     primary = {}
@@ -589,10 +626,10 @@ def scan(root: Path, limits: dict, rules: Rules | None = None, *, mine_links: bo
 
     # 9. a list of links (awesome list): GitHub repositories it points at become leads
     if mine_links:
-        for rel, p in rels.items():
+        for rel in rels:
             if PurePosixPath(rel).suffix.lower() not in (".md", ".csv") or rel.count("/") > 1:
                 continue
-            for m in GITHUB_LINK_RE.finditer(read_text(p, max_bytes) or ""):
+            for m in GITHUB_LINK_RE.finditer(read(rel) or ""):
                 gh = _gh_repo_from(m.group(0))
                 if not gh:
                     continue
@@ -607,7 +644,7 @@ def scan(root: Path, limits: dict, rules: Rules | None = None, *, mine_links: bo
     return found
 
 
-def _marketplace(found, cands, rels, root, rel, base, market, plugin_dirs, dlim, put):
+def _marketplace(found, cands, files, rel, base, market, plugin_dirs, dlim, put):
     plugin_root = (market.get("metadata") or {}).get("pluginRoot") or ""
     plugin_root = plugin_root if isinstance(plugin_root, str) else ""
     entries = [e for e in market.get("plugins") or [] if isinstance(e, dict)]
@@ -654,7 +691,7 @@ def _marketplace(found, cands, rels, root, rel, base, market, plugin_dirs, dlim,
                     rec["author"] = rec.get("author") or as_name(entry.get("author"))
                     rec["license"] = rec.get("license") or as_name(entry.get("license"))
                 continue
-            if local != "/" and not (root / local).is_dir():
+            if local != "/" and not files.is_dir(local):
                 continue
             plugin_dirs.append(local)
             put(local, {"kind": "plugin", "name": name, "description": desc,

@@ -4,6 +4,11 @@ Safety (docs/contract.md -> Safety): everything in a clone is untrusted. This mo
 reads text files: it never executes, imports or installs anything from a clone, never runs a
 process with a clone as its working directory, clones without submodules and without LFS,
 skips symbolic links and files above the size limit. Layout recognition: layouts.py.
+
+The clone has no working tree: the files are read from its commit in git's object store
+(`CommitFiles`), so a path Windows cannot write - longer than 260 characters, a reserved name
+such as `aux` or `con`, a `:` in a name, two names that differ only in case - is read there as on
+macOS and Linux, and every station gets the same records from the same commit.
 """
 from __future__ import annotations
 
@@ -18,7 +23,7 @@ from typing import Callable
 from . import sources as src_mod
 from . import store
 from .core import RegistryError, Repo, ingredients_file, remove_tree, source_file, today
-from .layouts import Rules, clean, scan, under
+from .layouts import Rules, clean, decode_text, scan, tree_order, under
 
 AGGREGATOR_TYPES = {"aggregator", "marketplace", "awesome-list", "registry"}
 CONTAINER_KINDS = {"plugin", "team", "system", "workflow"}
@@ -26,19 +31,27 @@ CONTAINER_KINDS = {"plugin", "team", "system", "workflow"}
 
 # --- git and GitHub -------------------------------------------------------------------
 
+# No LFS downloads, no fsmonitor daemon; core.longpaths lets Git for Windows write the clone's own .git
+# files under a deep repository root (other gits ignore the key).
+GIT_CONFIG = ["-c", "filter.lfs.smudge=", "-c", "filter.lfs.process=", "-c", "filter.lfs.required=false",
+              "-c", "core.fsmonitor=false", "-c", "core.longpaths=true"]
+
+
+def git_env() -> dict:
+    return dict(os.environ, GIT_TERMINAL_PROMPT="0", GIT_LFS_SKIP_SMUDGE="1")
+
+
 def git(args: list[str], timeout: int, cwd: Path) -> subprocess.CompletedProcess:
-    env = dict(os.environ, GIT_TERMINAL_PROMPT="0", GIT_LFS_SKIP_SMUDGE="1")
-    return subprocess.run(["git", "-c", "filter.lfs.smudge=", "-c", "filter.lfs.process=",
-                           "-c", "filter.lfs.required=false", "-c", "core.fsmonitor=false", *args],
-                          cwd=str(cwd), env=env, capture_output=True, timeout=timeout)
+    return subprocess.run(["git", *GIT_CONFIG, *args], cwd=str(cwd), env=git_env(), capture_output=True,
+                          timeout=timeout)
 
 
 def clone(url: str, dest: Path, timeout: int, cwd: Path) -> tuple[str, str]:
-    """Fresh shallow clone; returns (commit sha, branch name)."""
+    """Fresh shallow clone without a working tree; returns (commit sha, branch name)."""
     if dest.exists():
         remove_tree(dest)
     dest.parent.mkdir(parents=True, exist_ok=True)
-    res = git(["clone", "--depth", "1", "--no-recurse-submodules", "--single-branch", "--quiet",
+    res = git(["clone", "--depth", "1", "--no-recurse-submodules", "--single-branch", "--no-checkout", "--quiet",
                url, str(dest)], timeout, cwd)
     if res.returncode != 0:
         raise RegistryError(f"git clone {url} failed: {res.stderr.decode('utf-8', 'replace').strip()}")
@@ -48,22 +61,80 @@ def clone(url: str, dest: Path, timeout: int, cwd: Path) -> tuple[str, str]:
     return sha, branch or "HEAD"
 
 
-def symlinks(dest: Path, timeout: int, cwd: Path) -> frozenset[str]:
-    """Paths the clone's commit stores as symbolic links (mode 120000). On macOS and Linux they are
-    links in the checkout and the scan skips them; on Windows git checks them out as plain files that
-    hold the link's target (core.symlinks=false), so only the commit tells them apart."""
-    gitdir = ["--git-dir", str(dest / ".git")]
-    res = git(gitdir + ["ls-tree", "-r", "-z", "HEAD"], timeout, cwd)
-    if res.returncode != 0:
-        if git(gitdir + ["rev-parse", "--verify", "--quiet", "HEAD"], timeout, cwd).returncode != 0:
-            return frozenset()  # an empty repository: no commit, nothing checked out, nothing to skip
-        raise RegistryError(f"git ls-tree in {dest.name} failed: {res.stderr.decode('utf-8', 'replace').strip()}")
-    links = set()
-    for entry in res.stdout.split(b"\0"):
-        head, _, path = entry.partition(b"\t")
-        if head.startswith(b"120000 "):
-            links.add(path.decode("utf-8", "replace"))
-    return frozenset(links)
+class CommitFiles:
+    """The files of a clone's HEAD commit, as layouts.scan reads them - from git's object store, never
+    from a checkout. Symbolic links (mode 120000) and submodules (160000) are not files here: a link
+    would point outside the repository, and Windows would check it out as a plain file holding the
+    target. `with CommitFiles(...) as files:` - the one `git cat-file` process ends with the block."""
+
+    def __init__(self, dest: Path, timeout: int, cwd: Path):
+        self.gitdir = ["--git-dir", str(dest / ".git")]
+        self.cwd = cwd
+        self.blobs: dict[str, tuple[str, int]] = {}   # path -> (object id, size in bytes)
+        self.links: set[str] = set()
+        self.dirs: set[str] = set()
+        self._cat: subprocess.Popen | None = None
+        res = git(self.gitdir + ["ls-tree", "-r", "-z", "-l", "--full-tree", "HEAD"], timeout, cwd)
+        if res.returncode != 0:
+            if git(self.gitdir + ["rev-parse", "--verify", "--quiet", "HEAD"], timeout, cwd).returncode != 0:
+                return  # an empty repository: no commit, no files
+            raise RegistryError(f"git ls-tree in {dest.name} failed: {res.stderr.decode('utf-8', 'replace').strip()}")
+        for entry in res.stdout.split(b"\0"):
+            head, _, raw = entry.partition(b"\t")
+            fields = head.split()
+            if len(fields) != 4 or not raw:
+                continue
+            mode, kind, oid, size = fields
+            path = raw.decode("utf-8", "replace")
+            parts = path.split("/")
+            self.dirs.update("/".join(parts[:i]) for i in range(1, len(parts)))
+            if mode == b"120000":
+                self.links.add(path)
+            elif mode == b"160000":
+                self.dirs.add(path)            # a submodule: an empty folder in a checkout
+            elif kind == b"blob":
+                self.blobs[path] = (oid.decode("ascii"), int(size))
+
+    def paths(self) -> list[str]:
+        return tree_order(self.blobs)
+
+    def is_dir(self, rel: str) -> bool:
+        return rel in self.dirs
+
+    def read(self, rel: str, max_bytes: int) -> str | None:
+        """Text of a file of the commit; None for a missing, big or binary file."""
+        oid, size = self.blobs.get(rel, (None, 0))
+        if oid is None or size > max_bytes:
+            return None
+        if self._cat is None:
+            self._cat = subprocess.Popen(["git", *GIT_CONFIG, *self.gitdir, "cat-file", "--batch"], cwd=str(self.cwd),
+                                         env=git_env(), stdin=subprocess.PIPE, stdout=subprocess.PIPE,
+                                         stderr=subprocess.DEVNULL)
+        self._cat.stdin.write(oid.encode("ascii") + b"\n")
+        self._cat.stdin.flush()
+        header = self._cat.stdout.readline().split()   # <oid> blob <size>, or <oid> missing
+        if len(header) != 3 or header[1] != b"blob":
+            return None
+        data = self._cat.stdout.read(int(header[2]))
+        self._cat.stdout.read(1)                        # the LF after the content
+        return decode_text(data)
+
+    def close(self) -> None:
+        if self._cat is not None:
+            self._cat.stdin.close()
+            try:
+                self._cat.wait(timeout=60)
+            except subprocess.TimeoutExpired:
+                self._cat.kill()
+                self._cat.wait()
+            self._cat.stdout.close()
+            self._cat = None
+
+    def __enter__(self) -> "CommitFiles":
+        return self
+
+    def __exit__(self, *exc) -> None:
+        self.close()
 
 
 def github_meta(owner_repo: str) -> dict:
@@ -212,9 +283,9 @@ def harvest(repo: Repo, sid: str, *, clone_url: str | None = None,
     dest = repo.path("clones") / sid[3:].replace("/", "__")
     log(f"{sid}: cloning ...")
     sha, branch = clone(clone_url or base_url, dest, repo.limit("clone_timeout_s"), repo.root)
-    found = scan(dest, repo.config["limits"], rules, mine_links=rec.get("type") == "awesome-list",
-                 symlinks=symlinks(dest, 60, repo.root))
-    has_submodules = (dest / ".gitmodules").is_file()
+    with CommitFiles(dest, repo.limit("clone_timeout_s"), repo.root) as files:
+        found = scan(files, repo.config["limits"], rules, mine_links=rec.get("type") == "awesome-list")
+    has_submodules = ".gitmodules" in files.blobs
     day = today()
 
     # leads: an aggregator's entries become discovered sources (and stub plugin records there)

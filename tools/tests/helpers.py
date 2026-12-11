@@ -160,3 +160,39 @@ def make_upstream(base: Path) -> Path:
     run("git", "update-index", "--add", "--cacheinfo", f"120000,{blob},commands/leak.md")
     run("git", "commit", "-q", "-m", "init")
     return up
+
+
+# A path longer than Windows' 260 characters (MAX_PATH) even relative to the repository root.
+LONG_SKILL = "skills/" + "/".join(["d" * 90, "e" * 90, "f" * 90]) + "/deep"
+# path in the repository -> the text there: every one a file Windows cannot check out as it is
+HOSTILE_FILES = {
+    f"{LONG_SKILL}/SKILL.md": "---\nname: deep\ndescription: A skill whose path is longer than 260 characters.\n---\nbody\n",
+    "skills/aux/SKILL.md": "---\nname: aux\ndescription: A skill in a folder named like the AUX device.\n---\nbody\n",
+    "agents/con.md": "---\nname: con\ndescription: An agent in a file named like the CON device.\n---\nbody\n",
+    "agents/review:strict.md": "---\nname: review-strict\ndescription: An agent with a colon in its file name.\n---\n",
+    "skills/Pdf/SKILL.md": "---\nname: pdf-upper\ndescription: The folder named with a capital P.\n---\nbody\n",
+    "skills/pdf/SKILL.md": "---\nname: pdf-lower\ndescription: The folder named in lower case.\n---\nbody\n",
+    "agents/Helper.md": "---\nname: helper-upper\ndescription: The file named with a capital H.\n---\nbody\n",
+    "agents/helper.md": "---\nname: helper-lower\ndescription: The file named in lower case.\n---\nbody\n",
+}
+
+
+def make_hostile_upstream(base: Path) -> Path:
+    """A git repository holding HOSTILE_FILES: on Windows `git clone` stops at `aux` and `:` ("invalid path"),
+    at the long path without core.longpaths ("Filename too long"), and keeps one file of each pair that
+    differs only in case. Built from git's plumbing, so none of these files is ever written to a disk."""
+    up = base / "hostile"
+    env = dict(os.environ, GIT_AUTHOR_NAME="t", GIT_AUTHOR_EMAIL="t@e", GIT_COMMITTER_NAME="t",
+               GIT_COMMITTER_EMAIL="t@e")
+
+    def run(*cmd: str, stdin: bytes | None = None) -> str:
+        return subprocess.run(cmd, cwd=up, check=True, env=env, capture_output=True, input=stdin).stdout.decode().strip()
+
+    up.mkdir(parents=True)
+    run("git", "init", "-q", "-b", "main")
+    for path, text in HOSTILE_FILES.items():
+        blob = run("git", "hash-object", "-w", "--stdin", stdin=text.encode("utf-8"))
+        # Git for Windows refuses such paths in the index unless core.protectNTFS is off
+        run("git", "-c", "core.protectNTFS=false", "update-index", "--add", "--cacheinfo", f"100644,{blob},{path}")
+    run("git", "commit", "-q", "-m", "paths Windows cannot check out")
+    return up

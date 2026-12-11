@@ -9,9 +9,10 @@ import subprocess
 import unittest
 
 from tools import registry
-from tools.ingredients import classify, dedupe, harvest, search, sources, store, validate, views
+from tools.ingredients import classify, dedupe, harvest, layouts, search, sources, store, validate, views
 from tools.ingredients.core import RegistryError, read_jsonl, write_jsonl
-from tools.tests.helpers import FAKE_MODEL, FakeOllama, RegistryCase, make_upstream
+from tools.tests.helpers import (FAKE_MODEL, HOSTILE_FILES, LONG_SKILL, FakeOllama, RegistryCase,
+                                 make_hostile_upstream, make_upstream)
 
 SID = "gh:acme/kit"
 
@@ -36,14 +37,36 @@ class HarvestCase(RegistryCase):
 
 
 class HarvestTest(HarvestCase):
-    def test_symlinks_named_by_the_commit_and_none_in_an_empty_repository(self):
+    def test_the_clone_has_no_checkout_and_its_commit_lists_files_without_links(self):
         dest = self.tmp / "clone"
         harvest.clone(str(self.upstream), dest, 60, self.root)
-        self.assertEqual(harvest.symlinks(dest, 60, self.root), {"commands/leak.md"})
+        self.assertEqual([p.name for p in dest.iterdir()], [".git"])   # nothing of the repository on disk
+        with harvest.CommitFiles(dest, 60, self.root) as files:
+            self.assertEqual(files.links, {"commands/leak.md"})
+            self.assertNotIn("commands/leak.md", files.paths())
+            self.assertIn("skills/pdf/SKILL.md", files.paths())
+            self.assertTrue(files.is_dir("plugins/review"))
+            self.assertFalse(files.is_dir("plugins/review/commands/review.md"))
+            self.assertIn("Fill in PDF forms", files.read("skills/pdf/SKILL.md", 10_000))
+            self.assertIsNone(files.read("big/agents/huge.md", 10_000))   # above the size limit: never read
+            self.assertIsNone(files.read("no/such/file.md", 10_000))
         empty = self.tmp / "empty"
         subprocess.run(["git", "init", "-q", "-b", "main", str(empty)], check=True, capture_output=True)
-        harvest.clone(str(empty), self.tmp / "empty-clone", 60, self.root)   # no commit yet: nothing to skip
-        self.assertEqual(harvest.symlinks(self.tmp / "empty-clone", 60, self.root), frozenset())
+        harvest.clone(str(empty), self.tmp / "empty-clone", 60, self.root)   # no commit yet: no files
+        with harvest.CommitFiles(self.tmp / "empty-clone", 60, self.root) as files:
+            self.assertEqual(files.paths(), [])
+
+    def test_a_commit_reads_like_the_folder_it_was_made_from(self):
+        dest = self.tmp / "clone"
+        harvest.clone(str(self.upstream), dest, 60, self.root)
+        limits = self.repo.config["limits"]
+        from_folder = layouts.scan(self.upstream, limits)
+        with harvest.CommitFiles(dest, 60, self.root) as files:
+            from_commit = layouts.scan(files, limits)
+        self.assertEqual(from_commit.records, from_folder.records)
+        self.assertEqual((from_commit.leads, from_commit.members), (from_folder.leads, from_folder.members))
+        self.assertEqual(layouts.tree_order(["b/x.md", "a.md", "b.md", "a/z.md", "node_modules/m.md", "a/b/y.md"]),
+                         ["a.md", "b.md", "a/z.md", "a/b/y.md", "b/x.md"])   # files first, then folders
 
     def test_recognises_layouts(self):
         res = self.run_harvest()
@@ -96,6 +119,55 @@ class HarvestTest(HarvestCase):
         self.assertEqual(recs[f"{SID}#skills/pdf"]["tags"], ["pdf"])
         self.assertEqual(recs[f"{SID}#plugins/review/commands/review.md"]["removed"], "2026-12-06")
         self.assertEqual(len(sources.get(self.repo, SID)["scans"]), 2)
+        self.assertEqual(validate.validate(self.repo, check_views=False), [])
+
+
+class HostileRepositoryTest(RegistryCase):
+    """A source Windows cannot check out - a path over 260 characters, names `aux`, `con` and `a:b`, pairs
+    of names that differ only in case - is harvested from its commit: every station, Windows included,
+    gets one record per file, as on Linux."""
+    HSID = "gh:acme/hostile"
+    EXPECTED = {   # record path -> (kind, name)
+        LONG_SKILL: ("skill", "deep"),
+        "skills/aux": ("skill", "aux"),
+        "skills/Pdf": ("skill", "pdf-upper"),
+        "skills/pdf": ("skill", "pdf-lower"),
+        "agents/con.md": ("agent", "con"),
+        "agents/review:strict.md": ("agent", "review-strict"),
+        "agents/Helper.md": ("agent", "helper-upper"),
+        "agents/helper.md": ("agent", "helper-lower"),
+    }
+
+    def setUp(self):
+        super().setUp()
+        self.upstream = make_hostile_upstream(self.tmp)
+        sources.add(self.repo, sources.build(self.repo, "https://github.com/acme/hostile", "collection",
+                                             name="Hostile", description="Paths Windows cannot check out.",
+                                             kinds=["skill"], access="free", status="queued"))
+
+    def test_the_fixture_has_what_windows_cannot_check_out(self):
+        self.assertGreater(len(f"{LONG_SKILL}/SKILL.md"), 260)
+        self.assertEqual(len(HOSTILE_FILES), 8)
+
+    @unittest.skipUnless(os.name == "nt", "the checkout fails only on Windows")
+    def test_a_plain_clone_fails_on_windows(self):
+        res = subprocess.run(["git", "-c", "core.longpaths=false", "clone", "-q", str(self.upstream),
+                              str(self.tmp / "checkout")], capture_output=True)
+        self.assertNotEqual(res.returncode, 0)
+        self.assertIn("invalid path", res.stderr.decode("utf-8", "replace"))
+
+    def test_every_file_becomes_its_own_record_as_on_linux(self):
+        res = harvest.harvest(self.repo, self.HSID, clone_url=str(self.upstream), meta=lambda _: {},
+                              log=lambda *_: None)
+        recs = {r["id"].split("#", 1)[1]: r for r in store.load_source(self.repo, self.HSID)}
+        self.assertEqual({p: (r["kind"], r["name"]) for p, r in recs.items()}, self.EXPECTED)
+        for path, rec in recs.items():   # each record carries its own file's text, not its case twin's
+            text = next(t for p, t in HOSTILE_FILES.items() if p == path or p == f"{path}/SKILL.md")
+            self.assertIn(rec["description"], text)
+        self.assertEqual(recs[LONG_SKILL]["url"], f"https://github.com/acme/hostile/tree/main/{LONG_SKILL}")
+        self.assertEqual((res["found"], res["status"]), (8, "harvested"))
+        clone = self.repo.path("clones") / "acme__hostile"
+        self.assertEqual([p.name for p in clone.iterdir()], [".git"])   # nothing written outside .git
         self.assertEqual(validate.validate(self.repo, check_views=False), [])
 
 
