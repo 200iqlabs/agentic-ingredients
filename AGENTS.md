@@ -1,6 +1,6 @@
 # Rules for an agent working in this repository
 
-This is a registry of ready-made ingredients for agentic systems, a ledger of where we already searched, and a vector search over both. The binding design is [`docs/contract.md`](docs/contract.md); the human guide is [`README.md`](README.md). Start Python only through `tools/py` (never `python`/`python3` by name); a fresh station runs `tools/py tools/setup.py` once.
+This is a registry of ready-made ingredients for agentic systems, a ledger of where we already searched, and a vector search over both. The binding design is [`docs/contract.md`](docs/contract.md); the human guide is [`README.md`](README.md). Start Python only through `tools/py` (never `python`/`python3` by name) - in PowerShell the same `tools/py` starts `tools/py.ps1`, in cmd type `tools\py`; a fresh station runs `tools/py tools/setup.py` once.
 
 1. **Every write goes through the CLI** - `tools/py tools/registry.py <command>`. Never edit `sources/`, `searches/` or `ingredients/` by hand: the CLI validates, deduplicates and keeps curated fields across re-harvests. Batch changes go through `source import`, `search-log import` and `ingredient import`.
 2. **Generated files are never edited by hand**: `LEDGER.md`, `catalog/` (`registry.py views`) and `index/` (`registry.py fetch-index` downloads it, `registry.py index` refreshes it). After changing records run `dedupe`, `classify`, `views`, `validate` - `validate` must print `valid` before a commit.
