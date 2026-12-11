@@ -16,7 +16,15 @@ Wiążący projekt — co jest rekordem, gdzie leży, jakie słowa są dozwolone
 | `LEDGER.md`, `catalog/` | generowane — **nie edytuj ręcznie** | `registry.py views` |
 | `index/` | generowany, poza gitem | pobierany przez `registry.py fetch-index`, odświeżany przez `registry.py index` |
 
-Wszystkie polecenia niżej wydajesz w korzeniu repozytorium; na Windowsie w Git Bash.
+Wszystkie polecenia niżej wydajesz w korzeniu repozytorium. Pythona uruchamia zawsze `tools/py`, nigdy `python` ani `python3` po nazwie. Na Windowsie działa w każdej z trzech powłok: obok skryptu `tools/py` (sh) leżą `tools/py.ps1` dla PowerShella i `tools/py.cmd` dla cmd, z tą samą zasadą wyboru interpretera.
+
+| Powłoka | Jak wpisać | Na co uważać |
+|---|---|---|
+| Git Bash, macOS, Linux | `tools/py …`, jak w przykładach | — |
+| PowerShell 7 i Windows PowerShell 5.1 | `tools/py …`, jak w przykładach — PowerShell sam bierze `tools\py.ps1` | Gdy odmawia, bo „running scripts is disabled” (tak jest domyślnie w Windows PowerShell 5.1), jedno polecenie uruchomisz jako `powershell -ExecutionPolicy Bypass -File tools\py.ps1 …`. Zgoda na skrypty na stałe (`Set-ExecutionPolicy -Scope CurrentUser RemoteSigned`) to decyzja właściciela stacji. W 5.1 argument z cudzysłowem w środku albo pusty nie dochodzi do Pythona w całości — to ograniczenie tej wersji powłoki, nie skryptu |
+| cmd | `tools\py …` — z ukośnikiem wstecznym, bo `tools/py` cmd czyta jako polecenie `tools` | Argument ze znakami `& \| < > ^ )` bierz w cudzysłów. Z PowerShella nie wołaj `tools\py.cmd`: cmd gubi wtedy `&` i polskie litery |
+
+Przykłady niżej mają składnię Basha. Polecenie łamane `\` na końcu linii w PowerShellu łamiesz odwrotnym apostrofem (`` ` ``), a w cmd wpisujesz w jednej linii. Zmienną na jedno polecenie (`INGREDIENTS_EMBED_MODEL=<znacznik> tools/py …`) w PowerShellu ustawiasz osobno: `$env:INGREDIENTS_EMBED_MODEL = '<znacznik>'; tools/py …`, a w cmd: `set INGREDIENTS_EMBED_MODEL=<znacznik>` w osobnej linii.
 
 ## Przygotowanie stacji
 
@@ -153,4 +161,4 @@ Od zera, na nowej stacji bez wydania dla jej modelu albo po zmianie modelu, inde
 tools/py -m unittest
 ```
 
-Testy budują własny rejestr, repozytorium i udawany serwer Ollamy w katalogu tymczasowym; nie potrzebują sieci ani modelu.
+Testy budują własny rejestr, repozytorium i udawany serwer Ollamy w katalogu tymczasowym; nie potrzebują sieci ani modelu. Testy `tools/py.cmd` idą tylko na Windowsie, a testy `tools/py.ps1` tam, gdzie jest `pwsh` albo `powershell`.
