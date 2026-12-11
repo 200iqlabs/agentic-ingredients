@@ -4,3 +4,4 @@ tools/py text eol=lf
 *.py text eol=lf
 *.jsonl text eol=lf
 *.yaml text eol=lf
+*.cmd text eol=crlf
