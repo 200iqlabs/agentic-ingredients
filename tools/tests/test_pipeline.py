@@ -50,6 +50,10 @@ class HarvestTest(HarvestCase):
             self.assertIn("Fill in PDF forms", files.read("skills/pdf/SKILL.md", 10_000))
             self.assertIsNone(files.read("big/agents/huge.md", 10_000))   # above the size limit: never read
             self.assertIsNone(files.read("no/such/file.md", 10_000))
+            files._cat.kill()
+            files._cat.wait()
+            with self.assertRaises(RegistryError):   # a reader that died stops the harvest, drops nothing quietly
+                files.read("plugins/review/commands/review.md", 10_000)
         empty = self.tmp / "empty"
         subprocess.run(["git", "init", "-q", "-b", "main", str(empty)], check=True, capture_output=True)
         harvest.clone(str(empty), self.tmp / "empty-clone", 60, self.root)   # no commit yet: no files

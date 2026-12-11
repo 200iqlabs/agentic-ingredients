@@ -110,18 +110,27 @@ class CommitFiles:
             self._cat = subprocess.Popen(["git", *GIT_CONFIG, *self.gitdir, "cat-file", "--batch"], cwd=str(self.cwd),
                                          env=git_env(), stdin=subprocess.PIPE, stdout=subprocess.PIPE,
                                          stderr=subprocess.DEVNULL)
-        self._cat.stdin.write(oid.encode("ascii") + b"\n")
-        self._cat.stdin.flush()
-        header = self._cat.stdout.readline().split()   # <oid> blob <size>, or <oid> missing
-        if len(header) != 3 or header[1] != b"blob":
-            return None
-        data = self._cat.stdout.read(int(header[2]))
-        self._cat.stdout.read(1)                        # the LF after the content
+        try:
+            self._cat.stdin.write(oid.encode("ascii") + b"\n")
+            self._cat.stdin.flush()
+            header = self._cat.stdout.readline().split()   # <oid> blob <size>, or <oid> missing
+            if header and (len(header) != 3 or header[1] != b"blob"):
+                return None
+            size = int(header[2]) if header else -1
+            data = self._cat.stdout.read(size) if header else b""
+            self._cat.stdout.read(1)                        # the LF after the content
+        except OSError as exc:
+            raise RegistryError(f"git cat-file stopped while reading {rel}: {exc}") from exc
+        if len(data) != size:   # the process ended: every later file would read as missing, so the harvest stops
+            raise RegistryError(f"git cat-file stopped while reading {rel}")
         return decode_text(data)
 
     def close(self) -> None:
         if self._cat is not None:
-            self._cat.stdin.close()
+            try:
+                self._cat.stdin.close()
+            except OSError:
+                pass   # the process already ended
             try:
                 self._cat.wait(timeout=60)
             except subprocess.TimeoutExpired:
