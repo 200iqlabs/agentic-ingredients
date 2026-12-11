@@ -299,6 +299,13 @@ def under(path: str, folder: str) -> bool:
     return folder == "/" or path == folder or path.startswith(folder.rstrip("/") + "/")
 
 
+def marketplace_plugin(path: str) -> str | None:
+    """The marketplace.json a path `<marketplace.json path>:<plugin slug>` names - a plugin that lives inside
+    the marketplace file - or None for a path of the tree, which may hold a `:` of its own (`a:b.md`)."""
+    file, sep, slug = path.rpartition(":")
+    return file if sep and slug and "/" not in slug and MARKETPLACE_RE.match(file) else None
+
+
 # --- path classification -------------------------------------------------------------
 
 def is_translation(path: str) -> bool:
@@ -612,7 +619,7 @@ def scan(root, limits: dict, rules: Rules | None = None, *, mine_links: bool = F
     plugin_dirs = [d for d in dict.fromkeys(plugin_dirs) if d in cands]
 
     # 8. bundles: part_of and contains
-    folder_plugins = sorted((d for d in plugin_dirs if ":" not in d), key=len, reverse=True)
+    folder_plugins = sorted((d for d in plugin_dirs if not marketplace_plugin(d)), key=len, reverse=True)
     for path, rec in cands.items():
         owner = found.members.get(path) or next((d for d in folder_plugins if under(path, d) and path != d), None)
         if owner and owner != path:

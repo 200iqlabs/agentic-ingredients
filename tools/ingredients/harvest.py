@@ -23,7 +23,7 @@ from typing import Callable
 from . import sources as src_mod
 from . import store
 from .core import RegistryError, Repo, ingredients_file, remove_tree, source_file, today
-from .layouts import Rules, clean, decode_text, scan, tree_order, under
+from .layouts import Rules, clean, decode_text, marketplace_plugin, scan, tree_order, under
 
 AGGREGATOR_TYPES = {"aggregator", "marketplace", "awesome-list", "registry"}
 CONTAINER_KINDS = {"plugin", "team", "system", "workflow"}
@@ -230,8 +230,9 @@ def rename_source(repo: Repo, old: str, new: str, full_name: str, log=print) -> 
 def url_for(base_url: str, branch: str, path: str, is_dir: bool) -> str:
     if path == "/":
         return base_url
-    if ":" in path:  # a plugin defined inside a marketplace.json
-        return f"{base_url}/blob/{branch}/{path.split(':', 1)[0]}"
+    market = marketplace_plugin(path)   # a plugin defined inside a marketplace.json
+    if market:
+        return f"{base_url}/blob/{branch}/{market}"
     return f"{base_url}/{'tree' if is_dir else 'blob'}/{branch}/{path}"
 
 

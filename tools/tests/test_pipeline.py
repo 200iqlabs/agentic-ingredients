@@ -165,6 +165,10 @@ class HostileRepositoryTest(RegistryCase):
             text = next(t for p, t in HOSTILE_FILES.items() if p == path or p == f"{path}/SKILL.md")
             self.assertIn(rec["description"], text)
         self.assertEqual(recs[LONG_SKILL]["url"], f"https://github.com/acme/hostile/tree/main/{LONG_SKILL}")
+        self.assertEqual(recs["agents/review:strict.md"]["url"],   # a colon in a name, not a marketplace plugin
+                         "https://github.com/acme/hostile/blob/main/agents/review:strict.md")
+        self.assertEqual(harvest.url_for("https://github.com/a/b", "main", ".claude-plugin/marketplace.json:kit", False),
+                         "https://github.com/a/b/blob/main/.claude-plugin/marketplace.json")
         self.assertEqual((res["found"], res["status"]), (8, "harvested"))
         clone = self.repo.path("clones") / "acme__hostile"
         self.assertEqual([p.name for p in clone.iterdir()], [".git"])   # nothing written outside .git
