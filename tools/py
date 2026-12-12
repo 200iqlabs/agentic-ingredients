@@ -16,6 +16,8 @@
 # Arguments and stdin go to the interpreter unchanged, and so does its exit code. When no
 # candidate qualifies: a message on stderr and exit 127. Keep this file POSIX `sh` with LF
 # line endings (.gitattributes) - macOS ships bash 3.2 and Git Bash chokes on `\r`.
+# Siblings with the same rule: tools/py.ps1 (PowerShell) and tools/py.cmd (cmd.exe), so the same
+# `tools/py ...` works in PowerShell and `tools\py ...` in cmd; a change to the rule goes into all three.
 
 MIN_MAJOR=3
 MIN_MINOR=10
